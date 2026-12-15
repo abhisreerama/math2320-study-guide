@@ -6,14 +6,14 @@
 
   if (!COURSE || !Array.isArray(COURSE.days)) {
     document.getElementById('lessonCard').innerHTML =
-      '<div class="card"><h2>Course data not found</h2><p>Make sure <code>Math_2320_45min_App_Ready/app_data.js</code> is present in the workspace.</p></div>';
+      '<div class="card"><h2>Course data not found</h2><p>Make sure <code>course/app_data.js</code> is present in the workspace.</p></div>';
     return;
   }
 
-  const ASSET_ROOT = 'Math_2320_45min_App_Ready/';
-  const STORAGE_KEY = 'math2320-readiness-v2';
+  const ASSET_ROOT = 'course/';
+  const STORAGE_KEY = 'math2320-readiness-v2'; // Preserves earlier progress across v2 -> v3
   const PREFS_KEY = 'math2320-ui-prefs-v1';
-  const AUDIO_CACHE_NAME = 'math2320-audio-v2';
+  const AUDIO_CACHE_NAME = 'math2320-audio-v3';
   const SUPPORTS_CACHE_API =
     typeof window !== 'undefined' &&
     'caches' in window &&
@@ -162,10 +162,10 @@
   }
 
   /* ========================================================================
-     State & Persistence (progress.schema.json v2.0)
+     State & Persistence (progress.schema.json v2.0 / v3.0)
      ======================================================================== */
   let progress = {
-    schema_version: '2.0',
+    schema_version: '3.0',
     course_id: COURSE.course_id,
     days: {},
   };
@@ -226,17 +226,49 @@
     return !!(r.commute_done && r.desk_done && r.checked_done);
   }
 
+  function getCoreProblems(day) {
+    return day.practice.filter((p) => p.group !== 'additional');
+  }
+
+  function getAdditionalProblems(day) {
+    return day.practice.filter((p) => p.group === 'additional');
+  }
+
   function evaluateGate(day) {
     const r = getRecord(day);
-    const independentCount = day.practice.filter((p) => r.answers[p.id] === 'independent').length;
-    const assessedCount = day.practice.filter(
-      (p) => r.answers[p.id] && r.answers[p.id] !== 'unattempted'
-    ).length;
-    const requiredOk = (day.gate.required_problem_ids || []).every(
-      (id) => r.answers[id] === 'independent'
-    );
+    // Gate & checkpoint scores strictly use core P problems; extra X problems never mask a core gap.
+    const coreIds = day.gate?.assessed_problem_ids || day.core_problem_ids || getCoreProblems(day).map((p) => p.id);
+    const extraIds = day.additional_problem_ids || getAdditionalProblems(day).map((p) => p.id);
+    const independentCount = coreIds.filter((id) => r.answers[id] === 'independent').length;
+    const assessedCount = coreIds.filter((id) => r.answers[id] && r.answers[id] !== 'unattempted').length;
+    const extraIndependent = extraIds.filter((id) => r.answers[id] === 'independent').length;
+    const extraAssessed = extraIds.filter((id) => r.answers[id] && r.answers[id] !== 'unattempted').length;
+    const requiredOk = (day.gate.required_problem_ids || []).every((id) => r.answers[id] === 'independent');
     const pass = independentCount >= day.gate.independent_required && requiredOk;
-    return { independentCount, assessedCount, total: day.practice.length, pass };
+    return {
+      independentCount,
+      assessedCount,
+      total: coreIds.length,
+      extraIndependent,
+      extraAssessed,
+      extraTotal: extraIds.length,
+      pass,
+    };
+  }
+
+  function trackDurationSec(day, kind) {
+    const t = day.audio[kind];
+    if (!t) return 0;
+    return t.duration_seconds ?? t.estimated_duration_seconds ?? 0;
+  }
+
+  function estimateDayAudioMB(day) {
+    const totalSec =
+      trackDurationSec(day, 'full_session') +
+      trackDurationSec(day, 'teaching') +
+      trackDurationSec(day, 'recall');
+    // 48 kbps CBR = 6 KB/sec + tiny transcript/JSON overhead
+    return Math.max(0.5, (totalSec * 6000) / 1e6 + 0.05);
   }
 
   loadStorage();
@@ -501,7 +533,7 @@
         <div class="offline-drive-row">
           <button id="saveOfflineDayBtn" class="offline-drive-btn" type="button">
             <svg class="icon-xs" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v7.5m0 0l-3-3m3 3l3-3M3 13h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Save for Offline Driving (~13 MB)
+            Save for Offline Driving (~${estimateDayAudioMB(day).toFixed(1)} MB)
           </button>
           ${unsavedNext7.length > 1 ? `<button id="saveNextWeekBtn" class="text-btn" type="button">Save next ${unsavedNext7.length} days</button>` : ''}
         </div>
@@ -521,8 +553,10 @@
     bar.style.width = `${pct}%`;
   }
 
-  // 15-minute Desk Timer state
+  // Multi-preset Desk Timer state (default: 15 min core block)
   let timerEndMs = null;
+  let timerPresetSec = 900;
+  let timerPresetLabel = 'Core';
   let timerRemainingSec = 900;
   let timerInterval = null;
 
@@ -703,10 +737,10 @@
 
     const total = Number.isFinite(audioEl.duration) && audioEl.duration > 0
       ? audioEl.duration
-      : track.duration_seconds;
+      : trackDurationSec(day, activeAudioKind);
     const cur = audioEl.currentTime || 0;
 
-    range.max = String(Math.ceil(total));
+    range.max = String(Math.max(1, Math.ceil(total)));
     if (document.activeElement !== range) {
       range.value = String(Math.floor(cur));
     }
@@ -714,7 +748,7 @@
     durLabel.textContent = formatTime(total);
     if (speedBtn) speedBtn.textContent = `${prefs.playbackRate}×`;
 
-    // Highlight active chapter in 30-min mode
+    // Highlight active part (Teaching vs Brief Review) in full_session mode
     document.querySelectorAll('.chapter-btn').forEach((btn) => {
       const start = Number(btn.dataset.start);
       const end = Number(btn.dataset.end);
@@ -722,20 +756,30 @@
       btn.classList.toggle('active', active);
     });
 
-    // Update live segment readout if segments loaded and in full_session
+    // Update live segment readout from v3 timeline (or legacy segments)
     if (captionBar) {
       const segData = audioSegmentsCache[day.id];
-      if (activeAudioKind === 'full_session' && segData && segData.segments && (playing || cur > 0)) {
-        const seg = segData.segments.find(
+      const timeline = segData?.timeline?.[activeAudioKind] || (activeAudioKind === 'full_session' ? segData?.segments : null);
+      if (timeline && (playing || cur > 0)) {
+        const seg = timeline.find(
           (s) => cur >= s.start_seconds && cur < s.start_seconds + s.duration_seconds
         );
         if (seg && seg.kind !== 'silence') {
           captionBar.hidden = false;
-          if (seg.kind === 'reflection_pause') {
+          const isPause = seg.type === 'pause' || seg.kind === 'reflection_pause';
+          if (isPause) {
             const left = Math.max(0, Math.ceil(seg.start_seconds + seg.duration_seconds - cur));
-            captionBar.innerHTML = `<span class="live-caption-tag pause">Think · ${left}s</span><span>Quiet reflection pause: ${esc(seg.prompt_label || 'Recall in your own words')}</span>`;
+            captionBar.innerHTML = `<span class="live-caption-tag pause">Think · ${left}s</span><span>${esc(seg.prompt_label || 'Quiet thinking pause — answer before continuing')}</span>`;
           } else {
-            captionBar.innerHTML = `<span class="live-caption-tag">Voice</span><span>${esc(seg.text.slice(0, 150))}${seg.text.length > 150 ? '…' : ''}</span>`;
+            const roleTag =
+              seg.role === 'review_question'
+                ? 'Review Q'
+                : seg.role === 'review_answer'
+                ? 'Answer'
+                : seg.role === 'review_intro'
+                ? 'Review'
+                : 'Lesson';
+            captionBar.innerHTML = `<span class="live-caption-tag">${roleTag}</span><span>${esc(seg.text.slice(0, 155))}${seg.text.length > 155 ? '…' : ''}</span>`;
           }
         } else {
           captionBar.hidden = true;
@@ -747,10 +791,21 @@
   }
 
   /* ========================================================================
-     15-Minute Desk Timer
+     Multi-Preset Desk Timer (Core 15m / Extra 20m / Check / Full Desk)
      ======================================================================== */
+  function setTimerPreset(seconds, label) {
+    timerEndMs = null;
+    timerPresetSec = seconds;
+    timerPresetLabel = label;
+    timerRemainingSec = seconds;
+    document.querySelectorAll('.preset-chip').forEach((btn) => {
+      btn.classList.toggle('active', Number(btn.dataset.presetSec) === seconds);
+    });
+    syncTimerUI();
+  }
+
   function startTimer() {
-    if (timerRemainingSec <= 0) timerRemainingSec = 900;
+    if (timerRemainingSec <= 0) timerRemainingSec = timerPresetSec;
     if (!timerEndMs) {
       timerEndMs = Date.now() + timerRemainingSec * 1000;
     }
@@ -767,7 +822,7 @@
 
   function resetTimer() {
     timerEndMs = null;
-    timerRemainingSec = 900;
+    timerRemainingSec = timerPresetSec;
     syncTimerUI();
   }
 
@@ -782,14 +837,18 @@
       if (next === 0) {
         timerEndMs = null;
         playGentleChime();
-        showToast('15 minutes complete — check and log your first wrong step', 3600);
+        showToast(`${timerPresetLabel} block complete — stop at the 45-min daily cap`, 3600);
       }
     }
 
     readout.textContent = timerRemainingSec === 0 ? '0:00' : formatTime(timerRemainingSec);
     readout.classList.toggle('done', timerRemainingSec === 0);
     if (toggleBtn) {
-      toggleBtn.textContent = timerEndMs ? 'Pause' : timerRemainingSec < 900 && timerRemainingSec > 0 ? 'Resume' : 'Start 15:00';
+      toggleBtn.textContent = timerEndMs
+        ? 'Pause'
+        : timerRemainingSec < timerPresetSec && timerRemainingSec > 0
+        ? 'Resume'
+        : `Start ${formatTime(timerPresetSec)}`;
     }
   }
 
@@ -821,18 +880,20 @@
 
     // Bottom swipe-up dock metadata
     const statusText = g.pass
-      ? `Gate passed ✓`
+      ? `Core passed ✓${g.extraIndependent ? ` · +${g.extraIndependent} extra` : ''}`
       : g.assessedCount > 0
-      ? `${g.independentCount}/${g.total} independent`
-      : `${g.total} problems · ${day.desk_minutes} min`;
+      ? `${g.independentCount}/${g.total} core · +${g.extraTotal} extra`
+      : `${g.total} core + ${g.extraTotal} extra · ${day.desk_minutes}m`;
     els.bottomDockMeta.textContent = statusText;
   }
 
   function renderMainLesson() {
     const day = DAYS[currentIndex];
     const rec = getRecord(day);
-    const spokenMin = Math.round(day.audio.spoken_seconds_full / 60);
-    const pauseMin = Math.round(day.audio.reflection_seconds_full / 60);
+    const fullDur = trackDurationSec(day, 'full_session');
+    const teachDur = trackDurationSec(day, 'teaching');
+    const recallDur = trackDurationSec(day, 'recall');
+    const reviewStart = day.audio.review_start_seconds ?? teachDur;
 
     const conceptsHtml = day.concept
       .split('\n\n')
@@ -877,7 +938,7 @@
       <section class="card hero-card">
         <div class="hero-meta-row">
           <span class="stage-badge ${stageClass(day.stage)}">${esc(day.stage)}</span>
-          <span class="meta-pill">45 min · ${day.commute_minutes} commute + ${day.desk_minutes} desk</span>
+          <span class="meta-pill">45 min cap · ~${day.commute_minutes}m listen + ${day.desk_minutes}m desk</span>
         </div>
         <h1 class="lesson-title">${esc(day.title)}</h1>
         <div class="objective-box">
@@ -889,7 +950,7 @@
         <div class="process-strip">
           <label class="process-check ${rec.commute_done ? 'checked' : ''}">
             <input type="checkbox" data-step="commute_done" ${rec.commute_done ? 'checked' : ''}>
-            <span>Commute done</span>
+            <span>Lesson listened</span>
           </label>
           <label class="process-check ${rec.desk_done ? 'checked' : ''}">
             <input type="checkbox" data-step="desk_done" ${rec.desk_done ? 'checked' : ''}>
@@ -902,29 +963,29 @@
         </div>
       </section>
 
-      <!-- Commute Audio Studio -->
+      <!-- Condensed Audio Studio -->
       <section class="card">
         <div class="section-header">
           <div>
-            <div class="section-kicker">Commute · 30 Minutes</div>
-            <h2 class="section-title">Guided Audio Session</h2>
+            <div class="section-kicker">Condensed Lesson · ~${day.commute_minutes} Min</div>
+            <h2 class="section-title">Guided Audio Lesson</h2>
           </div>
           <button id="openTranscriptQuick" class="text-btn" type="button">Transcript</button>
         </div>
-        <div class="safety-pill">Queue while parked · hands-free listening</div>
+        <div class="safety-pill">Queue while parked · includes two 15s thinking pauses</div>
 
         <div class="audio-track-tabs" role="tablist" aria-label="Audio tracks">
           <button type="button" class="track-tab ${activeAudioKind === 'full_session' ? 'active' : ''}" data-track="full_session">
-            30-min Guided
-            <small>~${spokenMin}m voice · ${pauseMin}m recall</small>
+            Full Lesson
+            <small>${formatTime(fullDur)} · all-in-one</small>
           </button>
           <button type="button" class="track-tab ${activeAudioKind === 'teaching' ? 'active' : ''}" data-track="teaching">
-            Teaching
-            <small>${formatTime(day.audio.teaching.duration_seconds)}</small>
+            Teaching Only
+            <small>${formatTime(teachDur)}</small>
           </button>
           <button type="button" class="track-tab ${activeAudioKind === 'recall' ? 'active' : ''}" data-track="recall">
-            Short Recall
-            <small>${formatTime(day.audio.recall.duration_seconds)}</small>
+            Review Only
+            <small>${formatTime(recallDur)}</small>
           </button>
         </div>
 
@@ -935,10 +996,10 @@
           </button>
           <button id="audioBack15" class="skip-btn" type="button" aria-label="Rewind 15 seconds">-15s</button>
           <div class="scrubber-wrap">
-            <input id="audioRange" class="audio-range" type="range" min="0" max="1800" value="0" aria-label="Audio progress">
+            <input id="audioRange" class="audio-range" type="range" min="0" max="${Math.max(1, Math.ceil(trackDurationSec(day, activeAudioKind)))}" value="0" aria-label="Audio progress">
             <div class="time-row">
               <span id="audioCurTime">0:00</span>
-              <span id="audioDurTime">${formatTime(day.audio[activeAudioKind].duration_seconds)}</span>
+              <span id="audioDurTime">${formatTime(trackDurationSec(day, activeAudioKind))}</span>
             </div>
           </div>
           <button id="audioFwd15" class="skip-btn" type="button" aria-label="Forward 15 seconds">+15s</button>
@@ -946,23 +1007,19 @@
         </div>
 
         <div class="audio-chapters" id="audioChapters" ${activeAudioKind !== 'full_session' ? 'hidden' : ''}>
-          <button type="button" class="chapter-btn" data-start="0" data-end="720">
-            <strong>0–12 min</strong>
-            <span>Explanation &amp; worked example</span>
+          <button type="button" class="chapter-btn" data-start="0" data-end="${Math.max(1, reviewStart)}">
+            <strong>Part 1 · 0:00</strong>
+            <span>Concept &amp; worked example</span>
           </button>
-          <button type="button" class="chapter-btn" data-start="720" data-end="1320">
-            <strong>12–22 min</strong>
-            <span>Recall checks &amp; spaced review</span>
-          </button>
-          <button type="button" class="chapter-btn" data-start="1320" data-end="1860">
-            <strong>22–30 min</strong>
-            <span>Teach-back &amp; first desk step</span>
+          <button type="button" class="chapter-btn" data-start="${reviewStart}" data-end="${Math.max(reviewStart + 1, fullDur + 10)}">
+            <strong>Part 2 · ${formatTime(reviewStart)}</strong>
+            <span>Brief 2-question review (2 × 15s pauses)</span>
           </button>
         </div>
 
         <div id="audioLiveCaption" class="live-caption-bar" hidden></div>
         <div id="offlineDriveBar" class="offline-drive-bar"></div>
-        <p class="audio-meta-note">Narrated with Kokoro-82M (af_bella) and deliberate silent recall pauses — no screen needed while driving.</p>
+        <p class="audio-meta-note">Narrated with Kokoro-82M (af_bella). Play Full Lesson <em>or</em> Teaching + Review, not all three.</p>
       </section>
 
       <!-- Key Rules & Formulas -->
@@ -1008,13 +1065,12 @@
         <p>${esc(day.common_error)}</p>
       </div>
 
-      <!-- Oral Checks & Teach-Back -->
+      <!-- Brief Oral Review Checks -->
       <details class="accordion">
-        <summary>Oral Recall Checks &amp; Teach-Back (${allChecks.length} prompts)</summary>
+        <summary>Brief Review Questions (${allChecks.length} checks)</summary>
         <div class="accordion-body">
           <div class="check-list">${checksHtml}</div>
-          <p class="resource-group-title" style="margin-top: 16px;">Teach-Back Prompts (Min 22–30)</p>
-          <ol class="teachback-list">${teachbackHtml}</ol>
+          ${teachbackHtml ? `<p class="resource-group-title" style="margin-top: 16px;">Teach-Back Prompts</p><ol class="teachback-list">${teachbackHtml}</ol>` : ''}
         </div>
       </details>
     `;
@@ -1068,7 +1124,7 @@
     });
 
     $('audioFwd15')?.addEventListener('click', () => {
-      const max = Number.isFinite(audioEl.duration) ? audioEl.duration : day.audio[activeAudioKind].duration_seconds;
+      const max = Number.isFinite(audioEl.duration) ? audioEl.duration : trackDurationSec(day, activeAudioKind);
       audioEl.currentTime = Math.min(max, audioEl.currentTime + 15);
       syncAudioUI();
     });
@@ -1101,7 +1157,7 @@
 
     // Quick transcript button
     $('openTranscriptQuick')?.addEventListener('click', () => {
-      openResourceReader(`Day ${String(day.number).padStart(2, '0')} Commute Transcript`, day.assets.transcript, 'text');
+      openResourceReader(`Day ${String(day.number).padStart(2, '0')} Full Lesson Transcript`, day.assets.transcript, 'text');
     });
 
     // Toggle worked example steps
@@ -1154,78 +1210,118 @@
       ['not_yet', 'Not yet ✗'],
     ];
 
-    const problemsHtml = day.practice
-      .map((p) => {
-        const status = rec.answers[p.id] || 'unattempted';
-        const isReq = requiredIds.has(p.id);
-        return `
-          <article class="problem-card">
-            <div class="problem-head">
-              <span class="problem-id">${esc(p.id)}</span>
-              <div class="problem-tags">
-                <span class="mini-tag">${esc(p.skill_id)}</span>
-                <span class="mini-tag">~${p.estimated_minutes} min</span>
-                ${isReq ? '<span class="mini-tag required">Required for gate</span>' : ''}
+    const coreProblems = getCoreProblems(day);
+    const extraProblems = getAdditionalProblems(day);
+    const checkMin = Math.max(1, day.desk_minutes - 35);
+
+    const renderProblemCard = (p, isExtra) => {
+      const status = rec.answers[p.id] || 'unattempted';
+      const isReq = requiredIds.has(p.id);
+      return `
+        <article class="problem-card ${isExtra ? 'extra-card' : ''}">
+          <div class="problem-head">
+            <span class="problem-id">${esc(p.id)}</span>
+            <div class="problem-tags">
+              <span class="mini-tag">${esc(p.skill_id)}</span>
+              <span class="mini-tag">~${p.estimated_minutes} min</span>
+              ${isReq ? '<span class="mini-tag required">Required for gate</span>' : ''}
+            </div>
+          </div>
+
+          <div class="problem-prompt">${mathHtml(p.prompt)}</div>
+
+          <div class="reveal-row">
+            <details class="reveal-box">
+              <summary>Show Hint (counts as Repaired if used)</summary>
+              <div class="reveal-content"><p>${mathHtml(p.hint)}</p></div>
+            </details>
+            <details class="reveal-box">
+              <summary>Reveal Worked Solution</summary>
+              <div class="reveal-content">
+                <p><strong>Answer:</strong> ${mathHtml(p.answer)}</p>
+                <ol class="step-list">${p.steps.map((s) => `<li>${mathHtml(s)}</li>`).join('')}</ol>
               </div>
-            </div>
+            </details>
+          </div>
 
-            <div class="problem-prompt">${mathHtml(p.prompt)}</div>
+          <div class="status-pills" role="group" aria-label="Self assessment for ${esc(p.id)}">
+            ${statusLabels
+              .map(
+                ([val, label]) => `
+              <button type="button" class="status-pill ${status === val ? 'active-' + val : ''}" data-prob="${esc(p.id)}" data-val="${val}">
+                ${label}
+              </button>`
+              )
+              .join('')}
+          </div>
+        </article>
+      `;
+    };
 
-            <div class="reveal-row">
-              <details class="reveal-box">
-                <summary>Show Hint (counts as Repaired if used)</summary>
-                <div class="reveal-content"><p>${esc(p.hint)}</p></div>
-              </details>
-              <details class="reveal-box">
-                <summary>Reveal Worked Solution</summary>
-                <div class="reveal-content">
-                  <p><strong>Answer:</strong> ${mathHtml(p.answer)}</p>
-                  <ol class="step-list">${p.steps.map((s) => `<li>${mathHtml(s)}</li>`).join('')}</ol>
-                </div>
-              </details>
-            </div>
-
-            <div class="status-pills" role="group" aria-label="Self assessment for ${esc(p.id)}">
-              ${statusLabels
-                .map(
-                  ([val, label]) => `
-                <button type="button" class="status-pill ${status === val ? 'active-' + val : ''}" data-prob="${esc(p.id)}" data-val="${val}">
-                  ${label}
-                </button>`
-                )
-                .join('')}
-            </div>
-          </article>
-        `;
-      })
-      .join('');
+    const coreHtml = coreProblems.map((p) => renderProblemCard(p, false)).join('');
+    const extraHtml = extraProblems.map((p) => renderProblemCard(p, true)).join('');
 
     const gateClass = gate.pass ? 'pass' : gate.assessedCount > 0 ? 'repair' : '';
     const gateHeadline = gate.pass
-      ? `Readiness gate passed (${gate.independentCount} of ${gate.total} independent)`
-      : `${gate.independentCount} of ${gate.total} independently correct`;
+      ? `Core readiness gate passed (${gate.independentCount} of ${gate.total} core independent)`
+      : `${gate.independentCount} of ${gate.total} core questions independently correct`;
+
+    const timerPresets = [
+      { sec: 15 * 60, label: 'Core', text: 'Core · 15m' },
+      { sec: 20 * 60, label: 'Additional', text: 'Extra · 20m' },
+      { sec: checkMin * 60, label: 'Check', text: `Check · ${checkMin}m` },
+      { sec: day.desk_minutes * 60, label: 'Full Desk', text: `Full · ${day.desk_minutes}m` },
+    ];
 
     els.panelPractice.innerHTML = `
-      <!-- 15-Minute Desk Timer -->
+      <!-- Multi-Preset Desk Timer -->
       <div class="timer-card">
         <div class="timer-left">
           <div id="deskTimerReadout" class="timer-readout" role="timer">${formatTime(timerRemainingSec)}</div>
           <div class="timer-plan">${deskPlanText}</div>
         </div>
         <div class="timer-actions">
-          <button id="deskTimerToggle" class="btn-sm primary" type="button">Start 15:00</button>
+          <button id="deskTimerToggle" class="btn-sm primary" type="button">Start ${formatTime(timerPresetSec)}</button>
           <button id="deskTimerReset" class="btn-sm" type="button">Reset</button>
+        </div>
+        <div class="timer-presets" role="group" aria-label="Timer block presets">
+          ${timerPresets
+            .map(
+              (pr) => `<button type="button" class="preset-chip ${timerPresetSec === pr.sec ? 'active' : ''}" data-preset-sec="${pr.sec}" data-preset-label="${esc(pr.label)}">${esc(pr.text)}</button>`
+            )
+            .join('')}
         </div>
       </div>
 
-      <!-- Practice Problems -->
-      ${problemsHtml}
+      <!-- Core Assignment (P) -->
+      <div>
+        <div class="practice-group-header">
+          <h3 class="practice-group-title"><span class="group-pill core">Core · 15m</span> Original Assignment (${coreProblems.length})</h3>
+        </div>
+        <p class="practice-group-sub">Complete and check these first. Only core P questions count toward your readiness gate and checkpoint score.</p>
+      </div>
+      ${coreHtml}
 
-      <!-- Readiness Gate -->
+      <!-- Core Readiness Gate -->
       <div class="gate-banner ${gateClass}" id="gateBanner">
         <strong id="gateHeadline">${esc(gateHeadline)}</strong>
         <p>${esc(day.gate.message)}</p>
       </div>
+
+      <!-- Additional Practice Bank (X) -->
+      ${
+        extraProblems.length
+          ? `
+        <div>
+          <div class="practice-group-header">
+            <h3 class="practice-group-title"><span class="group-pill extra">Extra Bank · up to 20m</span> Additional Practice (${extraProblems.length})</h3>
+            <span class="meta-pill" id="extraProgressBadge">${gate.extraIndependent}/${gate.extraTotal} independent</span>
+          </div>
+          <p class="practice-group-sub">A practice bank, not a quota to rush. Work thoughtfully after core questions and stop at the 45-minute daily cap.</p>
+        </div>
+        ${extraHtml}`
+          : ''
+      }
 
       <!-- Targeted Repair -->
       <details class="reveal-box">
@@ -1272,6 +1368,12 @@
     });
     $('deskTimerReset')?.addEventListener('click', resetTimer);
 
+    els.panelPractice.querySelectorAll('[data-preset-sec]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        setTimerPreset(Number(btn.dataset.presetSec), btn.dataset.presetLabel || 'Block');
+      });
+    });
+
     els.panelPractice.querySelectorAll('[data-prob]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const pid = btn.dataset.prob;
@@ -1291,8 +1393,12 @@
         if (banner && headline) {
           banner.className = 'gate-banner ' + (g.pass ? 'pass' : g.assessedCount > 0 ? 'repair' : '');
           headline.textContent = g.pass
-            ? `Readiness gate passed (${g.independentCount} of ${g.total} independent)`
-            : `${g.independentCount} of ${g.total} independently correct`;
+            ? `Core readiness gate passed (${g.independentCount} of ${g.total} core independent)`
+            : `${g.independentCount} of ${g.total} core questions independently correct`;
+        }
+        const extraBadge = $('extraProgressBadge');
+        if (extraBadge) {
+          extraBadge.textContent = `${g.extraIndependent}/${g.extraTotal} independent`;
         }
         renderTopAndBottomChrome();
       });
@@ -1324,16 +1430,18 @@
     const dayTag = `Day ${String(day.number).padStart(2, '0')}`;
 
     const dayFiles = [
-      { title: 'Full Commute Transcript', desc: 'Complete 30-min spoken script', path: day.assets.transcript, kind: 'text' },
-      { title: 'Audio Timestamps & Pauses', desc: 'Interactive chapter & pause log', path: day.assets.audio_segments, kind: 'segments' },
-      { title: 'Short Teaching Transcript', desc: '3–4 min concise explanation', path: `${day.folder}/teaching_transcript.txt`, kind: 'text' },
-      { title: 'Short Recall Transcript', desc: 'Oral checks & feedback script', path: `${day.folder}/recall_transcript.txt`, kind: 'text' },
+      { title: 'Full Lesson Transcript', desc: 'Condensed concept + review script', path: day.assets.transcript, kind: 'text' },
+      { title: 'Audio Timestamps & Pauses', desc: 'Interactive speech & 15s pause log', path: day.assets.audio_segments, kind: 'segments' },
+      { title: 'Teaching Transcript', desc: 'Concept & example component', path: day.assets.teaching_transcript || `${day.folder}/teaching_transcript.txt`, kind: 'text' },
+      { title: 'Review Transcript', desc: '2-question review component', path: day.assets.recall_transcript || `${day.folder}/recall_transcript.txt`, kind: 'text' },
+      { title: 'Core Practice (Markdown)', desc: 'core_practice.md (P questions)', path: day.assets.core_practice, kind: 'text' },
+      { title: 'Core Solutions (Markdown)', desc: 'core_solutions.md steps', path: day.assets.core_solutions, kind: 'text' },
+      { title: 'Additional Practice (Markdown)', desc: 'additional_practice.md (4 extra X)', path: day.assets.additional_practice, kind: 'text' },
+      { title: 'Additional Solutions (Markdown)', desc: 'additional_solutions.md steps', path: day.assets.additional_solutions, kind: 'text' },
       { title: 'Lesson Notes (Markdown)', desc: 'lesson.md reference', path: day.assets.lesson, kind: 'text' },
-      { title: 'Practice Sheet (Markdown)', desc: 'practice.md problems', path: day.assets.practice, kind: 'text' },
-      { title: 'Worked Solutions (Markdown)', desc: 'solutions.md step-by-step', path: day.assets.solutions, kind: 'text' },
-      { title: 'Repair Guide (Markdown)', desc: 'repair.md fallback drill', path: day.assets.repair, kind: 'text' },
+      { title: 'Repair Guide (Markdown)', desc: 'repair.md core fallback drill', path: day.assets.repair, kind: 'text' },
       { title: 'Day Schedule Summary', desc: 'calendar.txt overview', path: day.assets.calendar_text, kind: 'text' },
-    ];
+    ].filter((f) => f.path);
 
     const prereqHtml = (day.prerequisite_day_ids || []).length
       ? `<div class="prereq-pills">${day.prerequisite_day_ids
@@ -1369,7 +1477,7 @@
             .join('')}
           <a class="resource-card" href="${esc(assetUrl(day.assets.calendar))}" download>
             <strong>Day Calendar (.ics) ↓</strong>
-            <span>2 events (7:30 commute + 8:00 desk)</span>
+            <span>2 events (7:30 listen + 8:00 desk)</span>
           </a>
         </div>
       </div>
@@ -1377,21 +1485,33 @@
       <div>
         <div class="resource-group-title">Complete Course Package</div>
         <div class="resource-grid">
-          <a class="resource-card" href="${esc(assetUrl('docs/Study_Plan_and_Daily_Lessons.pdf'))}" target="_blank" rel="noopener">
-            <strong>Study Plan &amp; Daily Lessons (PDF) ↗</strong>
-            <span>34-page printable guide</span>
+          <a class="resource-card" href="${esc(assetUrl('docs/STUDY_PLAN.html'))}" target="_blank" rel="noopener">
+            <strong>Revised Study Plan (HTML) ↗</strong>
+            <span>45-min daily allocation &amp; map</span>
           </a>
-          <a class="resource-card" href="${esc(assetUrl('docs/Worked_Solutions.pdf'))}" target="_blank" rel="noopener">
-            <strong>All Worked Solutions (PDF) ↗</strong>
-            <span>All 61 problems with steps</span>
+          <a class="resource-card" href="${esc(assetUrl('docs/Core_Worked_Solutions.pdf'))}" target="_blank" rel="noopener">
+            <strong>Core Worked Solutions (PDF) ↗</strong>
+            <span>Original 61 core problems</span>
           </a>
-          <a class="resource-card" href="${esc(assetUrl('calendar/Math_2320_45min_Schedule.ics'))}" download>
-            <strong>Master Calendar (.ics) ↓</strong>
-            <span>All 56 dated events (America/Chicago)</span>
+          <a class="resource-card" href="${esc(assetUrl('docs/Additional_Practice.pdf'))}" target="_blank" rel="noopener">
+            <strong>Additional Practice Bank (PDF) ↗</strong>
+            <span>112 added X questions (4/day)</span>
+          </a>
+          <a class="resource-card" href="${esc(assetUrl('docs/Additional_Worked_Solutions.pdf'))}" target="_blank" rel="noopener">
+            <strong>Additional Solutions (PDF) ↗</strong>
+            <span>Worked steps for all 112 X items</span>
+          </a>
+          <a class="resource-card" href="${esc(assetUrl('docs/All_Revised_Transcripts.txt'))}" target="_blank" rel="noopener">
+            <strong>All 28 Revised Transcripts ↗</strong>
+            <span>Complete combined text file</span>
+          </a>
+          <a class="resource-card" href="${esc(assetUrl('calendar/Math_2320_Revised_Schedule.ics'))}" download>
+            <strong>Revised Master Calendar (.ics) ↓</strong>
+            <span>56 events (replace old calendar first)</span>
           </a>
           <a class="resource-card" href="${esc(assetUrl('Commute_Playlist.m3u'))}" download>
             <strong>Commute Playlist (.m3u) ↓</strong>
-            <span>All 28 guided MP3 sessions</span>
+            <span>All 28 condensed MP3 lessons</span>
           </a>
         </div>
       </div>
@@ -1475,12 +1595,13 @@
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       if (kind === 'segments') {
         const data = await res.json();
-        const rows = (data.segments || [])
+        const timeline = data.timeline?.full_session || data.segments || [];
+        const rows = timeline
           .filter((s) => s.kind !== 'silence')
           .map((s) => {
-            const isPause = s.kind === 'reflection_pause';
+            const isPause = s.type === 'pause' || s.kind === 'reflection_pause';
             const text = isPause
-              ? `Quiet reflection pause (${Math.round(s.duration_seconds)}s) — ${s.prompt_label || 'Recall in your own words'}`
+              ? `${s.prompt_label || `Thinking pause (${Math.round(s.duration_seconds)}s)`}`
               : s.text;
             return `
               <button type="button" class="segment-row ${isPause ? 'pause' : ''}" data-seek="${s.start_seconds}" style="width:100%; text-align:left;">
@@ -1490,7 +1611,7 @@
           })
           .join('');
         els.resourceModalBody.innerHTML = `
-          <p style="margin:0; font-size:0.84rem; color:var(--ink-2);">Tap any timestamp below to jump the 30-minute commute audio straight to that moment.</p>
+          <p style="margin:0; font-size:0.84rem; color:var(--ink-2);">Tap any timestamp below to jump the condensed lesson audio straight to that moment.</p>
           <div style="display:flex; flex-direction:column; gap:6px;">${rows}</div>
         `;
         els.resourceModalBody.querySelectorAll('[data-seek]').forEach((btn) => {
@@ -1712,10 +1833,16 @@
      ======================================================================== */
   function openOverviewModal() {
     const completedDays = DAYS.filter(isDayComplete).length;
-    const totalProblems = DAYS.reduce((acc, d) => acc + d.practice.length, 0);
-    const totalIndependent = DAYS.reduce((acc, d) => acc + evaluateGate(d).independentCount, 0);
+    const totalCore = DAYS.reduce((acc, d) => acc + evaluateGate(d).total, 0);
+    const totalCoreInd = DAYS.reduce((acc, d) => acc + evaluateGate(d).independentCount, 0);
+    const totalExtra = DAYS.reduce((acc, d) => acc + evaluateGate(d).extraTotal, 0);
+    const totalExtraInd = DAYS.reduce((acc, d) => acc + evaluateGate(d).extraIndependent, 0);
     const checkpoints = DAYS.filter((d) => d.gate.type === 'checkpoint');
     const checkpointsPassed = checkpoints.filter((d) => evaluateGate(d).pass).length;
+    const allDaysMB = Math.round(DAYS.reduce((acc, d) => acc + estimateDayAudioMB(d), 0));
+    const cachedMB = Math.round(
+      DAYS.filter((d) => cachedDayIds.has(d.id)).reduce((acc, d) => acc + estimateDayAudioMB(d), 0)
+    );
 
     const cellsHtml = DAYS.map((d, idx) => {
       const classes = ['day-cell'];
@@ -1735,7 +1862,8 @@
     els.overviewBody.innerHTML = `
       <div class="stats-bar">
         <div class="stat-tile"><strong>${completedDays} / 28</strong><span>Days completed</span></div>
-        <div class="stat-tile"><strong>${totalIndependent} / ${totalProblems}</strong><span>Independent items</span></div>
+        <div class="stat-tile"><strong>${totalCoreInd} / ${totalCore}</strong><span>Core independent</span></div>
+        <div class="stat-tile"><strong>${totalExtraInd} / ${totalExtra}</strong><span>Extra bank</span></div>
         <div class="stat-tile"><strong>${checkpointsPassed} / ${checkpoints.length}</strong><span>Checkpoints passed</span></div>
       </div>
 
@@ -1745,7 +1873,7 @@
       </div>
 
       <div>
-        <div class="resource-group-title">Offline Driving Audio (${cachedDayIds.size} / 28 Days Saved · ~${Math.round(cachedDayIds.size * 13)} MB)</div>
+        <div class="resource-group-title">Offline Driving Audio (${cachedDayIds.size} / 28 Days Saved · ~${cachedMB} MB)</div>
         ${
           offlineJob
             ? `<div class="offline-drive-bar" style="margin-top:0;">
@@ -1757,7 +1885,7 @@
               </div>`
             : `<div class="overview-tools">
                 <button id="overviewSaveWeekBtn" class="btn-sm primary" type="button">Save Next 7 Days</button>
-                <button id="overviewSaveAllBtn" class="btn-sm" type="button">Save All 28 Days (~364 MB)</button>
+                <button id="overviewSaveAllBtn" class="btn-sm" type="button">Save All 28 Days (~${allDaysMB} MB)</button>
                 ${cachedDayIds.size ? '<button id="overviewClearOfflineBtn" class="btn-sm" type="button">Clear Saved Audio</button>' : ''}
               </div>`
         }
@@ -1775,7 +1903,7 @@
       </div>
 
       <div>
-        <div class="resource-group-title">Progress Backup (Compatible with v2.0 Schema)</div>
+        <div class="resource-group-title">Progress Backup (Compatible with v2.0 &amp; v3.0)</div>
         <div class="overview-tools">
           <button id="exportProgressBtn" class="btn-sm primary" type="button">Export JSON Backup</button>
           <label class="file-input-label">
@@ -1829,7 +1957,7 @@
         if (incoming.course_id !== COURSE.course_id || !incoming.days || typeof incoming.days !== 'object') {
           throw new Error('Wrong course or invalid progress JSON.');
         }
-        const clean = { schema_version: '2.0', course_id: COURSE.course_id, days: {} };
+        const clean = { schema_version: '3.0', course_id: COURSE.course_id, days: {} };
         for (const d of DAYS) {
           const a = incoming.days[d.id];
           if (!a) continue;
@@ -1888,10 +2016,12 @@
     const clamped = Math.max(0, Math.min(DAYS.length - 1, targetIndex));
     if (clamped === currentIndex && els.lessonCard.innerHTML.trim() !== '') return;
 
-    // Pause audio & reset desk timer cleanly for the new day
+    // Pause audio & reset desk timer cleanly to 15-min Core preset for the new day
     audioEl.pause();
     activeAudioKind = 'full_session';
     pendingSeekTime = null;
+    timerPresetSec = 900;
+    timerPresetLabel = 'Core';
     resetTimer();
     promptManuallyEdited = false;
     promptVariant = 0;

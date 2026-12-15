@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320//Condensed and expanded v3//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - revised
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v3-day-05-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261218T073000
+DTEND;TZID=America/Chicago:20261218T073300
+SUMMARY:MATH 2320 | Day 05 | Commute (3 min): Substitution with exponentia
+ ls and initial values
+DESCRIPTION:DAY 05 | 2026-12-18 | CONDENSED LISTENING\nSubstitution with e
+ xponentials and initial values\nGOAL: Reverse the exponential chain rule 
+ and determine an integration constant.\n\nBudget: 3 minutes (estimated\, 
+ not padded). Actual voice runtime may differ.\nOne explanation and worked
+  example\; one brief two-question review. Every explicit pause is 15 seco
+ nds. No repeat loops.\n\nFull script: days/Day_05/commute_transcript.txt\
+ nGeneration segments: days/Day_05/audio_segments.json\nExpected generated
+  audio: days/Day_05/audio/00_commute.mp3\nNo audio is included. Use the f
+ ull lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nWhen inte
+ grating e to the four x\, do you multiply or divide by four?\nIf y equals
+  e to the x plus C and y at zero is five\, what is C?\n\nQueue while park
+ ed. Skip recall when driving needs your attention.\nNo reading\, writing\
+ , or screen interaction while driving.\nLocal viewer: START_HERE.html#day
+ -05\nTimes are editable placeholders in America/Chicago. Relative paths a
+ re local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-05
+X-STUDY-LOCAL-PATH:days/Day_05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-05-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261218T080000
+DTEND;TZID=America/Chicago:20261218T084200
+SUMMARY:MATH 2320 | Day 05 | Desk (42 min): Substitution with exponentials
+  and initial values
+DESCRIPTION:DAY 05 | 2026-12-18 | DESK 42 MINUTES\nSubstitution with expon
+ entials and initial values\nGOAL: Reverse the exponential chain rule and 
+ determine an integration constant.\n\n15 min: Complete and check the orig
+ inal P questions first. On checkpoints\, work independently before reveal
+ ing answers.\n20 min: Attempt the four added X questions in order\, or us
+ e this block to repair a missed core skill. Treat the set as a bank\, not
+  a quota.\n7 min: Check added solutions\, correct the first wrong step\, 
+ and retry one missed step without looking. Stop at the daily cap.\n\nCORE
+  QUESTIONS (P):\nD05-P01: Evaluate integral  2xe^{x^2} dx.\nD05-P02: Solv
+ e y'=4e^{2x} with y(0)=3.\n\nADDED QUESTION BANK (X):\nD05-X01: Evaluate 
+ integral  3e^{-2x} dx.\nD05-X02: Evaluate integral  xe^{x^2} dx.\nD05-X03
+ : Solve y'=6e^{3x}\, y(0)=4.\nD05-X04: Solve y'=2xe^{x^2}\, y(0)=-1.\n\nG
+ ate: Mark each item independent\, repaired\, or not yet. A repaired item 
+ is progress but not an independent pass. Use the next review block for un
+ resolved core errors. Additional X problems do not count toward the core 
+ gate.\n\nQuestions: days/Day_05/practice.md\nAnswers with steps: days/Day
+ _05/solutions.md\nLocal viewer: START_HERE.html#day-05\nStop at the cap\;
+  do not force every question. Repair a core gap before optional preview w
+ ork.\nThe listening and desk budgets sum to 45 minutes. Adjust to your ac
+ tual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-05
+X-STUDY-LOCAL-PATH:days/Day_05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,253 @@
+{
+  "number": 11,
+  "id": "day-11",
+  "date": "2026-12-24",
+  "title": "Separable equations: domains and equilibrium solutions",
+  "stage": "Head start",
+  "zill": "Chapter 2, separable and qualitative methods",
+  "objective": "Keep lost equilibria and identify the solution interval containing the initial point.",
+  "concept": "Separation still works when the time-dependent factor is not constant. For example, a rate equal to x times y produces a logarithm on the y side and an integral of x on the other side. The final exponential has a quadratic exponent. Your chain-rule work is exactly what is needed to verify it.\n\nThe solution interval matters. A formula with a denominator that becomes zero cannot define a solution through that point. When an initial condition is given, choose a connected interval containing the initial input and avoiding the singularity. An algebraic expression may make sense again on the other side, but that is not the same connected initial-value solution.\n\nA simple example is a rate equal to y squared with initial value one at zero. Separation gives negative one over y equal to x plus a constant. Solving produces one divided by one minus x, which blows up at x equal to one. The solution exists on the maximal interval extending from negative infinity to one, not on all real inputs.\n\nEquilibria are constant solutions. To find them for an autonomous equation, set the right side equal to zero and solve for the constant value. For y times one minus y, the equilibria are zero and one. You do not need the entire logistic solution to identify those stationary possibilities.\n\nThese checks guard against a common misconception: solving the algebra is not the whole task. The proposed function must be differentiable where it is used, must satisfy the equation, and must live on an interval compatible with its starting condition. Domain restrictions are part of the answer.",
+  "rules": [
+    "y'=xy\\ \\Longrightarrow\\ y=Ce^{x^2/2}",
+    "y'=h(y),\\qquad h(y_*)=0\\ \\Longrightarrow\\ y=y_*"
+  ],
+  "example": {
+    "prompt": "Solve $y'=y^2$, $y(0)=1$, and give its maximal interval.",
+    "steps": [
+      "For nonzero $y$, integrate $y^{-2}dy=dx$ to get $-1/y=x+C$.",
+      "At $x=0$, $y=1$, so $C=-1$ and $y=1/(1-x)$.",
+      "The maximal interval containing $0$ is $(-\\infty,1)$. The separate equilibrium $y=0$ does not meet the initial value."
+    ]
+  },
+  "spoken_example": "For y prime equal to y squared, a constant zero solution is immediately visible. For the initial value one, divide by y squared and integrate. Negative one over y equals x plus a constant. At zero the left side is negative one, so the constant is negative one. Solving gives one over one minus x. The denominator reaches zero at x equal to one, so the solution cannot pass through that input. The interval containing the starting point stops there. The singularity is not a failure of the separation method; it is a feature of this differential equation's solution.",
+  "checks": [
+    {
+      "question": "For y equal to one over one minus x, which finite input blocks the interval containing zero?",
+      "answer": "X equal to one, where the denominator is zero."
+    },
+    {
+      "question": "How do you find constant solutions of y prime equals a function of y?",
+      "answer": "Set the right-hand side equal to zero and check the resulting constant values in the equation."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Solve $y'=xy$, $y(0)=2$.",
+      "answer": "$y=2e^{x^2/2}$ for all real $x$.",
+      "steps": [
+        "$dy/y=x\\,dx$, hence $\\ln|y|=x^2/2+C_1$.",
+        "$y=Ce^{x^2/2}$ and $C=2$.",
+        "$y'=2xe^{x^2/2}=xy$."
+      ],
+      "hint": "The x side integrates to x squared over 2.",
+      "skill_id": "separable",
+      "estimated_minutes": 6,
+      "id": "D11-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Find all constant solutions of $y'=y(1-y)$.",
+      "answer": "$y=0$ and $y=1$.",
+      "steps": [
+        "A constant solution has $y'=0$.",
+        "Solve $y(1-y)=0$ and check each constant in the original equation."
+      ],
+      "hint": "Set the rate to zero; do not divide by either factor.",
+      "skill_id": "equilibrium",
+      "estimated_minutes": 3,
+      "id": "D11-P02",
+      "group": "core"
+    },
+    {
+      "id": "D11-X01",
+      "prompt": "Solve $y'=y^2$, $y(0)=2$, giving the maximal interval containing $0$.",
+      "answer": "$y=2/(1-2x)$ on $(-\\infty,1/2)$.",
+      "steps": [
+        "$y^{-2}dy=dx$ integrates to $-1/y=x+C$.",
+        "$C=-1/2$, so $y=2/(1-2x)$.",
+        "The denominator vanishes at $x=1/2$; choose the connected interval containing $0$."
+      ],
+      "hint": "The nearest denominator zero limits continuation.",
+      "skill_id": "domain",
+      "estimated_minutes": 6,
+      "group": "additional"
+    },
+    {
+      "id": "D11-X02",
+      "prompt": "Find all equilibrium solutions of $y'=y(3-y)$.",
+      "answer": "$y=0$ and $y=3$.",
+      "steps": [
+        "A constant solution has $y'=0$.",
+        "Solve $y(3-y)=0$ and substitute each root into the equation."
+      ],
+      "hint": "Set the rate to zero.",
+      "skill_id": "equilibrium",
+      "estimated_minutes": 3,
+      "group": "additional"
+    },
+    {
+      "id": "D11-X03",
+      "prompt": "Solve $y'=x(y-1)$, $y(0)=3$.",
+      "answer": "$y=1+2e^{x^2/2}$ for all real $x$.",
+      "steps": [
+        "Check the equilibrium $y=1$; it fails the given initial value.",
+        "Separate: $dy/(y-1)=x\\,dx$.",
+        "Integrate to $\\ln|y-1|=x^2/2+C$, then $y=1+Ke^{x^2/2}$.",
+        "The initial value gives $K=2$."
+      ],
+      "hint": "Separate using y-1, not y.",
+      "skill_id": "separable",
+      "estimated_minutes": 6,
+      "group": "additional"
+    },
+    {
+      "id": "D11-X04",
+      "prompt": "Solve $y'=y^2$, $y(0)=0$.",
+      "answer": "$y=0$ for all real $x$.",
+      "steps": [
+        "The zero function has derivative zero and satisfies the equation and initial value.",
+        "Do not divide by $y^2$ and discard this solution.",
+        "The smooth right side gives local uniqueness, so the initial solution is the zero equilibrium."
+      ],
+      "hint": "Check the equilibrium before separation.",
+      "skill_id": "equilibrium",
+      "estimated_minutes": 4,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Checking only the formula but not its domain can turn a correct expression into an incorrect initial-value answer.",
+  "repair": {
+    "prompt": "Find the equilibrium solutions of $y'=y(y-2)$.",
+    "answer": "$y=0$ and $y=2$.",
+    "action": "Set the entire right side equal to zero before doing any division."
+  },
+  "retrieval_from_days": [
+    10,
+    8
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-10"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D11-P01",
+      "D11-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 330,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 182.3,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_11/audio/00_commute.mp3",
+      "duration_seconds": 170.836,
+      "estimated_duration_seconds": 182.3,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_11/audio/01_teaching.mp3",
+      "duration_seconds": 114.475,
+      "estimated_duration_seconds": 122.3,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_11/audio/02_recall.mp3",
+      "duration_seconds": 55.362,
+      "estimated_duration_seconds": 60.0,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 134.29,
+    "review_start_seconds": 115.475
+  },
+  "folder": "days/Day_11",
+  "assets": {
+    "lesson": "days/Day_11/lesson.md",
+    "practice": "days/Day_11/practice.md",
+    "solutions": "days/Day_11/solutions.md",
+    "repair": "days/Day_11/repair.md",
+    "calendar": "days/Day_11/calendar.ics",
+    "calendar_text": "days/Day_11/calendar.txt",
+    "transcript": "days/Day_11/commute_transcript.txt",
+    "audio_segments": "days/Day_11/audio_segments.json",
+    "teaching_transcript": "days/Day_11/teaching_transcript.txt",
+    "recall_transcript": "days/Day_11/recall_transcript.txt",
+    "additional_practice": "days/Day_11/additional_practice.md",
+    "additional_solutions": "days/Day_11/additional_solutions.md",
+    "core_practice": "days/Day_11/core_practice.md",
+    "core_solutions": "days/Day_11/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D11-P01",
+    "D11-P02"
+  ],
+  "additional_problem_ids": [
+    "D11-X01",
+    "D11-X02",
+    "D11-X03",
+    "D11-X04"
+  ],
+  "teaching_transcript": "Day eleven. Domains and equilibrium solutions.\n\nSolving a differential equation includes identifying where the solution is valid. A formula that becomes infinite at a finite input cannot be used across that point. An initial condition selects a connected interval containing its starting input.\n\nAn equilibrium solution is a constant function whose derivative is zero. For an autonomous equation, where y prime is a function of y alone, set that right side equal to zero to find equilibrium values. Always check them before dividing by a y-dependent factor.\n\nConsider y prime equals y squared, with y at zero equal to one. The zero function is an equilibrium, but it does not satisfy the initial value. For the nonzero solution, separate to obtain d y over y squared equals d x. Integration gives negative one over y equals x plus C.\n\nSubstituting the initial condition gives C equal to negative one. Solve for y to obtain one divided by one minus x. The denominator vanishes at x equal to one. The maximal interval containing zero is all x less than one. The algebraic formula also exists to the right of one, but that disconnected part is not the interval for this initial-value problem.\n\nContrast that with y prime equals x y. Separation gives the logarithm of the absolute value of y equal to x squared over two plus a constant. The resulting exponential has no finite denominator singularity.\n\nAt the desk, a complete answer should include any relevant interval restriction. Before accepting a formula, ask what inputs make it undefined and whether any constant solutions were lost.",
+  "audio_review": [
+    {
+      "question": "For y equal to one over one minus x, which finite input blocks the interval containing zero?",
+      "answer": "X equal to one, where the denominator is zero."
+    },
+    {
+      "question": "How do you find constant solutions of y prime equals a function of y?",
+      "answer": "Set the right-hand side equal to zero and check the resulting constant values in the equation."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

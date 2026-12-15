@@ -748,7 +748,7 @@ math {
 
 .audio-chapters {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 6px;
   margin-top: 10px;
 }
@@ -1594,6 +1594,86 @@ math {
   gap: 6px;
 }
 
+.timer-presets {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+}
+
+.preset-chip {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-2);
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  transition: all 140ms ease;
+}
+
+.preset-chip:hover {
+  border-color: var(--border-strong);
+  color: var(--ink);
+}
+
+.preset-chip.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.practice-group-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+  padding-top: 6px;
+}
+
+.practice-group-title {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.practice-group-sub {
+  margin: 3px 0 0;
+  font-size: 0.78rem;
+  color: var(--ink-3);
+}
+
+.group-pill {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.group-pill.core {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+
+.group-pill.extra {
+  background: var(--plum-soft);
+  color: var(--plum);
+}
+
+.problem-card.extra-card {
+  border-style: dashed;
+}
+
 .btn-sm {
   padding: 7px 12px;
   border-radius: 9px;
@@ -1918,8 +1998,14 @@ math {
 
 .stats-bar {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 8px;
+}
+
+@media (max-width: 520px) {
+  .stats-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 .stat-tile {

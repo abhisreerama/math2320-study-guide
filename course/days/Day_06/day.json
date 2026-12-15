@@ -1,0 +1,251 @@
+{
+  "number": 6,
+  "id": "day-06",
+  "date": "2026-12-19",
+  "title": "Read, classify, and verify a differential equation",
+  "stage": "Head start",
+  "zill": "Chapter 1; Chapter 2 qualitative introduction",
+  "objective": "Check a proposed solution and distinguish order, linearity, and initial data.",
+  "concept": "A differential equation is an equation involving an unknown function and one or more of its derivatives. The answer is therefore a function, usually on an interval, not just a number. A prime means one derivative; a double prime means two. The order is the highest derivative appearing in the equation.\n\nLinearity is a different classification from order. A linear equation contains the unknown function and its derivatives only to the first power, without multiplying them together or placing them inside a nonlinear function. Coefficients may depend on the independent variable. Thus x times y is allowed in a linear equation, but y squared or y times y prime is not.\n\nVerification does not require finding a general solution. Given a proposed function, calculate its derivatives and substitute them into the original equation. Check whether the equality holds throughout the proposed interval. Then check each initial condition separately. A function can satisfy the equation but fail the starting condition, or satisfy the starting condition while failing the equation.\n\nA slope field gives a qualitative way to read a first-order equation. If y prime equals a function of x and y, that function assigns a slope at each point. A solution curve must follow those slopes. At a point where the right side is zero, the tangent is horizontal. A constant solution requires the slope to remain zero along the entire constant line, not merely at one point.\n\nThis vocabulary will help you recognize what an instructor is asking before you choose a method. At the desk today, the most important habit is to put the original left side and right side on separate lines. Do not just look at a familiar-looking exponential and declare it a solution.",
+  "rules": [
+    "y'=f(x,y),\\qquad y(x_0)=y_0",
+    "y'+p(x)y=q(x)\\quad\\text{(first-order linear form)}"
+  ],
+  "example": {
+    "prompt": "Does $y=2e^{3x}$ satisfy $y'=2y$ and $y(0)=2$?",
+    "steps": [
+      "$y'=6e^{3x}$, whereas $2y=4e^{3x}$. The equation fails.",
+      "$y(0)=2e^0=2$, so the initial condition passes.",
+      "The function is not a solution of the initial-value problem. Both checks are required."
+    ]
+  },
+  "spoken_example": "Consider two times e to the three x as a proposed solution to a rate law saying y prime equals two y. Differentiating gives six times e to the three x. Doubling the original function gives four times e to the three x. Those are different, so the equation fails. At zero, however, the function equals two. It passes the given starting condition. Passing one test does not rescue the other. Now classify the equation: the highest derivative is the first derivative, so it is first order. The unknown function occurs to its first power and is not multiplied by its derivative, so it is linear.",
+  "checks": [
+    {
+      "question": "Is x times y prime plus y a linear expression in y?",
+      "answer": "Yes. Depending on x is allowed in a coefficient; neither y nor its derivative is squared or multiplied by the other."
+    },
+    {
+      "question": "Can a candidate meet the initial value but fail to solve the differential equation?",
+      "answer": "Yes. The starting-point check and the equation check are separate requirements."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Does $y=3e^{2x}$ solve $y'=2y$, $y(0)=3$?",
+      "answer": "Yes, both checks pass.",
+      "steps": [
+        "$y'=6e^{2x}=2(3e^{2x})=2y$.",
+        "$y(0)=3e^0=3$."
+      ],
+      "hint": "Compute each side of the equation independently.",
+      "skill_id": "verify",
+      "estimated_minutes": 5,
+      "id": "D06-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Classify $y''+xy'+y^2=0$ by order and linearity.",
+      "answer": "Second order and nonlinear.",
+      "steps": [
+        "The highest derivative is $y''$.",
+        "The term $y^2$ makes the equation nonlinear; the coefficient $x$ does not."
+      ],
+      "hint": "Order and linearity are separate labels.",
+      "skill_id": "classify",
+      "estimated_minutes": 5,
+      "id": "D06-P02",
+      "group": "core"
+    },
+    {
+      "id": "D06-X01",
+      "prompt": "Classify $xy'+2y=e^x$ by order and linearity on $x>0$.",
+      "answer": "First order and linear.",
+      "steps": [
+        "The highest derivative is $y'$.",
+        "The coefficient $x$ depends only on the independent variable; $y$ and $y'$ occur to the first power.",
+        "Dividing by $x$ gives a normalized linear equation on the stated interval."
+      ],
+      "hint": "A coefficient depending on x does not by itself cause nonlinearity.",
+      "skill_id": "classify",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D06-X02",
+      "prompt": "Classify $y''+yy'=0$ by order and linearity.",
+      "answer": "Second order and nonlinear.",
+      "steps": [
+        "The highest derivative is $y''$.",
+        "The product $yy'$ multiplies the unknown function by its derivative."
+      ],
+      "hint": "Inspect how y and its derivatives appear together.",
+      "skill_id": "classify",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D06-X03",
+      "prompt": "Does $y=2e^{-x}$ satisfy both $y'=-y$ and $y(0)=2$?",
+      "answer": "Yes.",
+      "steps": [
+        "$y'=-2e^{-x}=-y$.",
+        "$y(0)=2e^0=2$."
+      ],
+      "hint": "Check the equation and the starting value separately.",
+      "skill_id": "verify",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D06-X04",
+      "prompt": "Does $y=1+e^x$ satisfy both $y'=y$ and $y(0)=2$?",
+      "answer": "No. The initial value passes, but the differential equation fails.",
+      "steps": [
+        "$y'=e^x$, whereas $y=1+e^x$.",
+        "The equation residual is $y'-y=-1$, not zero.",
+        "$y(0)=2$ does not repair that failure."
+      ],
+      "hint": "A constant disappears on differentiation but remains in y.",
+      "skill_id": "verify",
+      "estimated_minutes": 4,
+      "group": "additional"
+    }
+  ],
+  "common_error": "A correct initial value alone is not enough to verify a differential-equation solution.",
+  "repair": {
+    "prompt": "Does $y=e^x$ satisfy $y'=2y$?",
+    "answer": "No: $y'=e^x$ but $2y=2e^x$.",
+    "action": "Write the two sides separately instead of relying on pattern recognition."
+  },
+  "retrieval_from_days": [
+    5,
+    3
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-01",
+    "day-05"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D06-P01",
+      "D06-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-calculus"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 332,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 183.2,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_06/audio/00_commute.mp3",
+      "duration_seconds": 166.676,
+      "estimated_duration_seconds": 183.2,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_06/audio/01_teaching.mp3",
+      "duration_seconds": 108.92,
+      "estimated_duration_seconds": 122.3,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_06/audio/02_recall.mp3",
+      "duration_seconds": 56.756,
+      "estimated_duration_seconds": 60.9,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 130.13,
+    "review_start_seconds": 109.92
+  },
+  "folder": "days/Day_06",
+  "assets": {
+    "lesson": "days/Day_06/lesson.md",
+    "practice": "days/Day_06/practice.md",
+    "solutions": "days/Day_06/solutions.md",
+    "repair": "days/Day_06/repair.md",
+    "calendar": "days/Day_06/calendar.ics",
+    "calendar_text": "days/Day_06/calendar.txt",
+    "transcript": "days/Day_06/commute_transcript.txt",
+    "audio_segments": "days/Day_06/audio_segments.json",
+    "teaching_transcript": "days/Day_06/teaching_transcript.txt",
+    "recall_transcript": "days/Day_06/recall_transcript.txt",
+    "additional_practice": "days/Day_06/additional_practice.md",
+    "additional_solutions": "days/Day_06/additional_solutions.md",
+    "core_practice": "days/Day_06/core_practice.md",
+    "core_solutions": "days/Day_06/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D06-P01",
+    "D06-P02"
+  ],
+  "additional_problem_ids": [
+    "D06-X01",
+    "D06-X02",
+    "D06-X03",
+    "D06-X04"
+  ],
+  "teaching_transcript": "Day six. Reading and checking differential equations.\n\nA differential equation relates an unknown function to one or more of its derivatives. Its order is the highest derivative appearing. An equation containing y double prime but no higher derivative is second order.\n\nLinearity concerns the unknown function and its derivatives. They must appear to the first power, not multiplied together and not inside nonlinear operations. A coefficient can depend on x without making the equation nonlinear. For example, x times y prime is allowed in a linear equation. But y squared, or y times y prime, makes an equation nonlinear.\n\nFor a first-order linear equation, the usual normalized form is y prime plus p of x times y equals q of x. The functions p and q are known. This form will matter when we introduce a solving method.\n\nTo verify a proposed solution, you do not need to solve the equation from scratch. Differentiate the proposed function, substitute it and its derivatives into the equation, and check whether both sides agree throughout the relevant interval. Then test the initial condition separately.\n\nFor example, suppose y is two times e to the three x, and the equation requires y prime to equal two y, with y at zero equal to two. Its derivative is six times e to the three x. But two y is four times e to the three x. The differential equation fails, even though substituting zero gives the required starting value.\n\nPassing the initial condition alone is not enough. At the desk, use two separate lines labeled equation check and initial-value check.",
+  "audio_review": [
+    {
+      "question": "Is x times y prime plus y a linear expression in y?",
+      "answer": "Yes. Depending on x is allowed in a coefficient; neither y nor its derivative is squared or multiplied by the other."
+    },
+    {
+      "question": "Can a candidate meet the initial value but fail to solve the differential equation?",
+      "answer": "Yes. The starting-point check and the equation check are separate requirements."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

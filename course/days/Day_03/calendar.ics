@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320//Condensed and expanded v3//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - revised
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v3-day-03-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261216T073000
+DTEND;TZID=America/Chicago:20261216T073300
+SUMMARY:MATH 2320 | Day 03 | Commute (3 min): Products\, trigonometry\, an
+ d second derivatives
+DESCRIPTION:DAY 03 | 2026-12-16 | CONDENSED LISTENING\nProducts\, trigonom
+ etry\, and second derivatives\nGOAL: Differentiate a product and take a s
+ econd derivative without losing chain-rule factors.\n\nBudget: 3 minutes 
+ (estimated\, not padded). Actual voice runtime may differ.\nOne explanati
+ on and worked example\; one brief two-question review. Every explicit pau
+ se is 15 seconds. No repeat loops.\n\nFull script: days/Day_03/commute_tr
+ anscript.txt\nGeneration segments: days/Day_03/audio_segments.json\nExpec
+ ted generated audio: days/Day_03/audio/00_commute.mp3\nNo audio is includ
+ ed. Use the full lesson OR teaching plus recall\, not all three.\n\nREVIE
+ W:\nWhen differentiating a product\, do you multiply the two derivatives 
+ or add two contributions?\nWhat is the second derivative of sine of two t
+ ?\n\nQueue while parked. Skip recall when driving needs your attention.\n
+ No reading\, writing\, or screen interaction while driving.\nLocal viewer
+ : START_HERE.html#day-03\nTimes are editable placeholders in America/Chic
+ ago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-03
+X-STUDY-LOCAL-PATH:days/Day_03
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-03-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261216T080000
+DTEND;TZID=America/Chicago:20261216T084200
+SUMMARY:MATH 2320 | Day 03 | Desk (42 min): Products\, trigonometry\, and 
+ second derivatives
+DESCRIPTION:DAY 03 | 2026-12-16 | DESK 42 MINUTES\nProducts\, trigonometry
+ \, and second derivatives\nGOAL: Differentiate a product and take a secon
+ d derivative without losing chain-rule factors.\n\n15 min: Complete and c
+ heck the original P questions first. On checkpoints\, work independently 
+ before revealing answers.\n20 min: Attempt the four added X questions in 
+ order\, or use this block to repair a missed core skill. Treat the set as
+  a bank\, not a quota.\n7 min: Check added solutions\, correct the first 
+ wrong step\, and retry one missed step without looking. Stop at the daily
+  cap.\n\nCORE QUESTIONS (P):\nD03-P01: Differentiate y=xe^{3x}.\nD03-P02:
+  Find y'' for y=cos(2t).\n\nADDED QUESTION BANK (X):\nD03-X01: Differenti
+ ate y=x^2e^{-x}.\nD03-X02: Differentiate y=xsin(2x).\nD03-X03: Find y'' w
+ hen y=sin(3t).\nD03-X04: Differentiate y=x/(x+1) for x!=-1.\n\nGate: Mark
+  each item independent\, repaired\, or not yet. A repaired item is progre
+ ss but not an independent pass. Use the next review block for unresolved 
+ core errors. Additional X problems do not count toward the core gate.\n\n
+ Questions: days/Day_03/practice.md\nAnswers with steps: days/Day_03/solut
+ ions.md\nLocal viewer: START_HERE.html#day-03\nStop at the cap\; do not f
+ orce every question. Repair a core gap before optional preview work.\nThe
+  listening and desk budgets sum to 45 minutes. Adjust to your actual gene
+ rated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-03
+X-STUDY-LOCAL-PATH:days/Day_03
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

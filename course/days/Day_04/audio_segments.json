@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-04",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 311,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 173.5,
+    "actual_seconds": 156.548,
+    "spoken_seconds": 119.998
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day four. Substitution and logarithmic integrals."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Integration reverses differentiation. Substitution is useful when an integrand contains an inside function together with its derivative. Giving that inside function a temporary name makes the reverse chain rule easier to see."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A particularly important pattern is the derivative of a function divided by the function itself. Its antiderivative is the natural logarithm of the absolute value of that function, plus a constant. The denominator must not vanish on the interval you are using."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Consider the integral of x divided by x squared plus one. Let u be x squared plus one. Then d u equals two x times d x. The integrand contains only x times d x, so replace that piece by one half of d u. The transformed integral is one half times the integral of one over u."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The integral of one over u is the natural logarithm of the absolute value of u. Substitute back to obtain one half times the logarithm of x squared plus one, plus C. The absolute value can be omitted here because x squared plus one is positive."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "That factor of one half is essential. Differentiate the proposed answer: the chain rule produces two x in the numerator, and the one half reduces it to x. You recover the original integrand."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Substitution must replace the entire integral consistently. Do not leave an unexplained x alongside d u. At the desk, write the equation for d u before changing variables, and verify your final answer by differentiation."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "If u is x squared plus four, how does x times d x relate to d u?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "It is one half of d u."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What is the antiderivative of one over u?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The natural logarithm of the absolute value of u, plus a constant, on an interval not containing zero."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day four. Substitution and logarithmic integrals."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Integration reverses differentiation. Substitution is useful when an integrand contains an inside function together with its derivative. Giving that inside function a temporary name makes the reverse chain rule easier to see."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A particularly important pattern is the derivative of a function divided by the function itself. Its antiderivative is the natural logarithm of the absolute value of that function, plus a constant. The denominator must not vanish on the interval you are using."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Consider the integral of x divided by x squared plus one. Let u be x squared plus one. Then d u equals two x times d x. The integrand contains only x times d x, so replace that piece by one half of d u. The transformed integral is one half times the integral of one over u."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The integral of one over u is the natural logarithm of the absolute value of u. Substitute back to obtain one half times the logarithm of x squared plus one, plus C. The absolute value can be omitted here because x squared plus one is positive."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "That factor of one half is essential. Differentiate the proposed answer: the chain rule produces two x in the numerator, and the one half reduces it to x. You recover the original integrand."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Substitution must replace the entire integral consistently. Do not leave an unexplained x alongside d u. At the desk, write the equation for d u before changing variables, and verify your final answer by differentiation."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "If u is x squared plus four, how does x times d x relate to d u?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "It is one half of d u."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What is the antiderivative of one over u?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The natural logarithm of the absolute value of u, plus a constant, on an interval not containing zero."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 105.823,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.426,
+        "text": "Day four. Substitution and logarithmic integrals."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.076,
+        "duration_seconds": 15.066,
+        "text": "Integration reverses differentiation. Substitution is useful when an integrand contains an inside function together with its derivative. Giving that inside function a temporary name makes the reverse chain rule easier to see."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 19.792,
+        "duration_seconds": 16.721,
+        "text": "A particularly important pattern is the derivative of a function divided by the function itself. Its antiderivative is the natural logarithm of the absolute value of that function, plus a constant. The denominator must not vanish on the interval you are using."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 37.163,
+        "duration_seconds": 20.348,
+        "text": "Consider the integral of x divided by x squared plus one. Let u be x squared plus one. Then d u equals two x times d x. The integrand contains only x times d x, so replace that piece by one half of d u. The transformed integral is one half times the integral of one over u."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 58.161,
+        "duration_seconds": 17.104,
+        "text": "The integral of one over u is the natural logarithm of the absolute value of u. Substitute back to obtain one half times the logarithm of x squared plus one, plus C. The absolute value can be omitted here because x squared plus one is positive."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 75.915,
+        "duration_seconds": 12.726,
+        "text": "That factor of one half is essential. Differentiate the proposed answer: the chain rule produces two x in the numerator, and the one half reduces it to x. You recover the original integrand."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 89.291,
+        "duration_seconds": 15.532,
+        "text": "Substitution must replace the entire integral consistently. Do not leave an unexplained x alongside d u. At the desk, write the equation for d u before changing variables, and verify your final answer by differentiation."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 105.823,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 110.228,
+        "duration_seconds": 4.554,
+        "text": "If u is x squared plus four, how does x times d x relate to d u?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 114.782,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 129.782,
+        "duration_seconds": 1.344,
+        "text": "It is one half of d u."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 132.125,
+        "duration_seconds": 2.444,
+        "text": "What is the antiderivative of one over u?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 134.569,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 149.569,
+        "duration_seconds": 6.979,
+        "text": "The natural logarithm of the absolute value of u, plus a constant, on an interval not containing zero."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.426,
+        "text": "Day four. Substitution and logarithmic integrals."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.076,
+        "duration_seconds": 15.066,
+        "text": "Integration reverses differentiation. Substitution is useful when an integrand contains an inside function together with its derivative. Giving that inside function a temporary name makes the reverse chain rule easier to see."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 19.792,
+        "duration_seconds": 16.721,
+        "text": "A particularly important pattern is the derivative of a function divided by the function itself. Its antiderivative is the natural logarithm of the absolute value of that function, plus a constant. The denominator must not vanish on the interval you are using."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 37.163,
+        "duration_seconds": 20.348,
+        "text": "Consider the integral of x divided by x squared plus one. Let u be x squared plus one. Then d u equals two x times d x. The integrand contains only x times d x, so replace that piece by one half of d u. The transformed integral is one half times the integral of one over u."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 58.161,
+        "duration_seconds": 17.104,
+        "text": "The integral of one over u is the natural logarithm of the absolute value of u. Substitute back to obtain one half times the logarithm of x squared plus one, plus C. The absolute value can be omitted here because x squared plus one is positive."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 75.915,
+        "duration_seconds": 12.726,
+        "text": "That factor of one half is essential. Differentiate the proposed answer: the chain rule produces two x in the numerator, and the one half reduces it to x. You recover the original integrand."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 89.291,
+        "duration_seconds": 15.532,
+        "text": "Substitution must replace the entire integral consistently. Do not leave an unexplained x alongside d u. At the desk, write the equation for d u before changing variables, and verify your final answer by differentiation."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 4.554,
+        "text": "If u is x squared plus four, how does x times d x relate to d u?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 8.959,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 23.959,
+        "duration_seconds": 1.344,
+        "text": "It is one half of d u."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 26.302,
+        "duration_seconds": 2.444,
+        "text": "What is the antiderivative of one over u?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 28.746,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 43.746,
+        "duration_seconds": 6.979,
+        "text": "The natural logarithm of the absolute value of u, plus a constant, on an interval not containing zero."
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+For y equal to one over one minus x, which finite input blocks the interval containing zero?
+
+[PAUSE: 15 seconds]
+
+X equal to one, where the denominator is zero.
+
+How do you find constant solutions of y prime equals a function of y?
+
+[PAUSE: 15 seconds]
+
+Set the right-hand side equal to zero and check the resulting constant values in the equation.

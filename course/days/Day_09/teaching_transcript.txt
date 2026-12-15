@@ -1,0 +1,13 @@
+Day nine. Partial fractions.
+
+A rational expression is a ratio of polynomials. Partial fractions rewrites some rational expressions as sums of simpler fractions. Those pieces are often easy to integrate, and the same algebra will later help with inverse Laplace transforms.
+
+Start by factoring the denominator. For two distinct linear factors, propose one unknown constant over each factor. Clear the denominators, determine the constants, and check by recombining the fractions. If the numerator's degree is at least as large as the denominator's, polynomial division should come first.
+
+Take one divided by the product of x and x plus one. Propose A over x plus B over x plus one. Multiplying by the full denominator gives the polynomial identity: one equals A times the quantity x plus one, plus B times x. Setting x to zero gives A equal to one. Setting x to negative one gives B equal to negative one.
+
+The decomposition is therefore one over x minus one over x plus one. Integrating each term gives the logarithm of the absolute value of x minus the logarithm of the absolute value of x plus one, plus C.
+
+The original expression is undefined at zero and negative one. Substituting those values into the cleared polynomial identity is legitimate algebra, but it does not restore them to the original domain. Use the antiderivative on an interval that avoids both points.
+
+At the desk, keep the denominator factored until you have chosen the decomposition. Recombining your fractions is a quick way to catch a wrong sign.

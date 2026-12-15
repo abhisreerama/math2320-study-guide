@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-22",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 340,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 186.9,
+    "actual_seconds": 181.531,
+    "spoken_seconds": 144.981
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-two. Forcing and a particular solution."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A nonhomogeneous linear equation has a nonzero forcing term on the right. Its general solution is a homogeneous solution plus one particular solution. The homogeneous part carries arbitrary constants; the particular part is any one function that reproduces the forcing when substituted."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For y double prime plus y equals two, the homogeneous equation has cosine and sine solutions. To find a particular solution, try a constant. Its derivatives are zero, so substitution asks the constant itself to equal two. It works. The general solution is C one cosine x plus C two sine x plus two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The particular solution alone is not usually the general answer. You still need the homogeneous family to satisfy arbitrary initial conditions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For certain forcing types, the method of undetermined coefficients chooses a trial with the same general shape as the forcing: a polynomial, exponential, sine, cosine, or an appropriate combination. You substitute the trial to determine its coefficients."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "There is an important exception. A trial already contained in the homogeneous solution is canceled by the left side. For forcing sine x in y double prime plus y equals sine x, the ordinary sine-cosine trial overlaps the homogeneous family. Multiply that trial by x. This adjusted trial avoids the overlap; further powers of x can be needed when a root has higher multiplicity."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Today's goal is recognition, not mastery of every forcing case. At the desk, identify the homogeneous solution first, choose a reasonable trial, and check for overlap before calculating coefficients. Use this preview block for first-order repair instead when a core skill is still unresolved."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Does a particular solution by itself contain all possible initial conditions?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "No. Add the homogeneous solution with its arbitrary constants."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What is wrong with trying only A cosine x plus B sine x for forcing sine x in y double prime plus y equals sine x?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "That trial is already homogeneous, so the left side cancels it. Multiply the trial by x."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-two. Forcing and a particular solution."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A nonhomogeneous linear equation has a nonzero forcing term on the right. Its general solution is a homogeneous solution plus one particular solution. The homogeneous part carries arbitrary constants; the particular part is any one function that reproduces the forcing when substituted."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For y double prime plus y equals two, the homogeneous equation has cosine and sine solutions. To find a particular solution, try a constant. Its derivatives are zero, so substitution asks the constant itself to equal two. It works. The general solution is C one cosine x plus C two sine x plus two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The particular solution alone is not usually the general answer. You still need the homogeneous family to satisfy arbitrary initial conditions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For certain forcing types, the method of undetermined coefficients chooses a trial with the same general shape as the forcing: a polynomial, exponential, sine, cosine, or an appropriate combination. You substitute the trial to determine its coefficients."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "There is an important exception. A trial already contained in the homogeneous solution is canceled by the left side. For forcing sine x in y double prime plus y equals sine x, the ordinary sine-cosine trial overlaps the homogeneous family. Multiply that trial by x. This adjusted trial avoids the overlap; further powers of x can be needed when a root has higher multiplicity."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Today's goal is recognition, not mastery of every forcing case. At the desk, identify the homogeneous solution first, choose a reasonable trial, and check for overlap before calculating coefficients. Use this preview block for first-order repair instead when a core skill is still unresolved."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Does a particular solution by itself contain all possible initial conditions?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "No. Add the homogeneous solution with its arbitrary constants."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What is wrong with trying only A cosine x plus B sine x for forcing sine x in y double prime plus y equals sine x?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "That trial is already homogeneous, so the left side cancels it. Multiply the trial by x."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 122.318,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.239,
+        "text": "Day twenty-two. Forcing and a particular solution."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.889,
+        "duration_seconds": 19.84,
+        "text": "A nonhomogeneous linear equation has a nonzero forcing term on the right. Its general solution is a homogeneous solution plus one particular solution. The homogeneous part carries arbitrary constants; the particular part is any one function that reproduces the forcing when substituted."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 24.379,
+        "duration_seconds": 22.212,
+        "text": "For y double prime plus y equals two, the homogeneous equation has cosine and sine solutions. To find a particular solution, try a constant. Its derivatives are zero, so substitution asks the constant itself to equal two. It works. The general solution is C one cosine x plus C two sine x plus two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 47.241,
+        "duration_seconds": 9.358,
+        "text": "The particular solution alone is not usually the general answer. You still need the homogeneous family to satisfy arbitrary initial conditions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 57.249,
+        "duration_seconds": 16.806,
+        "text": "For certain forcing types, the method of undetermined coefficients chooses a trial with the same general shape as the forcing: a polynomial, exponential, sine, cosine, or an appropriate combination. You substitute the trial to determine its coefficients."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 74.705,
+        "duration_seconds": 26.31,
+        "text": "There is an important exception. A trial already contained in the homogeneous solution is canceled by the left side. For forcing sine x in y double prime plus y equals sine x, the ordinary sine-cosine trial overlaps the homogeneous family. Multiply that trial by x. This adjusted trial avoids the overlap; further powers of x can be needed when a root has higher multiplicity."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 101.665,
+        "duration_seconds": 19.653,
+        "text": "Today's goal is recognition, not mastery of every forcing case. At the desk, identify the homogeneous solution first, choose a reasonable trial, and check for overlap before calculating coefficients. Use this preview block for first-order repair instead when a core skill is still unresolved."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 122.318,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 126.723,
+        "duration_seconds": 5.012,
+        "text": "Does a particular solution by itself contain all possible initial conditions?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 131.734,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 146.734,
+        "duration_seconds": 3.874,
+        "text": "No. Add the homogeneous solution with its arbitrary constants."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 151.609,
+        "duration_seconds": 8.833,
+        "text": "What is wrong with trying only A cosine x plus B sine x for forcing sine x in y double prime plus y equals sine x?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 160.442,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 175.442,
+        "duration_seconds": 6.089,
+        "text": "That trial is already homogeneous, so the left side cancels it. Multiply the trial by x."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.239,
+        "text": "Day twenty-two. Forcing and a particular solution."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.889,
+        "duration_seconds": 19.84,
+        "text": "A nonhomogeneous linear equation has a nonzero forcing term on the right. Its general solution is a homogeneous solution plus one particular solution. The homogeneous part carries arbitrary constants; the particular part is any one function that reproduces the forcing when substituted."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 24.379,
+        "duration_seconds": 22.212,
+        "text": "For y double prime plus y equals two, the homogeneous equation has cosine and sine solutions. To find a particular solution, try a constant. Its derivatives are zero, so substitution asks the constant itself to equal two. It works. The general solution is C one cosine x plus C two sine x plus two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 47.241,
+        "duration_seconds": 9.358,
+        "text": "The particular solution alone is not usually the general answer. You still need the homogeneous family to satisfy arbitrary initial conditions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 57.249,
+        "duration_seconds": 16.806,
+        "text": "For certain forcing types, the method of undetermined coefficients chooses a trial with the same general shape as the forcing: a polynomial, exponential, sine, cosine, or an appropriate combination. You substitute the trial to determine its coefficients."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 74.705,
+        "duration_seconds": 26.31,
+        "text": "There is an important exception. A trial already contained in the homogeneous solution is canceled by the left side. For forcing sine x in y double prime plus y equals sine x, the ordinary sine-cosine trial overlaps the homogeneous family. Multiply that trial by x. This adjusted trial avoids the overlap; further powers of x can be needed when a root has higher multiplicity."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 101.665,
+        "duration_seconds": 19.653,
+        "text": "Today's goal is recognition, not mastery of every forcing case. At the desk, identify the homogeneous solution first, choose a reasonable trial, and check for overlap before calculating coefficients. Use this preview block for first-order repair instead when a core skill is still unresolved."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 5.012,
+        "text": "Does a particular solution by itself contain all possible initial conditions?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 9.416,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 24.416,
+        "duration_seconds": 3.874,
+        "text": "No. Add the homogeneous solution with its arbitrary constants."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 29.291,
+        "duration_seconds": 8.833,
+        "text": "What is wrong with trying only A cosine x plus B sine x for forcing sine x in y double prime plus y equals sine x?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 38.124,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 53.124,
+        "duration_seconds": 6.089,
+        "text": "That trial is already homogeneous, so the left side cancels it. Multiply the trial by x."
+      }
+    ]
+  }
+}

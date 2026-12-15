@@ -1,0 +1,250 @@
+{
+  "number": 25,
+  "id": "day-25",
+  "date": "2027-01-07",
+  "title": "Laplace transforms and improper integrals",
+  "stage": "Preview",
+  "zill": "Chapter 7, transform definition and basic pairs",
+  "objective": "Understand the transform as a weighted improper integral and use three basic pairs.",
+  "concept": "A Laplace transform converts a function of time into a function of a new variable, usually called s. It is defined by integrating the time function multiplied by an exponential weighting factor over nonnegative time. The infinite upper limit makes this an improper integral, which must be interpreted as a limit.\n\nFor a decaying exponential, integrate to a finite upper limit first, then take that limit to infinity. Whether the exponential decays after weighting depends on s. The transform of e to the a t is one over s minus a when s is greater than a. The denominator and the convergence restriction both come from the weighted integral.\n\nThree basic transform pairs are enough for this preview: the constant one becomes one over s; time t becomes one over s squared; and e to the a t becomes one over s minus a. The transform is linear, so constants and sums can be handled term by term when the transforms exist on a common domain.\n\nThe power of the method appears when transforming derivatives. A first derivative becomes s times the transform of the original function minus its initial value. Thus a differential equation becomes an algebraic equation in the transformed unknown. The initial condition is built into the algebra rather than applied only at the very end.\n\nDo not treat s as time or assume the transform is simply the original function with its variable renamed. It is a different function created by an integral. Today learn the dictionary and the initial-value term; tomorrow will use them in a complete short example.",
+  "rules": [
+    "\\mathcal L\\{f(t)\\}=F(s)=\\int_0^\\infty e^{-st}f(t)\\,dt",
+    "\\mathcal L\\{1\\}=\\frac1s,\\quad\\mathcal L\\{t\\}=\\frac1{s^2}\\ (s>0)",
+    "\\mathcal L\\{e^{at}\\}=\\frac1{s-a}\\ (s>a),\\qquad\\mathcal L\\{y'\\}=sY-y(0)"
+  ],
+  "example": {
+    "prompt": "Find $\\mathcal L\\{e^{2t}\\}$ and state its real-s convergence domain.",
+    "steps": [
+      "The integrand is $e^{-st}e^{2t}=e^{-(s-2)t}$.",
+      "For $s>2$, the improper integral is $1/(s-2)$.",
+      "For real $s\\le2$, this defining integral does not converge."
+    ]
+  },
+  "spoken_example": "The exponential weighting is e to the negative s t. Multiplying it by e to the two t combines the exponents into negative quantity s minus two, times t. That weighted exponential decays only when s is greater than two. Integrating the decay over all nonnegative time yields one over s minus two. This explains both the transform formula and its domain. A table gives the same result quickly, but the integral tells you why the denominator has a minus sign and why a convergence condition is part of the statement.",
+  "checks": [
+    {
+      "question": "For the transform of e to the three t, what real condition on s ensures convergence?",
+      "answer": "S must be greater than three."
+    },
+    {
+      "question": "What initial-value term appears in the transform of y prime?",
+      "answer": "Subtract y at zero from s times the transform of y."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Evaluate $\\int_0^\\infty e^{-3t}\\,dt$.",
+      "answer": "$1/3$.",
+      "steps": [
+        "$\\int_0^R e^{-3t}dt=(1-e^{-3R})/3$.",
+        "Let $R\\to\\infty$; the exponential term tends to zero."
+      ],
+      "hint": "Use a finite upper limit before taking infinity.",
+      "skill_id": "improper",
+      "estimated_minutes": 4,
+      "id": "D25-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Find $\\mathcal L\\{3+2e^{-t}\\}$.",
+      "answer": "$3/s+2/(s+1)$ for real $s>0$.",
+      "steps": [
+        "Linearity gives $3\\mathcal L\\{1\\}+2\\mathcal L\\{e^{-t}\\}$.",
+        "Use the pairs $1/s$ and $1/(s+1)$ on their common domain $s>0$."
+      ],
+      "hint": "Apply linearity and the exponential transform with a=-1.",
+      "skill_id": "laplace",
+      "estimated_minutes": 5,
+      "id": "D25-P02",
+      "group": "core"
+    },
+    {
+      "id": "D25-X01",
+      "prompt": "Evaluate $\\int_0^{\\infty}e^{-5t}\\,dt$.",
+      "answer": "$1/5$.",
+      "steps": [
+        "Integrate to $-e^{-5t}/5$.",
+        "The upper-limit exponential tends to zero; subtract the value $-1/5$ at zero."
+      ],
+      "hint": "Treat infinity as a limit.",
+      "skill_id": "improper",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D25-X02",
+      "prompt": "Find $\\mathcal L\\{4e^{2t}\\}$ and its real convergence condition.",
+      "answer": "$4/(s-2)$ for $s>2$.",
+      "steps": [
+        "Use the exponential transform pair and keep the multiplier $4$.",
+        "The weighted exponential decays only when $s-2>0$."
+      ],
+      "hint": "The denominator is s minus the exponential rate.",
+      "skill_id": "laplace",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D25-X03",
+      "prompt": "Find $\\mathcal L\\{2t+5\\}$ and its real convergence condition.",
+      "answer": "$2/s^2+5/s$ for $s>0$.",
+      "steps": [
+        "Linearity gives $2\\mathcal L\\{t\\}+5\\mathcal L\\{1\\}$.",
+        "Insert $1/s^2$ and $1/s$ respectively."
+      ],
+      "hint": "Transform each term separately.",
+      "skill_id": "laplace",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D25-X04",
+      "prompt": "Determine whether $\\int_0^{\\infty}e^t\\,dt$ converges.",
+      "answer": "It diverges to positive infinity.",
+      "steps": [
+        "$\\int_0^b e^t dt=e^b-1$.",
+        "This tends to infinity as $b$ tends to infinity."
+      ],
+      "hint": "A growing exponential is not integrable over all nonnegative time.",
+      "skill_id": "improper",
+      "estimated_minutes": 4,
+      "group": "additional"
+    }
+  ],
+  "common_error": "The transform of y prime is sY minus the initial value, not simply sY.",
+  "repair": {
+    "prompt": "Find $\\mathcal L\\{e^{-2t}\\}$.",
+    "answer": "$1/(s+2)$ for real $s>-2$.",
+    "action": "Substitute a=-2 into the transform pair rather than guessing the denominator sign."
+  },
+  "retrieval_from_days": [
+    24,
+    22
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-05",
+    "day-09"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D25-P01",
+      "D25-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 324,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 179.5,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_25/audio/00_commute.mp3",
+      "duration_seconds": 163.987,
+      "estimated_duration_seconds": 179.5,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_25/audio/01_teaching.mp3",
+      "duration_seconds": 112.984,
+      "estimated_duration_seconds": 125.5,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_25/audio/02_recall.mp3",
+      "duration_seconds": 50.003,
+      "estimated_duration_seconds": 54.0,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 127.44,
+    "review_start_seconds": 113.984
+  },
+  "folder": "days/Day_25",
+  "assets": {
+    "lesson": "days/Day_25/lesson.md",
+    "practice": "days/Day_25/practice.md",
+    "solutions": "days/Day_25/solutions.md",
+    "repair": "days/Day_25/repair.md",
+    "calendar": "days/Day_25/calendar.ics",
+    "calendar_text": "days/Day_25/calendar.txt",
+    "transcript": "days/Day_25/commute_transcript.txt",
+    "audio_segments": "days/Day_25/audio_segments.json",
+    "teaching_transcript": "days/Day_25/teaching_transcript.txt",
+    "recall_transcript": "days/Day_25/recall_transcript.txt",
+    "additional_practice": "days/Day_25/additional_practice.md",
+    "additional_solutions": "days/Day_25/additional_solutions.md",
+    "core_practice": "days/Day_25/core_practice.md",
+    "core_solutions": "days/Day_25/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D25-P01",
+    "D25-P02"
+  ],
+  "additional_problem_ids": [
+    "D25-X01",
+    "D25-X02",
+    "D25-X03",
+    "D25-X04"
+  ],
+  "teaching_transcript": "Day twenty-five. Laplace transforms and improper integrals.\n\nA Laplace transform converts a function of time into a function of a new variable, s. It is defined by integrating the original function times e to the negative s t from zero to infinity, wherever that improper integral converges.\n\nThe exponential weight can make an otherwise growing function integrable. For a worked example, transform e to the two t. Multiplying by the weight combines the exponents into negative the quantity s minus two, times t. The integral converges for real s greater than two, when that weighted exponential decays. Evaluating it gives one divided by s minus two.\n\nThe convergence condition matters. At s equal to two the weighted integrand is one, and its integral over all nonnegative time is infinite. A formula without its valid range can hide this restriction.\n\nThe basic transform pairs for today are: one becomes one over s, t becomes one over s squared, and e to the a t becomes one over s minus a. Their usual real convergence conditions are s positive for the first two and s greater than a for the exponential. Linearity lets you transform a sum term by term and keep constant multipliers.\n\nThe reason this helps with differential equations is the derivative rule. The transform of y prime is s times the transform of y, minus y at zero. A derivative becomes algebra, with the initial value included explicitly.\n\nAt the desk, distinguish the time variable from the transform variable. Do not replace t with s in a function and call that its transform. Use the definition or a valid transform pair.",
+  "audio_review": [
+    {
+      "question": "For the transform of e to the three t, what real condition on s ensures convergence?",
+      "answer": "S must be greater than three."
+    },
+    {
+      "question": "What initial-value term appears in the transform of y prime?",
+      "answer": "Subtract y at zero from s times the transform of y."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

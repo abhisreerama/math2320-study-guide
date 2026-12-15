@@ -1,0 +1,254 @@
+{
+  "number": 14,
+  "id": "day-14",
+  "date": "2026-12-27",
+  "title": "Linear equations: normalize first, then solve",
+  "stage": "Head start",
+  "zill": "Chapter 2, linear equations",
+  "objective": "Handle a non-unit leading coefficient and a simple variable integrating factor.",
+  "concept": "A common error occurs before the integrating-factor formula is even used: reading the coefficient of y from an equation whose y-prime coefficient is not one. Normalize first by dividing the entire equation by the leading coefficient, on an interval where that coefficient is nonzero. Only then identify p and q.\n\nFor two y prime plus four y equal to eight, the standard form is y prime plus two y equal to four. The integrating factor is therefore e to the two x, not e to the four x. Division changes the right side as well as the coefficient of y.\n\nVariable coefficients can still be linear. In x times y prime plus y equal to x squared, working for positive x allows division by x. The coefficient p is one over x. An integrating factor is x on that positive interval because the exponential of log x is x. The transformed left side is the derivative of x times y.\n\nYou can sometimes recognize the product derivative immediately. That recognition is a shortcut, not a replacement for understanding the normalization and domain restrictions. For positive x, integrating the transformed equation and dividing by x produces an explicit formula with a constant divided by x. Apply an initial condition at a nonzero input inside the chosen interval.\n\nFor the core desk assignment, keep the sequence organized: normalize, identify p, integrate p, multiply, integrate the equation, divide, and apply the initial value. If you stall, use the hint rather than spending the whole block on the first algebra line.",
+  "rules": [
+    "a(x)y'+b(x)y=c(x)\\ \\Longrightarrow\\ p(x)=\\frac{b(x)}{a(x)}\\quad(a(x)\\ne0)",
+    "x>0:\\quad e^{\\int dx/x}=x"
+  ],
+  "example": {
+    "prompt": "Solve $xy'+y=x^2$, $y(1)=1$, on $x>0$.",
+    "steps": [
+      "Normalize: $y'+(1/x)y=x$, with integrating factor $\\mu=x$.",
+      "$(xy)'=x^2$, so $xy=x^3/3+C$.",
+      "$y=x^2/3+C/x$ and $1=1/3+C$, giving $y=x^2/3+2/(3x)$."
+    ]
+  },
+  "spoken_example": "For x times y prime plus y equal to x squared, first restrict attention to positive x and divide by x. The coefficient of y becomes one over x. Integrating it gives log x, and exponentiating gives the integrating factor x. Multiply through by x, returning to the original-looking left side, but now recognize it as the derivative of x times y. Integrate x squared to obtain x cubed over three plus C. Divide by x. The condition at x equal to one determines C. The lesson is that the independent variable can appear in coefficients without destroying linearity.",
+  "checks": [
+    {
+      "question": "For three y prime plus six y equals nine, what is p after normalization?",
+      "answer": "Two. Divide every term by three first."
+    },
+    {
+      "question": "Why was the initial value placed at x equal to one instead of zero in the variable-coefficient example?",
+      "answer": "The chosen normalization divides by x, and the resulting solution contains one over x. Zero is outside that interval."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Solve $2y'+4y=8$, $y(0)=1$.",
+      "answer": "$y=2-e^{-2x}$.",
+      "steps": [
+        "Divide by 2: $y'+2y=4$.",
+        "With $\\mu=e^{2x}$, integrate to get $y=2+Ce^{-2x}$.",
+        "$1=2+C$ gives $C=-1$."
+      ],
+      "hint": "Normalize before finding the integrating factor.",
+      "skill_id": "linear-first",
+      "estimated_minutes": 5,
+      "id": "D14-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Solve $xy'+y=x^2$, $y(1)=0$, for $x>0$.",
+      "answer": "$y=x^2/3-1/(3x)$.",
+      "steps": [
+        "Use $\\mu=x$, so $(xy)'=x^2$.",
+        "$y=x^2/3+C/x$.",
+        "$0=1/3+C$, giving $C=-1/3$."
+      ],
+      "hint": "Recognize the product derivative of x times y.",
+      "skill_id": "linear-first",
+      "estimated_minutes": 5,
+      "id": "D14-P02",
+      "group": "core"
+    },
+    {
+      "id": "D14-X01",
+      "prompt": "Solve $3y'+6y=9$, $y(0)=0$.",
+      "answer": "$y=\\frac32(1-e^{-2x})$.",
+      "steps": [
+        "Divide every term by $3$: $y'+2y=3$.",
+        "Use $\\mu=e^{2x}$ and integrate to $y=3/2+Ce^{-2x}$.",
+        "The initial value gives $C=-3/2$."
+      ],
+      "hint": "Normalization changes the forcing as well as p.",
+      "skill_id": "normalize-linear",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D14-X02",
+      "prompt": "Solve $xy'+2y=x^2$, $y(1)=1$, for $x>0$.",
+      "answer": "$y=x^2/4+3/(4x^2)$.",
+      "steps": [
+        "Normalize to $y'+(2/x)y=x$.",
+        "$\\mu=e^{2\\ln x}=x^2$, so $(x^2y)\\prime=x^3$.",
+        "$x^2y=x^4/4+C$; division gives $y=x^2/4+C/x^2$.",
+        "$1=1/4+C$ implies $C=3/4$."
+      ],
+      "hint": "The integrating factor is x squared on the positive interval.",
+      "skill_id": "linear-variable",
+      "estimated_minutes": 6,
+      "group": "additional"
+    },
+    {
+      "id": "D14-X03",
+      "prompt": "Solve $y'-(1/x)y=x$, $y(1)=2$, for $x>0$.",
+      "answer": "$y=x^2+x$.",
+      "steps": [
+        "$p=-1/x$, so $\\mu=e^{-\\ln x}=1/x$.",
+        "$(y/x)\\prime=1$, which integrates to $y/x=x+C$.",
+        "$y=x^2+Cx$ and $C=1$."
+      ],
+      "hint": "Check the negative sign in p.",
+      "skill_id": "linear-variable",
+      "estimated_minutes": 6,
+      "group": "additional"
+    },
+    {
+      "id": "D14-X04",
+      "prompt": "A student chooses $e^{6x}$ as an integrating factor for $2y'+6y=4$. Give a correct integrating factor.",
+      "answer": "$e^{3x}$.",
+      "steps": [
+        "Divide by $2$ to get $y'+3y=2$.",
+        "Now $p=3$, so $\\mu=e^{\\int3dx}=e^{3x}$."
+      ],
+      "hint": "Normalize before reading the coefficient of y.",
+      "skill_id": "normalize-linear",
+      "estimated_minutes": 3,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Dividing only the y-prime term does not normalize an equation; divide every term.",
+  "repair": {
+    "prompt": "Normalize $3y'+6y=9$.",
+    "answer": "$y'+2y=3$, with $\\mu=e^{2x}$.",
+    "action": "Underline the coefficient of y prime, then divide the entire equation by it."
+  },
+  "retrieval_from_days": [
+    13,
+    11
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-13"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D14-P01",
+      "D14-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 333,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 183.7,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_14/audio/00_commute.mp3",
+      "duration_seconds": 163.493,
+      "estimated_duration_seconds": 183.7,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_14/audio/01_teaching.mp3",
+      "duration_seconds": 104.049,
+      "estimated_duration_seconds": 122.8,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_14/audio/02_recall.mp3",
+      "duration_seconds": 58.444,
+      "estimated_duration_seconds": 60.9,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 126.94,
+    "review_start_seconds": 105.049
+  },
+  "folder": "days/Day_14",
+  "assets": {
+    "lesson": "days/Day_14/lesson.md",
+    "practice": "days/Day_14/practice.md",
+    "solutions": "days/Day_14/solutions.md",
+    "repair": "days/Day_14/repair.md",
+    "calendar": "days/Day_14/calendar.ics",
+    "calendar_text": "days/Day_14/calendar.txt",
+    "transcript": "days/Day_14/commute_transcript.txt",
+    "audio_segments": "days/Day_14/audio_segments.json",
+    "teaching_transcript": "days/Day_14/teaching_transcript.txt",
+    "recall_transcript": "days/Day_14/recall_transcript.txt",
+    "additional_practice": "days/Day_14/additional_practice.md",
+    "additional_solutions": "days/Day_14/additional_solutions.md",
+    "core_practice": "days/Day_14/core_practice.md",
+    "core_solutions": "days/Day_14/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D14-P01",
+    "D14-P02"
+  ],
+  "additional_problem_ids": [
+    "D14-X01",
+    "D14-X02",
+    "D14-X03",
+    "D14-X04"
+  ],
+  "teaching_transcript": "Day fourteen. Normalize first, then solve.\n\nThe integrating-factor method begins before you calculate an exponential. You must first divide every term by the coefficient of y prime, on an interval where that coefficient is nonzero.\n\nFor two y prime plus four y equals eight, division by two gives y prime plus two y equals four. The integrating factor is e to the two x, not e to the four x. Forgetting to divide the right side is another version of the same error.\n\nVariable coefficients are allowed in a linear equation. Consider x times y prime plus y equals x squared, with y at one equal to zero. Work on the interval x greater than zero. Divide by x to get y prime plus one over x times y equals x.\n\nThe integral of one over x is log x on this interval, so an integrating factor is x. Multiplying through gives the derivative of x y equal to x squared. Integrate: x y equals x cubed over three plus C. Divide by x to obtain y equal to x squared over three plus C over x.\n\nAt x equal to one, the initial condition gives zero equals one third plus C. Thus C is negative one third. The solution is x squared over three minus one over three x, on the positive interval.\n\nThe original left side happened to be a product derivative already. Recognizing that can save time, but the normalization explains why it works and why the interval matters. At the desk, write the normalized equation as a separate line before identifying p.",
+  "audio_review": [
+    {
+      "question": "For three y prime plus six y equals nine, what is p after normalization?",
+      "answer": "Two. Divide every term by three first."
+    },
+    {
+      "question": "Why was the initial value placed at x equal to one instead of zero in the variable-coefficient example?",
+      "answer": "The chosen normalization divides by x, and the resulting solution contains one over x. Zero is outside that interval."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

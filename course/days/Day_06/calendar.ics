@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320//Condensed and expanded v3//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - revised
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v3-day-06-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261219T073000
+DTEND;TZID=America/Chicago:20261219T073400
+SUMMARY:MATH 2320 | Day 06 | Commute (4 min): Read\, classify\, and verify
+  a differential equation
+DESCRIPTION:DAY 06 | 2026-12-19 | CONDENSED LISTENING\nRead\, classify\, a
+ nd verify a differential equation\nGOAL: Check a proposed solution and di
+ stinguish order\, linearity\, and initial data.\n\nBudget: 4 minutes (est
+ imated\, not padded). Actual voice runtime may differ.\nOne explanation a
+ nd worked example\; one brief two-question review. Every explicit pause i
+ s 15 seconds. No repeat loops.\n\nFull script: days/Day_06/commute_transc
+ ript.txt\nGeneration segments: days/Day_06/audio_segments.json\nExpected 
+ generated audio: days/Day_06/audio/00_commute.mp3\nNo audio is included. 
+ Use the full lesson OR teaching plus recall\, not all three.\n\nREVIEW:\n
+ Is x times y prime plus y a linear expression in y?\nCan a candidate meet
+  the initial value but fail to solve the differential equation?\n\nQueue 
+ while parked. Skip recall when driving needs your attention.\nNo reading\
+ , writing\, or screen interaction while driving.\nLocal viewer: START_HER
+ E.html#day-06\nTimes are editable placeholders in America/Chicago. Relati
+ ve paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-06
+X-STUDY-LOCAL-PATH:days/Day_06
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-06-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261219T080000
+DTEND;TZID=America/Chicago:20261219T084100
+SUMMARY:MATH 2320 | Day 06 | Desk (41 min): Read\, classify\, and verify a
+  differential equation
+DESCRIPTION:DAY 06 | 2026-12-19 | DESK 41 MINUTES\nRead\, classify\, and v
+ erify a differential equation\nGOAL: Check a proposed solution and distin
+ guish order\, linearity\, and initial data.\n\n15 min: Complete and check
+  the original P questions first. On checkpoints\, work independently befo
+ re revealing answers.\n20 min: Attempt the four added X questions in orde
+ r\, or use this block to repair a missed core skill. Treat the set as a b
+ ank\, not a quota.\n6 min: Check added solutions\, correct the first wron
+ g step\, and retry one missed step without looking. Stop at the daily cap
+ .\n\nCORE QUESTIONS (P):\nD06-P01: Does y=3e^{2x} solve y'=2y\, y(0)=3?\n
+ D06-P02: Classify y''+xy'+y^2=0 by order and linearity.\n\nADDED QUESTION
+  BANK (X):\nD06-X01: Classify xy'+2y=e^x by order and linearity on x>0.\n
+ D06-X02: Classify y''+yy'=0 by order and linearity.\nD06-X03: Does y=2e^{
+ -x} satisfy both y'=-y and y(0)=2?\nD06-X04: Does y=1+e^x satisfy both y'
+ =y and y(0)=2?\n\nGate: Mark each item independent\, repaired\, or not ye
+ t. A repaired item is progress but not an independent pass. Use the next 
+ review block for unresolved core errors. Additional X problems do not cou
+ nt toward the core gate.\n\nQuestions: days/Day_06/practice.md\nAnswers w
+ ith steps: days/Day_06/solutions.md\nLocal viewer: START_HERE.html#day-06
+ \nStop at the cap\; do not force every question. Repair a core gap before
+  optional preview work.\nThe listening and desk budgets sum to 45 minutes
+ . Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-06
+X-STUDY-LOCAL-PATH:days/Day_06
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

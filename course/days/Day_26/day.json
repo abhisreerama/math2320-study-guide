@@ -1,0 +1,255 @@
+{
+  "number": 26,
+  "id": "day-26",
+  "date": "2027-01-08",
+  "title": "Preview: solve an IVP with Laplace transforms",
+  "stage": "Preview",
+  "zill": "Chapter 7, inverse transforms and derivatives",
+  "objective": "Transform a short initial-value problem, solve for Y, and invert simple fractions.",
+  "concept": "The Laplace workflow has four steps: transform the differential equation, insert the initial values through the derivative formulas, solve algebraically for the transformed unknown, and invert using familiar transform pairs. The final object is a function of time again, not an expression in s.\n\nFor a first-order equation, the derivative transform introduces one initial value. A second derivative would introduce both the initial function value and initial derivative value. This is one reason transforms are convenient for initial-value problems, especially when inputs later become discontinuous or piecewise specified.\n\nAfter solving for Y, the algebraic expression may need partial fractions before its inverse is recognizable. This is the same decomposition skill you practiced earlier. A term with denominator s corresponds to a constant. A term with denominator s plus a positive constant corresponds to a decaying exponential.\n\nFor y prime plus y equal to two with zero initial value, the transformed equation is s Y plus Y equals two over s. Solving gives two divided by s times s plus one. Decompose it into two over s minus two over s plus one. The inverse is two minus two e to the negative t, matching the first-order linear method.\n\nThe agreement between methods is a useful check, not a reason one method is pointless. Different forms of forcing make different tools convenient. Today the example is deliberately simple so that the transform steps remain visible rather than hidden in long algebra. Repairing first-order basics still takes priority over this preview if needed.",
+  "rules": [
+    "\\mathcal L\\{y'\\}=sY-y(0)",
+    "\\mathcal L\\{y''\\}=s^2Y-sy(0)-y'(0)",
+    "\\frac{2}{s(s+1)}=\\frac2s-\\frac2{s+1}"
+  ],
+  "example": {
+    "prompt": "Solve $y'+y=2$, $y(0)=0$, using Laplace transforms.",
+    "steps": [
+      "$(sY-0)+Y=2/s$, so $Y=2/[s(s+1)]$.",
+      "Partial fractions give $Y=2/s-2/(s+1)$.",
+      "Invert: $y(t)=2-2e^{-t}$."
+    ]
+  },
+  "spoken_example": "Transform y prime into s times Y minus the starting value. Here the starting value is zero, so that term disappears, but write it first so the rule is not forgotten. The other y term becomes Y, and the constant forcing becomes two over s. Factor Y, solve, and decompose the resulting rational expression. Finally convert each fraction back to time. The constant two is the long-term equilibrium, and the exponential term enforces the zero initial value. Checking the result in the original differential equation confirms that no initial-value sign was lost in the transform step.",
+  "checks": [
+    {
+      "question": "Why do partial fractions appear in a Laplace solution?",
+      "answer": "They rewrite the rational transform into pieces with recognizable inverse transforms."
+    },
+    {
+      "question": "Where should the final answer be checked?",
+      "answer": "In the original time-domain differential equation and its initial conditions."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Solve $y'+2y=0$, $y(0)=3$, using Laplace transforms.",
+      "answer": "$y=3e^{-2t}$.",
+      "steps": [
+        "$(sY-3)+2Y=0$.",
+        "$Y=3/(s+2)$.",
+        "Invert the exponential pair."
+      ],
+      "hint": "Keep the initial-value term with its minus sign.",
+      "skill_id": "laplace-ivp",
+      "estimated_minutes": 4,
+      "id": "D26-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Solve $y'+y=2$, $y(0)=0$, using Laplace transforms.",
+      "answer": "$y=2-2e^{-t}$.",
+      "steps": [
+        "$(s+1)Y=2/s$.",
+        "$Y=2/[s(s+1)]=2/s-2/(s+1)$.",
+        "Invert term by term and check the initial value."
+      ],
+      "hint": "Use the example but write every transform step yourself.",
+      "skill_id": "laplace-ivp",
+      "estimated_minutes": 6,
+      "id": "D26-P02",
+      "group": "core"
+    },
+    {
+      "id": "D26-X01",
+      "prompt": "Solve $y'+3y=0$, $y(0)=2$, using Laplace transforms.",
+      "answer": "$y=2e^{-3t}$.",
+      "steps": [
+        "$sY-2+3Y=0$.",
+        "$(s+3)Y=2$, so $Y=2/(s+3)$.",
+        "Invert the exponential transform pair."
+      ],
+      "hint": "Keep the nonzero initial-value term.",
+      "skill_id": "laplace-ivp",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D26-X02",
+      "prompt": "Solve $y'+2y=4$, $y(0)=1$, using Laplace transforms.",
+      "answer": "$y=2-e^{-2t}$.",
+      "steps": [
+        "$sY-1+2Y=4/s$.",
+        "$Y=(s+4)/[s(s+2)]=2/s-1/(s+2)$.",
+        "Invert each term."
+      ],
+      "hint": "Partial fractions must include the numerator contributed by the initial value.",
+      "skill_id": "laplace-ivp",
+      "estimated_minutes": 6,
+      "group": "additional"
+    },
+    {
+      "id": "D26-X03",
+      "prompt": "Find $\\mathcal L^{-1}\\{1/[s(s+2)]\\}$.",
+      "answer": "$\\frac12(1-e^{-2t})$.",
+      "steps": [
+        "$1/[s(s+2)]=(1/2)/s-(1/2)/(s+2)$.",
+        "Invert the constant and exponential pieces."
+      ],
+      "hint": "Decompose before using transform pairs.",
+      "skill_id": "inverse-laplace",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D26-X04",
+      "prompt": "Transform $y''+4y=0$, $y(0)=1$, $y'(0)=2$, and solve for $Y(s)$ only.",
+      "answer": "$Y(s)=(s+2)/(s^2+4)$ for real $s>0$.",
+      "steps": [
+        "Transforming the second derivative gives $s^2Y-s-2$.",
+        "Add $4Y$ and set the result to zero.",
+        "$(s^2+4)Y=s+2$."
+      ],
+      "hint": "The derivative transform uses both initial conditions.",
+      "skill_id": "laplace-second",
+      "estimated_minutes": 5,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Do not stop at Y(s); the solution requested is usually y(t).",
+  "repair": {
+    "prompt": "If $Y(s)=4/(s+3)$, find $y(t)$.",
+    "answer": "$y(t)=4e^{-3t}$.",
+    "action": "Match one inverse pair at a time. Exchange this preview for first-order repair when the core gate is unmet."
+  },
+  "retrieval_from_days": [
+    25,
+    23
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-09",
+    "day-25"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D26-P01",
+      "D26-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 319,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 177.2,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_26/audio/00_commute.mp3",
+      "duration_seconds": 167.967,
+      "estimated_duration_seconds": 177.2,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_26/audio/01_teaching.mp3",
+      "duration_seconds": 116.033,
+      "estimated_duration_seconds": 126.0,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_26/audio/02_recall.mp3",
+      "duration_seconds": 50.934,
+      "estimated_duration_seconds": 51.2,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 131.42,
+    "review_start_seconds": 117.033
+  },
+  "folder": "days/Day_26",
+  "assets": {
+    "lesson": "days/Day_26/lesson.md",
+    "practice": "days/Day_26/practice.md",
+    "solutions": "days/Day_26/solutions.md",
+    "repair": "days/Day_26/repair.md",
+    "calendar": "days/Day_26/calendar.ics",
+    "calendar_text": "days/Day_26/calendar.txt",
+    "transcript": "days/Day_26/commute_transcript.txt",
+    "audio_segments": "days/Day_26/audio_segments.json",
+    "teaching_transcript": "days/Day_26/teaching_transcript.txt",
+    "recall_transcript": "days/Day_26/recall_transcript.txt",
+    "additional_practice": "days/Day_26/additional_practice.md",
+    "additional_solutions": "days/Day_26/additional_solutions.md",
+    "core_practice": "days/Day_26/core_practice.md",
+    "core_solutions": "days/Day_26/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D26-P01",
+    "D26-P02"
+  ],
+  "additional_problem_ids": [
+    "D26-X01",
+    "D26-X02",
+    "D26-X03",
+    "D26-X04"
+  ],
+  "teaching_transcript": "Day twenty-six. Solving an initial-value problem with Laplace transforms.\n\nThe process is to transform the equation, solve algebraically for the transform of the unknown function, then invert the transform. Write Y of s for the transform of y of t. Keep that distinction clear throughout the calculation.\n\nTake y prime plus y equals two, with y at zero equal to zero. The derivative transforms to s Y minus the initial value. The y term transforms to Y, and the constant forcing transforms to two over s. Because the initial value is zero, the transformed equation is the quantity s plus one times Y equals two over s.\n\nDivide to get Y equal to two divided by s times s plus one. Partial fractions rewrites it as two over s minus two over s plus one. Inverting term by term gives y equal to two minus two e to the negative t.\n\nCheck it in the original equation. The derivative is two e to the negative t. Adding y cancels the exponentials and leaves two. At zero, the solution is zero. The constant term is the equilibrium and the exponential term sets the starting point.\n\nFor a nonzero initial value, do not drop it or change its sign accidentally. Write the complete derivative transform before simplifying. For a second derivative the rule includes both initial conditions: s squared Y minus s times y at zero minus y prime at zero.\n\nThis method uses the same algebra, exponential recognition, and initial-value checks already practiced. Today's goal is to follow one full transform-and-invert cycle. More difficult inverse transforms and discontinuous forcing can wait for the course.",
+  "audio_review": [
+    {
+      "question": "Why do partial fractions appear in a Laplace solution?",
+      "answer": "They rewrite the rational transform into pieces with recognizable inverse transforms."
+    },
+    {
+      "question": "Where should the final answer be checked?",
+      "answer": "In the original time-domain differential equation and its initial conditions."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

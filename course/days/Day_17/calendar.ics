@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320//Condensed and expanded v3//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - revised
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v3-day-17-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261230T073000
+DTEND;TZID=America/Chicago:20261230T073400
+SUMMARY:MATH 2320 | Day 17 | Commute (4 min): Euler steps and numerical ap
+ proximation
+DESCRIPTION:DAY 17 | 2026-12-30 | CONDENSED LISTENING\nEuler steps and num
+ erical approximation\nGOAL: Compute two Euler steps and explain why a ste
+ p-size check matters.\n\nBudget: 4 minutes (estimated\, not padded). Actu
+ al voice runtime may differ.\nOne explanation and worked example\; one br
+ ief two-question review. Every explicit pause is 15 seconds. No repeat lo
+ ops.\n\nFull script: days/Day_17/commute_transcript.txt\nGeneration segme
+ nts: days/Day_17/audio_segments.json\nExpected generated audio: days/Day_
+ 17/audio/00_commute.mp3\nNo audio is included. Use the full lesson OR tea
+ ching plus recall\, not all three.\n\nREVIEW:\nDoes ordinary Euler use th
+ e old point's slope or the new point's slope?\nWhy was the second slope o
+ ne point one rather than one in the example?\n\nQueue while parked. Skip 
+ recall when driving needs your attention.\nNo reading\, writing\, or scre
+ en interaction while driving.\nLocal viewer: START_HERE.html#day-17\nTime
+ s are editable placeholders in America/Chicago. Relative paths are local\
+ , not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-17
+X-STUDY-LOCAL-PATH:days/Day_17
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-17-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261230T080000
+DTEND;TZID=America/Chicago:20261230T084100
+SUMMARY:MATH 2320 | Day 17 | Desk (41 min): Euler steps and numerical appr
+ oximation
+DESCRIPTION:DAY 17 | 2026-12-30 | DESK 41 MINUTES\nEuler steps and numeric
+ al approximation\nGOAL: Compute two Euler steps and explain why a step-si
+ ze check matters.\n\n15 min: Complete and check the original P questions 
+ first. On checkpoints\, work independently before revealing answers.\n20 
+ min: Attempt the four added X questions in order\, or use this block to r
+ epair a missed core skill. Treat the set as a bank\, not a quota.\n6 min:
+  Check added solutions\, correct the first wrong step\, and retry one mis
+ sed step without looking. Stop at the daily cap.\n\nCORE QUESTIONS (P):\n
+ D17-P01: Use Euler with h=0.1 for y'=x+y\, y(0)=1\, to estimate y(0.2).\n
+ D17-P02: Use one Euler step with h=0.2 for y'=-2y\, y(0)=3.\n\nADDED QUES
+ TION BANK (X):\nD17-X01: Use two Euler steps with h=0.2 for y'=y\, y(0)=1
+ \, to estimate y(0.4).\nD17-X02: Use two Euler steps with h=0.25 for y'=-
+ y\, y(0)=2\, to estimate y(0.5).\nD17-X03: Use two Euler steps with h=0.1
+  for y'=x-y\, y(0)=1\, to estimate y(0.2).\nD17-X04: For y'=y\, y(0)=1\, 
+ compare one h=0.2 Euler step with two h=0.1 steps at x=0.2. Which is clos
+ er to e^{0.2}approximately 1.22140?\n\nGate: Mark each item independent\,
+  repaired\, or not yet. A repaired item is progress but not an independen
+ t pass. Use the next review block for unresolved core errors. Additional 
+ X problems do not count toward the core gate.\n\nQuestions: days/Day_17/p
+ ractice.md\nAnswers with steps: days/Day_17/solutions.md\nLocal viewer: S
+ TART_HERE.html#day-17\nStop at the cap\; do not force every question. Rep
+ air a core gap before optional preview work.\nThe listening and desk budg
+ ets sum to 45 minutes. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-17
+X-STUDY-LOCAL-PATH:days/Day_17
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

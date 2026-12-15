@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-13",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 344,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 188.8,
+    "actual_seconds": 166.554,
+    "spoken_seconds": 130.004
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day thirteen. First-order linear equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Some first-order equations are not conveniently separable. A linear equation has a standard form: y prime plus p of x times y equals q of x. First make the coefficient of y prime equal to one. Only then identify p and q."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The integrating factor is e raised to an antiderivative of p. Its purpose is to turn the left side into the derivative of a product. If the factor is called mu, its derivative equals p times mu. The product rule then says that the derivative of mu times y is mu times y prime plus p times mu times y. Those are exactly the two terms you obtain after multiplying the normalized equation by mu."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Consider y prime plus two y equals six, with y at zero equal to one. Here p is two, so choose the integrating factor e to the two x. Multiply every term by it. The left side is now the derivative of the product e to the two x times y."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Integrate both sides. The right side becomes three times e to the two x plus C. Divide by the integrating factor to get y equal to three plus C times e to the negative two x. At zero, one equals three plus C, so C is negative two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The constant term three is an equilibrium: substituting it into the original equation gives zero rate of change. The exponential term adjusts the starting value and decays in forward time."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, do not multiply only the y term by the integrating factor. Multiply the entire equation, recognize the product derivative, integrate, divide, and then apply the initial value."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What is the integrating factor for y prime minus three y equals a known forcing?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "E to the negative three x, because the coefficient of y is negative three."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why does the integrating factor help?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "It makes the left side a product derivative, so one integration produces the product of the factor and y."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day thirteen. First-order linear equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Some first-order equations are not conveniently separable. A linear equation has a standard form: y prime plus p of x times y equals q of x. First make the coefficient of y prime equal to one. Only then identify p and q."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The integrating factor is e raised to an antiderivative of p. Its purpose is to turn the left side into the derivative of a product. If the factor is called mu, its derivative equals p times mu. The product rule then says that the derivative of mu times y is mu times y prime plus p times mu times y. Those are exactly the two terms you obtain after multiplying the normalized equation by mu."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Consider y prime plus two y equals six, with y at zero equal to one. Here p is two, so choose the integrating factor e to the two x. Multiply every term by it. The left side is now the derivative of the product e to the two x times y."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Integrate both sides. The right side becomes three times e to the two x plus C. Divide by the integrating factor to get y equal to three plus C times e to the negative two x. At zero, one equals three plus C, so C is negative two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The constant term three is an equilibrium: substituting it into the original equation gives zero rate of change. The exponential term adjusts the starting value and decays in forward time."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, do not multiply only the y term by the integrating factor. Multiply the entire equation, recognize the product derivative, integrate, divide, and then apply the initial value."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What is the integrating factor for y prime minus three y equals a known forcing?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "E to the negative three x, because the coefficient of y is negative three."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why does the integrating factor help?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "It makes the left side a product derivative, so one integration produces the product of the factor and y."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 112.909,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.802,
+        "text": "Day thirteen. First-order linear equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.452,
+        "duration_seconds": 16.624,
+        "text": "Some first-order equations are not conveniently separable. A linear equation has a standard form: y prime plus p of x times y equals q of x. First make the coefficient of y prime equal to one. Only then identify p and q."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 20.726,
+        "duration_seconds": 27.661,
+        "text": "The integrating factor is e raised to an antiderivative of p. Its purpose is to turn the left side into the derivative of a product. If the factor is called mu, its derivative equals p times mu. The product rule then says that the derivative of mu times y is mu times y prime plus p times mu times y. Those are exactly the two terms you obtain after multiplying the normalized equation by mu."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 49.038,
+        "duration_seconds": 17.236,
+        "text": "Consider y prime plus two y equals six, with y at zero equal to one. Here p is two, so choose the integrating factor e to the two x. Multiply every term by it. The left side is now the derivative of the product e to the two x times y."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 66.923,
+        "duration_seconds": 17.015,
+        "text": "Integrate both sides. The right side becomes three times e to the two x plus C. Divide by the integrating factor to get y equal to three plus C times e to the negative two x. At zero, one equals three plus C, so C is negative two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 84.588,
+        "duration_seconds": 13.159,
+        "text": "The constant term three is an equilibrium: substituting it into the original equation gives zero rate of change. The exponential term adjusts the starting value and decays in forward time."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 98.397,
+        "duration_seconds": 13.512,
+        "text": "At the desk, do not multiply only the y term by the integrating factor. Multiply the entire equation, recognize the product derivative, integrate, divide, and then apply the initial value."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 112.909,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 117.314,
+        "duration_seconds": 5.259,
+        "text": "What is the integrating factor for y prime minus three y equals a known forcing?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 122.573,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 137.573,
+        "duration_seconds": 4.891,
+        "text": "E to the negative three x, because the coefficient of y is negative three."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 143.464,
+        "duration_seconds": 1.855,
+        "text": "Why does the integrating factor help?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 145.319,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 160.319,
+        "duration_seconds": 6.235,
+        "text": "It makes the left side a product derivative, so one integration produces the product of the factor and y."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.802,
+        "text": "Day thirteen. First-order linear equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.452,
+        "duration_seconds": 16.624,
+        "text": "Some first-order equations are not conveniently separable. A linear equation has a standard form: y prime plus p of x times y equals q of x. First make the coefficient of y prime equal to one. Only then identify p and q."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 20.726,
+        "duration_seconds": 27.661,
+        "text": "The integrating factor is e raised to an antiderivative of p. Its purpose is to turn the left side into the derivative of a product. If the factor is called mu, its derivative equals p times mu. The product rule then says that the derivative of mu times y is mu times y prime plus p times mu times y. Those are exactly the two terms you obtain after multiplying the normalized equation by mu."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 49.038,
+        "duration_seconds": 17.236,
+        "text": "Consider y prime plus two y equals six, with y at zero equal to one. Here p is two, so choose the integrating factor e to the two x. Multiply every term by it. The left side is now the derivative of the product e to the two x times y."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 66.923,
+        "duration_seconds": 17.015,
+        "text": "Integrate both sides. The right side becomes three times e to the two x plus C. Divide by the integrating factor to get y equal to three plus C times e to the negative two x. At zero, one equals three plus C, so C is negative two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 84.588,
+        "duration_seconds": 13.159,
+        "text": "The constant term three is an equilibrium: substituting it into the original equation gives zero rate of change. The exponential term adjusts the starting value and decays in forward time."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 98.397,
+        "duration_seconds": 13.512,
+        "text": "At the desk, do not multiply only the y term by the integrating factor. Multiply the entire equation, recognize the product derivative, integrate, divide, and then apply the initial value."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 5.259,
+        "text": "What is the integrating factor for y prime minus three y equals a known forcing?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 9.664,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 24.664,
+        "duration_seconds": 4.891,
+        "text": "E to the negative three x, because the coefficient of y is negative three."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 30.555,
+        "duration_seconds": 1.855,
+        "text": "Why does the integrating factor help?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 32.41,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 47.41,
+        "duration_seconds": 6.235,
+        "text": "It makes the left side a product derivative, so one integration produces the product of the factor and y."
+      }
+    ]
+  }
+}

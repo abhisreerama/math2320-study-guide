@@ -1,0 +1,27 @@
+Day twenty. Repeated and complex characteristic roots.
+
+Two distinct real characteristic roots give two different exponential solutions. A repeated root does not give two independent functions merely by writing the same exponential twice. Instead, for a repeated root r, use e to the r x and x times e to the r x. The general solution is the quantity C one plus C two x, multiplied by e to the r x.
+
+For complex roots, write them as alpha plus or minus beta i. The real solution form is e to the alpha x times the quantity C one cosine of beta x plus C two sine of beta x. Alpha controls the exponential envelope. The magnitude of beta controls the oscillation frequency.
+
+For a worked example, take y double prime plus two y prime plus five y equals zero. The characteristic polynomial is r squared plus two r plus five. Completing the square gives the quantity r plus one squared equal to negative four, so the roots are negative one plus or minus two i.
+
+The solution is e to the negative x times the quantity C one cosine of two x plus C two sine of two x. This is a decaying oscillation: the negative real part shrinks the envelope while the imaginary part produces sine and cosine.
+
+If the real part were positive, the envelope would grow. If it were zero, the oscillation would have a constant envelope. These observations are useful checks, but the actual solution still comes from the characteristic equation.
+
+At the desk, classify the root type before choosing a formula. Keep the exponential envelope separate from the sine and cosine arguments so their roles do not get mixed up.
+
+Brief review. Answer each question before hearing the response.
+
+What supplies the second independent function for a repeated root?
+
+[PAUSE: 15 seconds]
+
+Multiply the exponential by x.
+
+For roots negative two plus or minus three i, what determines the decay envelope?
+
+[PAUSE: 15 seconds]
+
+The real part, negative two. The envelope is e to the negative two x.

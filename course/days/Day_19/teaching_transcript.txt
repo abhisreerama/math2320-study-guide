@@ -1,0 +1,13 @@
+Day nineteen. Method-selection consolidation.
+
+Today is for choosing and checking methods, not collecting another formula. Before doing algebra, identify the order, linearity, and structure of the equation.
+
+A first-order equation whose right side factors into separate x and y pieces suggests separation. A first-order linear equation, normalized so the coefficient of y prime is one, suggests an integrating factor. A homogeneous second-order linear equation with constant coefficients suggests a characteristic polynomial.
+
+For example, y prime equals x y is separable. Y prime plus y equals two is linear and can also be separated. Y double prime minus five y prime plus six y equals zero belongs to the characteristic-root method. More than one method may work for a particular equation; the goal is a justified choice, not an exclusive label.
+
+A reliable check is independent of your solving method. Substitute the proposed function and its derivatives into the original equation, then check all supplied conditions. Do not verify against an intermediate equation that may already contain your mistake.
+
+At the desk, begin with one earlier problem that was not independently correct. Solve it from a blank page and describe the first step in words. Use the original assignment and added practice only after addressing that priority. A difficult first-order problem is a more valuable repair target than rushing into later previews while its prerequisites remain uncertain.
+
+Keep the mistake record specific. For example, write that you used the unnormalized coefficient in the integrating factor, rather than saying you are bad at linear equations. A precise diagnosis gives you a precise next action.

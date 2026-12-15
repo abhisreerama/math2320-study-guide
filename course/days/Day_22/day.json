@@ -1,0 +1,253 @@
+{
+  "number": 22,
+  "id": "day-22",
+  "date": "2027-01-04",
+  "title": "Preview: forcing and a particular solution",
+  "stage": "Preview",
+  "zill": "Chapter 4, nonhomogeneous equations",
+  "objective": "Distinguish the homogeneous solution from a particular solution and recognize a repeated trial.",
+  "concept": "A homogeneous linear equation has zero on its right side. A nonhomogeneous equation has a specified forcing term. Its general solution is the sum of a homogeneous solution and one particular solution that accounts for the forcing. The arbitrary constants belong to the homogeneous part.\n\nFor a constant forcing in a simple equation, try a constant particular solution. Its derivatives vanish, so substituting it often turns the problem into one algebraic equation. For polynomial, exponential, or sinusoidal forcing with constant coefficients, the method of undetermined coefficients chooses a trial of the same general type and determines its coefficients by substitution.\n\nA trial that already belongs to the homogeneous solution cannot produce the required nonzero forcing. In that case multiply the trial by enough powers of the independent variable to remove the overlap. This is the algebraic signal behind resonant trial adjustments. The full catalog of cases is not required for this preview.\n\nFor y double prime plus y equal to two, the homogeneous solution combines cosine and sine, and a constant particular solution of two works. The general solution is the sine-cosine combination plus two. For forcing proportional to sine in that same equation, an unmodified sine-cosine trial overlaps the homogeneous solution and must be adjusted.\n\nDo not memorize a particular solution without checking it. Substitute only the candidate particular solution into the nonhomogeneous equation to see whether it produces the forcing. If a first-order skill is still unresolved, this is the first preview slot to exchange for repair.",
+  "rules": [
+    "y=y_h+y_p",
+    "y''+y=2:\\quad y_p=2"
+  ],
+  "example": {
+    "prompt": "Find the general solution of $y''+y=2$.",
+    "steps": [
+      "The homogeneous equation gives $y_h=C_1\\cos x+C_2\\sin x$.",
+      "Try $y_p=A$. Substitution gives $A=2$.",
+      "$y=C_1\\cos x+C_2\\sin x+2$."
+    ]
+  },
+  "spoken_example": "For a constant forcing of two, try a constant particular response. Its first and second derivatives are zero. The equation then asks the constant itself to equal two, so the trial works. Add this particular response to the homogeneous cosine-sine family. Do not remove that family; it carries the freedom needed to satisfy initial conditions. Now imagine trying a cosine response to an equation whose homogeneous solutions already include cosine and sine at that frequency. Substitution cancels the trial instead of reproducing the forcing. That is why a factor of the independent variable is needed in the adjusted trial.",
+  "checks": [
+    {
+      "question": "Does a particular solution by itself contain all possible initial conditions?",
+      "answer": "No. Add the homogeneous solution with its arbitrary constants."
+    },
+    {
+      "question": "What is wrong with trying only A cosine x plus B sine x for forcing sine x in y double prime plus y equals sine x?",
+      "answer": "That trial is already homogeneous, so the left side cancels it. Multiply the trial by x."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Find the general solution of $y''+y=2$.",
+      "answer": "$y=C_1\\cos x+C_2\\sin x+2$.",
+      "steps": [
+        "$y_h=C_1\\cos x+C_2\\sin x$.",
+        "A constant $y_p=A$ requires $A=2$.",
+        "Add $y_h+y_p$."
+      ],
+      "hint": "Try a constant for the forcing.",
+      "skill_id": "forcing",
+      "estimated_minutes": 5,
+      "id": "D22-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Give a suitable trial form for a particular solution of $y''+y=\\sin x$; do not solve for coefficients.",
+      "answer": "$y_p=x(A\\cos x+B\\sin x)$.",
+      "steps": [
+        "The ordinary sine-cosine trial overlaps both homogeneous solutions.",
+        "Multiply the full trial by x once to obtain independent trial terms."
+      ],
+      "hint": "The unmodified trig trial is already in the homogeneous family.",
+      "skill_id": "resonance-trial",
+      "estimated_minutes": 4,
+      "id": "D22-P02",
+      "group": "core"
+    },
+    {
+      "id": "D22-X01",
+      "prompt": "Find the general solution of $y''+4y=8$.",
+      "answer": "$y=C_1\\cos(2x)+C_2\\sin(2x)+2$.",
+      "steps": [
+        "The homogeneous family is $C_1\\cos(2x)+C_2\\sin(2x)$.",
+        "Try a constant particular solution $A$: $4A=8$, so $A=2$.",
+        "Add homogeneous and particular parts."
+      ],
+      "hint": "A constant forcing permits a constant trial when it is not already homogeneous.",
+      "skill_id": "forcing",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D22-X02",
+      "prompt": "Find one particular solution of $y''-y=e^{2x}$.",
+      "answer": "$y_p=\\frac13e^{2x}$.",
+      "steps": [
+        "Try $y_p=Ae^{2x}$.",
+        "Substitution gives $(4A-A)e^{2x}=e^{2x}$.",
+        "$3A=1$, so $A=1/3$."
+      ],
+      "hint": "The forcing exponential does not overlap the homogeneous roots 1 and -1.",
+      "skill_id": "particular-exp",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D22-X03",
+      "prompt": "Give a suitable undetermined-coefficients trial for $y''-y=e^x$ without solving for its coefficient.",
+      "answer": "$y_p=Axe^x$.",
+      "steps": [
+        "$e^x$ already belongs to the homogeneous solution.",
+        "The root $1$ is simple, so multiplying the exponential trial by $x$ removes the overlap."
+      ],
+      "hint": "Check for overlap with the homogeneous family.",
+      "skill_id": "resonant-trial",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D22-X04",
+      "prompt": "Solve $y''+y=2$, $y(0)=0$, $y'(0)=0$.",
+      "answer": "$y=2-2\\cos x$.",
+      "steps": [
+        "$y=A\\cos x+B\\sin x+2$.",
+        "At zero, $A+2=0$, so $A=-2$.",
+        "$y'(0)=B=0$."
+      ],
+      "hint": "Apply initial values to the full solution, including the particular part.",
+      "skill_id": "forced-ivp",
+      "estimated_minutes": 5,
+      "group": "additional"
+    }
+  ],
+  "common_error": "A particular solution alone is not the full general solution.",
+  "repair": {
+    "prompt": "Find a constant particular solution of $y''+4y=8$.",
+    "answer": "$y_p=2$.",
+    "action": "If a core checkpoint remains unresolved, replace this preview desk task with that checkpoint repair."
+  },
+  "retrieval_from_days": [
+    21,
+    19
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-20",
+    "day-21"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 6,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D22-P01",
+      "D22-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 4,
+  "desk_minutes": 41,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 340,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 186.9,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_22/audio/00_commute.mp3",
+      "duration_seconds": 181.531,
+      "estimated_duration_seconds": 186.9,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_22/audio/01_teaching.mp3",
+      "duration_seconds": 121.318,
+      "estimated_duration_seconds": 124.2,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_22/audio/02_recall.mp3",
+      "duration_seconds": 59.213,
+      "estimated_duration_seconds": 62.8,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 144.98,
+    "review_start_seconds": 122.318
+  },
+  "folder": "days/Day_22",
+  "assets": {
+    "lesson": "days/Day_22/lesson.md",
+    "practice": "days/Day_22/practice.md",
+    "solutions": "days/Day_22/solutions.md",
+    "repair": "days/Day_22/repair.md",
+    "calendar": "days/Day_22/calendar.ics",
+    "calendar_text": "days/Day_22/calendar.txt",
+    "transcript": "days/Day_22/commute_transcript.txt",
+    "audio_segments": "days/Day_22/audio_segments.json",
+    "teaching_transcript": "days/Day_22/teaching_transcript.txt",
+    "recall_transcript": "days/Day_22/recall_transcript.txt",
+    "additional_practice": "days/Day_22/additional_practice.md",
+    "additional_solutions": "days/Day_22/additional_solutions.md",
+    "core_practice": "days/Day_22/core_practice.md",
+    "core_solutions": "days/Day_22/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D22-P01",
+    "D22-P02"
+  ],
+  "additional_problem_ids": [
+    "D22-X01",
+    "D22-X02",
+    "D22-X03",
+    "D22-X04"
+  ],
+  "teaching_transcript": "Day twenty-two. Forcing and a particular solution.\n\nA nonhomogeneous linear equation has a nonzero forcing term on the right. Its general solution is a homogeneous solution plus one particular solution. The homogeneous part carries arbitrary constants; the particular part is any one function that reproduces the forcing when substituted.\n\nFor y double prime plus y equals two, the homogeneous equation has cosine and sine solutions. To find a particular solution, try a constant. Its derivatives are zero, so substitution asks the constant itself to equal two. It works. The general solution is C one cosine x plus C two sine x plus two.\n\nThe particular solution alone is not usually the general answer. You still need the homogeneous family to satisfy arbitrary initial conditions.\n\nFor certain forcing types, the method of undetermined coefficients chooses a trial with the same general shape as the forcing: a polynomial, exponential, sine, cosine, or an appropriate combination. You substitute the trial to determine its coefficients.\n\nThere is an important exception. A trial already contained in the homogeneous solution is canceled by the left side. For forcing sine x in y double prime plus y equals sine x, the ordinary sine-cosine trial overlaps the homogeneous family. Multiply that trial by x. This adjusted trial avoids the overlap; further powers of x can be needed when a root has higher multiplicity.\n\nToday's goal is recognition, not mastery of every forcing case. At the desk, identify the homogeneous solution first, choose a reasonable trial, and check for overlap before calculating coefficients. Use this preview block for first-order repair instead when a core skill is still unresolved.",
+  "audio_review": [
+    {
+      "question": "Does a particular solution by itself contain all possible initial conditions?",
+      "answer": "No. Add the homogeneous solution with its arbitrary constants."
+    },
+    {
+      "question": "What is wrong with trying only A cosine x plus B sine x for forcing sine x in y double prime plus y equals sine x?",
+      "answer": "That trial is already homogeneous, so the left side cancels it. Multiply the trial by x."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 26
+}

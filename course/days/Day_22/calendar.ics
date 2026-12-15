@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320//Condensed and expanded v3//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - revised
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v3-day-22-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270104T073000
+DTEND;TZID=America/Chicago:20270104T073400
+SUMMARY:MATH 2320 | Day 22 | Commute (4 min): Preview: forcing and a parti
+ cular solution
+DESCRIPTION:DAY 22 | 2027-01-04 | CONDENSED LISTENING\nPreview: forcing an
+ d a particular solution\nGOAL: Distinguish the homogeneous solution from 
+ a particular solution and recognize a repeated trial.\n\nBudget: 4 minute
+ s (estimated\, not padded). Actual voice runtime may differ.\nOne explana
+ tion and worked example\; one brief two-question review. Every explicit p
+ ause is 15 seconds. No repeat loops.\n\nFull script: days/Day_22/commute_
+ transcript.txt\nGeneration segments: days/Day_22/audio_segments.json\nExp
+ ected generated audio: days/Day_22/audio/00_commute.mp3\nNo audio is incl
+ uded. Use the full lesson OR teaching plus recall\, not all three.\n\nREV
+ IEW:\nDoes a particular solution by itself contain all possible initial c
+ onditions?\nWhat is wrong with trying only A cosine x plus B sine x for f
+ orcing sine x in y double prime plus y equals sine x?\n\nQueue while park
+ ed. Skip recall when driving needs your attention.\nNo reading\, writing\
+ , or screen interaction while driving.\nLocal viewer: START_HERE.html#day
+ -22\nTimes are editable placeholders in America/Chicago. Relative paths a
+ re local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-22
+X-STUDY-LOCAL-PATH:days/Day_22
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-22-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270104T080000
+DTEND;TZID=America/Chicago:20270104T084100
+SUMMARY:MATH 2320 | Day 22 | Desk (41 min): Preview: forcing and a particu
+ lar solution
+DESCRIPTION:DAY 22 | 2027-01-04 | DESK 41 MINUTES\nPreview: forcing and a 
+ particular solution\nGOAL: Distinguish the homogeneous solution from a pa
+ rticular solution and recognize a repeated trial.\n\n15 min: Complete and
+  check the original P questions first. On checkpoints\, work independentl
+ y before revealing answers.\n20 min: Attempt the four added X questions i
+ n order\, or use this block to repair a missed core skill. Treat the set 
+ as a bank\, not a quota.\n6 min: Check added solutions\, correct the firs
+ t wrong step\, and retry one missed step without looking. Stop at the dai
+ ly cap.\n\nCORE QUESTIONS (P):\nD22-P01: Find the general solution of y''
+ +y=2.\nD22-P02: Give a suitable trial form for a particular solution of y
+ ''+y=sin x\; do not solve for coefficients.\n\nADDED QUESTION BANK (X):\n
+ D22-X01: Find the general solution of y''+4y=8.\nD22-X02: Find one partic
+ ular solution of y''-y=e^{2x}.\nD22-X03: Give a suitable undetermined-coe
+ fficients trial for y''-y=e^x without solving for its coefficient.\nD22-X
+ 04: Solve y''+y=2\, y(0)=0\, y'(0)=0.\n\nGate: Mark each item independent
+ \, repaired\, or not yet. A repaired item is progress but not an independ
+ ent pass. Use the next review block for unresolved core errors. Additiona
+ l X problems do not count toward the core gate.\n\nQuestions: days/Day_22
+ /practice.md\nAnswers with steps: days/Day_22/solutions.md\nLocal viewer:
+  START_HERE.html#day-22\nStop at the cap\; do not force every question. R
+ epair a core gap before optional preview work.\nThe listening and desk bu
+ dgets sum to 45 minutes. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-22
+X-STUDY-LOCAL-PATH:days/Day_22
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320//Condensed and expanded v3//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - revised
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v3-day-15-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261228T073000
+DTEND;TZID=America/Chicago:20261228T073300
+SUMMARY:MATH 2320 | Day 15 | Commute (3 min): Checkpoint 2: first-order me
+ thods and cooling
+DESCRIPTION:DAY 15 | 2026-12-28 | CONDENSED LISTENING\nCheckpoint 2: first
+ -order methods and cooling\nGOAL: Choose separable or linear methods inde
+ pendently and interpret a cooling solution.\n\nBudget: 3 minutes (estimat
+ ed\, not padded). Actual voice runtime may differ.\nOne explanation and w
+ orked example\; one brief two-question review. Every explicit pause is 15
+  seconds. No repeat loops.\n\nFull script: days/Day_15/commute_transcript
+ .txt\nGeneration segments: days/Day_15/audio_segments.json\nExpected gene
+ rated audio: days/Day_15/audio/00_commute.mp3\nNo audio is included. Use 
+ the full lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nIn a
+  cooling formula\, does the exponential coefficient equal the initial tem
+ perature or the initial excess above the surroundings?\nCan the same firs
+ t-order equation be both separable and linear?\n\nQueue while parked. Ski
+ p recall when driving needs your attention.\nNo reading\, writing\, or sc
+ reen interaction while driving.\nLocal viewer: START_HERE.html#day-15\nTi
+ mes are editable placeholders in America/Chicago. Relative paths are loca
+ l\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Checkpoint
+X-STUDY-DAY-ID:day-15
+X-STUDY-LOCAL-PATH:days/Day_15
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-15-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261228T080000
+DTEND;TZID=America/Chicago:20261228T084200
+SUMMARY:MATH 2320 | Day 15 | Desk (42 min): Checkpoint 2: first-order meth
+ ods and cooling
+DESCRIPTION:DAY 15 | 2026-12-28 | DESK 42 MINUTES\nCheckpoint 2: first-ord
+ er methods and cooling\nGOAL: Choose separable or linear methods independ
+ ently and interpret a cooling solution.\n\n15 min: Complete and check the
+  original P questions first. On checkpoints\, work independently before r
+ evealing answers.\n20 min: Attempt the four added X questions in order\, 
+ or use this block to repair a missed core skill. Treat the set as a bank\
+ , not a quota.\n7 min: Check added solutions\, correct the first wrong st
+ ep\, and retry one missed step without looking. Stop at the daily cap.\n\
+ nCORE QUESTIONS (P):\nD15-P01: Solve y'=2xy\, y(0)=1.\nD15-P02: Solve y'+
+ y=3\, y(0)=0.\nD15-P03: Find T(t) if T'=-0.1(T-20) and T(0)=70.\n\nADDED 
+ QUESTION BANK (X):\nD15-X01: Solve y'=4xy\, y(0)=2.\nD15-X02: Solve y'+2y
+ =10\, y(0)=1.\nD15-X03: Find T(t) if T'=-0.2(T-25) and T(0)=85.\nD15-X04:
+  Find T(t) if T'=-0.5(T-20) and T(0)=10.\n\nGate: Core gate: P01 and P02 
+ independently correct. P03 checks modeling. Missed core work takes priori
+ ty on Day 19 and over later previews. Additional X problems do not count 
+ toward the core gate.\n\nQuestions: days/Day_15/practice.md\nAnswers with
+  steps: days/Day_15/solutions.md\nLocal viewer: START_HERE.html#day-15\nS
+ top at the cap\; do not force every question. Repair a core gap before op
+ tional preview work.\nThe listening and desk budgets sum to 45 minutes. A
+ djust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Checkpoint
+X-STUDY-DAY-ID:day-15
+X-STUDY-LOCAL-PATH:days/Day_15
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

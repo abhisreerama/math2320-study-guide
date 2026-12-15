@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+Which three skills form the core readiness gate?
+
+[PAUSE: 15 seconds]
+
+Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem.
+
+Does an answer that has a plausible graph still need algebraic verification?
+
+[PAUSE: 15 seconds]
+
+Yes. Qualitative behavior is a useful check, but substitution and the conditions establish whether the formula works.

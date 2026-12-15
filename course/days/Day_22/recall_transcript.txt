@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+Does a particular solution by itself contain all possible initial conditions?
+
+[PAUSE: 15 seconds]
+
+No. Add the homogeneous solution with its arbitrary constants.
+
+What is wrong with trying only A cosine x plus B sine x for forcing sine x in y double prime plus y equals sine x?
+
+[PAUSE: 15 seconds]
+
+That trial is already homogeneous, so the left side cancels it. Multiply the trial by x.

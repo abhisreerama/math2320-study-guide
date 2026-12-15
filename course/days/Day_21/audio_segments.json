@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-21",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 318,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 176.8,
+    "actual_seconds": 167.769,
+    "spoken_seconds": 131.219
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-one. Oscillations and two initial values."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For y double prime plus omega squared times y equal to zero, with positive omega, the general solution is C one cosine of omega t plus C two sine of omega t. The two constants represent independent ways of setting the starting motion."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At time zero, cosine is one and sine is zero, so the initial position equals C one. To use an initial velocity, differentiate the whole solution. The derivative is negative omega C one sine of omega t plus omega C two cosine of omega t. At zero, the initial velocity is omega times C two. Therefore C two is the initial velocity divided by omega."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For example, solve y double prime plus four y equals zero with initial position one and initial velocity four. Omega is two, because its square is four. The cosine coefficient is one. The sine coefficient is four divided by two, which is two. The solution is cosine of two t plus two sine of two t."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Checking the position gives one at zero. Differentiating and checking the velocity gives four. Missing the chain-rule factor would have produced the wrong sine coefficient, even if the position check passed."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A general oscillation can be described in terms of amplitude and phase, but that conversion is not necessary for these initial-value problems. First become reliable at identifying omega and applying both conditions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, do not confuse the coefficient of y with omega itself. When that coefficient is nine, omega is three. Write the general family, its derivative, and the two initial-value equations on separate lines."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "For y double prime plus nine y equals zero, what is omega?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Three, because omega squared is nine."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "If the initial velocity is six and omega is three, what is the sine coefficient?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Two. Divide the initial velocity by omega."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-one. Oscillations and two initial values."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For y double prime plus omega squared times y equal to zero, with positive omega, the general solution is C one cosine of omega t plus C two sine of omega t. The two constants represent independent ways of setting the starting motion."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At time zero, cosine is one and sine is zero, so the initial position equals C one. To use an initial velocity, differentiate the whole solution. The derivative is negative omega C one sine of omega t plus omega C two cosine of omega t. At zero, the initial velocity is omega times C two. Therefore C two is the initial velocity divided by omega."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For example, solve y double prime plus four y equals zero with initial position one and initial velocity four. Omega is two, because its square is four. The cosine coefficient is one. The sine coefficient is four divided by two, which is two. The solution is cosine of two t plus two sine of two t."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Checking the position gives one at zero. Differentiating and checking the velocity gives four. Missing the chain-rule factor would have produced the wrong sine coefficient, even if the position check passed."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A general oscillation can be described in terms of amplitude and phase, but that conversion is not necessary for these initial-value problems. First become reliable at identifying omega and applying both conditions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, do not confuse the coefficient of y with omega itself. When that coefficient is nine, omega is three. Write the general family, its derivative, and the two initial-value equations on separate lines."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "For y double prime plus nine y equals zero, what is omega?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Three, because omega squared is nine."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "If the initial velocity is six and omega is three, what is the sine coefficient?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Two. Divide the initial velocity by omega."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 117.393,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.426,
+        "text": "Day twenty-one. Oscillations and two initial values."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.076,
+        "duration_seconds": 17.277,
+        "text": "For y double prime plus omega squared times y equal to zero, with positive omega, the general solution is C one cosine of omega t plus C two sine of omega t. The two constants represent independent ways of setting the starting motion."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 22.003,
+        "duration_seconds": 27.277,
+        "text": "At time zero, cosine is one and sine is zero, so the initial position equals C one. To use an initial velocity, differentiate the whole solution. The derivative is negative omega C one sine of omega t plus omega C two cosine of omega t. At zero, the initial velocity is omega times C two. Therefore C two is the initial velocity divided by omega."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 49.93,
+        "duration_seconds": 22.439,
+        "text": "For example, solve y double prime plus four y equals zero with initial position one and initial velocity four. Omega is two, because its square is four. The cosine coefficient is one. The sine coefficient is four divided by two, which is two. The solution is cosine of two t plus two sine of two t."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 73.019,
+        "duration_seconds": 12.684,
+        "text": "Checking the position gives one at zero. Differentiating and checking the velocity gives four. Missing the chain-rule factor would have produced the wrong sine coefficient, even if the position check passed."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 86.353,
+        "duration_seconds": 14.715,
+        "text": "A general oscillation can be described in terms of amplitude and phase, but that conversion is not necessary for these initial-value problems. First become reliable at identifying omega and applying both conditions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 101.718,
+        "duration_seconds": 14.676,
+        "text": "At the desk, do not confuse the coefficient of y with omega itself. When that coefficient is nine, omega is three. Write the general family, its derivative, and the two initial-value equations on separate lines."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 117.393,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 121.798,
+        "duration_seconds": 4.263,
+        "text": "For y double prime plus nine y equals zero, what is omega?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 126.061,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 141.061,
+        "duration_seconds": 2.257,
+        "text": "Three, because omega squared is nine."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 144.318,
+        "duration_seconds": 5.323,
+        "text": "If the initial velocity is six and omega is three, what is the sine coefficient?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 149.642,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 164.642,
+        "duration_seconds": 3.127,
+        "text": "Two. Divide the initial velocity by omega."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.426,
+        "text": "Day twenty-one. Oscillations and two initial values."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.076,
+        "duration_seconds": 17.277,
+        "text": "For y double prime plus omega squared times y equal to zero, with positive omega, the general solution is C one cosine of omega t plus C two sine of omega t. The two constants represent independent ways of setting the starting motion."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 22.003,
+        "duration_seconds": 27.277,
+        "text": "At time zero, cosine is one and sine is zero, so the initial position equals C one. To use an initial velocity, differentiate the whole solution. The derivative is negative omega C one sine of omega t plus omega C two cosine of omega t. At zero, the initial velocity is omega times C two. Therefore C two is the initial velocity divided by omega."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 49.93,
+        "duration_seconds": 22.439,
+        "text": "For example, solve y double prime plus four y equals zero with initial position one and initial velocity four. Omega is two, because its square is four. The cosine coefficient is one. The sine coefficient is four divided by two, which is two. The solution is cosine of two t plus two sine of two t."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 73.019,
+        "duration_seconds": 12.684,
+        "text": "Checking the position gives one at zero. Differentiating and checking the velocity gives four. Missing the chain-rule factor would have produced the wrong sine coefficient, even if the position check passed."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 86.353,
+        "duration_seconds": 14.715,
+        "text": "A general oscillation can be described in terms of amplitude and phase, but that conversion is not necessary for these initial-value problems. First become reliable at identifying omega and applying both conditions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 101.718,
+        "duration_seconds": 14.676,
+        "text": "At the desk, do not confuse the coefficient of y with omega itself. When that coefficient is nine, omega is three. Write the general family, its derivative, and the two initial-value equations on separate lines."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 4.263,
+        "text": "For y double prime plus nine y equals zero, what is omega?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 8.668,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 23.668,
+        "duration_seconds": 2.257,
+        "text": "Three, because omega squared is nine."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 26.925,
+        "duration_seconds": 5.323,
+        "text": "If the initial velocity is six and omega is three, what is the sine coefficient?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 32.248,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 47.248,
+        "duration_seconds": 3.127,
+        "text": "Two. Divide the initial velocity by omega."
+      }
+    ]
+  }
+}

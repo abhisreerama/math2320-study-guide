@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+When integrating e to the four x, do you multiply or divide by four?
+
+[PAUSE: 15 seconds]
+
+Divide by four, to undo the multiplier that differentiation would introduce.
+
+If y equals e to the x plus C and y at zero is five, what is C?
+
+[PAUSE: 15 seconds]
+
+Four. The exponential contributes one at zero.

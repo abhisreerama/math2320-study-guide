@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-18",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 333,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 183.7,
+    "actual_seconds": 173.0,
+    "spoken_seconds": 136.45
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day eighteen. Second-order equations and characteristic roots."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A homogeneous linear second-order equation with constant coefficients has a useful exponential trial. Write y as e to the r x. Its first derivative brings down r and its second derivative brings down r squared. Substituting turns the differential equation into an algebraic equation for r, called the characteristic equation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For y double prime minus three y prime plus two y equals zero, the characteristic polynomial is r squared minus three r plus two. It factors into r minus one times r minus two, giving roots one and two. Because these roots are distinct, the general solution is C one times e to the x plus C two times e to the two x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Apply y at zero equal to one and y prime at zero equal to zero. The first condition gives C one plus C two equals one. Differentiate before using the second condition: it gives C one plus two C two equals zero. Subtracting the equations gives C two equal to negative one, then C one equal to two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The solution is two e to the x minus e to the two x. Two independent solution functions supplied two constants, and the two initial conditions determined them."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "This technique depends on constant coefficients and homogeneity in the form used here. Do not apply the same polynomial shortcut without checking the equation's structure. Repeated roots and complex roots require related solution forms that we will cover next."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, check both the characteristic factorization and the derivative used for the second initial condition. A correct general family can still produce a wrong particular solution if the chain-rule multiplier is lost."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What replaces y double prime in the characteristic polynomial?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "R squared, after the nonzero exponential factor is canceled."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why do you differentiate the general solution before applying the initial velocity?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The second condition specifies y prime, not y, and differentiating changes the exponential coefficients."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day eighteen. Second-order equations and characteristic roots."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A homogeneous linear second-order equation with constant coefficients has a useful exponential trial. Write y as e to the r x. Its first derivative brings down r and its second derivative brings down r squared. Substituting turns the differential equation into an algebraic equation for r, called the characteristic equation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For y double prime minus three y prime plus two y equals zero, the characteristic polynomial is r squared minus three r plus two. It factors into r minus one times r minus two, giving roots one and two. Because these roots are distinct, the general solution is C one times e to the x plus C two times e to the two x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Apply y at zero equal to one and y prime at zero equal to zero. The first condition gives C one plus C two equals one. Differentiate before using the second condition: it gives C one plus two C two equals zero. Subtracting the equations gives C two equal to negative one, then C one equal to two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The solution is two e to the x minus e to the two x. Two independent solution functions supplied two constants, and the two initial conditions determined them."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "This technique depends on constant coefficients and homogeneity in the form used here. Do not apply the same polynomial shortcut without checking the equation's structure. Repeated roots and complex roots require related solution forms that we will cover next."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, check both the characteristic factorization and the derivative used for the second initial condition. A correct general family can still produce a wrong particular solution if the chain-rule multiplier is lost."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What replaces y double prime in the characteristic polynomial?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "R squared, after the nonzero exponential factor is canceled."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why do you differentiate the general solution before applying the initial velocity?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The second condition specifies y prime, not y, and differentiating changes the exponential coefficients."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 117.089,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 4.026,
+        "text": "Day eighteen. Second-order equations and characteristic roots."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.676,
+        "duration_seconds": 22.689,
+        "text": "A homogeneous linear second-order equation with constant coefficients has a useful exponential trial. Write y as e to the r x. Its first derivative brings down r and its second derivative brings down r squared. Substituting turns the differential equation into an algebraic equation for r, called the characteristic equation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 28.015,
+        "duration_seconds": 21.94,
+        "text": "For y double prime minus three y prime plus two y equals zero, the characteristic polynomial is r squared minus three r plus two. It factors into r minus one times r minus two, giving roots one and two. Because these roots are distinct, the general solution is C one times e to the x plus C two times e to the two x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 50.605,
+        "duration_seconds": 21.648,
+        "text": "Apply y at zero equal to one and y prime at zero equal to zero. The first condition gives C one plus C two equals one. Differentiate before using the second condition: it gives C one plus two C two equals zero. Subtracting the equations gives C two equal to negative one, then C one equal to two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 72.903,
+        "duration_seconds": 10.475,
+        "text": "The solution is two e to the x minus e to the two x. Two independent solution functions supplied two constants, and the two initial conditions determined them."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 84.028,
+        "duration_seconds": 16.774,
+        "text": "This technique depends on constant coefficients and homogeneity in the form used here. Do not apply the same polynomial shortcut without checking the equation's structure. Repeated roots and complex roots require related solution forms that we will cover next."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 101.452,
+        "duration_seconds": 14.637,
+        "text": "At the desk, check both the characteristic factorization and the derivative used for the second initial condition. A correct general family can still produce a wrong particular solution if the chain-rule multiplier is lost."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 117.089,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 121.494,
+        "duration_seconds": 3.978,
+        "text": "What replaces y double prime in the characteristic polynomial?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 125.472,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 140.472,
+        "duration_seconds": 4.104,
+        "text": "R squared, after the nonzero exponential factor is canceled."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 145.577,
+        "duration_seconds": 4.897,
+        "text": "Why do you differentiate the general solution before applying the initial velocity?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 150.474,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 165.474,
+        "duration_seconds": 7.526,
+        "text": "The second condition specifies y prime, not y, and differentiating changes the exponential coefficients."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 4.026,
+        "text": "Day eighteen. Second-order equations and characteristic roots."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.676,
+        "duration_seconds": 22.689,
+        "text": "A homogeneous linear second-order equation with constant coefficients has a useful exponential trial. Write y as e to the r x. Its first derivative brings down r and its second derivative brings down r squared. Substituting turns the differential equation into an algebraic equation for r, called the characteristic equation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 28.015,
+        "duration_seconds": 21.94,
+        "text": "For y double prime minus three y prime plus two y equals zero, the characteristic polynomial is r squared minus three r plus two. It factors into r minus one times r minus two, giving roots one and two. Because these roots are distinct, the general solution is C one times e to the x plus C two times e to the two x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 50.605,
+        "duration_seconds": 21.648,
+        "text": "Apply y at zero equal to one and y prime at zero equal to zero. The first condition gives C one plus C two equals one. Differentiate before using the second condition: it gives C one plus two C two equals zero. Subtracting the equations gives C two equal to negative one, then C one equal to two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 72.903,
+        "duration_seconds": 10.475,
+        "text": "The solution is two e to the x minus e to the two x. Two independent solution functions supplied two constants, and the two initial conditions determined them."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 84.028,
+        "duration_seconds": 16.774,
+        "text": "This technique depends on constant coefficients and homogeneity in the form used here. Do not apply the same polynomial shortcut without checking the equation's structure. Repeated roots and complex roots require related solution forms that we will cover next."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 101.452,
+        "duration_seconds": 14.637,
+        "text": "At the desk, check both the characteristic factorization and the derivative used for the second initial condition. A correct general family can still produce a wrong particular solution if the chain-rule multiplier is lost."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 3.978,
+        "text": "What replaces y double prime in the characteristic polynomial?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 8.383,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 23.383,
+        "duration_seconds": 4.104,
+        "text": "R squared, after the nonzero exponential factor is canceled."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 28.487,
+        "duration_seconds": 4.897,
+        "text": "Why do you differentiate the general solution before applying the initial velocity?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 33.385,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 48.385,
+        "duration_seconds": 7.526,
+        "text": "The second condition specifies y prime, not y, and differentiating changes the exponential coefficients."
+      }
+    ]
+  }
+}

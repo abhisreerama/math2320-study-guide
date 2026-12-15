@@ -1,0 +1,25 @@
+Day five. Exponential integrals and initial values.
+
+Differentiating e to the k x multiplies by k. To integrate it, undo that multiplier by dividing by k, provided k is nonzero. Integrating e to the negative three x therefore gives negative one third times that exponential, plus C.
+
+For a nonlinear exponent, look for its derivative as a separate factor. In the integral of two x times e to the x squared, choosing u equal to x squared changes two x times d x into d u. The integral becomes e to the u, so the answer is e to the x squared plus C. You cannot generally use that shortcut when the needed inner derivative is absent.
+
+Now consider an initial-value problem: y prime equals two times e to the two x, with y at zero equal to three. First integrate the rate. The family of solutions is e to the two x plus C. Next apply the initial value. At zero, the exponential is one. Three equals one plus C, so C equals two. The particular solution is e to the two x plus two.
+
+The initial value and the integration constant are not always the same number. The constant is whatever makes the complete function pass through the required starting point.
+
+A useful interpretation is that a current value equals its initial value plus accumulated change. That is why integrating a rate produces a function, and why one starting value picks out a particular member of the family. At the desk, check both the derivative and the initial value.
+
+Brief review. Answer each question before hearing the response.
+
+When integrating e to the four x, do you multiply or divide by four?
+
+[PAUSE: 15 seconds]
+
+Divide by four, to undo the multiplier that differentiation would introduce.
+
+If y equals e to the x plus C and y at zero is five, what is C?
+
+[PAUSE: 15 seconds]
+
+Four. The exponential contributes one at zero.

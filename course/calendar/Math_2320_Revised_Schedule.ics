@@ -1,0 +1,2143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320//Custom schedule v3//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - custom
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v3-day-01-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261214T073000
+DTEND;TZID=America/Chicago:20261214T073300
+SUMMARY:MATH 2320 | Day 01 | Commute (3 min): Exponential derivatives: repa
+ ir the first gap
+DESCRIPTION:DAY 01 | 2026-12-14 | CONDENSED LISTENING\nExponential derivati
+ ves: repair the first gap\nGOAL: Differentiate exponentials with a linear 
+ exponent\, and explain the extra multiplier.\n\nBudget: 3 minutes (estimat
+ ed\, not padded). Actual voice runtime may differ.\nOne explanation and wo
+ rked example\; one brief two-question review. Every explicit pause is 15 s
+ econds. No repeat loops.\n\nFull script: days/Day_01/commute_transcript.tx
+ t\nGeneration segments: days/Day_01/audio_segments.json\nExpected generate
+ d audio: days/Day_01/audio/00_commute.mp3\nNo audio is included. Use the f
+ ull lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nWhat is th
+ e derivative of e to the five x?\nWhy can a positive exponential have a ne
+ gative derivative?\n\nQueue while parked. Skip recall when driving needs y
+ our attention.\nNo reading\, writing\, or screen interaction while driving
+ .\nLocal viewer: START_HERE.html#day-01\nTimes are editable placeholders i
+ n America/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-01
+X-STUDY-LOCAL-PATH:days/Day_01
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-01-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261214T080000
+DTEND;TZID=America/Chicago:20261214T084200
+SUMMARY:MATH 2320 | Day 01 | Desk (42 min): Exponential derivatives: repair
+  the first gap
+DESCRIPTION:DAY 01 | 2026-12-14 | DESK 42 MINUTES\nExponential derivatives:
+  repair the first gap\nGOAL: Differentiate exponentials with a linear expo
+ nent\, and explain the extra multiplier.\n\n15 min: Complete and check the
+  original P questions first. On checkpoints\, work independently before re
+ vealing answers.\n20 min: Attempt the four added X questions in order\, or
+  use this block to repair a missed core skill. Treat the set as a bank\, n
+ ot a quota.\n7 min: Check added solutions\, correct the first wrong step\,
+  and retry one missed step without looking. Stop at the daily cap.\n\nCORE
+  QUESTIONS (P):\nD01-P01: Differentiate y=e^{4x}.\nD01-P02: Differentiate 
+ y=5e^{-2x}.\n\nADDED QUESTION BANK (X):\nD01-X01: Differentiate y=e^{6x}.\
+ nD01-X02: Differentiate y=-4e^{-x/2}.\nD01-X03: Differentiate y=2e^{3x+1}.
+ \nD01-X04: A student writes (e^{2x})'=2x e^{2x-1}. Correct the derivative 
+ and identify the mistaken rule.\n\nGate: Mark each item independent\, repa
+ ired\, or not yet. A repaired item is progress but not an independent pass
+ . Use the next review block for unresolved core errors. Additional X probl
+ ems do not count toward the core gate.\n\nQuestions: days/Day_01/practice.
+ md\nAnswers with steps: days/Day_01/solutions.md\nLocal viewer: START_HERE
+ .html#day-01\nStop at the cap\; do not force every question. Repair a core
+  gap before optional preview work.\nThe listening and desk budgets sum to 
+ 45 minutes. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-01
+X-STUDY-LOCAL-PATH:days/Day_01
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-01
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-02-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261215T073000
+DTEND;TZID=America/Chicago:20261215T073300
+SUMMARY:MATH 2320 | Day 02 | Commute (3 min): Chain rule for logarithms and
+  nested functions
+DESCRIPTION:DAY 02 | 2026-12-15 | CONDENSED LISTENING\nChain rule for logar
+ ithms and nested functions\nGOAL: Recognize an outside and an inside funct
+ ion\, including logarithms.\n\nBudget: 3 minutes (estimated\, not padded).
+  Actual voice runtime may differ.\nOne explanation and worked example\; on
+ e brief two-question review. Every explicit pause is 15 seconds. No repeat
+  loops.\n\nFull script: days/Day_02/commute_transcript.txt\nGeneration seg
+ ments: days/Day_02/audio_segments.json\nExpected generated audio: days/Day
+ _02/audio/00_commute.mp3\nNo audio is included. Use the full lesson OR tea
+ ching plus recall\, not all three.\n\nREVIEW:\nIn the logarithm of three x
+  plus two\, what derivative goes in the numerator?\nFor e to the x cubed\,
+  what extra multiplier does the chain rule require?\n\nQueue while parked.
+  Skip recall when driving needs your attention.\nNo reading\, writing\, or
+  screen interaction while driving.\nLocal viewer: START_HERE.html#day-02\n
+ Times are editable placeholders in America/Chicago. Relative paths are loc
+ al\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-02
+X-STUDY-LOCAL-PATH:days/Day_02
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-02
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-02-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261215T080000
+DTEND;TZID=America/Chicago:20261215T084200
+SUMMARY:MATH 2320 | Day 02 | Desk (42 min): Chain rule for logarithms and n
+ ested functions
+DESCRIPTION:DAY 02 | 2026-12-15 | DESK 42 MINUTES\nChain rule for logarithm
+ s and nested functions\nGOAL: Recognize an outside and an inside function\
+ , including logarithms.\n\n15 min: Complete and check the original P quest
+ ions first. On checkpoints\, work independently before revealing answers.\
+ n20 min: Attempt the four added X questions in order\, or use this block t
+ o repair a missed core skill. Treat the set as a bank\, not a quota.\n7 mi
+ n: Check added solutions\, correct the first wrong step\, and retry one mi
+ ssed step without looking. Stop at the daily cap.\n\nCORE QUESTIONS (P):\n
+ D02-P01: Differentiate y=e^{x^2}.\nD02-P02: Differentiate y=ln(x^2+9).\n\n
+ ADDED QUESTION BANK (X):\nD02-X01: Differentiate y=e^{3x^2}.\nD02-X02: Dif
+ ferentiate y=ln(5x+2) on its real domain.\nD02-X03: Differentiate y=(2x-1)
+ ^4.\nD02-X04: Differentiate y=ln(1+e^{2x}).\n\nGate: Mark each item indepe
+ ndent\, repaired\, or not yet. A repaired item is progress but not an inde
+ pendent pass. Use the next review block for unresolved core errors. Additi
+ onal X problems do not count toward the core gate.\n\nQuestions: days/Day_
+ 02/practice.md\nAnswers with steps: days/Day_02/solutions.md\nLocal viewer
+ : START_HERE.html#day-02\nStop at the cap\; do not force every question. R
+ epair a core gap before optional preview work.\nThe listening and desk bud
+ gets sum to 45 minutes. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-02
+X-STUDY-LOCAL-PATH:days/Day_02
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-02
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-03-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261216T073000
+DTEND;TZID=America/Chicago:20261216T073300
+SUMMARY:MATH 2320 | Day 03 | Commute (3 min): Products\, trigonometry\, and
+  second derivatives
+DESCRIPTION:DAY 03 | 2026-12-16 | CONDENSED LISTENING\nProducts\, trigonome
+ try\, and second derivatives\nGOAL: Differentiate a product and take a sec
+ ond derivative without losing chain-rule factors.\n\nBudget: 3 minutes (es
+ timated\, not padded). Actual voice runtime may differ.\nOne explanation a
+ nd worked example\; one brief two-question review. Every explicit pause is
+  15 seconds. No repeat loops.\n\nFull script: days/Day_03/commute_transcri
+ pt.txt\nGeneration segments: days/Day_03/audio_segments.json\nExpected gen
+ erated audio: days/Day_03/audio/00_commute.mp3\nNo audio is included. Use 
+ the full lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nWhen 
+ differentiating a product\, do you multiply the two derivatives or add two
+  contributions?\nWhat is the second derivative of sine of two t?\n\nQueue 
+ while parked. Skip recall when driving needs your attention.\nNo reading\,
+  writing\, or screen interaction while driving.\nLocal viewer: START_HERE.
+ html#day-03\nTimes are editable placeholders in America/Chicago. Relative 
+ paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-03
+X-STUDY-LOCAL-PATH:days/Day_03
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-03
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-03-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261216T080000
+DTEND;TZID=America/Chicago:20261216T084200
+SUMMARY:MATH 2320 | Day 03 | Desk (42 min): Products\, trigonometry\, and s
+ econd derivatives
+DESCRIPTION:DAY 03 | 2026-12-16 | DESK 42 MINUTES\nProducts\, trigonometry\
+ , and second derivatives\nGOAL: Differentiate a product and take a second 
+ derivative without losing chain-rule factors.\n\n15 min: Complete and chec
+ k the original P questions first. On checkpoints\, work independently befo
+ re revealing answers.\n20 min: Attempt the four added X questions in order
+ \, or use this block to repair a missed core skill. Treat the set as a ban
+ k\, not a quota.\n7 min: Check added solutions\, correct the first wrong s
+ tep\, and retry one missed step without looking. Stop at the daily cap.\n\
+ nCORE QUESTIONS (P):\nD03-P01: Differentiate y=xe^{3x}.\nD03-P02: Find y''
+  for y=cos(2t).\n\nADDED QUESTION BANK (X):\nD03-X01: Differentiate y=x^2e
+ ^{-x}.\nD03-X02: Differentiate y=xsin(2x).\nD03-X03: Find y'' when y=sin(3
+ t).\nD03-X04: Differentiate y=x/(x+1) for x!=-1.\n\nGate: Mark each item i
+ ndependent\, repaired\, or not yet. A repaired item is progress but not an
+  independent pass. Use the next review block for unresolved core errors. A
+ dditional X problems do not count toward the core gate.\n\nQuestions: days
+ /Day_03/practice.md\nAnswers with steps: days/Day_03/solutions.md\nLocal v
+ iewer: START_HERE.html#day-03\nStop at the cap\; do not force every questi
+ on. Repair a core gap before optional preview work.\nThe listening and des
+ k budgets sum to 45 minutes. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-03
+X-STUDY-LOCAL-PATH:days/Day_03
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-03
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-04-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261217T073000
+DTEND;TZID=America/Chicago:20261217T073300
+SUMMARY:MATH 2320 | Day 04 | Commute (3 min): Substitution and logarithmic 
+ integrals
+DESCRIPTION:DAY 04 | 2026-12-17 | CONDENSED LISTENING\nSubstitution and log
+ arithmic integrals\nGOAL: Recognize the derivative-over-function pattern a
+ nd carry out a substitution.\n\nBudget: 3 minutes (estimated\, not padded)
+ . Actual voice runtime may differ.\nOne explanation and worked example\; o
+ ne brief two-question review. Every explicit pause is 15 seconds. No repea
+ t loops.\n\nFull script: days/Day_04/commute_transcript.txt\nGeneration se
+ gments: days/Day_04/audio_segments.json\nExpected generated audio: days/Da
+ y_04/audio/00_commute.mp3\nNo audio is included. Use the full lesson OR te
+ aching plus recall\, not all three.\n\nREVIEW:\nIf u is x squared plus fou
+ r\, how does x times d x relate to d u?\nWhat is the antiderivative of one
+  over u?\n\nQueue while parked. Skip recall when driving needs your attent
+ ion.\nNo reading\, writing\, or screen interaction while driving.\nLocal v
+ iewer: START_HERE.html#day-04\nTimes are editable placeholders in America/
+ Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-04
+X-STUDY-LOCAL-PATH:days/Day_04
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-04
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-04-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261217T080000
+DTEND;TZID=America/Chicago:20261217T084200
+SUMMARY:MATH 2320 | Day 04 | Desk (42 min): Substitution and logarithmic in
+ tegrals
+DESCRIPTION:DAY 04 | 2026-12-17 | DESK 42 MINUTES\nSubstitution and logarit
+ hmic integrals\nGOAL: Recognize the derivative-over-function pattern and c
+ arry out a substitution.\n\n15 min: Complete and check the original P ques
+ tions first. On checkpoints\, work independently before revealing answers.
+ \n20 min: Attempt the four added X questions in order\, or use this block 
+ to repair a missed core skill. Treat the set as a bank\, not a quota.\n7 m
+ in: Check added solutions\, correct the first wrong step\, and retry one m
+ issed step without looking. Stop at the daily cap.\n\nCORE QUESTIONS (P):\
+ nD04-P01: Evaluate integral  2x/(x^2+9) dx.\nD04-P02: Evaluate integral  x
+ /(x^2+4) dx.\n\nADDED QUESTION BANK (X):\nD04-X01: Evaluate integral  6x/(
+ 3x^2+5) dx.\nD04-X02: Evaluate integral  3x/(x^2+4) dx.\nD04-X03: Evaluate
+  integral  1/(2x-3) dx on an interval not crossing x=3/2.\nD04-X04: Evalua
+ te integral  2x/(x^2+1)^2 dx.\n\nGate: Mark each item independent\, repair
+ ed\, or not yet. A repaired item is progress but not an independent pass. 
+ Use the next review block for unresolved core errors. Additional X problem
+ s do not count toward the core gate.\n\nQuestions: days/Day_04/practice.md
+ \nAnswers with steps: days/Day_04/solutions.md\nLocal viewer: START_HERE.h
+ tml#day-04\nStop at the cap\; do not force every question. Repair a core g
+ ap before optional preview work.\nThe listening and desk budgets sum to 45
+  minutes. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-04
+X-STUDY-LOCAL-PATH:days/Day_04
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-04
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-05-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261218T073000
+DTEND;TZID=America/Chicago:20261218T073300
+SUMMARY:MATH 2320 | Day 05 | Commute (3 min): Substitution with exponential
+ s and initial values
+DESCRIPTION:DAY 05 | 2026-12-18 | CONDENSED LISTENING\nSubstitution with ex
+ ponentials and initial values\nGOAL: Reverse the exponential chain rule an
+ d determine an integration constant.\n\nBudget: 3 minutes (estimated\, not
+  padded). Actual voice runtime may differ.\nOne explanation and worked exa
+ mple\; one brief two-question review. Every explicit pause is 15 seconds. 
+ No repeat loops.\n\nFull script: days/Day_05/commute_transcript.txt\nGener
+ ation segments: days/Day_05/audio_segments.json\nExpected generated audio:
+  days/Day_05/audio/00_commute.mp3\nNo audio is included. Use the full less
+ on OR teaching plus recall\, not all three.\n\nREVIEW:\nWhen integrating e
+  to the four x\, do you multiply or divide by four?\nIf y equals e to the 
+ x plus C and y at zero is five\, what is C?\n\nQueue while parked. Skip re
+ call when driving needs your attention.\nNo reading\, writing\, or screen 
+ interaction while driving.\nLocal viewer: START_HERE.html#day-05\nTimes ar
+ e editable placeholders in America/Chicago. Relative paths are local\, not
+  hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-05
+X-STUDY-LOCAL-PATH:days/Day_05
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-05-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261218T080000
+DTEND;TZID=America/Chicago:20261218T084200
+SUMMARY:MATH 2320 | Day 05 | Desk (42 min): Substitution with exponentials 
+ and initial values
+DESCRIPTION:DAY 05 | 2026-12-18 | DESK 42 MINUTES\nSubstitution with expone
+ ntials and initial values\nGOAL: Reverse the exponential chain rule and de
+ termine an integration constant.\n\n15 min: Complete and check the origina
+ l P questions first. On checkpoints\, work independently before revealing 
+ answers.\n20 min: Attempt the four added X questions in order\, or use thi
+ s block to repair a missed core skill. Treat the set as a bank\, not a quo
+ ta.\n7 min: Check added solutions\, correct the first wrong step\, and ret
+ ry one missed step without looking. Stop at the daily cap.\n\nCORE QUESTIO
+ NS (P):\nD05-P01: Evaluate integral  2xe^{x^2} dx.\nD05-P02: Solve y'=4e^{
+ 2x} with y(0)=3.\n\nADDED QUESTION BANK (X):\nD05-X01: Evaluate integral  
+ 3e^{-2x} dx.\nD05-X02: Evaluate integral  xe^{x^2} dx.\nD05-X03: Solve y'=
+ 6e^{3x}\, y(0)=4.\nD05-X04: Solve y'=2xe^{x^2}\, y(0)=-1.\n\nGate: Mark ea
+ ch item independent\, repaired\, or not yet. A repaired item is progress b
+ ut not an independent pass. Use the next review block for unresolved core 
+ errors. Additional X problems do not count toward the core gate.\n\nQuesti
+ ons: days/Day_05/practice.md\nAnswers with steps: days/Day_05/solutions.md
+ \nLocal viewer: START_HERE.html#day-05\nStop at the cap\; do not force eve
+ ry question. Repair a core gap before optional preview work.\nThe listenin
+ g and desk budgets sum to 45 minutes. Adjust to your actual generated audi
+ o length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-05
+X-STUDY-LOCAL-PATH:days/Day_05
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-05
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-06-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261219T073000
+DTEND;TZID=America/Chicago:20261219T073300
+SUMMARY:MATH 2320 | Day 06 | Commute (3 min): Read\, classify\, and verify 
+ a differential equation
+DESCRIPTION:DAY 06 | 2026-12-19 | CONDENSED LISTENING\nRead\, classify\, an
+ d verify a differential equation\nGOAL: Check a proposed solution and dist
+ inguish order\, linearity\, and initial data.\n\nBudget: 3 minutes (estima
+ ted\, not padded). Actual voice runtime may differ.\nOne explanation and w
+ orked example\; one brief two-question review. Every explicit pause is 15 
+ seconds. No repeat loops.\n\nFull script: days/Day_06/commute_transcript.t
+ xt\nGeneration segments: days/Day_06/audio_segments.json\nExpected generat
+ ed audio: days/Day_06/audio/00_commute.mp3\nNo audio is included. Use the 
+ full lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nIs x time
+ s y prime plus y a linear expression in y?\nCan a candidate meet the initi
+ al value but fail to solve the differential equation?\n\nQueue while parke
+ d. Skip recall when driving needs your attention.\nNo reading\, writing\, 
+ or screen interaction while driving.\nLocal viewer: START_HERE.html#day-06
+ \nTimes are editable placeholders in America/Chicago. Relative paths are l
+ ocal\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-06
+X-STUDY-LOCAL-PATH:days/Day_06
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-06
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-06-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261219T080000
+DTEND;TZID=America/Chicago:20261219T084200
+SUMMARY:MATH 2320 | Day 06 | Desk (42 min): Read\, classify\, and verify a 
+ differential equation
+DESCRIPTION:DAY 06 | 2026-12-19 | DESK 42 MINUTES\nRead\, classify\, and ve
+ rify a differential equation\nGOAL: Check a proposed solution and distingu
+ ish order\, linearity\, and initial data.\n\n15 min: Complete and check th
+ e original P questions first. On checkpoints\, work independently before r
+ evealing answers.\n20 min: Attempt the four added X questions in order\, o
+ r use this block to repair a missed core skill. Treat the set as a bank\, 
+ not a quota.\n7 min: Check added solutions\, correct the first wrong step\
+ , and retry one missed step without looking. Stop at the daily cap.\n\nCOR
+ E QUESTIONS (P):\nD06-P01: Does y=3e^{2x} solve y'=2y\, y(0)=3?\nD06-P02: 
+ Classify y''+xy'+y^2=0 by order and linearity.\n\nADDED QUESTION BANK (X):
+ \nD06-X01: Classify xy'+2y=e^x by order and linearity on x>0.\nD06-X02: Cl
+ assify y''+yy'=0 by order and linearity.\nD06-X03: Does y=2e^{-x} satisfy 
+ both y'=-y and y(0)=2?\nD06-X04: Does y=1+e^x satisfy both y'=y and y(0)=2
+ ?\n\nGate: Mark each item independent\, repaired\, or not yet. A repaired 
+ item is progress but not an independent pass. Use the next review block fo
+ r unresolved core errors. Additional X problems do not count toward the co
+ re gate.\n\nQuestions: days/Day_06/practice.md\nAnswers with steps: days/D
+ ay_06/solutions.md\nLocal viewer: START_HERE.html#day-06\nStop at the cap\
+ ; do not force every question. Repair a core gap before optional preview w
+ ork.\nThe listening and desk budgets sum to 45 minutes. Adjust to your act
+ ual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-06
+X-STUDY-LOCAL-PATH:days/Day_06
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-06
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-07-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261220T073000
+DTEND;TZID=America/Chicago:20261220T073300
+SUMMARY:MATH 2320 | Day 07 | Commute (3 min): Checkpoint 1: chain rule\, su
+ bstitution\, verification
+DESCRIPTION:DAY 07 | 2026-12-20 | CONDENSED LISTENING\nCheckpoint 1: chain 
+ rule\, substitution\, verification\nGOAL: Complete four short checks indep
+ endently and select the next repair target.\n\nBudget: 3 minutes (estimate
+ d\, not padded). Actual voice runtime may differ.\nOne explanation and wor
+ ked example\; one brief two-question review. Every explicit pause is 15 se
+ conds. No repeat loops.\n\nFull script: days/Day_07/commute_transcript.txt
+ \nGeneration segments: days/Day_07/audio_segments.json\nExpected generated
+  audio: days/Day_07/audio/00_commute.mp3\nNo audio is included. Use the fu
+ ll lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nAn antideri
+ vative differentiates to twice the integrand. What kind of repair should y
+ ou check first?\nDoes getting a question right after reading its solution 
+ count as an independent checkpoint pass?\n\nQueue while parked. Skip recal
+ l when driving needs your attention.\nNo reading\, writing\, or screen int
+ eraction while driving.\nLocal viewer: START_HERE.html#day-07\nTimes are e
+ ditable placeholders in America/Chicago. Relative paths are local\, not ho
+ sted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Checkpoint
+X-STUDY-DAY-ID:day-07
+X-STUDY-LOCAL-PATH:days/Day_07
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-07
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-07-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261220T080000
+DTEND;TZID=America/Chicago:20261220T084200
+SUMMARY:MATH 2320 | Day 07 | Desk (42 min): Checkpoint 1: chain rule\, subs
+ titution\, verification
+DESCRIPTION:DAY 07 | 2026-12-20 | DESK 42 MINUTES\nCheckpoint 1: chain rule
+ \, substitution\, verification\nGOAL: Complete four short checks independe
+ ntly and select the next repair target.\n\n15 min: Complete and check the 
+ original P questions first. On checkpoints\, work independently before rev
+ ealing answers.\n20 min: Attempt the four added X questions in order\, or 
+ use this block to repair a missed core skill. Treat the set as a bank\, no
+ t a quota.\n7 min: Check added solutions\, correct the first wrong step\, 
+ and retry one missed step without looking. Stop at the daily cap.\n\nCORE 
+ QUESTIONS (P):\nD07-P01: Differentiate e^{-3x}.\nD07-P02: Evaluate integra
+ l  2x/(x^2+4) dx.\nD07-P03: Does y=4e^{2x} solve y'=2y\, y(0)=4?\nD07-P04:
+  Solve y'=3x^2\, y(0)=2.\n\nADDED QUESTION BANK (X):\nD07-X01: Differentia
+ te y=ln(x^2+16).\nD07-X02: Evaluate integral  4xe^{2x^2} dx.\nD07-X03: Doe
+ s y=5e^{-t} solve y'=-2y\, y(0)=5?\nD07-X04: Solve y'=6x+2\, y(1)=4.\n\nGa
+ te: Pass: at least 3 of 4 independently correct\, including P01 and P02. O
+ therwise repair chain rule/substitution during the next desk block before 
+ new integration techniques. Additional X problems do not count toward the 
+ core gate.\n\nQuestions: days/Day_07/practice.md\nAnswers with steps: days
+ /Day_07/solutions.md\nLocal viewer: START_HERE.html#day-07\nStop at the ca
+ p\; do not force every question. Repair a core gap before optional preview
+  work.\nThe listening and desk budgets sum to 45 minutes. Adjust to your a
+ ctual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Checkpoint
+X-STUDY-DAY-ID:day-07
+X-STUDY-LOCAL-PATH:days/Day_07
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-07
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-08-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261221T073000
+DTEND;TZID=America/Chicago:20261221T073300
+SUMMARY:MATH 2320 | Day 08 | Commute (3 min): Integration by parts: reverse
+  the product rule
+DESCRIPTION:DAY 08 | 2026-12-21 | CONDENSED LISTENING\nIntegration by parts
+ : reverse the product rule\nGOAL: Use integration by parts on a polynomial
+  times an exponential.\n\nBudget: 3 minutes (estimated\, not padded). Actu
+ al voice runtime may differ.\nOne explanation and worked example\; one bri
+ ef two-question review. Every explicit pause is 15 seconds. No repeat loop
+ s.\n\nFull script: days/Day_08/commute_transcript.txt\nGeneration segments
+ : days/Day_08/audio_segments.json\nExpected generated audio: days/Day_08/a
+ udio/00_commute.mp3\nNo audio is included. Use the full lesson OR teaching
+  plus recall\, not all three.\n\nREVIEW:\nWhich derivative rule does integ
+ ration by parts reverse?\nFor x times e to the x\, why is x a useful choic
+ e for u?\n\nQueue while parked. Skip recall when driving needs your attent
+ ion.\nNo reading\, writing\, or screen interaction while driving.\nLocal v
+ iewer: START_HERE.html#day-08\nTimes are editable placeholders in America/
+ Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-08
+X-STUDY-LOCAL-PATH:days/Day_08
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-08
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-08-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261221T080000
+DTEND;TZID=America/Chicago:20261221T084200
+SUMMARY:MATH 2320 | Day 08 | Desk (42 min): Integration by parts: reverse t
+ he product rule
+DESCRIPTION:DAY 08 | 2026-12-21 | DESK 42 MINUTES\nIntegration by parts: re
+ verse the product rule\nGOAL: Use integration by parts on a polynomial tim
+ es an exponential.\n\n15 min: Complete and check the original P questions 
+ first. On checkpoints\, work independently before revealing answers.\n20 m
+ in: Attempt the four added X questions in order\, or use this block to rep
+ air a missed core skill. Treat the set as a bank\, not a quota.\n7 min: Ch
+ eck added solutions\, correct the first wrong step\, and retry one missed 
+ step without looking. Stop at the daily cap.\n\nCORE QUESTIONS (P):\nD08-P
+ 01: Evaluate integral  xe^{2x} dx.\nD08-P02: Evaluate integral  e^{-3x} dx
+ .\n\nADDED QUESTION BANK (X):\nD08-X01: Evaluate integral  xe^{-x} dx.\nD0
+ 8-X02: Evaluate integral  xcos x dx.\nD08-X03: Evaluate integral  x^2e^x d
+ x.\nD08-X04: Evaluate integral  2xe^{x^2+1} dx using the most direct metho
+ d.\n\nGate: Mark each item independent\, repaired\, or not yet. A repaired
+  item is progress but not an independent pass. Use the next review block f
+ or unresolved core errors. Additional X problems do not count toward the c
+ ore gate.\n\nQuestions: days/Day_08/practice.md\nAnswers with steps: days/
+ Day_08/solutions.md\nLocal viewer: START_HERE.html#day-08\nStop at the cap
+ \; do not force every question. Repair a core gap before optional preview 
+ work.\nThe listening and desk budgets sum to 45 minutes. Adjust to your ac
+ tual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-08
+X-STUDY-LOCAL-PATH:days/Day_08
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-08
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-09-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261222T073000
+DTEND;TZID=America/Chicago:20261222T073300
+SUMMARY:MATH 2320 | Day 09 | Commute (3 min): Partial fractions and algebra
+ ic restrictions
+DESCRIPTION:DAY 09 | 2026-12-22 | CONDENSED LISTENING\nPartial fractions an
+ d algebraic restrictions\nGOAL: Break a simple rational expression into te
+ rms that integrate or invert easily.\n\nBudget: 3 minutes (estimated\, not
+  padded). Actual voice runtime may differ.\nOne explanation and worked exa
+ mple\; one brief two-question review. Every explicit pause is 15 seconds. 
+ No repeat loops.\n\nFull script: days/Day_09/commute_transcript.txt\nGener
+ ation segments: days/Day_09/audio_segments.json\nExpected generated audio:
+  days/Day_09/audio/00_commute.mp3\nNo audio is included. Use the full less
+ on OR teaching plus recall\, not all three.\n\nREVIEW:\nWhat should you do
+  before choosing the partial-fraction form?\nDo excluded denominator zeros
+  become valid inputs after you clear denominators?\n\nQueue while parked. 
+ Skip recall when driving needs your attention.\nNo reading\, writing\, or 
+ screen interaction while driving.\nLocal viewer: START_HERE.html#day-09\nT
+ imes are editable placeholders in America/Chicago. Relative paths are loca
+ l\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-09
+X-STUDY-LOCAL-PATH:days/Day_09
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-09
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-09-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261222T080000
+DTEND;TZID=America/Chicago:20261222T084200
+SUMMARY:MATH 2320 | Day 09 | Desk (42 min): Partial fractions and algebraic
+  restrictions
+DESCRIPTION:DAY 09 | 2026-12-22 | DESK 42 MINUTES\nPartial fractions and al
+ gebraic restrictions\nGOAL: Break a simple rational expression into terms 
+ that integrate or invert easily.\n\n15 min: Complete and check the origina
+ l P questions first. On checkpoints\, work independently before revealing 
+ answers.\n20 min: Attempt the four added X questions in order\, or use thi
+ s block to repair a missed core skill. Treat the set as a bank\, not a quo
+ ta.\n7 min: Check added solutions\, correct the first wrong step\, and ret
+ ry one missed step without looking. Stop at the daily cap.\n\nCORE QUESTIO
+ NS (P):\nD09-P01: Decompose 1/[(x+1)(x+2)].\nD09-P02: Evaluate integral  1
+ /[x(x+2)] dx.\n\nADDED QUESTION BANK (X):\nD09-X01: Decompose 3/[x(x+3)] i
+ nto partial fractions.\nD09-X02: Evaluate integral  1/[(x-1)(x+1)] dx.\nD0
+ 9-X03: Decompose (2x+5)/[(x+1)(x+2)].\nD09-X04: Evaluate integral  x/(x+1)
+  dx.\n\nGate: Mark each item independent\, repaired\, or not yet. A repair
+ ed item is progress but not an independent pass. Use the next review block
+  for unresolved core errors. Additional X problems do not count toward the
+  core gate.\n\nQuestions: days/Day_09/practice.md\nAnswers with steps: day
+ s/Day_09/solutions.md\nLocal viewer: START_HERE.html#day-09\nStop at the c
+ ap\; do not force every question. Repair a core gap before optional previe
+ w work.\nThe listening and desk budgets sum to 45 minutes. Adjust to your 
+ actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-09
+X-STUDY-LOCAL-PATH:days/Day_09
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-09
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-10-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261223T073000
+DTEND;TZID=America/Chicago:20261223T073300
+SUMMARY:MATH 2320 | Day 10 | Commute (3 min): Separable equations: your fir
+ st full solving method
+DESCRIPTION:DAY 10 | 2026-12-23 | CONDENSED LISTENING\nSeparable equations:
+  your first full solving method\nGOAL: Solve a separable first-order initi
+ al-value problem and verify it.\n\nBudget: 3 minutes (estimated\, not padd
+ ed). Actual voice runtime may differ.\nOne explanation and worked example\
+ ; one brief two-question review. Every explicit pause is 15 seconds. No re
+ peat loops.\n\nFull script: days/Day_10/commute_transcript.txt\nGeneration
+  segments: days/Day_10/audio_segments.json\nExpected generated audio: days
+ /Day_10/audio/00_commute.mp3\nNo audio is included. Use the full lesson OR
+  teaching plus recall\, not all three.\n\nREVIEW:\nWhy check constant solu
+ tions before dividing by a y-dependent factor?\nIn y equal to C times e to
+  the three x\, which constant fixes the starting value at x equal to zero?
+ \n\nQueue while parked. Skip recall when driving needs your attention.\nNo
+  reading\, writing\, or screen interaction while driving.\nLocal viewer: S
+ TART_HERE.html#day-10\nTimes are editable placeholders in America/Chicago.
+  Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-10
+X-STUDY-LOCAL-PATH:days/Day_10
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-10
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-10-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261223T080000
+DTEND;TZID=America/Chicago:20261223T084200
+SUMMARY:MATH 2320 | Day 10 | Desk (42 min): Separable equations: your first
+  full solving method
+DESCRIPTION:DAY 10 | 2026-12-23 | DESK 42 MINUTES\nSeparable equations: you
+ r first full solving method\nGOAL: Solve a separable first-order initial-v
+ alue problem and verify it.\n\n15 min: Complete and check the original P q
+ uestions first. On checkpoints\, work independently before revealing answe
+ rs.\n20 min: Attempt the four added X questions in order\, or use this blo
+ ck to repair a missed core skill. Treat the set as a bank\, not a quota.\n
+ 7 min: Check added solutions\, correct the first wrong step\, and retry on
+ e missed step without looking. Stop at the daily cap.\n\nCORE QUESTIONS (P
+ ):\nD10-P01: Solve y'=2y\, y(0)=3.\nD10-P02: Solve y'=-y\, y(0)=4.\n\nADDE
+ D QUESTION BANK (X):\nD10-X01: Solve y'=4y\, y(0)=2.\nD10-X02: Solve y'=-2
+ y\, y(1)=3.\nD10-X03: Solve y'=3xy\, y(0)=1.\nD10-X04: Solve y'=2y\, y(0)=
+ -3.\n\nGate: Mark each item independent\, repaired\, or not yet. A repaire
+ d item is progress but not an independent pass. Use the next review block 
+ for unresolved core errors. Additional X problems do not count toward the 
+ core gate.\n\nQuestions: days/Day_10/practice.md\nAnswers with steps: days
+ /Day_10/solutions.md\nLocal viewer: START_HERE.html#day-10\nStop at the ca
+ p\; do not force every question. Repair a core gap before optional preview
+  work.\nThe listening and desk budgets sum to 45 minutes. Adjust to your a
+ ctual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-10
+X-STUDY-LOCAL-PATH:days/Day_10
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-10
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-11-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261224T073000
+DTEND;TZID=America/Chicago:20261224T073300
+SUMMARY:MATH 2320 | Day 11 | Commute (3 min): Separable equations: domains 
+ and equilibrium solutions
+DESCRIPTION:DAY 11 | 2026-12-24 | CONDENSED LISTENING\nSeparable equations:
+  domains and equilibrium solutions\nGOAL: Keep lost equilibria and identif
+ y the solution interval containing the initial point.\n\nBudget: 3 minutes
+  (estimated\, not padded). Actual voice runtime may differ.\nOne explanati
+ on and worked example\; one brief two-question review. Every explicit paus
+ e is 15 seconds. No repeat loops.\n\nFull script: days/Day_11/commute_tran
+ script.txt\nGeneration segments: days/Day_11/audio_segments.json\nExpected
+  generated audio: days/Day_11/audio/00_commute.mp3\nNo audio is included. 
+ Use the full lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nF
+ or y equal to one over one minus x\, which finite input blocks the interva
+ l containing zero?\nHow do you find constant solutions of y prime equals a
+  function of y?\n\nQueue while parked. Skip recall when driving needs your
+  attention.\nNo reading\, writing\, or screen interaction while driving.\n
+ Local viewer: START_HERE.html#day-11\nTimes are editable placeholders in A
+ merica/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-11
+X-STUDY-LOCAL-PATH:days/Day_11
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-11
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-11-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261224T080000
+DTEND;TZID=America/Chicago:20261224T084200
+SUMMARY:MATH 2320 | Day 11 | Desk (42 min): Separable equations: domains an
+ d equilibrium solutions
+DESCRIPTION:DAY 11 | 2026-12-24 | DESK 42 MINUTES\nSeparable equations: dom
+ ains and equilibrium solutions\nGOAL: Keep lost equilibria and identify th
+ e solution interval containing the initial point.\n\n15 min: Complete and 
+ check the original P questions first. On checkpoints\, work independently 
+ before revealing answers.\n20 min: Attempt the four added X questions in o
+ rder\, or use this block to repair a missed core skill. Treat the set as a
+  bank\, not a quota.\n7 min: Check added solutions\, correct the first wro
+ ng step\, and retry one missed step without looking. Stop at the daily cap
+ .\n\nCORE QUESTIONS (P):\nD11-P01: Solve y'=xy\, y(0)=2.\nD11-P02: Find al
+ l constant solutions of y'=y(1-y).\n\nADDED QUESTION BANK (X):\nD11-X01: S
+ olve y'=y^2\, y(0)=2\, giving the maximal interval containing 0.\nD11-X02:
+  Find all equilibrium solutions of y'=y(3-y).\nD11-X03: Solve y'=x(y-1)\, 
+ y(0)=3.\nD11-X04: Solve y'=y^2\, y(0)=0.\n\nGate: Mark each item independe
+ nt\, repaired\, or not yet. A repaired item is progress but not an indepen
+ dent pass. Use the next review block for unresolved core errors. Additiona
+ l X problems do not count toward the core gate.\n\nQuestions: days/Day_11/
+ practice.md\nAnswers with steps: days/Day_11/solutions.md\nLocal viewer: S
+ TART_HERE.html#day-11\nStop at the cap\; do not force every question. Repa
+ ir a core gap before optional preview work.\nThe listening and desk budget
+ s sum to 45 minutes. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-11
+X-STUDY-LOCAL-PATH:days/Day_11
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-11
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-12-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261225T073000
+DTEND;TZID=America/Chicago:20261225T073300
+SUMMARY:MATH 2320 | Day 12 | Commute (3 min): Consolidation day: foundation
+ s and separable equations
+DESCRIPTION:DAY 12 | 2026-12-25 | CONDENSED LISTENING\nConsolidation day: f
+ oundations and separable equations\nGOAL: Repair one weak skill and comple
+ te a short mixed review without extending the time budget.\n\nBudget: 3 mi
+ nutes (estimated\, not padded). Actual voice runtime may differ.\nOne expl
+ anation and worked example\; one brief two-question review. Every explicit
+  pause is 15 seconds. No repeat loops.\n\nFull script: days/Day_12/commute
+ _transcript.txt\nGeneration segments: days/Day_12/audio_segments.json\nExp
+ ected generated audio: days/Day_12/audio/00_commute.mp3\nNo audio is inclu
+ ded. Use the full lesson OR teaching plus recall\, not all three.\n\nREVIE
+ W:\nWhich method is more direct for two x times e to the x squared?\nWhen 
+ checking a proposed solution\, what should you do before choosing a solvin
+ g method?\n\nQueue while parked. Skip recall when driving needs your atten
+ tion.\nNo reading\, writing\, or screen interaction while driving.\nLocal 
+ viewer: START_HERE.html#day-12\nTimes are editable placeholders in America
+ /Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Review
+X-STUDY-DAY-ID:day-12
+X-STUDY-LOCAL-PATH:days/Day_12
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-12-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261225T080000
+DTEND;TZID=America/Chicago:20261225T084200
+SUMMARY:MATH 2320 | Day 12 | Desk (42 min): Consolidation day: foundations 
+ and separable equations
+DESCRIPTION:DAY 12 | 2026-12-25 | DESK 42 MINUTES\nConsolidation day: found
+ ations and separable equations\nGOAL: Repair one weak skill and complete a
+  short mixed review without extending the time budget.\n\n15 min: Complete
+  and check the original P questions first. On checkpoints\, work independe
+ ntly before revealing answers.\n20 min: Attempt the four added X questions
+  in order\, or use this block to repair a missed core skill. Treat the set
+  as a bank\, not a quota.\n7 min: Check added solutions\, correct the firs
+ t wrong step\, and retry one missed step without looking. Stop at the dail
+ y cap.\n\nCORE QUESTIONS (P):\nD12-P01: Solve y'=-2y\, y(0)=5.\nD12-P02: E
+ valuate integral  3/(3x+2) dx.\n\nADDED QUESTION BANK (X):\nD12-X01: Diffe
+ rentiate y=e^{-x^2}.\nD12-X02: Evaluate integral  4x/(2x^2+7) dx.\nD12-X03
+ : Solve y'=3y\, y(0)=4.\nD12-X04: Evaluate integral  xe^{3x} dx.\n\nGate: 
+ Mark each item independent\, repaired\, or not yet. A repaired item is pro
+ gress but not an independent pass. Use the next review block for unresolve
+ d core errors. Additional X problems do not count toward the core gate.\n\
+ nQuestions: days/Day_12/practice.md\nAnswers with steps: days/Day_12/solut
+ ions.md\nLocal viewer: START_HERE.html#day-12\nStop at the cap\; do not fo
+ rce every question. Repair a core gap before optional preview work.\nThe l
+ istening and desk budgets sum to 45 minutes. Adjust to your actual generat
+ ed audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Review
+X-STUDY-DAY-ID:day-12
+X-STUDY-LOCAL-PATH:days/Day_12
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-13-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261226T073000
+DTEND;TZID=America/Chicago:20261226T073300
+SUMMARY:MATH 2320 | Day 13 | Commute (3 min): First-order linear equations 
+ and the integrating factor
+DESCRIPTION:DAY 13 | 2026-12-26 | CONDENSED LISTENING\nFirst-order linear e
+ quations and the integrating factor\nGOAL: Understand why an integrating f
+ actor creates a product derivative\, then solve a basic linear IVP.\n\nBud
+ get: 3 minutes (estimated\, not padded). Actual voice runtime may differ.\
+ nOne explanation and worked example\; one brief two-question review. Every
+  explicit pause is 15 seconds. No repeat loops.\n\nFull script: days/Day_1
+ 3/commute_transcript.txt\nGeneration segments: days/Day_13/audio_segments.
+ json\nExpected generated audio: days/Day_13/audio/00_commute.mp3\nNo audio
+  is included. Use the full lesson OR teaching plus recall\, not all three.
+ \n\nREVIEW:\nWhat is the integrating factor for y prime minus three y equa
+ ls a known forcing?\nWhy does the integrating factor help?\n\nQueue while 
+ parked. Skip recall when driving needs your attention.\nNo reading\, writi
+ ng\, or screen interaction while driving.\nLocal viewer: START_HERE.html#d
+ ay-13\nTimes are editable placeholders in America/Chicago. Relative paths 
+ are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-13
+X-STUDY-LOCAL-PATH:days/Day_13
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-13
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-13-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261226T080000
+DTEND;TZID=America/Chicago:20261226T084200
+SUMMARY:MATH 2320 | Day 13 | Desk (42 min): First-order linear equations an
+ d the integrating factor
+DESCRIPTION:DAY 13 | 2026-12-26 | DESK 42 MINUTES\nFirst-order linear equat
+ ions and the integrating factor\nGOAL: Understand why an integrating facto
+ r creates a product derivative\, then solve a basic linear IVP.\n\n15 min:
+  Complete and check the original P questions first. On checkpoints\, work 
+ independently before revealing answers.\n20 min: Attempt the four added X 
+ questions in order\, or use this block to repair a missed core skill. Trea
+ t the set as a bank\, not a quota.\n7 min: Check added solutions\, correct
+  the first wrong step\, and retry one missed step without looking. Stop at
+  the daily cap.\n\nCORE QUESTIONS (P):\nD13-P01: Solve y'+2y=6\, y(0)=0.\n
+ D13-P02: Identify an integrating factor for y'-3y=x.\n\nADDED QUESTION BAN
+ K (X):\nD13-X01: Solve y'+3y=6\, y(0)=5.\nD13-X02: Find an integrating fac
+ tor for y'+2xy=x.\nD13-X03: Solve y'+y=e^x\, y(0)=0.\nD13-X04: Verify that
+  y=4+Ce^{-2x} solves y'+2y=8 for every constant C.\n\nGate: Mark each item
+  independent\, repaired\, or not yet. A repaired item is progress but not 
+ an independent pass. Use the next review block for unresolved core errors.
+  Additional X problems do not count toward the core gate.\n\nQuestions: da
+ ys/Day_13/practice.md\nAnswers with steps: days/Day_13/solutions.md\nLocal
+  viewer: START_HERE.html#day-13\nStop at the cap\; do not force every ques
+ tion. Repair a core gap before optional preview work.\nThe listening and d
+ esk budgets sum to 45 minutes. Adjust to your actual generated audio lengt
+ h.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-13
+X-STUDY-LOCAL-PATH:days/Day_13
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-13
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-14-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261227T073000
+DTEND;TZID=America/Chicago:20261227T073300
+SUMMARY:MATH 2320 | Day 14 | Commute (3 min): Linear equations: normalize f
+ irst\, then solve
+DESCRIPTION:DAY 14 | 2026-12-27 | CONDENSED LISTENING\nLinear equations: no
+ rmalize first\, then solve\nGOAL: Handle a non-unit leading coefficient an
+ d a simple variable integrating factor.\n\nBudget: 3 minutes (estimated\, 
+ not padded). Actual voice runtime may differ.\nOne explanation and worked 
+ example\; one brief two-question review. Every explicit pause is 15 second
+ s. No repeat loops.\n\nFull script: days/Day_14/commute_transcript.txt\nGe
+ neration segments: days/Day_14/audio_segments.json\nExpected generated aud
+ io: days/Day_14/audio/00_commute.mp3\nNo audio is included. Use the full l
+ esson OR teaching plus recall\, not all three.\n\nREVIEW:\nFor three y pri
+ me plus six y equals nine\, what is p after normalization?\nWhy was the in
+ itial value placed at x equal to one instead of zero in the variable-coeff
+ icient example?\n\nQueue while parked. Skip recall when driving needs your
+  attention.\nNo reading\, writing\, or screen interaction while driving.\n
+ Local viewer: START_HERE.html#day-14\nTimes are editable placeholders in A
+ merica/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-14
+X-STUDY-LOCAL-PATH:days/Day_14
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-14
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-14-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261227T080000
+DTEND;TZID=America/Chicago:20261227T084200
+SUMMARY:MATH 2320 | Day 14 | Desk (42 min): Linear equations: normalize fir
+ st\, then solve
+DESCRIPTION:DAY 14 | 2026-12-27 | DESK 42 MINUTES\nLinear equations: normal
+ ize first\, then solve\nGOAL: Handle a non-unit leading coefficient and a 
+ simple variable integrating factor.\n\n15 min: Complete and check the orig
+ inal P questions first. On checkpoints\, work independently before reveali
+ ng answers.\n20 min: Attempt the four added X questions in order\, or use 
+ this block to repair a missed core skill. Treat the set as a bank\, not a 
+ quota.\n7 min: Check added solutions\, correct the first wrong step\, and 
+ retry one missed step without looking. Stop at the daily cap.\n\nCORE QUES
+ TIONS (P):\nD14-P01: Solve 2y'+4y=8\, y(0)=1.\nD14-P02: Solve xy'+y=x^2\, 
+ y(1)=0\, for x>0.\n\nADDED QUESTION BANK (X):\nD14-X01: Solve 3y'+6y=9\, y
+ (0)=0.\nD14-X02: Solve xy'+2y=x^2\, y(1)=1\, for x>0.\nD14-X03: Solve y'-(
+ 1/x)y=x\, y(1)=2\, for x>0.\nD14-X04: A student chooses e^{6x} as an integ
+ rating factor for 2y'+6y=4. Give a correct integrating factor.\n\nGate: Ma
+ rk each item independent\, repaired\, or not yet. A repaired item is progr
+ ess but not an independent pass. Use the next review block for unresolved 
+ core errors. Additional X problems do not count toward the core gate.\n\nQ
+ uestions: days/Day_14/practice.md\nAnswers with steps: days/Day_14/solutio
+ ns.md\nLocal viewer: START_HERE.html#day-14\nStop at the cap\; do not forc
+ e every question. Repair a core gap before optional preview work.\nThe lis
+ tening and desk budgets sum to 45 minutes. Adjust to your actual generated
+  audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-14
+X-STUDY-LOCAL-PATH:days/Day_14
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-14
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-15-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261228T073000
+DTEND;TZID=America/Chicago:20261228T073300
+SUMMARY:MATH 2320 | Day 15 | Commute (3 min): Checkpoint 2: first-order met
+ hods and cooling
+DESCRIPTION:DAY 15 | 2026-12-28 | CONDENSED LISTENING\nCheckpoint 2: first-
+ order methods and cooling\nGOAL: Choose separable or linear methods indepe
+ ndently and interpret a cooling solution.\n\nBudget: 3 minutes (estimated\
+ , not padded). Actual voice runtime may differ.\nOne explanation and worke
+ d example\; one brief two-question review. Every explicit pause is 15 seco
+ nds. No repeat loops.\n\nFull script: days/Day_15/commute_transcript.txt\n
+ Generation segments: days/Day_15/audio_segments.json\nExpected generated a
+ udio: days/Day_15/audio/00_commute.mp3\nNo audio is included. Use the full
+  lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nIn a cooling 
+ formula\, does the exponential coefficient equal the initial temperature o
+ r the initial excess above the surroundings?\nCan the same first-order equ
+ ation be both separable and linear?\n\nQueue while parked. Skip recall whe
+ n driving needs your attention.\nNo reading\, writing\, or screen interact
+ ion while driving.\nLocal viewer: START_HERE.html#day-15\nTimes are editab
+ le placeholders in America/Chicago. Relative paths are local\, not hosted 
+ links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Checkpoint
+X-STUDY-DAY-ID:day-15
+X-STUDY-LOCAL-PATH:days/Day_15
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-15
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-15-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261228T080000
+DTEND;TZID=America/Chicago:20261228T084200
+SUMMARY:MATH 2320 | Day 15 | Desk (42 min): Checkpoint 2: first-order metho
+ ds and cooling
+DESCRIPTION:DAY 15 | 2026-12-28 | DESK 42 MINUTES\nCheckpoint 2: first-orde
+ r methods and cooling\nGOAL: Choose separable or linear methods independen
+ tly and interpret a cooling solution.\n\n15 min: Complete and check the or
+ iginal P questions first. On checkpoints\, work independently before revea
+ ling answers.\n20 min: Attempt the four added X questions in order\, or us
+ e this block to repair a missed core skill. Treat the set as a bank\, not 
+ a quota.\n7 min: Check added solutions\, correct the first wrong step\, an
+ d retry one missed step without looking. Stop at the daily cap.\n\nCORE QU
+ ESTIONS (P):\nD15-P01: Solve y'=2xy\, y(0)=1.\nD15-P02: Solve y'+y=3\, y(0
+ )=0.\nD15-P03: Find T(t) if T'=-0.1(T-20) and T(0)=70.\n\nADDED QUESTION B
+ ANK (X):\nD15-X01: Solve y'=4xy\, y(0)=2.\nD15-X02: Solve y'+2y=10\, y(0)=
+ 1.\nD15-X03: Find T(t) if T'=-0.2(T-25) and T(0)=85.\nD15-X04: Find T(t) i
+ f T'=-0.5(T-20) and T(0)=10.\n\nGate: Core gate: P01 and P02 independently
+  correct. P03 checks modeling. Missed core work takes priority on Day 19 a
+ nd over later previews. Additional X problems do not count toward the core
+  gate.\n\nQuestions: days/Day_15/practice.md\nAnswers with steps: days/Day
+ _15/solutions.md\nLocal viewer: START_HERE.html#day-15\nStop at the cap\; 
+ do not force every question. Repair a core gap before optional preview wor
+ k.\nThe listening and desk budgets sum to 45 minutes. Adjust to your actua
+ l generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Checkpoint
+X-STUDY-DAY-ID:day-15
+X-STUDY-LOCAL-PATH:days/Day_15
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-15
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-16-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261229T073000
+DTEND;TZID=America/Chicago:20261229T073300
+SUMMARY:MATH 2320 | Day 16 | Commute (3 min): Picard iteration and local ex
+ istence
+DESCRIPTION:DAY 16 | 2026-12-29 | CONDENSED LISTENING\nPicard iteration and
+  local existence\nGOAL: Compute the first two Picard approximations and di
+ stinguish a local guarantee from a global claim.\n\nBudget: 3 minutes (est
+ imated\, not padded). Actual voice runtime may differ.\nOne explanation an
+ d worked example\; one brief two-question review. Every explicit pause is 
+ 15 seconds. No repeat loops.\n\nFull script: days/Day_16/commute_transcrip
+ t.txt\nGeneration segments: days/Day_16/audio_segments.json\nExpected gene
+ rated audio: days/Day_16/audio/00_commute.mp3\nNo audio is included. Use t
+ he full lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nWhen f
+ orming the next Picard approximation\, which function goes inside the inte
+ gral?\nDoes a local existence and uniqueness result automatically guarante
+ e a solution for all time?\n\nQueue while parked. Skip recall when driving
+  needs your attention.\nNo reading\, writing\, or screen interaction while
+  driving.\nLocal viewer: START_HERE.html#day-16\nTimes are editable placeh
+ olders in America/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-16
+X-STUDY-LOCAL-PATH:days/Day_16
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-16
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-16-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261229T080000
+DTEND;TZID=America/Chicago:20261229T084200
+SUMMARY:MATH 2320 | Day 16 | Desk (42 min): Picard iteration and local exis
+ tence
+DESCRIPTION:DAY 16 | 2026-12-29 | DESK 42 MINUTES\nPicard iteration and loc
+ al existence\nGOAL: Compute the first two Picard approximations and distin
+ guish a local guarantee from a global claim.\n\n15 min: Complete and check
+  the original P questions first. On checkpoints\, work independently befor
+ e revealing answers.\n20 min: Attempt the four added X questions in order\
+ , or use this block to repair a missed core skill. Treat the set as a bank
+ \, not a quota.\n7 min: Check added solutions\, correct the first wrong st
+ ep\, and retry one missed step without looking. Stop at the daily cap.\n\n
+ CORE QUESTIONS (P):\nD16-P01: For y'=y\, y(0)=1\, y_0(x)=1\, find y_2(x) b
+ y Picard iteration.\nD16-P02: For y'=x+y\, y(0)=0\, start with y_0(x)=0. F
+ ind y_1(x).\n\nADDED QUESTION BANK (X):\nD16-X01: For y'=2y\, y(0)=1\, sta
+ rt with y_0=1 and find the second Picard iterate y_2(x).\nD16-X02: For y'=
+ x+y\, y(0)=0\, start with y_0=0 and find y_2(x).\nD16-X03: For y'=x\, y(0)
+ =2\, start with y_0=2 and find y_1(x).\nD16-X04: A student says local uniq
+ ueness guarantees the solution of y'=y^2\, y(0)=1 exists for all x. Is tha
+ t conclusion valid?\n\nGate: Mark each item independent\, repaired\, or no
+ t yet. A repaired item is progress but not an independent pass. Use the ne
+ xt review block for unresolved core errors. Additional X problems do not c
+ ount toward the core gate.\n\nQuestions: days/Day_16/practice.md\nAnswers 
+ with steps: days/Day_16/solutions.md\nLocal viewer: START_HERE.html#day-16
+ \nStop at the cap\; do not force every question. Repair a core gap before 
+ optional preview work.\nThe listening and desk budgets sum to 45 minutes. 
+ Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-16
+X-STUDY-LOCAL-PATH:days/Day_16
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-16
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-17-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261230T073000
+DTEND;TZID=America/Chicago:20261230T073300
+SUMMARY:MATH 2320 | Day 17 | Commute (3 min): Euler steps and numerical app
+ roximation
+DESCRIPTION:DAY 17 | 2026-12-30 | CONDENSED LISTENING\nEuler steps and nume
+ rical approximation\nGOAL: Compute two Euler steps and explain why a step-
+ size check matters.\n\nBudget: 3 minutes (estimated\, not padded). Actual 
+ voice runtime may differ.\nOne explanation and worked example\; one brief 
+ two-question review. Every explicit pause is 15 seconds. No repeat loops.\
+ n\nFull script: days/Day_17/commute_transcript.txt\nGeneration segments: d
+ ays/Day_17/audio_segments.json\nExpected generated audio: days/Day_17/audi
+ o/00_commute.mp3\nNo audio is included. Use the full lesson OR teaching pl
+ us recall\, not all three.\n\nREVIEW:\nDoes ordinary Euler use the old poi
+ nt's slope or the new point's slope?\nWhy was the second slope one point o
+ ne rather than one in the example?\n\nQueue while parked. Skip recall when
+  driving needs your attention.\nNo reading\, writing\, or screen interacti
+ on while driving.\nLocal viewer: START_HERE.html#day-17\nTimes are editabl
+ e placeholders in America/Chicago. Relative paths are local\, not hosted l
+ inks.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-17
+X-STUDY-LOCAL-PATH:days/Day_17
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-17
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-17-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261230T080000
+DTEND;TZID=America/Chicago:20261230T084200
+SUMMARY:MATH 2320 | Day 17 | Desk (42 min): Euler steps and numerical appro
+ ximation
+DESCRIPTION:DAY 17 | 2026-12-30 | DESK 42 MINUTES\nEuler steps and numerica
+ l approximation\nGOAL: Compute two Euler steps and explain why a step-size
+  check matters.\n\n15 min: Complete and check the original P questions fir
+ st. On checkpoints\, work independently before revealing answers.\n20 min:
+  Attempt the four added X questions in order\, or use this block to repair
+  a missed core skill. Treat the set as a bank\, not a quota.\n7 min: Check
+  added solutions\, correct the first wrong step\, and retry one missed ste
+ p without looking. Stop at the daily cap.\n\nCORE QUESTIONS (P):\nD17-P01:
+  Use Euler with h=0.1 for y'=x+y\, y(0)=1\, to estimate y(0.2).\nD17-P02: 
+ Use one Euler step with h=0.2 for y'=-2y\, y(0)=3.\n\nADDED QUESTION BANK 
+ (X):\nD17-X01: Use two Euler steps with h=0.2 for y'=y\, y(0)=1\, to estim
+ ate y(0.4).\nD17-X02: Use two Euler steps with h=0.25 for y'=-y\, y(0)=2\,
+  to estimate y(0.5).\nD17-X03: Use two Euler steps with h=0.1 for y'=x-y\,
+  y(0)=1\, to estimate y(0.2).\nD17-X04: For y'=y\, y(0)=1\, compare one h=
+ 0.2 Euler step with two h=0.1 steps at x=0.2. Which is closer to e^{0.2}ap
+ proximately 1.22140?\n\nGate: Mark each item independent\, repaired\, or n
+ ot yet. A repaired item is progress but not an independent pass. Use the n
+ ext review block for unresolved core errors. Additional X problems do not 
+ count toward the core gate.\n\nQuestions: days/Day_17/practice.md\nAnswers
+  with steps: days/Day_17/solutions.md\nLocal viewer: START_HERE.html#day-1
+ 7\nStop at the cap\; do not force every question. Repair a core gap before
+  optional preview work.\nThe listening and desk budgets sum to 45 minutes.
+  Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-17
+X-STUDY-LOCAL-PATH:days/Day_17
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-17
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-18-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261231T073000
+DTEND;TZID=America/Chicago:20261231T073300
+SUMMARY:MATH 2320 | Day 18 | Commute (3 min): Second-order equations and ch
+ aracteristic roots
+DESCRIPTION:DAY 18 | 2026-12-31 | CONDENSED LISTENING\nSecond-order equatio
+ ns and characteristic roots\nGOAL: Turn a constant-coefficient second-orde
+ r equation into a quadratic and use two initial conditions.\n\nBudget: 3 m
+ inutes (estimated\, not padded). Actual voice runtime may differ.\nOne exp
+ lanation and worked example\; one brief two-question review. Every explici
+ t pause is 15 seconds. No repeat loops.\n\nFull script: days/Day_18/commut
+ e_transcript.txt\nGeneration segments: days/Day_18/audio_segments.json\nEx
+ pected generated audio: days/Day_18/audio/00_commute.mp3\nNo audio is incl
+ uded. Use the full lesson OR teaching plus recall\, not all three.\n\nREVI
+ EW:\nWhat replaces y double prime in the characteristic polynomial?\nWhy d
+ o you differentiate the general solution before applying the initial veloc
+ ity?\n\nQueue while parked. Skip recall when driving needs your attention.
+ \nNo reading\, writing\, or screen interaction while driving.\nLocal viewe
+ r: START_HERE.html#day-18\nTimes are editable placeholders in America/Chic
+ ago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-18
+X-STUDY-LOCAL-PATH:days/Day_18
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-18
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-18-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261231T080000
+DTEND;TZID=America/Chicago:20261231T084200
+SUMMARY:MATH 2320 | Day 18 | Desk (42 min): Second-order equations and char
+ acteristic roots
+DESCRIPTION:DAY 18 | 2026-12-31 | DESK 42 MINUTES\nSecond-order equations a
+ nd characteristic roots\nGOAL: Turn a constant-coefficient second-order eq
+ uation into a quadratic and use two initial conditions.\n\n15 min: Complet
+ e and check the original P questions first. On checkpoints\, work independ
+ ently before revealing answers.\n20 min: Attempt the four added X question
+ s in order\, or use this block to repair a missed core skill. Treat the se
+ t as a bank\, not a quota.\n7 min: Check added solutions\, correct the fir
+ st wrong step\, and retry one missed step without looking. Stop at the dai
+ ly cap.\n\nCORE QUESTIONS (P):\nD18-P01: Solve y''-3y'+2y=0\, y(0)=1\, y'(
+ 0)=0.\nD18-P02: Find the roots of r^2+4=0.\n\nADDED QUESTION BANK (X):\nD1
+ 8-X01: Find the general solution of y''-5y'+4y=0.\nD18-X02: Solve y''+y'-6
+ y=0\, y(0)=1\, y'(0)=0.\nD18-X03: Find the roots of r^2+2r+5=0.\nD18-X04: 
+ Verify whether y=e^{-2x} solves y''+3y'+2y=0.\n\nGate: Mark each item inde
+ pendent\, repaired\, or not yet. A repaired item is progress but not an in
+ dependent pass. Use the next review block for unresolved core errors. Addi
+ tional X problems do not count toward the core gate.\n\nQuestions: days/Da
+ y_18/practice.md\nAnswers with steps: days/Day_18/solutions.md\nLocal view
+ er: START_HERE.html#day-18\nStop at the cap\; do not force every question.
+  Repair a core gap before optional preview work.\nThe listening and desk b
+ udgets sum to 45 minutes. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-18
+X-STUDY-LOCAL-PATH:days/Day_18
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-18
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-19-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270101T073000
+DTEND;TZID=America/Chicago:20270101T073300
+SUMMARY:MATH 2320 | Day 19 | Commute (3 min): Consolidation day: first-orde
+ r repair and method selection
+DESCRIPTION:DAY 19 | 2027-01-01 | CONDENSED LISTENING\nConsolidation day: f
+ irst-order repair and method selection\nGOAL: Resolve a missed first-order
+  problem\, then keep the second-order structure familiar.\n\nBudget: 3 min
+ utes (estimated\, not padded). Actual voice runtime may differ.\nOne expla
+ nation and worked example\; one brief two-question review. Every explicit 
+ pause is 15 seconds. No repeat loops.\n\nFull script: days/Day_19/commute_
+ transcript.txt\nGeneration segments: days/Day_19/audio_segments.json\nExpe
+ cted generated audio: days/Day_19/audio/00_commute.mp3\nNo audio is includ
+ ed. Use the full lesson OR teaching plus recall\, not all three.\n\nREVIEW
+ :\nWhat feature makes the characteristic-polynomial method appropriate in 
+ its current form?\nShould you check an answer in the original equation or 
+ only in a transformed intermediate line?\n\nQueue while parked. Skip recal
+ l when driving needs your attention.\nNo reading\, writing\, or screen int
+ eraction while driving.\nLocal viewer: START_HERE.html#day-19\nTimes are e
+ ditable placeholders in America/Chicago. Relative paths are local\, not ho
+ sted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Review
+X-STUDY-DAY-ID:day-19
+X-STUDY-LOCAL-PATH:days/Day_19
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-19
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-19-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270101T080000
+DTEND;TZID=America/Chicago:20270101T084200
+SUMMARY:MATH 2320 | Day 19 | Desk (42 min): Consolidation day: first-order 
+ repair and method selection
+DESCRIPTION:DAY 19 | 2027-01-01 | DESK 42 MINUTES\nConsolidation day: first
+ -order repair and method selection\nGOAL: Resolve a missed first-order pro
+ blem\, then keep the second-order structure familiar.\n\n15 min: Complete 
+ and check the original P questions first. On checkpoints\, work independen
+ tly before revealing answers.\n20 min: Attempt the four added X questions 
+ in order\, or use this block to repair a missed core skill. Treat the set 
+ as a bank\, not a quota.\n7 min: Check added solutions\, correct the first
+  wrong step\, and retry one missed step without looking. Stop at the daily
+  cap.\n\nCORE QUESTIONS (P):\nD19-P01: Solve y'+y=2\, y(0)=1.\nD19-P02: Wr
+ ite the general solution of y''-5y'+6y=0.\n\nADDED QUESTION BANK (X):\nD19
+ -X01: Solve y'=2x(y+1)\, y(0)=0.\nD19-X02: Solve y'-y=2\, y(0)=0.\nD19-X03
+ : Find the general solution of y''-4y'+3y=0.\nD19-X04: Choose a standard m
+ ethod for y'+xy=x^2 and justify it without solving.\n\nGate: Mark each ite
+ m independent\, repaired\, or not yet. A repaired item is progress but not
+  an independent pass. Use the next review block for unresolved core errors
+ . Additional X problems do not count toward the core gate.\n\nQuestions: d
+ ays/Day_19/practice.md\nAnswers with steps: days/Day_19/solutions.md\nLoca
+ l viewer: START_HERE.html#day-19\nStop at the cap\; do not force every que
+ stion. Repair a core gap before optional preview work.\nThe listening and 
+ desk budgets sum to 45 minutes. Adjust to your actual generated audio leng
+ th.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Review
+X-STUDY-DAY-ID:day-19
+X-STUDY-LOCAL-PATH:days/Day_19
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-19
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-20-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270102T073000
+DTEND;TZID=America/Chicago:20270102T073300
+SUMMARY:MATH 2320 | Day 20 | Commute (3 min): Repeated roots and complex ro
+ ots
+DESCRIPTION:DAY 20 | 2027-01-02 | CONDENSED LISTENING\nRepeated roots and c
+ omplex roots\nGOAL: Write the correct two-function solution form for each 
+ quadratic root pattern.\n\nBudget: 3 minutes (estimated\, not padded). Act
+ ual voice runtime may differ.\nOne explanation and worked example\; one br
+ ief two-question review. Every explicit pause is 15 seconds. No repeat loo
+ ps.\n\nFull script: days/Day_20/commute_transcript.txt\nGeneration segment
+ s: days/Day_20/audio_segments.json\nExpected generated audio: days/Day_20/
+ audio/00_commute.mp3\nNo audio is included. Use the full lesson OR teachin
+ g plus recall\, not all three.\n\nREVIEW:\nWhat supplies the second indepe
+ ndent function for a repeated root?\nFor roots negative two plus or minus 
+ three i\, what determines the decay envelope?\n\nQueue while parked. Skip 
+ recall when driving needs your attention.\nNo reading\, writing\, or scree
+ n interaction while driving.\nLocal viewer: START_HERE.html#day-20\nTimes 
+ are editable placeholders in America/Chicago. Relative paths are local\, n
+ ot hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-20
+X-STUDY-LOCAL-PATH:days/Day_20
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-20
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-20-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270102T080000
+DTEND;TZID=America/Chicago:20270102T084200
+SUMMARY:MATH 2320 | Day 20 | Desk (42 min): Repeated roots and complex root
+ s
+DESCRIPTION:DAY 20 | 2027-01-02 | DESK 42 MINUTES\nRepeated roots and compl
+ ex roots\nGOAL: Write the correct two-function solution form for each quad
+ ratic root pattern.\n\n15 min: Complete and check the original P questions
+  first. On checkpoints\, work independently before revealing answers.\n20 
+ min: Attempt the four added X questions in order\, or use this block to re
+ pair a missed core skill. Treat the set as a bank\, not a quota.\n7 min: C
+ heck added solutions\, correct the first wrong step\, and retry one missed
+  step without looking. Stop at the daily cap.\n\nCORE QUESTIONS (P):\nD20-
+ P01: Find the general solution of y''-4y'+4y=0.\nD20-P02: Find the general
+  solution of y''+9y=0.\n\nADDED QUESTION BANK (X):\nD20-X01: Find the gene
+ ral solution of y''+6y'+9y=0.\nD20-X02: Find the general solution of y''+4
+ y'+13y=0.\nD20-X03: Solve y''-2y'+y=0\, y(0)=1\, y'(0)=0.\nD20-X04: For ch
+ aracteristic roots 2+/- i\, describe the forward-time envelope of nonzero 
+ real solutions.\n\nGate: Mark each item independent\, repaired\, or not ye
+ t. A repaired item is progress but not an independent pass. Use the next r
+ eview block for unresolved core errors. Additional X problems do not count
+  toward the core gate.\n\nQuestions: days/Day_20/practice.md\nAnswers with
+  steps: days/Day_20/solutions.md\nLocal viewer: START_HERE.html#day-20\nSt
+ op at the cap\; do not force every question. Repair a core gap before opti
+ onal preview work.\nThe listening and desk budgets sum to 45 minutes. Adju
+ st to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-20
+X-STUDY-LOCAL-PATH:days/Day_20
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-20
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-21-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270103T073000
+DTEND;TZID=America/Chicago:20270103T073300
+SUMMARY:MATH 2320 | Day 21 | Commute (3 min): Second-order initial values a
+ nd oscillations
+DESCRIPTION:DAY 21 | 2027-01-03 | CONDENSED LISTENING\nSecond-order initial
+  values and oscillations\nGOAL: Apply position and derivative conditions t
+ o a sine-cosine solution.\n\nBudget: 3 minutes (estimated\, not padded). A
+ ctual voice runtime may differ.\nOne explanation and worked example\; one 
+ brief two-question review. Every explicit pause is 15 seconds. No repeat l
+ oops.\n\nFull script: days/Day_21/commute_transcript.txt\nGeneration segme
+ nts: days/Day_21/audio_segments.json\nExpected generated audio: days/Day_2
+ 1/audio/00_commute.mp3\nNo audio is included. Use the full lesson OR teach
+ ing plus recall\, not all three.\n\nREVIEW:\nFor y double prime plus nine 
+ y equals zero\, what is omega?\nIf the initial velocity is six and omega i
+ s three\, what is the sine coefficient?\n\nQueue while parked. Skip recall
+  when driving needs your attention.\nNo reading\, writing\, or screen inte
+ raction while driving.\nLocal viewer: START_HERE.html#day-21\nTimes are ed
+ itable placeholders in America/Chicago. Relative paths are local\, not hos
+ ted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-21
+X-STUDY-LOCAL-PATH:days/Day_21
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-21
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-21-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270103T080000
+DTEND;TZID=America/Chicago:20270103T084200
+SUMMARY:MATH 2320 | Day 21 | Desk (42 min): Second-order initial values and
+  oscillations
+DESCRIPTION:DAY 21 | 2027-01-03 | DESK 42 MINUTES\nSecond-order initial val
+ ues and oscillations\nGOAL: Apply position and derivative conditions to a 
+ sine-cosine solution.\n\n15 min: Complete and check the original P questio
+ ns first. On checkpoints\, work independently before revealing answers.\n2
+ 0 min: Attempt the four added X questions in order\, or use this block to 
+ repair a missed core skill. Treat the set as a bank\, not a quota.\n7 min:
+  Check added solutions\, correct the first wrong step\, and retry one miss
+ ed step without looking. Stop at the daily cap.\n\nCORE QUESTIONS (P):\nD2
+ 1-P01: Solve y''+4y=0\, y(0)=3\, y'(0)=0.\nD21-P02: Solve y''+9y=0\, y(0)=
+ 0\, y'(0)=6.\n\nADDED QUESTION BANK (X):\nD21-X01: Solve y''+16y=0\, y(0)=
+ 2\, y'(0)=8 with independent variable t.\nD21-X02: Solve y''+y=0\, y(0)=-1
+ \, y'(0)=3 with independent variable t.\nD21-X03: Find the initial velocit
+ y y'(0) for y=2cos(3t)+4sin(3t).\nD21-X04: Solve y''+2y'+5y=0\, y(0)=1\, y
+ '(0)=0 with independent variable t.\n\nGate: Mark each item independent\, 
+ repaired\, or not yet. A repaired item is progress but not an independent 
+ pass. Use the next review block for unresolved core errors. Additional X p
+ roblems do not count toward the core gate.\n\nQuestions: days/Day_21/pract
+ ice.md\nAnswers with steps: days/Day_21/solutions.md\nLocal viewer: START_
+ HERE.html#day-21\nStop at the cap\; do not force every question. Repair a 
+ core gap before optional preview work.\nThe listening and desk budgets sum
+  to 45 minutes. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-21
+X-STUDY-LOCAL-PATH:days/Day_21
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-21
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-22-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270104T073000
+DTEND;TZID=America/Chicago:20270104T073400
+SUMMARY:MATH 2320 | Day 22 | Commute (4 min): Preview: forcing and a partic
+ ular solution
+DESCRIPTION:DAY 22 | 2027-01-04 | CONDENSED LISTENING\nPreview: forcing and
+  a particular solution\nGOAL: Distinguish the homogeneous solution from a 
+ particular solution and recognize a repeated trial.\n\nBudget: 4 minutes (
+ estimated\, not padded). Actual voice runtime may differ.\nOne explanation
+  and worked example\; one brief two-question review. Every explicit pause 
+ is 15 seconds. No repeat loops.\n\nFull script: days/Day_22/commute_transc
+ ript.txt\nGeneration segments: days/Day_22/audio_segments.json\nExpected g
+ enerated audio: days/Day_22/audio/00_commute.mp3\nNo audio is included. Us
+ e the full lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nDoe
+ s a particular solution by itself contain all possible initial conditions?
+ \nWhat is wrong with trying only A cosine x plus B sine x for forcing sine
+  x in y double prime plus y equals sine x?\n\nQueue while parked. Skip rec
+ all when driving needs your attention.\nNo reading\, writing\, or screen i
+ nteraction while driving.\nLocal viewer: START_HERE.html#day-22\nTimes are
+  editable placeholders in America/Chicago. Relative paths are local\, not 
+ hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-22
+X-STUDY-LOCAL-PATH:days/Day_22
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-22
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-22-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270104T080000
+DTEND;TZID=America/Chicago:20270104T084100
+SUMMARY:MATH 2320 | Day 22 | Desk (41 min): Preview: forcing and a particul
+ ar solution
+DESCRIPTION:DAY 22 | 2027-01-04 | DESK 41 MINUTES\nPreview: forcing and a p
+ articular solution\nGOAL: Distinguish the homogeneous solution from a part
+ icular solution and recognize a repeated trial.\n\n15 min: Complete and ch
+ eck the original P questions first. On checkpoints\, work independently be
+ fore revealing answers.\n20 min: Attempt the four added X questions in ord
+ er\, or use this block to repair a missed core skill. Treat the set as a b
+ ank\, not a quota.\n6 min: Check added solutions\, correct the first wrong
+  step\, and retry one missed step without looking. Stop at the daily cap.\
+ n\nCORE QUESTIONS (P):\nD22-P01: Find the general solution of y''+y=2.\nD2
+ 2-P02: Give a suitable trial form for a particular solution of y''+y=sin x
+ \; do not solve for coefficients.\n\nADDED QUESTION BANK (X):\nD22-X01: Fi
+ nd the general solution of y''+4y=8.\nD22-X02: Find one particular solutio
+ n of y''-y=e^{2x}.\nD22-X03: Give a suitable undetermined-coefficients tri
+ al for y''-y=e^x without solving for its coefficient.\nD22-X04: Solve y''+
+ y=2\, y(0)=0\, y'(0)=0.\n\nGate: Mark each item independent\, repaired\, o
+ r not yet. A repaired item is progress but not an independent pass. Use th
+ e next review block for unresolved core errors. Additional X problems do n
+ ot count toward the core gate.\n\nQuestions: days/Day_22/practice.md\nAnsw
+ ers with steps: days/Day_22/solutions.md\nLocal viewer: START_HERE.html#da
+ y-22\nStop at the cap\; do not force every question. Repair a core gap bef
+ ore optional preview work.\nThe listening and desk budgets sum to 45 minut
+ es. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-22
+X-STUDY-LOCAL-PATH:days/Day_22
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-22
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-23-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270105T073000
+DTEND;TZID=America/Chicago:20270105T073300
+SUMMARY:MATH 2320 | Day 23 | Commute (3 min): Taylor series and factorials
+DESCRIPTION:DAY 23 | 2027-01-05 | CONDENSED LISTENING\nTaylor series and fa
+ ctorials\nGOAL: Build a short Taylor polynomial and keep coefficients dist
+ inct from derivatives.\n\nBudget: 3 minutes (estimated\, not padded). Actu
+ al voice runtime may differ.\nOne explanation and worked example\; one bri
+ ef two-question review. Every explicit pause is 15 seconds. No repeat loop
+ s.\n\nFull script: days/Day_23/commute_transcript.txt\nGeneration segments
+ : days/Day_23/audio_segments.json\nExpected generated audio: days/Day_23/a
+ udio/00_commute.mp3\nNo audio is included. Use the full lesson OR teaching
+  plus recall\, not all three.\n\nREVIEW:\nWhat is three factorial?\nDoes a
+  cubic Taylor polynomial equal the original exponential at every input?\n\
+ nQueue while parked. Skip recall when driving needs your attention.\nNo re
+ ading\, writing\, or screen interaction while driving.\nLocal viewer: STAR
+ T_HERE.html#day-23\nTimes are editable placeholders in America/Chicago. Re
+ lative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation preview
+X-STUDY-DAY-ID:day-23
+X-STUDY-LOCAL-PATH:days/Day_23
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-23
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-23-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270105T080000
+DTEND;TZID=America/Chicago:20270105T084200
+SUMMARY:MATH 2320 | Day 23 | Desk (42 min): Taylor series and factorials
+DESCRIPTION:DAY 23 | 2027-01-05 | DESK 42 MINUTES\nTaylor series and factor
+ ials\nGOAL: Build a short Taylor polynomial and keep coefficients distinct
+  from derivatives.\n\n15 min: Complete and check the original P questions 
+ first. On checkpoints\, work independently before revealing answers.\n20 m
+ in: Attempt the four added X questions in order\, or use this block to rep
+ air a missed core skill. Treat the set as a bank\, not a quota.\n7 min: Ch
+ eck added solutions\, correct the first wrong step\, and retry one missed 
+ step without looking. Stop at the daily cap.\n\nCORE QUESTIONS (P):\nD23-P
+ 01: Write the degree-3 Maclaurin polynomial for e^x.\nD23-P02: Write the d
+ egree-2 Maclaurin polynomial for e^{2x}.\n\nADDED QUESTION BANK (X):\nD23-
+ X01: Write the degree-3 Maclaurin polynomial for e^{-x}.\nD23-X02: Use the
+  degree-2 Maclaurin polynomial for e^x to estimate e^{0.1}.\nD23-X03: Writ
+ e the degree-3 Maclaurin polynomial for e^{3x}.\nD23-X04: Give the real in
+ terval where \\sum_{n=0}^{infinity}(2x)^n=1/(1-2x).\n\nGate: Mark each ite
+ m independent\, repaired\, or not yet. A repaired item is progress but not
+  an independent pass. Use the next review block for unresolved core errors
+ . Additional X problems do not count toward the core gate.\n\nQuestions: d
+ ays/Day_23/practice.md\nAnswers with steps: days/Day_23/solutions.md\nLoca
+ l viewer: START_HERE.html#day-23\nStop at the cap\; do not force every que
+ stion. Repair a core gap before optional preview work.\nThe listening and 
+ desk budgets sum to 45 minutes. Adjust to your actual generated audio leng
+ th.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation preview
+X-STUDY-DAY-ID:day-23
+X-STUDY-LOCAL-PATH:days/Day_23
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-23
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-24-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270106T073000
+DTEND;TZID=America/Chicago:20270106T073300
+SUMMARY:MATH 2320 | Day 24 | Commute (3 min): Preview: a series solution by
+  matching coefficients
+DESCRIPTION:DAY 24 | 2027-01-06 | CONDENSED LISTENING\nPreview: a series so
+ lution by matching coefficients\nGOAL: Derive a simple coefficient recurre
+ nce and use an initial value to start it.\n\nBudget: 3 minutes (estimated\
+ , not padded). Actual voice runtime may differ.\nOne explanation and worke
+ d example\; one brief two-question review. Every explicit pause is 15 seco
+ nds. No repeat loops.\n\nFull script: days/Day_24/commute_transcript.txt\n
+ Generation segments: days/Day_24/audio_segments.json\nExpected generated a
+ udio: days/Day_24/audio/00_commute.mp3\nNo audio is included. Use the full
+  lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nIf y begins a
+  zero plus a one x plus a two x squared\, what is y double prime at zero?\
+ nWhat does the initial condition y at zero equal to three tell you immedia
+ tely?\n\nQueue while parked. Skip recall when driving needs your attention
+ .\nNo reading\, writing\, or screen interaction while driving.\nLocal view
+ er: START_HERE.html#day-24\nTimes are editable placeholders in America/Chi
+ cago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-24
+X-STUDY-LOCAL-PATH:days/Day_24
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-24
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-24-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270106T080000
+DTEND;TZID=America/Chicago:20270106T084200
+SUMMARY:MATH 2320 | Day 24 | Desk (42 min): Preview: a series solution by m
+ atching coefficients
+DESCRIPTION:DAY 24 | 2027-01-06 | DESK 42 MINUTES\nPreview: a series soluti
+ on by matching coefficients\nGOAL: Derive a simple coefficient recurrence 
+ and use an initial value to start it.\n\n15 min: Complete and check the or
+ iginal P questions first. On checkpoints\, work independently before revea
+ ling answers.\n20 min: Attempt the four added X questions in order\, or us
+ e this block to repair a missed core skill. Treat the set as a bank\, not 
+ a quota.\n7 min: Check added solutions\, correct the first wrong step\, an
+ d retry one missed step without looking. Stop at the daily cap.\n\nCORE QU
+ ESTIONS (P):\nD24-P01: Find the terms through x^3 for y'=2y\, y(0)=1.\nD24
+ -P02: If y=a_0+a_1x+a_2x^2+... and y'(0)=3\, what is a_1?\n\nADDED QUESTIO
+ N BANK (X):\nD24-X01: Find the terms through x^3 in the power-series solut
+ ion of y'=3y\, y(0)=2.\nD24-X02: If y=a_0+a_1x+a_2x^2+... and y''(0)=8\, f
+ ind a_2.\nD24-X03: Derive the coefficient recurrence for a power-series so
+ lution of y'=xy about zero.\nD24-X04: Find the terms through x^3 for y''+y
+ =0\, y(0)=1\, y'(0)=2.\n\nGate: Mark each item independent\, repaired\, or
+  not yet. A repaired item is progress but not an independent pass. Use the
+  next review block for unresolved core errors. Additional X problems do no
+ t count toward the core gate.\n\nQuestions: days/Day_24/practice.md\nAnswe
+ rs with steps: days/Day_24/solutions.md\nLocal viewer: START_HERE.html#day
+ -24\nStop at the cap\; do not force every question. Repair a core gap befo
+ re optional preview work.\nThe listening and desk budgets sum to 45 minute
+ s. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-24
+X-STUDY-LOCAL-PATH:days/Day_24
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-24
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-25-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270107T073000
+DTEND;TZID=America/Chicago:20270107T073300
+SUMMARY:MATH 2320 | Day 25 | Commute (3 min): Laplace transforms and improp
+ er integrals
+DESCRIPTION:DAY 25 | 2027-01-07 | CONDENSED LISTENING\nLaplace transforms a
+ nd improper integrals\nGOAL: Understand the transform as a weighted improp
+ er integral and use three basic pairs.\n\nBudget: 3 minutes (estimated\, n
+ ot padded). Actual voice runtime may differ.\nOne explanation and worked e
+ xample\; one brief two-question review. Every explicit pause is 15 seconds
+ . No repeat loops.\n\nFull script: days/Day_25/commute_transcript.txt\nGen
+ eration segments: days/Day_25/audio_segments.json\nExpected generated audi
+ o: days/Day_25/audio/00_commute.mp3\nNo audio is included. Use the full le
+ sson OR teaching plus recall\, not all three.\n\nREVIEW:\nFor the transfor
+ m of e to the three t\, what real condition on s ensures convergence?\nWha
+ t initial-value term appears in the transform of y prime?\n\nQueue while p
+ arked. Skip recall when driving needs your attention.\nNo reading\, writin
+ g\, or screen interaction while driving.\nLocal viewer: START_HERE.html#da
+ y-25\nTimes are editable placeholders in America/Chicago. Relative paths a
+ re local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-25
+X-STUDY-LOCAL-PATH:days/Day_25
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-25
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-25-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270107T080000
+DTEND;TZID=America/Chicago:20270107T084200
+SUMMARY:MATH 2320 | Day 25 | Desk (42 min): Laplace transforms and improper
+  integrals
+DESCRIPTION:DAY 25 | 2027-01-07 | DESK 42 MINUTES\nLaplace transforms and i
+ mproper integrals\nGOAL: Understand the transform as a weighted improper i
+ ntegral and use three basic pairs.\n\n15 min: Complete and check the origi
+ nal P questions first. On checkpoints\, work independently before revealin
+ g answers.\n20 min: Attempt the four added X questions in order\, or use t
+ his block to repair a missed core skill. Treat the set as a bank\, not a q
+ uota.\n7 min: Check added solutions\, correct the first wrong step\, and r
+ etry one missed step without looking. Stop at the daily cap.\n\nCORE QUEST
+ IONS (P):\nD25-P01: Evaluate integral _0^infinity e^{-3t} dt.\nD25-P02: Fi
+ nd Laplace{3+2e^{-t}}.\n\nADDED QUESTION BANK (X):\nD25-X01: Evaluate inte
+ gral _0^{infinity}e^{-5t} dt.\nD25-X02: Find Laplace{4e^{2t}} and its real
+  convergence condition.\nD25-X03: Find Laplace{2t+5} and its real converge
+ nce condition.\nD25-X04: Determine whether integral _0^{infinity}e^t dt co
+ nverges.\n\nGate: Mark each item independent\, repaired\, or not yet. A re
+ paired item is progress but not an independent pass. Use the next review b
+ lock for unresolved core errors. Additional X problems do not count toward
+  the core gate.\n\nQuestions: days/Day_25/practice.md\nAnswers with steps:
+  days/Day_25/solutions.md\nLocal viewer: START_HERE.html#day-25\nStop at t
+ he cap\; do not force every question. Repair a core gap before optional pr
+ eview work.\nThe listening and desk budgets sum to 45 minutes. Adjust to y
+ our actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-25
+X-STUDY-LOCAL-PATH:days/Day_25
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-25
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-26-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270108T073000
+DTEND;TZID=America/Chicago:20270108T073300
+SUMMARY:MATH 2320 | Day 26 | Commute (3 min): Preview: solve an IVP with La
+ place transforms
+DESCRIPTION:DAY 26 | 2027-01-08 | CONDENSED LISTENING\nPreview: solve an IV
+ P with Laplace transforms\nGOAL: Transform a short initial-value problem\,
+  solve for Y\, and invert simple fractions.\n\nBudget: 3 minutes (estimate
+ d\, not padded). Actual voice runtime may differ.\nOne explanation and wor
+ ked example\; one brief two-question review. Every explicit pause is 15 se
+ conds. No repeat loops.\n\nFull script: days/Day_26/commute_transcript.txt
+ \nGeneration segments: days/Day_26/audio_segments.json\nExpected generated
+  audio: days/Day_26/audio/00_commute.mp3\nNo audio is included. Use the fu
+ ll lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nWhy do part
+ ial fractions appear in a Laplace solution?\nWhere should the final answer
+  be checked?\n\nQueue while parked. Skip recall when driving needs your at
+ tention.\nNo reading\, writing\, or screen interaction while driving.\nLoc
+ al viewer: START_HERE.html#day-26\nTimes are editable placeholders in Amer
+ ica/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-26
+X-STUDY-LOCAL-PATH:days/Day_26
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-26
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-26-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270108T080000
+DTEND;TZID=America/Chicago:20270108T084200
+SUMMARY:MATH 2320 | Day 26 | Desk (42 min): Preview: solve an IVP with Lapl
+ ace transforms
+DESCRIPTION:DAY 26 | 2027-01-08 | DESK 42 MINUTES\nPreview: solve an IVP wi
+ th Laplace transforms\nGOAL: Transform a short initial-value problem\, sol
+ ve for Y\, and invert simple fractions.\n\n15 min: Complete and check the 
+ original P questions first. On checkpoints\, work independently before rev
+ ealing answers.\n20 min: Attempt the four added X questions in order\, or 
+ use this block to repair a missed core skill. Treat the set as a bank\, no
+ t a quota.\n7 min: Check added solutions\, correct the first wrong step\, 
+ and retry one missed step without looking. Stop at the daily cap.\n\nCORE 
+ QUESTIONS (P):\nD26-P01: Solve y'+2y=0\, y(0)=3\, using Laplace transforms
+ .\nD26-P02: Solve y'+y=2\, y(0)=0\, using Laplace transforms.\n\nADDED QUE
+ STION BANK (X):\nD26-X01: Solve y'+3y=0\, y(0)=2\, using Laplace transform
+ s.\nD26-X02: Solve y'+2y=4\, y(0)=1\, using Laplace transforms.\nD26-X03: 
+ Find Laplace^{-1}{1/[s(s+2)]}.\nD26-X04: Transform y''+4y=0\, y(0)=1\, y'(
+ 0)=2\, and solve for Y(s) only.\n\nGate: Mark each item independent\, repa
+ ired\, or not yet. A repaired item is progress but not an independent pass
+ . Use the next review block for unresolved core errors. Additional X probl
+ ems do not count toward the core gate.\n\nQuestions: days/Day_26/practice.
+ md\nAnswers with steps: days/Day_26/solutions.md\nLocal viewer: START_HERE
+ .html#day-26\nStop at the cap\; do not force every question. Repair a core
+  gap before optional preview work.\nThe listening and desk budgets sum to 
+ 45 minutes. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-26
+X-STUDY-LOCAL-PATH:days/Day_26
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-26
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-27-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270109T073000
+DTEND;TZID=America/Chicago:20270109T073300
+SUMMARY:MATH 2320 | Day 27 | Commute (3 min): Preview: boundary values vers
+ us initial values
+DESCRIPTION:DAY 27 | 2027-01-09 | CONDENSED LISTENING\nPreview: boundary va
+ lues versus initial values\nGOAL: Apply conditions at different inputs and
+  recognize that a BVP may have zero\, one\, or many solutions.\n\nBudget: 
+ 3 minutes (estimated\, not padded). Actual voice runtime may differ.\nOne 
+ explanation and worked example\; one brief two-question review. Every expl
+ icit pause is 15 seconds. No repeat loops.\n\nFull script: days/Day_27/com
+ mute_transcript.txt\nGeneration segments: days/Day_27/audio_segments.json\
+ nExpected generated audio: days/Day_27/audio/00_commute.mp3\nNo audio is i
+ ncluded. Use the full lesson OR teaching plus recall\, not all three.\n\nR
+ EVIEW:\nAre conditions on y at zero and y at one usually initial condition
+ s at a single point?\nWhat happens when both boundary conditions leave the
+  same free amplitude undetermined?\n\nQueue while parked. Skip recall when
+  driving needs your attention.\nNo reading\, writing\, or screen interacti
+ on while driving.\nLocal viewer: START_HERE.html#day-27\nTimes are editabl
+ e placeholders in America/Chicago. Relative paths are local\, not hosted l
+ inks.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-27
+X-STUDY-LOCAL-PATH:days/Day_27
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-27
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-27-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270109T080000
+DTEND;TZID=America/Chicago:20270109T084200
+SUMMARY:MATH 2320 | Day 27 | Desk (42 min): Preview: boundary values versus
+  initial values
+DESCRIPTION:DAY 27 | 2027-01-09 | DESK 42 MINUTES\nPreview: boundary values
+  versus initial values\nGOAL: Apply conditions at different inputs and rec
+ ognize that a BVP may have zero\, one\, or many solutions.\n\n15 min: Comp
+ lete and check the original P questions first. On checkpoints\, work indep
+ endently before revealing answers.\n20 min: Attempt the four added X quest
+ ions in order\, or use this block to repair a missed core skill. Treat the
+  set as a bank\, not a quota.\n7 min: Check added solutions\, correct the 
+ first wrong step\, and retry one missed step without looking. Stop at the 
+ daily cap.\n\nCORE QUESTIONS (P):\nD27-P01: Solve y''=0\, y(0)=2\, y(1)=5.
+ \nD27-P02: Describe all solutions of y''+y=0\, y(0)=0\, y(pi)=0.\n\nADDED 
+ QUESTION BANK (X):\nD27-X01: Solve y''=0\, y(0)=1\, y(2)=7.\nD27-X02: Solv
+ e y''+y=0\, y(0)=0\, y(pi/2)=1.\nD27-X03: Determine how many solutions y''
+ +y=0\, y(0)=0\, y(pi)=1 has.\nD27-X04: Describe all solutions of y''+4y=0\
+ , y(0)=0\, y(pi)=0.\n\nGate: Mark each item independent\, repaired\, or no
+ t yet. A repaired item is progress but not an independent pass. Use the ne
+ xt review block for unresolved core errors. Additional X problems do not c
+ ount toward the core gate.\n\nQuestions: days/Day_27/practice.md\nAnswers 
+ with steps: days/Day_27/solutions.md\nLocal viewer: START_HERE.html#day-27
+ \nStop at the cap\; do not force every question. Repair a core gap before 
+ optional preview work.\nThe listening and desk budgets sum to 45 minutes. 
+ Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-27
+X-STUDY-LOCAL-PATH:days/Day_27
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-27
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-28-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270110T073000
+DTEND;TZID=America/Chicago:20270110T073300
+SUMMARY:MATH 2320 | Day 28 | Commute (3 min): Final readiness check and the
+  first week of class
+DESCRIPTION:DAY 28 | 2027-01-10 | CONDENSED LISTENING\nFinal readiness chec
+ k and the first week of class\nGOAL: Confirm the core prerequisites and in
+ troductory methods\, then carry a specific repair list into class.\n\nBudg
+ et: 3 minutes (estimated\, not padded). Actual voice runtime may differ.\n
+ One explanation and worked example\; one brief two-question review. Every 
+ explicit pause is 15 seconds. No repeat loops.\n\nFull script: days/Day_28
+ /commute_transcript.txt\nGeneration segments: days/Day_28/audio_segments.j
+ son\nExpected generated audio: days/Day_28/audio/00_commute.mp3\nNo audio 
+ is included. Use the full lesson OR teaching plus recall\, not all three.\
+ n\nREVIEW:\nWhich three skills form the core readiness gate?\nDoes an answ
+ er that has a plausible graph still need algebraic verification?\n\nQueue 
+ while parked. Skip recall when driving needs your attention.\nNo reading\,
+  writing\, or screen interaction while driving.\nLocal viewer: START_HERE.
+ html#day-28\nTimes are editable placeholders in America/Chicago. Relative 
+ paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Checkpoint
+X-STUDY-DAY-ID:day-28
+X-STUDY-LOCAL-PATH:days/Day_28
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-28
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-28-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270110T080000
+DTEND;TZID=America/Chicago:20270110T084200
+SUMMARY:MATH 2320 | Day 28 | Desk (42 min): Final readiness check and the f
+ irst week of class
+DESCRIPTION:DAY 28 | 2027-01-10 | DESK 42 MINUTES\nFinal readiness check an
+ d the first week of class\nGOAL: Confirm the core prerequisites and introd
+ uctory methods\, then carry a specific repair list into class.\n\n15 min: 
+ Complete and check the original P questions first. On checkpoints\, work i
+ ndependently before revealing answers.\n20 min: Attempt the four added X q
+ uestions in order\, or use this block to repair a missed core skill. Treat
+  the set as a bank\, not a quota.\n7 min: Check added solutions\, correct 
+ the first wrong step\, and retry one missed step without looking. Stop at 
+ the daily cap.\n\nCORE QUESTIONS (P):\nD28-P01: Differentiate e^{-2t}.\nD2
+ 8-P02: Solve y'=2ty\, y(0)=3.\nD28-P03: Solve y'+2y=6\, y(0)=0.\nD28-P04: 
+ Solve y''+4y=0\, y(0)=1\, y'(0)=0.\n\nADDED QUESTION BANK (X):\nD28-X01: D
+ ifferentiate y=3e^{-t^2}.\nD28-X02: Solve y'=ty\, y(0)=4.\nD28-X03: Solve 
+ y'+3y=9\, y(0)=1 with independent variable t.\nD28-X04: Solve y''+9y=0\, y
+ (0)=2\, y'(0)=-3 with independent variable t.\n\nGate: Core readiness: P01
+ \, P02\, P03 independently correct. P04 measures the second-order head sta
+ rt. Carry missed core skills into the first course week. Additional X prob
+ lems do not count toward the core gate.\n\nQuestions: days/Day_28/practice
+ .md\nAnswers with steps: days/Day_28/solutions.md\nLocal viewer: START_HER
+ E.html#day-28\nStop at the cap\; do not force every question. Repair a cor
+ e gap before optional preview work.\nThe listening and desk budgets sum to
+  45 minutes. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Checkpoint
+X-STUDY-DAY-ID:day-28
+X-STUDY-LOCAL-PATH:days/Day_28
+URL:https://abhisreerama.github.io/math2320-study-guide/#day-28
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-14",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 333,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 183.7,
+    "actual_seconds": 163.493,
+    "spoken_seconds": 126.943
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day fourteen. Normalize first, then solve."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The integrating-factor method begins before you calculate an exponential. You must first divide every term by the coefficient of y prime, on an interval where that coefficient is nonzero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For two y prime plus four y equals eight, division by two gives y prime plus two y equals four. The integrating factor is e to the two x, not e to the four x. Forgetting to divide the right side is another version of the same error."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Variable coefficients are allowed in a linear equation. Consider x times y prime plus y equals x squared, with y at one equal to zero. Work on the interval x greater than zero. Divide by x to get y prime plus one over x times y equals x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The integral of one over x is log x on this interval, so an integrating factor is x. Multiplying through gives the derivative of x y equal to x squared. Integrate: x y equals x cubed over three plus C. Divide by x to obtain y equal to x squared over three plus C over x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At x equal to one, the initial condition gives zero equals one third plus C. Thus C is negative one third. The solution is x squared over three minus one over three x, on the positive interval."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The original left side happened to be a product derivative already. Recognizing that can save time, but the normalization explains why it works and why the interval matters. At the desk, write the normalized equation as a separate line before identifying p."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "For three y prime plus six y equals nine, what is p after normalization?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Two. Divide every term by three first."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why was the initial value placed at x equal to one instead of zero in the variable-coefficient example?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The chosen normalization divides by x, and the resulting solution contains one over x. Zero is outside that interval."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day fourteen. Normalize first, then solve."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The integrating-factor method begins before you calculate an exponential. You must first divide every term by the coefficient of y prime, on an interval where that coefficient is nonzero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For two y prime plus four y equals eight, division by two gives y prime plus two y equals four. The integrating factor is e to the two x, not e to the four x. Forgetting to divide the right side is another version of the same error."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Variable coefficients are allowed in a linear equation. Consider x times y prime plus y equals x squared, with y at one equal to zero. Work on the interval x greater than zero. Divide by x to get y prime plus one over x times y equals x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The integral of one over x is log x on this interval, so an integrating factor is x. Multiplying through gives the derivative of x y equal to x squared. Integrate: x y equals x cubed over three plus C. Divide by x to obtain y equal to x squared over three plus C over x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At x equal to one, the initial condition gives zero equals one third plus C. Thus C is negative one third. The solution is x squared over three minus one over three x, on the positive interval."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The original left side happened to be a product derivative already. Recognizing that can save time, but the normalization explains why it works and why the interval matters. At the desk, write the normalized equation as a separate line before identifying p."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "For three y prime plus six y equals nine, what is p after normalization?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Two. Divide every term by three first."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why was the initial value placed at x equal to one instead of zero in the variable-coefficient example?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The chosen normalization divides by x, and the resulting solution contains one over x. Zero is outside that interval."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 105.049,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.79,
+        "text": "Day fourteen. Normalize first, then solve."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.44,
+        "duration_seconds": 12.376,
+        "text": "The integrating-factor method begins before you calculate an exponential. You must first divide every term by the coefficient of y prime, on an interval where that coefficient is nonzero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 16.465,
+        "duration_seconds": 16.172,
+        "text": "For two y prime plus four y equals eight, division by two gives y prime plus two y equals four. The integrating factor is e to the two x, not e to the four x. Forgetting to divide the right side is another version of the same error."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 33.287,
+        "duration_seconds": 18.223,
+        "text": "Variable coefficients are allowed in a linear equation. Consider x times y prime plus y equals x squared, with y at one equal to zero. Work on the interval x greater than zero. Divide by x to get y prime plus one over x times y equals x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 52.16,
+        "duration_seconds": 20.133,
+        "text": "The integral of one over x is log x on this interval, so an integrating factor is x. Multiplying through gives the derivative of x y equal to x squared. Integrate: x y equals x cubed over three plus C. Divide by x to obtain y equal to x squared over three plus C over x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 72.943,
+        "duration_seconds": 13.479,
+        "text": "At x equal to one, the initial condition gives zero equals one third plus C. Thus C is negative one third. The solution is x squared over three minus one over three x, on the positive interval."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 87.072,
+        "duration_seconds": 16.976,
+        "text": "The original left side happened to be a product derivative already. Recognizing that can save time, but the normalization explains why it works and why the interval matters. At the desk, write the normalized equation as a separate line before identifying p."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 105.049,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 109.453,
+        "duration_seconds": 4.978,
+        "text": "For three y prime plus six y equals nine, what is p after normalization?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 114.431,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 129.431,
+        "duration_seconds": 2.607,
+        "text": "Two. Divide every term by three first."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 133.039,
+        "duration_seconds": 6.904,
+        "text": "Why was the initial value placed at x equal to one instead of zero in the variable-coefficient example?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 139.943,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 154.943,
+        "duration_seconds": 8.551,
+        "text": "The chosen normalization divides by x, and the resulting solution contains one over x. Zero is outside that interval."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.79,
+        "text": "Day fourteen. Normalize first, then solve."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.44,
+        "duration_seconds": 12.376,
+        "text": "The integrating-factor method begins before you calculate an exponential. You must first divide every term by the coefficient of y prime, on an interval where that coefficient is nonzero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 16.465,
+        "duration_seconds": 16.172,
+        "text": "For two y prime plus four y equals eight, division by two gives y prime plus two y equals four. The integrating factor is e to the two x, not e to the four x. Forgetting to divide the right side is another version of the same error."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 33.287,
+        "duration_seconds": 18.223,
+        "text": "Variable coefficients are allowed in a linear equation. Consider x times y prime plus y equals x squared, with y at one equal to zero. Work on the interval x greater than zero. Divide by x to get y prime plus one over x times y equals x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 52.16,
+        "duration_seconds": 20.133,
+        "text": "The integral of one over x is log x on this interval, so an integrating factor is x. Multiplying through gives the derivative of x y equal to x squared. Integrate: x y equals x cubed over three plus C. Divide by x to obtain y equal to x squared over three plus C over x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 72.943,
+        "duration_seconds": 13.479,
+        "text": "At x equal to one, the initial condition gives zero equals one third plus C. Thus C is negative one third. The solution is x squared over three minus one over three x, on the positive interval."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 87.072,
+        "duration_seconds": 16.976,
+        "text": "The original left side happened to be a product derivative already. Recognizing that can save time, but the normalization explains why it works and why the interval matters. At the desk, write the normalized equation as a separate line before identifying p."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 4.978,
+        "text": "For three y prime plus six y equals nine, what is p after normalization?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 9.383,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 24.383,
+        "duration_seconds": 2.607,
+        "text": "Two. Divide every term by three first."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 27.99,
+        "duration_seconds": 6.904,
+        "text": "Why was the initial value placed at x equal to one instead of zero in the variable-coefficient example?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 34.894,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 49.894,
+        "duration_seconds": 8.551,
+        "text": "The chosen normalization divides by x, and the resulting solution contains one over x. Zero is outside that interval."
+      }
+    ]
+  }
+}

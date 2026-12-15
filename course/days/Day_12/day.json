@@ -1,0 +1,250 @@
+{
+  "number": 12,
+  "id": "day-12",
+  "date": "2026-12-25",
+  "title": "Consolidation day: foundations and separable equations",
+  "stage": "Review",
+  "zill": "Chapters 1-2 review; no new method",
+  "objective": "Repair one weak skill and complete a short mixed review without extending the time budget.",
+  "concept": "This is a consolidation day, not a new-topic day. The forty-five-minute limit stays the same, but your desk task is chosen by your record of mistakes. The supplied problems are the default only when no earlier foundation repair is needed. A missed chain rule or substitution is a higher priority than a fresh preview.\n\nUse the commute to practice method selection. An exponential derivative asks for the chain rule. A numerator matching the derivative of its denominator suggests a logarithmic substitution. A product with a factor that simplifies on differentiation may suggest integration by parts. An equation whose variables can be separated suggests separating, integrating, and applying the initial value.\n\nRecognition must be followed by execution. At the desk, choose one earlier wrong problem, hide the solution, and solve it again from a blank page. Write the specific reason for any error: missing inner derivative, incorrect differential multiplier, lost equilibrium, incorrect constant, or failed verification. This one-line record will determine what to recall tomorrow.\n\nIf all earlier items are comfortable, complete today's two mixed questions. They combine an exponential chain-rule factor with an initial condition and a logarithmic antiderivative. These are deliberately modest tasks; the aim is reliability, not novelty.\n\nA holiday or interrupted commute does not require a special device setup. Use the listening block at home, or use the transcripts while stationary. If a full day is missed, move the sequence forward or exchange a later preview for the missed core lesson. Do not try to recover time by listening at an unintelligible speed or by skipping written work.",
+  "rules": [
+    "\\text{Recognize}\\ \\to\\ \\text{calculate}\\ \\to\\ \\text{verify}\\ \\to\\ \\text{record one repair}"
+  ],
+  "example": {
+    "prompt": "Choose a method for $\\int 2xe^{x^2}\\,dx$ and for $\\int xe^x\\,dx$.",
+    "steps": [
+      "The first integral has an exponent paired with its derivative: use substitution.",
+      "The second has a product where differentiating $x$ simplifies it: use parts.",
+      "Choosing a method is not the same as solving the problem; execute the selected steps next."
+    ]
+  },
+  "spoken_example": "Compare two products. The first is two x times e to the x squared. There is a perfect derivative match with the exponent, so substitution is the economical choice. The second is x times e to the x. Its exponent derivative does not absorb the x factor, but differentiating x simplifies that factor, so parts is useful. Both are products, but that surface resemblance is not the deciding feature. Today explain the structural reason for a method before starting it. At your desk, repair an earlier missed example first; the default questions are not an extra assignment on top of repair.",
+  "checks": [
+    {
+      "question": "Which method is more direct for two x times e to the x squared?",
+      "answer": "Substitution, because the derivative of the exponent is already present."
+    },
+    {
+      "question": "When checking a proposed solution, what should you do before choosing a solving method?",
+      "answer": "Differentiate and substitute. Verification often requires no solving method at all."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Solve $y'=-2y$, $y(0)=5$.",
+      "answer": "$y=5e^{-2x}$.",
+      "steps": [
+        "Separate $dy/y=-2dx$, giving $y=Ce^{-2x}$.",
+        "Apply the initial value to obtain $C=5$ and verify."
+      ],
+      "hint": "Use the separable workflow.",
+      "skill_id": "separable",
+      "estimated_minutes": 5,
+      "id": "D12-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Evaluate $\\int 3/(3x+2)\\,dx$.",
+      "answer": "$\\ln|3x+2|+C$.",
+      "steps": [
+        "$u=3x+2$, $du=3dx$.",
+        "Integrate $du/u$ and restore the original variable."
+      ],
+      "hint": "The numerator already matches the denominator derivative.",
+      "skill_id": "u-log",
+      "estimated_minutes": 4,
+      "id": "D12-P02",
+      "group": "core"
+    },
+    {
+      "id": "D12-X01",
+      "prompt": "Differentiate $y=e^{-x^2}$.",
+      "answer": "$y'=-2xe^{-x^2}$.",
+      "steps": [
+        "The inner derivative of $-x^2$ is $-2x$.",
+        "Multiply by the unchanged exponential."
+      ],
+      "hint": "Name the exponent before differentiating.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 3,
+      "group": "additional"
+    },
+    {
+      "id": "D12-X02",
+      "prompt": "Evaluate $\\int 4x/(2x^2+7)\\,dx$.",
+      "answer": "$\\ln(2x^2+7)+C$.",
+      "steps": [
+        "$u=2x^2+7$ gives $du=4x\\,dx$.",
+        "Integrate $du/u$."
+      ],
+      "hint": "The denominator is always positive.",
+      "skill_id": "u-log",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D12-X03",
+      "prompt": "Solve $y'=3y$, $y(0)=4$.",
+      "answer": "$y=4e^{3x}$.",
+      "steps": [
+        "$dy/y=3dx$ gives $y=Ce^{3x}$.",
+        "At zero, $C=4$."
+      ],
+      "hint": "Apply the initial value after obtaining the family.",
+      "skill_id": "separable",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D12-X04",
+      "prompt": "Evaluate $\\int xe^{3x}\\,dx$.",
+      "answer": "$e^{3x}(x/3-1/9)+C$.",
+      "steps": [
+        "Use $u=x$, $dv=e^{3x}dx$, so $v=e^{3x}/3$.",
+        "Parts gives $xe^{3x}/3-(1/3)\\int e^{3x}dx$.",
+        "The remaining subtracted term is $e^{3x}/9$."
+      ],
+      "hint": "This product has no inner-derivative match that absorbs x.",
+      "skill_id": "parts",
+      "estimated_minutes": 6,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Repair replaces the default questions; it is not an additional task beyond the fifteen-minute desk block.",
+  "repair": {
+    "prompt": "Differentiate $e^{-2x}$ and integrate $2x/(x^2+1)$.",
+    "answer": "$-2e^{-2x}$ and $\\ln(x^2+1)+C$.",
+    "action": "Choose the weaker foundation type, then redo a missed question of that type without the answer visible."
+  },
+  "retrieval_from_days": [
+    11,
+    9
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-07",
+    "day-10",
+    "day-11"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D12-P01",
+      "D12-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 318,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 176.8,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_12/audio/00_commute.mp3",
+      "duration_seconds": 160.962,
+      "estimated_duration_seconds": 176.8,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_12/audio/01_teaching.mp3",
+      "duration_seconds": 106.055,
+      "estimated_duration_seconds": 120.0,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_12/audio/02_recall.mp3",
+      "duration_seconds": 53.907,
+      "estimated_duration_seconds": 56.8,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 125.06,
+    "review_start_seconds": 107.055
+  },
+  "folder": "days/Day_12",
+  "assets": {
+    "lesson": "days/Day_12/lesson.md",
+    "practice": "days/Day_12/practice.md",
+    "solutions": "days/Day_12/solutions.md",
+    "repair": "days/Day_12/repair.md",
+    "calendar": "days/Day_12/calendar.ics",
+    "calendar_text": "days/Day_12/calendar.txt",
+    "transcript": "days/Day_12/commute_transcript.txt",
+    "audio_segments": "days/Day_12/audio_segments.json",
+    "teaching_transcript": "days/Day_12/teaching_transcript.txt",
+    "recall_transcript": "days/Day_12/recall_transcript.txt",
+    "additional_practice": "days/Day_12/additional_practice.md",
+    "additional_solutions": "days/Day_12/additional_solutions.md",
+    "core_practice": "days/Day_12/core_practice.md",
+    "core_solutions": "days/Day_12/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D12-P01",
+    "D12-P02"
+  ],
+  "additional_problem_ids": [
+    "D12-X01",
+    "D12-X02",
+    "D12-X03",
+    "D12-X04"
+  ],
+  "teaching_transcript": "Day twelve. Consolidation and choosing a method.\n\nToday introduces no new technique. Start with the earliest unresolved foundation error in your record. A short repair of the chain rule or substitution is more valuable than completing extra problems with the same mistake.\n\nMethod selection depends on structure, not on the appearance of a multiplication sign. Compare two integrands. The first is two x times e to the x squared. The derivative of the exponent is already present, so substitution turns it into the integral of e to the u. The second is x times e to the x. Its exponent derivative does not absorb x, but differentiating x simplifies the product, so integration by parts is useful.\n\nFor a differential equation, look for a rearrangement that separates x and y. For a proposed solution, do not launch into a solving method: differentiate and substitute. For a rational integral, factor the denominator and check whether partial fractions will simplify it.\n\nAt the desk, work from a blank page. Name the intended method before the first calculation. If you make an error, label its first cause: a missing inner derivative, an incorrect differential multiplier, a lost equilibrium, a wrong integration constant, or a failed check.\n\nThe original two questions remain your core assignment. The four added questions offer mixed practice after that. When a core gap needs repair, use the extra desk block to redo a missed type rather than treating the new set as a compulsory quota. Stop at the day's time limit; carry an unresolved skill forward instead of rushing.",
+  "audio_review": [
+    {
+      "question": "Which method is more direct for two x times e to the x squared?",
+      "answer": "Substitution, because the derivative of the exponent is already present."
+    },
+    {
+      "question": "When checking a proposed solution, what should you do before choosing a solving method?",
+      "answer": "Differentiate and substitute. Verification often requires no solving method at all."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

@@ -1,0 +1,48 @@
+DAY 21 | 2027-01-03 | CONDENSED LISTENING
+Second-order initial values and oscillations
+GOAL: Apply position and derivative conditions to a sine-cosine solution.
+
+Budget: 3 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_21/commute_transcript.txt
+Generation segments: days/Day_21/audio_segments.json
+Expected generated audio: days/Day_21/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+For y double prime plus nine y equals zero, what is omega?
+If the initial velocity is six and omega is three, what is the sine coefficient?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-21
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 21 | 2027-01-03 | DESK 42 MINUTES
+Second-order initial values and oscillations
+GOAL: Apply position and derivative conditions to a sine-cosine solution.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+7 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D21-P01: Solve y''+4y=0, y(0)=3, y'(0)=0.
+D21-P02: Solve y''+9y=0, y(0)=0, y'(0)=6.
+
+ADDED QUESTION BANK (X):
+D21-X01: Solve y''+16y=0, y(0)=2, y'(0)=8 with independent variable t.
+D21-X02: Solve y''+y=0, y(0)=-1, y'(0)=3 with independent variable t.
+D21-X03: Find the initial velocity y'(0) for y=2cos(3t)+4sin(3t).
+D21-X04: Solve y''+2y'+5y=0, y(0)=1, y'(0)=0 with independent variable t.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_21/practice.md
+Answers with steps: days/Day_21/solutions.md
+Local viewer: START_HERE.html#day-21
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

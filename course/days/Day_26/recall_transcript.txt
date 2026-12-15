@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+Why do partial fractions appear in a Laplace solution?
+
+[PAUSE: 15 seconds]
+
+They rewrite the rational transform into pieces with recognizable inverse transforms.
+
+Where should the final answer be checked?
+
+[PAUSE: 15 seconds]
+
+In the original time-domain differential equation and its initial conditions.

@@ -1,0 +1,251 @@
+{
+  "number": 18,
+  "id": "day-18",
+  "date": "2026-12-31",
+  "title": "Second-order equations and characteristic roots",
+  "stage": "Head start",
+  "zill": "Chapter 4, constant-coefficient homogeneous equations",
+  "objective": "Turn a constant-coefficient second-order equation into a quadratic and use two initial conditions.",
+  "concept": "A second-order linear homogeneous equation with constant coefficients can often be solved by trying an exponential. Differentiating e to the r x multiplies it by r; differentiating again multiplies it by r squared. Substituting the trial function lets the nonzero exponential factor out, leaving a polynomial equation in r called the characteristic equation.\n\nFor two distinct real roots, each root gives an exponential solution. A linear combination of those two independent solutions forms the general solution on the interval of interest. A second-order equation normally requires two independent conditions to determine the two constants. Initial position and initial velocity are a familiar physical example.\n\nYour diagnostic factoring skill is directly useful here. The quadratic with roots two and three corresponds to exponentials e to the two x and e to the three x. The new work is not factoring; it is translating roots into functions and using conditions on both y and y prime.\n\nWhen a quadratic has a negative discriminant, its roots are complex. The symbol i satisfies i squared equals negative one. For example, r squared plus four equals zero gives roots plus and minus two i. These will lead to real sine and cosine solutions in the next dedicated second-order lesson; no complex arithmetic beyond this recognition is required today.\n\nKeep the method's assumptions clear. This characteristic-polynomial shortcut is for the constant-coefficient homogeneous equations covered here. It does not apply unchanged to an arbitrary variable-coefficient equation. Before constructing the quadratic, inspect the form of the original equation.",
+  "rules": [
+    "ay''+by'+cy=0\\ \\Longrightarrow\\ ar^2+br+c=0",
+    "r_1\\ne r_2\\in\\mathbb R:\\quad y=C_1e^{r_1x}+C_2e^{r_2x}"
+  ],
+  "example": {
+    "prompt": "Solve $y''-3y'+2y=0$, $y(0)=3$, $y'(0)=4$.",
+    "steps": [
+      "$r^2-3r+2=(r-1)(r-2)=0$, so $y=C_1e^x+C_2e^{2x}$.",
+      "$C_1+C_2=3$ and $C_1+2C_2=4$.",
+      "$C_2=1$, $C_1=2$, hence $y=2e^x+e^{2x}$."
+    ]
+  },
+  "spoken_example": "For the equation with coefficients one, negative three, and two, the characteristic roots are one and two. The general solution combines e to the x and e to the two x. At zero, both exponentials are one, so the position condition gives the sum of the constants. Differentiate before applying the second condition; the second exponential acquires a factor of two. That produces a different linear equation for the constants. Subtracting the two equations isolates one constant. The two conditions determine two constants because the two solution functions are independent.",
+  "checks": [
+    {
+      "question": "What replaces y double prime in the characteristic polynomial?",
+      "answer": "R squared, after the nonzero exponential factor is canceled."
+    },
+    {
+      "question": "Why do you differentiate the general solution before applying the initial velocity?",
+      "answer": "The second condition specifies y prime, not y, and differentiating changes the exponential coefficients."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Solve $y''-3y'+2y=0$, $y(0)=1$, $y'(0)=0$.",
+      "answer": "$y=2e^x-e^{2x}$.",
+      "steps": [
+        "Roots $1,2$ give $y=C_1e^x+C_2e^{2x}$.",
+        "$C_1+C_2=1$, $C_1+2C_2=0$.",
+        "$C_2=-1$, $C_1=2$."
+      ],
+      "hint": "Differentiate the general solution before applying the derivative initial value.",
+      "skill_id": "second-order",
+      "estimated_minutes": 7,
+      "id": "D18-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Find the roots of $r^2+4=0$.",
+      "answer": "$r=\\pm2i$.",
+      "steps": [
+        "$r^2=-4$.",
+        "Use $i^2=-1$ to write the roots as $2i$ and $-2i$."
+      ],
+      "hint": "This is a complex-root recognition problem, not a new differential equation.",
+      "skill_id": "complex-roots",
+      "estimated_minutes": 2,
+      "id": "D18-P02",
+      "group": "core"
+    },
+    {
+      "id": "D18-X01",
+      "prompt": "Find the general solution of $y''-5y'+4y=0$.",
+      "answer": "$y=C_1e^x+C_2e^{4x}$.",
+      "steps": [
+        "The characteristic polynomial is $r^2-5r+4=(r-1)(r-4)$.",
+        "Distinct roots $1$ and $4$ give independent exponential solutions."
+      ],
+      "hint": "Factor the characteristic quadratic.",
+      "skill_id": "second-order-real",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D18-X02",
+      "prompt": "Solve $y''+y'-6y=0$, $y(0)=1$, $y'(0)=0$.",
+      "answer": "$y=\\frac35e^{2x}+\\frac25e^{-3x}$.",
+      "steps": [
+        "$(r-2)(r+3)=0$, so $y=Ae^{2x}+Be^{-3x}$.",
+        "The conditions give $A+B=1$ and $2A-3B=0$.",
+        "Solve to obtain $A=3/5$, $B=2/5$."
+      ],
+      "hint": "Differentiate before applying the second condition.",
+      "skill_id": "second-order-ivp",
+      "estimated_minutes": 6,
+      "group": "additional"
+    },
+    {
+      "id": "D18-X03",
+      "prompt": "Find the roots of $r^2+2r+5=0$.",
+      "answer": "$r=-1\\pm2i$.",
+      "steps": [
+        "Complete the square: $(r+1)^2=-4$.",
+        "Take square roots to get $r+1=\\pm2i$."
+      ],
+      "hint": "A negative discriminant introduces i.",
+      "skill_id": "complex-roots",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D18-X04",
+      "prompt": "Verify whether $y=e^{-2x}$ solves $y''+3y'+2y=0$.",
+      "answer": "Yes.",
+      "steps": [
+        "$y'=-2e^{-2x}$ and $y''=4e^{-2x}$.",
+        "Substitution gives $(4-6+2)e^{-2x}=0$."
+      ],
+      "hint": "Keep the exponential factor common.",
+      "skill_id": "verify-second",
+      "estimated_minutes": 4,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Do not use the condition on y prime directly in the formula for y; differentiate first.",
+  "repair": {
+    "prompt": "Write the general solution of $y''-3y'+2y=0$.",
+    "answer": "$y=C_1e^x+C_2e^{2x}$.",
+    "action": "Match each root of the characteristic polynomial to one exponential."
+  },
+  "retrieval_from_days": [
+    17,
+    15
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-01",
+    "day-03"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D18-P01",
+      "D18-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 333,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 183.7,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_18/audio/00_commute.mp3",
+      "duration_seconds": 173.0,
+      "estimated_duration_seconds": 183.7,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_18/audio/01_teaching.mp3",
+      "duration_seconds": 116.089,
+      "estimated_duration_seconds": 129.2,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_18/audio/02_recall.mp3",
+      "duration_seconds": 55.91,
+      "estimated_duration_seconds": 54.5,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 136.45,
+    "review_start_seconds": 117.089
+  },
+  "folder": "days/Day_18",
+  "assets": {
+    "lesson": "days/Day_18/lesson.md",
+    "practice": "days/Day_18/practice.md",
+    "solutions": "days/Day_18/solutions.md",
+    "repair": "days/Day_18/repair.md",
+    "calendar": "days/Day_18/calendar.ics",
+    "calendar_text": "days/Day_18/calendar.txt",
+    "transcript": "days/Day_18/commute_transcript.txt",
+    "audio_segments": "days/Day_18/audio_segments.json",
+    "teaching_transcript": "days/Day_18/teaching_transcript.txt",
+    "recall_transcript": "days/Day_18/recall_transcript.txt",
+    "additional_practice": "days/Day_18/additional_practice.md",
+    "additional_solutions": "days/Day_18/additional_solutions.md",
+    "core_practice": "days/Day_18/core_practice.md",
+    "core_solutions": "days/Day_18/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D18-P01",
+    "D18-P02"
+  ],
+  "additional_problem_ids": [
+    "D18-X01",
+    "D18-X02",
+    "D18-X03",
+    "D18-X04"
+  ],
+  "teaching_transcript": "Day eighteen. Second-order equations and characteristic roots.\n\nA homogeneous linear second-order equation with constant coefficients has a useful exponential trial. Write y as e to the r x. Its first derivative brings down r and its second derivative brings down r squared. Substituting turns the differential equation into an algebraic equation for r, called the characteristic equation.\n\nFor y double prime minus three y prime plus two y equals zero, the characteristic polynomial is r squared minus three r plus two. It factors into r minus one times r minus two, giving roots one and two. Because these roots are distinct, the general solution is C one times e to the x plus C two times e to the two x.\n\nApply y at zero equal to one and y prime at zero equal to zero. The first condition gives C one plus C two equals one. Differentiate before using the second condition: it gives C one plus two C two equals zero. Subtracting the equations gives C two equal to negative one, then C one equal to two.\n\nThe solution is two e to the x minus e to the two x. Two independent solution functions supplied two constants, and the two initial conditions determined them.\n\nThis technique depends on constant coefficients and homogeneity in the form used here. Do not apply the same polynomial shortcut without checking the equation's structure. Repeated roots and complex roots require related solution forms that we will cover next.\n\nAt the desk, check both the characteristic factorization and the derivative used for the second initial condition. A correct general family can still produce a wrong particular solution if the chain-rule multiplier is lost.",
+  "audio_review": [
+    {
+      "question": "What replaces y double prime in the characteristic polynomial?",
+      "answer": "R squared, after the nonzero exponential factor is canceled."
+    },
+    {
+      "question": "Why do you differentiate the general solution before applying the initial velocity?",
+      "answer": "The second condition specifies y prime, not y, and differentiating changes the exponential coefficients."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

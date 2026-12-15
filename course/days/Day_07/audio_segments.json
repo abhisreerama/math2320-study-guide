@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-07",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 334,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 184.2,
+    "actual_seconds": 169.571,
+    "spoken_seconds": 133.021
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day seven. The first foundations checkpoint."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Today tests the three gaps from your diagnostic: exponential derivatives, substitution, and checking solutions. The checkpoint should be attempted without looking at hints or worked answers. An answer corrected after a hint is useful progress, but it is not an independent pass."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Choose the method from the structure. A variable in an exponential calls for the exponential rule with a chain-rule multiplier. An inside function paired with its derivative suggests substitution. A proposed differential-equation solution calls for differentiation and substitution, not a new solving method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Here is a way to diagnose an error. Suppose a student integrates x over x squared plus one and obtains the logarithm of x squared plus one. Differentiating that answer produces two x over the denominator, which is twice the integrand. The logarithm was the right idea, but the differential conversion lost a factor of one half. The repair is to write d u equals two x d x, and solve explicitly for x d x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Different errors need different repairs. Choosing the wrong rule is not the same as making an arithmetic slip. Record the first incorrect step, not simply that the whole problem was wrong."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The core gate is three of four questions correct independently, including the exponential derivative and the substitution integral. Do those four first. The added problems are a separate practice bank and do not replace the gate. Use them for targeted repair or a fresh test after checking your work."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "There is no new technique today. Reliability with these foundations matters more than moving ahead while the same errors persist."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "An antiderivative differentiates to twice the integrand. What kind of repair should you check first?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Check a missing constant factor, especially the conversion between d x and d u."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Does getting a question right after reading its solution count as an independent checkpoint pass?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "No. Record it as repaired, then test the skill later with a different problem."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day seven. The first foundations checkpoint."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Today tests the three gaps from your diagnostic: exponential derivatives, substitution, and checking solutions. The checkpoint should be attempted without looking at hints or worked answers. An answer corrected after a hint is useful progress, but it is not an independent pass."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Choose the method from the structure. A variable in an exponential calls for the exponential rule with a chain-rule multiplier. An inside function paired with its derivative suggests substitution. A proposed differential-equation solution calls for differentiation and substitution, not a new solving method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Here is a way to diagnose an error. Suppose a student integrates x over x squared plus one and obtains the logarithm of x squared plus one. Differentiating that answer produces two x over the denominator, which is twice the integrand. The logarithm was the right idea, but the differential conversion lost a factor of one half. The repair is to write d u equals two x d x, and solve explicitly for x d x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Different errors need different repairs. Choosing the wrong rule is not the same as making an arithmetic slip. Record the first incorrect step, not simply that the whole problem was wrong."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The core gate is three of four questions correct independently, including the exponential derivative and the substitution integral. Do those four first. The added problems are a separate practice bank and do not replace the gate. Use them for targeted repair or a fresh test after checking your work."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "There is no new technique today. Reliability with these foundations matters more than moving ahead while the same errors persist."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "An antiderivative differentiates to twice the integrand. What kind of repair should you check first?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Check a missing constant factor, especially the conversion between d x and d u."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Does getting a question right after reading its solution count as an independent checkpoint pass?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "No. Record it as repaired, then test the skill later with a different problem."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 112.437,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.705,
+        "text": "Day seven. The first foundations checkpoint."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.355,
+        "duration_seconds": 17.681,
+        "text": "Today tests the three gaps from your diagnostic: exponential derivatives, substitution, and checking solutions. The checkpoint should be attempted without looking at hints or worked answers. An answer corrected after a hint is useful progress, but it is not an independent pass."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 21.686,
+        "duration_seconds": 20.733,
+        "text": "Choose the method from the structure. A variable in an exponential calls for the exponential rule with a chain-rule multiplier. An inside function paired with its derivative suggests substitution. A proposed differential-equation solution calls for differentiation and substitution, not a new solving method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 43.069,
+        "duration_seconds": 28.337,
+        "text": "Here is a way to diagnose an error. Suppose a student integrates x over x squared plus one and obtains the logarithm of x squared plus one. Differentiating that answer produces two x over the denominator, which is twice the integrand. The logarithm was the right idea, but the differential conversion lost a factor of one half. The repair is to write d u equals two x d x, and solve explicitly for x d x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 72.055,
+        "duration_seconds": 11.574,
+        "text": "Different errors need different repairs. Choosing the wrong rule is not the same as making an arithmetic slip. Record the first incorrect step, not simply that the whole problem was wrong."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 84.279,
+        "duration_seconds": 18.793,
+        "text": "The core gate is three of four questions correct independently, including the exponential derivative and the substitution integral. Do those four first. The added problems are a separate practice bank and do not replace the gate. Use them for targeted repair or a fresh test after checking your work."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 103.723,
+        "duration_seconds": 7.714,
+        "text": "There is no new technique today. Reliability with these foundations matters more than moving ahead while the same errors persist."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 112.437,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 116.842,
+        "duration_seconds": 6.045,
+        "text": "An antiderivative differentiates to twice the integrand. What kind of repair should you check first?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 122.887,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 137.887,
+        "duration_seconds": 5.137,
+        "text": "Check a missing constant factor, especially the conversion between d x and d u."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 144.023,
+        "duration_seconds": 5.859,
+        "text": "Does getting a question right after reading its solution count as an independent checkpoint pass?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 149.883,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 164.883,
+        "duration_seconds": 4.689,
+        "text": "No. Record it as repaired, then test the skill later with a different problem."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.705,
+        "text": "Day seven. The first foundations checkpoint."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.355,
+        "duration_seconds": 17.681,
+        "text": "Today tests the three gaps from your diagnostic: exponential derivatives, substitution, and checking solutions. The checkpoint should be attempted without looking at hints or worked answers. An answer corrected after a hint is useful progress, but it is not an independent pass."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 21.686,
+        "duration_seconds": 20.733,
+        "text": "Choose the method from the structure. A variable in an exponential calls for the exponential rule with a chain-rule multiplier. An inside function paired with its derivative suggests substitution. A proposed differential-equation solution calls for differentiation and substitution, not a new solving method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 43.069,
+        "duration_seconds": 28.337,
+        "text": "Here is a way to diagnose an error. Suppose a student integrates x over x squared plus one and obtains the logarithm of x squared plus one. Differentiating that answer produces two x over the denominator, which is twice the integrand. The logarithm was the right idea, but the differential conversion lost a factor of one half. The repair is to write d u equals two x d x, and solve explicitly for x d x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 72.055,
+        "duration_seconds": 11.574,
+        "text": "Different errors need different repairs. Choosing the wrong rule is not the same as making an arithmetic slip. Record the first incorrect step, not simply that the whole problem was wrong."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 84.279,
+        "duration_seconds": 18.793,
+        "text": "The core gate is three of four questions correct independently, including the exponential derivative and the substitution integral. Do those four first. The added problems are a separate practice bank and do not replace the gate. Use them for targeted repair or a fresh test after checking your work."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 103.723,
+        "duration_seconds": 7.714,
+        "text": "There is no new technique today. Reliability with these foundations matters more than moving ahead while the same errors persist."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 6.045,
+        "text": "An antiderivative differentiates to twice the integrand. What kind of repair should you check first?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 10.449,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 25.449,
+        "duration_seconds": 5.137,
+        "text": "Check a missing constant factor, especially the conversion between d x and d u."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 31.586,
+        "duration_seconds": 5.859,
+        "text": "Does getting a question right after reading its solution count as an independent checkpoint pass?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 37.446,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 52.446,
+        "duration_seconds": 4.689,
+        "text": "No. Record it as repaired, then test the skill later with a different problem."
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+Day twenty-six. Solving an initial-value problem with Laplace transforms.
+
+The process is to transform the equation, solve algebraically for the transform of the unknown function, then invert the transform. Write Y of s for the transform of y of t. Keep that distinction clear throughout the calculation.
+
+Take y prime plus y equals two, with y at zero equal to zero. The derivative transforms to s Y minus the initial value. The y term transforms to Y, and the constant forcing transforms to two over s. Because the initial value is zero, the transformed equation is the quantity s plus one times Y equals two over s.
+
+Divide to get Y equal to two divided by s times s plus one. Partial fractions rewrites it as two over s minus two over s plus one. Inverting term by term gives y equal to two minus two e to the negative t.
+
+Check it in the original equation. The derivative is two e to the negative t. Adding y cancels the exponentials and leaves two. At zero, the solution is zero. The constant term is the equilibrium and the exponential term sets the starting point.
+
+For a nonzero initial value, do not drop it or change its sign accidentally. Write the complete derivative transform before simplifying. For a second derivative the rule includes both initial conditions: s squared Y minus s times y at zero minus y prime at zero.
+
+This method uses the same algebra, exponential recognition, and initial-value checks already practiced. Today's goal is to follow one full transform-and-invert cycle. More difficult inverse transforms and discontinuous forcing can wait for the course.
+
+Brief review. Answer each question before hearing the response.
+
+Why do partial fractions appear in a Laplace solution?
+
+[PAUSE: 15 seconds]
+
+They rewrite the rational transform into pieces with recognizable inverse transforms.
+
+Where should the final answer be checked?
+
+[PAUSE: 15 seconds]
+
+In the original time-domain differential equation and its initial conditions.

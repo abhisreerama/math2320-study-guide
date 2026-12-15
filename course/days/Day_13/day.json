@@ -1,0 +1,253 @@
+{
+  "number": 13,
+  "id": "day-13",
+  "date": "2026-12-26",
+  "title": "First-order linear equations and the integrating factor",
+  "stage": "Head start",
+  "zill": "Chapter 2, linear equations",
+  "objective": "Understand why an integrating factor creates a product derivative, then solve a basic linear IVP.",
+  "concept": "Some first-order equations are not immediately separable but are linear. Put the equation in standard form with the coefficient of y prime equal to one. The remaining coefficient of y is p of x, and the right side is q of x. That normalization must happen before you choose the integrating factor.\n\nThe integrating factor is an exponential of an integral of p. Its purpose is structural: after multiplying every term by this factor, the two terms on the left become the derivative of the product of the integrating factor and y. This works because the derivative of the integrating factor equals p times the factor itself.\n\nYou can now integrate both sides once, solve for y, and apply the initial condition. The arbitrary constant is required when integrating the transformed equation. An arbitrary multiplicative constant in the integrating factor itself is unnecessary; any convenient nonzero constant multiple would lead to the same solution family.\n\nFor y prime plus two y equal to six, the integrating factor is e to the two x. Multiplication produces the derivative of e to the two x times y. Integrating the right side gives three e to the two x plus a constant. Dividing by the integrating factor gives a constant steady value plus a decaying exponential.\n\nThis method brings together the product rule, exponential chain rule, integration, and initial values. That is why those foundation skills received extra attention. Memorizing the formula alone is less useful than understanding the product derivative it is designed to create.",
+  "rules": [
+    "y'+p(x)y=q(x),\\qquad \\mu(x)=e^{\\int p(x)dx}",
+    "(\\mu y)'=\\mu q,\\qquad y=\\frac{\\int\\mu q\\,dx+C}{\\mu}"
+  ],
+  "example": {
+    "prompt": "Solve $y'+2y=6$, $y(0)=1$.",
+    "steps": [
+      "$p=2$, so $\\mu=e^{2x}$. Multiplying gives $(e^{2x}y)'=6e^{2x}$.",
+      "Integrate: $e^{2x}y=3e^{2x}+C$, hence $y=3+Ce^{-2x}$.",
+      "$1=3+C$, so $y=3-2e^{-2x}$."
+    ]
+  },
+  "spoken_example": "Take y prime plus two y equal to six, starting at one. After multiplying by e to the two x, the left side is exactly the derivative of e to the two x times y. The product rule explains why: one term contains y prime and the other contains twice y. Integrate the right side to get three e to the two x plus a constant. Divide by e to the two x. The answer is three plus C times e to the negative two x. At zero the starting value one means C is negative two. The solution approaches three in forward time, which makes sense because a constant value of three makes the original rate zero.",
+  "checks": [
+    {
+      "question": "What is the integrating factor for y prime minus three y equals a known forcing?",
+      "answer": "E to the negative three x, because the coefficient of y is negative three."
+    },
+    {
+      "question": "Why does the integrating factor help?",
+      "answer": "It makes the left side a product derivative, so one integration produces the product of the factor and y."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Solve $y'+2y=6$, $y(0)=0$.",
+      "answer": "$y=3-3e^{-2x}$.",
+      "steps": [
+        "$\\mu=e^{2x}$ and $(e^{2x}y)'=6e^{2x}$.",
+        "$y=3+Ce^{-2x}$.",
+        "$0=3+C$, so $C=-3$."
+      ],
+      "hint": "Use the example, but recompute the constant for the new initial value.",
+      "skill_id": "linear-first",
+      "estimated_minutes": 6,
+      "id": "D13-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Identify an integrating factor for $y'-3y=x$.",
+      "answer": "$\\mu=e^{-3x}$.",
+      "steps": [
+        "The equation is normalized with $p=-3$.",
+        "$\\mu=e^{\\int -3dx}=e^{-3x}$."
+      ],
+      "hint": "Keep the sign on p.",
+      "skill_id": "integrating-factor",
+      "estimated_minutes": 3,
+      "id": "D13-P02",
+      "group": "core"
+    },
+    {
+      "id": "D13-X01",
+      "prompt": "Solve $y'+3y=6$, $y(0)=5$.",
+      "answer": "$y=2+3e^{-3x}$.",
+      "steps": [
+        "The integrating factor is $e^{3x}$.",
+        "$(e^{3x}y)\\prime=6e^{3x}$, so $e^{3x}y=2e^{3x}+C$.",
+        "$y=2+Ce^{-3x}$; the initial value sets $C=3$."
+      ],
+      "hint": "Identify the equilibrium and the transient term after integrating.",
+      "skill_id": "linear-ivp",
+      "estimated_minutes": 6,
+      "group": "additional"
+    },
+    {
+      "id": "D13-X02",
+      "prompt": "Find an integrating factor for $y'+2xy=x$.",
+      "answer": "$\\mu(x)=e^{x^2}$.",
+      "steps": [
+        "The equation is normalized and $p(x)=2x$.",
+        "$\\mu=e^{\\int 2x\\,dx}=e^{x^2}$. A constant multiplier is unnecessary."
+      ],
+      "hint": "Integrate p before exponentiating.",
+      "skill_id": "integrating-factor",
+      "estimated_minutes": 3,
+      "group": "additional"
+    },
+    {
+      "id": "D13-X03",
+      "prompt": "Solve $y'+y=e^x$, $y(0)=0$.",
+      "answer": "$y=(e^x-e^{-x})/2$.",
+      "steps": [
+        "Use $\\mu=e^x$: $(e^xy)\\prime=e^{2x}$.",
+        "$e^xy=e^{2x}/2+C$, hence $y=e^x/2+Ce^{-x}$.",
+        "At zero, $C=-1/2$."
+      ],
+      "hint": "Multiply the forcing term by the integrating factor too.",
+      "skill_id": "linear-ivp",
+      "estimated_minutes": 6,
+      "group": "additional"
+    },
+    {
+      "id": "D13-X04",
+      "prompt": "Verify that $y=4+Ce^{-2x}$ solves $y'+2y=8$ for every constant $C$.",
+      "answer": "It does; the exponential terms cancel.",
+      "steps": [
+        "$y'=-2Ce^{-2x}$.",
+        "$y'+2y=-2Ce^{-2x}+8+2Ce^{-2x}=8$."
+      ],
+      "hint": "Keep C as a constant during differentiation.",
+      "skill_id": "verify",
+      "estimated_minutes": 4,
+      "group": "additional"
+    }
+  ],
+  "common_error": "You must multiply every term by the integrating factor, including the right side.",
+  "repair": {
+    "prompt": "Find the integrating factor for $y'+y=2$.",
+    "answer": "$\\mu=e^x$.",
+    "action": "Expand the derivative of e to the x times y to see the product-rule match."
+  },
+  "retrieval_from_days": [
+    12,
+    10
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-01",
+    "day-03",
+    "day-05"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D13-P01",
+      "D13-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 344,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 188.8,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_13/audio/00_commute.mp3",
+      "duration_seconds": 166.554,
+      "estimated_duration_seconds": 188.8,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_13/audio/01_teaching.mp3",
+      "duration_seconds": 111.909,
+      "estimated_duration_seconds": 129.7,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_13/audio/02_recall.mp3",
+      "duration_seconds": 53.645,
+      "estimated_duration_seconds": 59.1,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 130.0,
+    "review_start_seconds": 112.909
+  },
+  "folder": "days/Day_13",
+  "assets": {
+    "lesson": "days/Day_13/lesson.md",
+    "practice": "days/Day_13/practice.md",
+    "solutions": "days/Day_13/solutions.md",
+    "repair": "days/Day_13/repair.md",
+    "calendar": "days/Day_13/calendar.ics",
+    "calendar_text": "days/Day_13/calendar.txt",
+    "transcript": "days/Day_13/commute_transcript.txt",
+    "audio_segments": "days/Day_13/audio_segments.json",
+    "teaching_transcript": "days/Day_13/teaching_transcript.txt",
+    "recall_transcript": "days/Day_13/recall_transcript.txt",
+    "additional_practice": "days/Day_13/additional_practice.md",
+    "additional_solutions": "days/Day_13/additional_solutions.md",
+    "core_practice": "days/Day_13/core_practice.md",
+    "core_solutions": "days/Day_13/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D13-P01",
+    "D13-P02"
+  ],
+  "additional_problem_ids": [
+    "D13-X01",
+    "D13-X02",
+    "D13-X03",
+    "D13-X04"
+  ],
+  "teaching_transcript": "Day thirteen. First-order linear equations.\n\nSome first-order equations are not conveniently separable. A linear equation has a standard form: y prime plus p of x times y equals q of x. First make the coefficient of y prime equal to one. Only then identify p and q.\n\nThe integrating factor is e raised to an antiderivative of p. Its purpose is to turn the left side into the derivative of a product. If the factor is called mu, its derivative equals p times mu. The product rule then says that the derivative of mu times y is mu times y prime plus p times mu times y. Those are exactly the two terms you obtain after multiplying the normalized equation by mu.\n\nConsider y prime plus two y equals six, with y at zero equal to one. Here p is two, so choose the integrating factor e to the two x. Multiply every term by it. The left side is now the derivative of the product e to the two x times y.\n\nIntegrate both sides. The right side becomes three times e to the two x plus C. Divide by the integrating factor to get y equal to three plus C times e to the negative two x. At zero, one equals three plus C, so C is negative two.\n\nThe constant term three is an equilibrium: substituting it into the original equation gives zero rate of change. The exponential term adjusts the starting value and decays in forward time.\n\nAt the desk, do not multiply only the y term by the integrating factor. Multiply the entire equation, recognize the product derivative, integrate, divide, and then apply the initial value.",
+  "audio_review": [
+    {
+      "question": "What is the integrating factor for y prime minus three y equals a known forcing?",
+      "answer": "E to the negative three x, because the coefficient of y is negative three."
+    },
+    {
+      "question": "Why does the integrating factor help?",
+      "answer": "It makes the left side a product derivative, so one integration produces the product of the factor and y."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

@@ -1,0 +1,254 @@
+{
+  "number": 16,
+  "id": "day-16",
+  "date": "2026-12-29",
+  "title": "Picard iteration and local existence",
+  "stage": "Head start",
+  "zill": "Chapter 1 IVPs; supplemental Picard lesson from the course description",
+  "objective": "Compute the first two Picard approximations and distinguish a local guarantee from a global claim.",
+  "concept": "An initial-value problem can be rewritten as an integral equation: the current value equals the starting value plus the accumulated rate since the starting input. This is the same fundamental-theorem idea you used when integrating a known rate. The difference is that the rate now depends on the unknown function itself.\n\nPicard iteration begins with a simple guess, often the constant initial value. Insert that guessed function into the right side of the integral equation, perform the integral, and obtain an improved function. Insert the new function into the same right side for the next approximation. Each iteration produces a whole function, not merely one numerical point.\n\nFor y prime equal to y with starting value one at zero, the initial guess is one. The first approximation is one plus x. The second is one plus x plus x squared over two. Continuing gives more terms of the exponential series. Today two iterations are enough to understand the mechanism; the series interpretation returns later.\n\nA standard sufficient condition for local existence and uniqueness is that the right side f and its partial derivative with respect to y are continuous in a rectangle around the initial point. The conclusion concerns a sufficiently small interval near that point. It does not say every solution exists for all time. A failed sufficient condition also does not, by itself, prove that no solution or no unique solution exists.\n\nKeep two roles separate: Picard is an iterative construction with theoretical importance, while Euler's method tomorrow advances numerical point values. Their shared theme is approximation, but the objects being approximated and the steps are different.",
+  "rules": [
+    "y(x)=y_0+\\int_{x_0}^{x}f(t,y(t))\\,dt",
+    "y_{n+1}(x)=y_0+\\int_{x_0}^{x}f(t,y_n(t))\\,dt"
+  ],
+  "example": {
+    "prompt": "For $y'=y$, $y(0)=1$, start with $y_0(x)=1$ and compute two Picard iterates.",
+    "steps": [
+      "$y_1(x)=1+\\int_0^x1\\,dt=1+x$.",
+      "$y_2(x)=1+\\int_0^x(1+t)\\,dt=1+x+x^2/2$.",
+      "Each iterate equals $1$ at $x=0$."
+    ]
+  },
+  "spoken_example": "Start with the constant function one. The integral equation says the next function is one plus the integral of the previous function from zero to x. Integrating the constant one gives x, so the first update is one plus x. For the next update, integrate one plus t over the same interval. That gives x plus x squared over two, and the leading one remains. Notice that the integration variable is t while the upper limit is x. Using different letters prevents you from confusing a variable of integration with the final input. Each update respects the starting value because an integral over a zero-length interval contributes zero.",
+  "checks": [
+    {
+      "question": "When forming the next Picard approximation, which function goes inside the integral?",
+      "answer": "The previous approximation."
+    },
+    {
+      "question": "Does a local existence and uniqueness result automatically guarantee a solution for all time?",
+      "answer": "No. It guarantees a suitable interval near the initial point under its hypotheses, not unlimited continuation."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "For $y'=y$, $y(0)=1$, $y_0(x)=1$, find $y_2(x)$ by Picard iteration.",
+      "answer": "$y_2(x)=1+x+x^2/2$.",
+      "steps": [
+        "$y_1=1+\\int_0^x1\\,dt=1+x$.",
+        "$y_2=1+\\int_0^x(1+t)\\,dt=1+x+x^2/2$."
+      ],
+      "hint": "Use the previous entire function in the next integral.",
+      "skill_id": "picard",
+      "estimated_minutes": 6,
+      "id": "D16-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "For $y'=x+y$, $y(0)=0$, start with $y_0(x)=0$. Find $y_1(x)$.",
+      "answer": "$y_1(x)=x^2/2$.",
+      "steps": [
+        "$y_1(x)=0+\\int_0^x[t+y_0(t)]dt$.",
+        "$y_0(t)=0$, so the integral is $\\int_0^x t\\,dt=x^2/2$."
+      ],
+      "hint": "Change the dummy variable to t inside the integral.",
+      "skill_id": "picard",
+      "estimated_minutes": 4,
+      "id": "D16-P02",
+      "group": "core"
+    },
+    {
+      "id": "D16-X01",
+      "prompt": "For $y'=2y$, $y(0)=1$, start with $y_0=1$ and find the second Picard iterate $y_2(x)$.",
+      "answer": "$y_2(x)=1+2x+2x^2$.",
+      "steps": [
+        "$y_1(x)=1+\\int_0^x2\\,dt=1+2x$.",
+        "$y_2(x)=1+\\int_0^x2(1+2t)\\,dt$.",
+        "Evaluate the integral to obtain $1+2x+2x^2$."
+      ],
+      "hint": "Use y1, not y2, inside the second integral.",
+      "skill_id": "picard",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D16-X02",
+      "prompt": "For $y'=x+y$, $y(0)=0$, start with $y_0=0$ and find $y_2(x)$.",
+      "answer": "$y_2(x)=x^2/2+x^3/6$.",
+      "steps": [
+        "$y_1(x)=\\int_0^x t\\,dt=x^2/2$.",
+        "$y_2(x)=\\int_0^x(t+t^2/2)\\,dt$.",
+        "Integrate each term."
+      ],
+      "hint": "Include both the independent-variable term and the previous approximation.",
+      "skill_id": "picard",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D16-X03",
+      "prompt": "For $y'=x$, $y(0)=2$, start with $y_0=2$ and find $y_1(x)$.",
+      "answer": "$y_1(x)=2+x^2/2$; this iterate is already exact.",
+      "steps": [
+        "The right side does not depend on y.",
+        "$y_1(x)=2+\\int_0^x t\\,dt=2+x^2/2$.",
+        "Its derivative is $x$ and its initial value is $2$."
+      ],
+      "hint": "Keep the initial value outside the integral.",
+      "skill_id": "picard",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D16-X04",
+      "prompt": "A student says local uniqueness guarantees the solution of $y'=y^2$, $y(0)=1$ exists for all $x$. Is that conclusion valid?",
+      "answer": "No. The unique initial solution is $y=1/(1-x)$, which cannot continue through $x=1$.",
+      "steps": [
+        "The right side and its y-derivative are continuous near the initial point.",
+        "That supplies a local guarantee, not a global one.",
+        "The denominator singularity limits the initial solution to $(-\\infty,1)$."
+      ],
+      "hint": "Recall the distinction between a neighborhood and all time.",
+      "skill_id": "existence",
+      "estimated_minutes": 4,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Do not reuse the new approximation inside its own defining integral; each step uses the previous function.",
+  "repair": {
+    "prompt": "For $y'=2y$, $y(0)=1$, $y_0=1$, find the first Picard iterate.",
+    "answer": "$y_1(x)=1+2x$.",
+    "action": "Write the integral equation with its initial value and limits before substituting the guess."
+  },
+  "retrieval_from_days": [
+    15,
+    13
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-05",
+    "day-06"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D16-P01",
+      "D16-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de",
+    "ode-picard"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://mathbooks.unl.edu/DifferentialEquations/firstlook06.html",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 344,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 188.8,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_16/audio/00_commute.mp3",
+      "duration_seconds": 176.337,
+      "estimated_duration_seconds": 188.8,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_16/audio/01_teaching.mp3",
+      "duration_seconds": 119.673,
+      "estimated_duration_seconds": 133.8,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_16/audio/02_recall.mp3",
+      "duration_seconds": 55.665,
+      "estimated_duration_seconds": 54.9,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 139.79,
+    "review_start_seconds": 120.673
+  },
+  "folder": "days/Day_16",
+  "assets": {
+    "lesson": "days/Day_16/lesson.md",
+    "practice": "days/Day_16/practice.md",
+    "solutions": "days/Day_16/solutions.md",
+    "repair": "days/Day_16/repair.md",
+    "calendar": "days/Day_16/calendar.ics",
+    "calendar_text": "days/Day_16/calendar.txt",
+    "transcript": "days/Day_16/commute_transcript.txt",
+    "audio_segments": "days/Day_16/audio_segments.json",
+    "teaching_transcript": "days/Day_16/teaching_transcript.txt",
+    "recall_transcript": "days/Day_16/recall_transcript.txt",
+    "additional_practice": "days/Day_16/additional_practice.md",
+    "additional_solutions": "days/Day_16/additional_solutions.md",
+    "core_practice": "days/Day_16/core_practice.md",
+    "core_solutions": "days/Day_16/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D16-P01",
+    "D16-P02"
+  ],
+  "additional_problem_ids": [
+    "D16-X01",
+    "D16-X02",
+    "D16-X03",
+    "D16-X04"
+  ],
+  "teaching_transcript": "Day sixteen. Picard iteration and local existence.\n\nAn initial-value problem can be written as an integral equation: the current value equals the starting value plus the integral of the rate from the starting input to the current input. The complication is that the rate may depend on the unknown function itself.\n\nPicard iteration starts with a simple guess and repeatedly substitutes the previous guess into that integral. Each new function is built from the previous function, not from itself. This is a sequence of approximations, not ordinary algebraic substitution into an explicit answer.\n\nTake y prime equals y with y at zero equal to one. The integral equation says y at x equals one plus the integral of y at t from zero to x. Begin with the constant guess y zero equal to one. Substituting that guess gives y one equal to one plus x. Substituting one plus t next gives y two equal to one plus x plus x squared over two. Another iteration adds x cubed over six.\n\nThese polynomials are building the exponential series. A finite iterate is generally an approximation, not the exact solution. In this example the limit is e to the x.\n\nExistence and uniqueness theorems provide conditions under which an initial-value problem has a solution and whether that solution is locally unique. Continuity of the right side together with continuity of its partial derivative with respect to y near the initial point is one common sufficient condition for local uniqueness. It does not promise that a solution exists for every possible time; a solution can encounter a singularity later.\n\nAt the desk, use a dummy integration variable such as t. Keep the iteration labels separate so you always integrate the previous approximation.",
+  "audio_review": [
+    {
+      "question": "When forming the next Picard approximation, which function goes inside the integral?",
+      "answer": "The previous approximation."
+    },
+    {
+      "question": "Does a local existence and uniqueness result automatically guarantee a solution for all time?",
+      "answer": "No. It guarantees a suitable interval near the initial point under its hypotheses, not unlimited continuation."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

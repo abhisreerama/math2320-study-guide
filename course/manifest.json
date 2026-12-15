@@ -1,0 +1,739 @@
+{
+  "schema_version": "3.0",
+  "course_id": "math2320-prep-2027",
+  "days": [
+    {
+      "day_id": "day-01",
+      "number": 1,
+      "date": "2026-12-14",
+      "title": "Exponential derivatives: repair the first gap",
+      "folder": "days/Day_01",
+      "content_path": "days/Day_01/day.json",
+      "full_transcript": "days/Day_01/commute_transcript.txt",
+      "audio_segments": "days/Day_01/audio_segments.json",
+      "estimated_audio_seconds": 177.2,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D01-P01",
+        "D01-P02"
+      ],
+      "additional_problem_ids": [
+        "D01-X01",
+        "D01-X02",
+        "D01-X03",
+        "D01-X04"
+      ],
+      "actual_audio_seconds": 155.402,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-02",
+      "number": 2,
+      "date": "2026-12-15",
+      "title": "Chain rule for logarithms and nested functions",
+      "folder": "days/Day_02",
+      "content_path": "days/Day_02/day.json",
+      "full_transcript": "days/Day_02/commute_transcript.txt",
+      "audio_segments": "days/Day_02/audio_segments.json",
+      "estimated_audio_seconds": 174.5,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D02-P01",
+        "D02-P02"
+      ],
+      "additional_problem_ids": [
+        "D02-X01",
+        "D02-X02",
+        "D02-X03",
+        "D02-X04"
+      ],
+      "actual_audio_seconds": 159.289,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-03",
+      "number": 3,
+      "date": "2026-12-16",
+      "title": "Products, trigonometry, and second derivatives",
+      "folder": "days/Day_03",
+      "content_path": "days/Day_03/day.json",
+      "full_transcript": "days/Day_03/commute_transcript.txt",
+      "audio_segments": "days/Day_03/audio_segments.json",
+      "estimated_audio_seconds": 171.7,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D03-P01",
+        "D03-P02"
+      ],
+      "additional_problem_ids": [
+        "D03-X01",
+        "D03-X02",
+        "D03-X03",
+        "D03-X04"
+      ],
+      "actual_audio_seconds": 163.094,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-04",
+      "number": 4,
+      "date": "2026-12-17",
+      "title": "Substitution and logarithmic integrals",
+      "folder": "days/Day_04",
+      "content_path": "days/Day_04/day.json",
+      "full_transcript": "days/Day_04/commute_transcript.txt",
+      "audio_segments": "days/Day_04/audio_segments.json",
+      "estimated_audio_seconds": 173.5,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D04-P01",
+        "D04-P02"
+      ],
+      "additional_problem_ids": [
+        "D04-X01",
+        "D04-X02",
+        "D04-X03",
+        "D04-X04"
+      ],
+      "actual_audio_seconds": 156.548,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-05",
+      "number": 5,
+      "date": "2026-12-18",
+      "title": "Substitution with exponentials and initial values",
+      "folder": "days/Day_05",
+      "content_path": "days/Day_05/day.json",
+      "full_transcript": "days/Day_05/commute_transcript.txt",
+      "audio_segments": "days/Day_05/audio_segments.json",
+      "estimated_audio_seconds": 177.7,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D05-P01",
+        "D05-P02"
+      ],
+      "additional_problem_ids": [
+        "D05-X01",
+        "D05-X02",
+        "D05-X03",
+        "D05-X04"
+      ],
+      "actual_audio_seconds": 154.254,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-06",
+      "number": 6,
+      "date": "2026-12-19",
+      "title": "Read, classify, and verify a differential equation",
+      "folder": "days/Day_06",
+      "content_path": "days/Day_06/day.json",
+      "full_transcript": "days/Day_06/commute_transcript.txt",
+      "audio_segments": "days/Day_06/audio_segments.json",
+      "estimated_audio_seconds": 183.2,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D06-P01",
+        "D06-P02"
+      ],
+      "additional_problem_ids": [
+        "D06-X01",
+        "D06-X02",
+        "D06-X03",
+        "D06-X04"
+      ],
+      "actual_audio_seconds": 166.676,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-07",
+      "number": 7,
+      "date": "2026-12-20",
+      "title": "Checkpoint 1: chain rule, substitution, verification",
+      "folder": "days/Day_07",
+      "content_path": "days/Day_07/day.json",
+      "full_transcript": "days/Day_07/commute_transcript.txt",
+      "audio_segments": "days/Day_07/audio_segments.json",
+      "estimated_audio_seconds": 184.2,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D07-P01",
+        "D07-P02",
+        "D07-P03",
+        "D07-P04"
+      ],
+      "additional_problem_ids": [
+        "D07-X01",
+        "D07-X02",
+        "D07-X03",
+        "D07-X04"
+      ],
+      "actual_audio_seconds": 169.571,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-08",
+      "number": 8,
+      "date": "2026-12-21",
+      "title": "Integration by parts: reverse the product rule",
+      "folder": "days/Day_08",
+      "content_path": "days/Day_08/day.json",
+      "full_transcript": "days/Day_08/commute_transcript.txt",
+      "audio_segments": "days/Day_08/audio_segments.json",
+      "estimated_audio_seconds": 172.6,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D08-P01",
+        "D08-P02"
+      ],
+      "additional_problem_ids": [
+        "D08-X01",
+        "D08-X02",
+        "D08-X03",
+        "D08-X04"
+      ],
+      "actual_audio_seconds": 149.978,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-09",
+      "number": 9,
+      "date": "2026-12-22",
+      "title": "Partial fractions and algebraic restrictions",
+      "folder": "days/Day_09",
+      "content_path": "days/Day_09/day.json",
+      "full_transcript": "days/Day_09/commute_transcript.txt",
+      "audio_segments": "days/Day_09/audio_segments.json",
+      "estimated_audio_seconds": 172.6,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D09-P01",
+        "D09-P02"
+      ],
+      "additional_problem_ids": [
+        "D09-X01",
+        "D09-X02",
+        "D09-X03",
+        "D09-X04"
+      ],
+      "actual_audio_seconds": 164.456,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-10",
+      "number": 10,
+      "date": "2026-12-23",
+      "title": "Separable equations: your first full solving method",
+      "folder": "days/Day_10",
+      "content_path": "days/Day_10/day.json",
+      "full_transcript": "days/Day_10/commute_transcript.txt",
+      "audio_segments": "days/Day_10/audio_segments.json",
+      "estimated_audio_seconds": 182.3,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D10-P01",
+        "D10-P02"
+      ],
+      "additional_problem_ids": [
+        "D10-X01",
+        "D10-X02",
+        "D10-X03",
+        "D10-X04"
+      ],
+      "actual_audio_seconds": 170.19,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-11",
+      "number": 11,
+      "date": "2026-12-24",
+      "title": "Separable equations: domains and equilibrium solutions",
+      "folder": "days/Day_11",
+      "content_path": "days/Day_11/day.json",
+      "full_transcript": "days/Day_11/commute_transcript.txt",
+      "audio_segments": "days/Day_11/audio_segments.json",
+      "estimated_audio_seconds": 182.3,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D11-P01",
+        "D11-P02"
+      ],
+      "additional_problem_ids": [
+        "D11-X01",
+        "D11-X02",
+        "D11-X03",
+        "D11-X04"
+      ],
+      "actual_audio_seconds": 170.836,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-12",
+      "number": 12,
+      "date": "2026-12-25",
+      "title": "Consolidation day: foundations and separable equations",
+      "folder": "days/Day_12",
+      "content_path": "days/Day_12/day.json",
+      "full_transcript": "days/Day_12/commute_transcript.txt",
+      "audio_segments": "days/Day_12/audio_segments.json",
+      "estimated_audio_seconds": 176.8,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D12-P01",
+        "D12-P02"
+      ],
+      "additional_problem_ids": [
+        "D12-X01",
+        "D12-X02",
+        "D12-X03",
+        "D12-X04"
+      ],
+      "actual_audio_seconds": 160.962,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-13",
+      "number": 13,
+      "date": "2026-12-26",
+      "title": "First-order linear equations and the integrating factor",
+      "folder": "days/Day_13",
+      "content_path": "days/Day_13/day.json",
+      "full_transcript": "days/Day_13/commute_transcript.txt",
+      "audio_segments": "days/Day_13/audio_segments.json",
+      "estimated_audio_seconds": 188.8,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D13-P01",
+        "D13-P02"
+      ],
+      "additional_problem_ids": [
+        "D13-X01",
+        "D13-X02",
+        "D13-X03",
+        "D13-X04"
+      ],
+      "actual_audio_seconds": 166.554,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-14",
+      "number": 14,
+      "date": "2026-12-27",
+      "title": "Linear equations: normalize first, then solve",
+      "folder": "days/Day_14",
+      "content_path": "days/Day_14/day.json",
+      "full_transcript": "days/Day_14/commute_transcript.txt",
+      "audio_segments": "days/Day_14/audio_segments.json",
+      "estimated_audio_seconds": 183.7,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D14-P01",
+        "D14-P02"
+      ],
+      "additional_problem_ids": [
+        "D14-X01",
+        "D14-X02",
+        "D14-X03",
+        "D14-X04"
+      ],
+      "actual_audio_seconds": 163.493,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-15",
+      "number": 15,
+      "date": "2026-12-28",
+      "title": "Checkpoint 2: first-order methods and cooling",
+      "folder": "days/Day_15",
+      "content_path": "days/Day_15/day.json",
+      "full_transcript": "days/Day_15/commute_transcript.txt",
+      "audio_segments": "days/Day_15/audio_segments.json",
+      "estimated_audio_seconds": 176.3,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D15-P01",
+        "D15-P02",
+        "D15-P03"
+      ],
+      "additional_problem_ids": [
+        "D15-X01",
+        "D15-X02",
+        "D15-X03",
+        "D15-X04"
+      ],
+      "actual_audio_seconds": 168.572,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-16",
+      "number": 16,
+      "date": "2026-12-29",
+      "title": "Picard iteration and local existence",
+      "folder": "days/Day_16",
+      "content_path": "days/Day_16/day.json",
+      "full_transcript": "days/Day_16/commute_transcript.txt",
+      "audio_segments": "days/Day_16/audio_segments.json",
+      "estimated_audio_seconds": 188.8,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D16-P01",
+        "D16-P02"
+      ],
+      "additional_problem_ids": [
+        "D16-X01",
+        "D16-X02",
+        "D16-X03",
+        "D16-X04"
+      ],
+      "actual_audio_seconds": 176.337,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-17",
+      "number": 17,
+      "date": "2026-12-30",
+      "title": "Euler steps and numerical approximation",
+      "folder": "days/Day_17",
+      "content_path": "days/Day_17/day.json",
+      "full_transcript": "days/Day_17/commute_transcript.txt",
+      "audio_segments": "days/Day_17/audio_segments.json",
+      "estimated_audio_seconds": 182.3,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D17-P01",
+        "D17-P02"
+      ],
+      "additional_problem_ids": [
+        "D17-X01",
+        "D17-X02",
+        "D17-X03",
+        "D17-X04"
+      ],
+      "actual_audio_seconds": 159.775,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-18",
+      "number": 18,
+      "date": "2026-12-31",
+      "title": "Second-order equations and characteristic roots",
+      "folder": "days/Day_18",
+      "content_path": "days/Day_18/day.json",
+      "full_transcript": "days/Day_18/commute_transcript.txt",
+      "audio_segments": "days/Day_18/audio_segments.json",
+      "estimated_audio_seconds": 183.7,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D18-P01",
+        "D18-P02"
+      ],
+      "additional_problem_ids": [
+        "D18-X01",
+        "D18-X02",
+        "D18-X03",
+        "D18-X04"
+      ],
+      "actual_audio_seconds": 173.0,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-19",
+      "number": 19,
+      "date": "2027-01-01",
+      "title": "Consolidation day: first-order repair and method selection",
+      "folder": "days/Day_19",
+      "content_path": "days/Day_19/day.json",
+      "full_transcript": "days/Day_19/commute_transcript.txt",
+      "audio_segments": "days/Day_19/audio_segments.json",
+      "estimated_audio_seconds": 176.8,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D19-P01",
+        "D19-P02"
+      ],
+      "additional_problem_ids": [
+        "D19-X01",
+        "D19-X02",
+        "D19-X03",
+        "D19-X04"
+      ],
+      "actual_audio_seconds": 174.783,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-20",
+      "number": 20,
+      "date": "2027-01-02",
+      "title": "Repeated roots and complex roots",
+      "folder": "days/Day_20",
+      "content_path": "days/Day_20/day.json",
+      "full_transcript": "days/Day_20/commute_transcript.txt",
+      "audio_segments": "days/Day_20/audio_segments.json",
+      "estimated_audio_seconds": 186.0,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D20-P01",
+        "D20-P02"
+      ],
+      "additional_problem_ids": [
+        "D20-X01",
+        "D20-X02",
+        "D20-X03",
+        "D20-X04"
+      ],
+      "actual_audio_seconds": 166.255,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-21",
+      "number": 21,
+      "date": "2027-01-03",
+      "title": "Second-order initial values and oscillations",
+      "folder": "days/Day_21",
+      "content_path": "days/Day_21/day.json",
+      "full_transcript": "days/Day_21/commute_transcript.txt",
+      "audio_segments": "days/Day_21/audio_segments.json",
+      "estimated_audio_seconds": 176.8,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D21-P01",
+        "D21-P02"
+      ],
+      "additional_problem_ids": [
+        "D21-X01",
+        "D21-X02",
+        "D21-X03",
+        "D21-X04"
+      ],
+      "actual_audio_seconds": 167.769,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-22",
+      "number": 22,
+      "date": "2027-01-04",
+      "title": "Preview: forcing and a particular solution",
+      "folder": "days/Day_22",
+      "content_path": "days/Day_22/day.json",
+      "full_transcript": "days/Day_22/commute_transcript.txt",
+      "audio_segments": "days/Day_22/audio_segments.json",
+      "estimated_audio_seconds": 186.9,
+      "listen_budget_minutes": 4,
+      "desk_budget_minutes": 41,
+      "core_problem_ids": [
+        "D22-P01",
+        "D22-P02"
+      ],
+      "additional_problem_ids": [
+        "D22-X01",
+        "D22-X02",
+        "D22-X03",
+        "D22-X04"
+      ],
+      "actual_audio_seconds": 181.531,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-23",
+      "number": 23,
+      "date": "2027-01-05",
+      "title": "Taylor series and factorials",
+      "folder": "days/Day_23",
+      "content_path": "days/Day_23/day.json",
+      "full_transcript": "days/Day_23/commute_transcript.txt",
+      "audio_segments": "days/Day_23/audio_segments.json",
+      "estimated_audio_seconds": 178.2,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D23-P01",
+        "D23-P02"
+      ],
+      "additional_problem_ids": [
+        "D23-X01",
+        "D23-X02",
+        "D23-X03",
+        "D23-X04"
+      ],
+      "actual_audio_seconds": 167.552,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-24",
+      "number": 24,
+      "date": "2027-01-06",
+      "title": "Preview: a series solution by matching coefficients",
+      "folder": "days/Day_24",
+      "content_path": "days/Day_24/day.json",
+      "full_transcript": "days/Day_24/commute_transcript.txt",
+      "audio_segments": "days/Day_24/audio_segments.json",
+      "estimated_audio_seconds": 192.0,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D24-P01",
+        "D24-P02"
+      ],
+      "additional_problem_ids": [
+        "D24-X01",
+        "D24-X02",
+        "D24-X03",
+        "D24-X04"
+      ],
+      "actual_audio_seconds": 168.486,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-25",
+      "number": 25,
+      "date": "2027-01-07",
+      "title": "Laplace transforms and improper integrals",
+      "folder": "days/Day_25",
+      "content_path": "days/Day_25/day.json",
+      "full_transcript": "days/Day_25/commute_transcript.txt",
+      "audio_segments": "days/Day_25/audio_segments.json",
+      "estimated_audio_seconds": 179.5,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D25-P01",
+        "D25-P02"
+      ],
+      "additional_problem_ids": [
+        "D25-X01",
+        "D25-X02",
+        "D25-X03",
+        "D25-X04"
+      ],
+      "actual_audio_seconds": 163.987,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-26",
+      "number": 26,
+      "date": "2027-01-08",
+      "title": "Preview: solve an IVP with Laplace transforms",
+      "folder": "days/Day_26",
+      "content_path": "days/Day_26/day.json",
+      "full_transcript": "days/Day_26/commute_transcript.txt",
+      "audio_segments": "days/Day_26/audio_segments.json",
+      "estimated_audio_seconds": 177.2,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D26-P01",
+        "D26-P02"
+      ],
+      "additional_problem_ids": [
+        "D26-X01",
+        "D26-X02",
+        "D26-X03",
+        "D26-X04"
+      ],
+      "actual_audio_seconds": 167.967,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-27",
+      "number": 27,
+      "date": "2027-01-09",
+      "title": "Preview: boundary values versus initial values",
+      "folder": "days/Day_27",
+      "content_path": "days/Day_27/day.json",
+      "full_transcript": "days/Day_27/commute_transcript.txt",
+      "audio_segments": "days/Day_27/audio_segments.json",
+      "estimated_audio_seconds": 180.0,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D27-P01",
+        "D27-P02"
+      ],
+      "additional_problem_ids": [
+        "D27-X01",
+        "D27-X02",
+        "D27-X03",
+        "D27-X04"
+      ],
+      "actual_audio_seconds": 165.489,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    },
+    {
+      "day_id": "day-28",
+      "number": 28,
+      "date": "2027-01-10",
+      "title": "Final readiness check and the first week of class",
+      "folder": "days/Day_28",
+      "content_path": "days/Day_28/day.json",
+      "full_transcript": "days/Day_28/commute_transcript.txt",
+      "audio_segments": "days/Day_28/audio_segments.json",
+      "estimated_audio_seconds": 186.9,
+      "listen_budget_minutes": 3,
+      "desk_budget_minutes": 42,
+      "core_problem_ids": [
+        "D28-P01",
+        "D28-P02",
+        "D28-P03",
+        "D28-P04"
+      ],
+      "additional_problem_ids": [
+        "D28-X01",
+        "D28-X02",
+        "D28-X03",
+        "D28-X04"
+      ],
+      "actual_audio_seconds": 179.157,
+      "audio_generated": true,
+      "voice": "Kokoro-82M (af_bella)"
+    }
+  ]
+}

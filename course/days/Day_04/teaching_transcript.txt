@@ -1,0 +1,13 @@
+Day four. Substitution and logarithmic integrals.
+
+Integration reverses differentiation. Substitution is useful when an integrand contains an inside function together with its derivative. Giving that inside function a temporary name makes the reverse chain rule easier to see.
+
+A particularly important pattern is the derivative of a function divided by the function itself. Its antiderivative is the natural logarithm of the absolute value of that function, plus a constant. The denominator must not vanish on the interval you are using.
+
+Consider the integral of x divided by x squared plus one. Let u be x squared plus one. Then d u equals two x times d x. The integrand contains only x times d x, so replace that piece by one half of d u. The transformed integral is one half times the integral of one over u.
+
+The integral of one over u is the natural logarithm of the absolute value of u. Substitute back to obtain one half times the logarithm of x squared plus one, plus C. The absolute value can be omitted here because x squared plus one is positive.
+
+That factor of one half is essential. Differentiate the proposed answer: the chain rule produces two x in the numerator, and the one half reduces it to x. You recover the original integrand.
+
+Substitution must replace the entire integral consistently. Do not leave an unexplained x alongside d u. At the desk, write the equation for d u before changing variables, and verify your final answer by differentiation.

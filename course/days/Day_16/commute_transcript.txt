@@ -1,0 +1,27 @@
+Day sixteen. Picard iteration and local existence.
+
+An initial-value problem can be written as an integral equation: the current value equals the starting value plus the integral of the rate from the starting input to the current input. The complication is that the rate may depend on the unknown function itself.
+
+Picard iteration starts with a simple guess and repeatedly substitutes the previous guess into that integral. Each new function is built from the previous function, not from itself. This is a sequence of approximations, not ordinary algebraic substitution into an explicit answer.
+
+Take y prime equals y with y at zero equal to one. The integral equation says y at x equals one plus the integral of y at t from zero to x. Begin with the constant guess y zero equal to one. Substituting that guess gives y one equal to one plus x. Substituting one plus t next gives y two equal to one plus x plus x squared over two. Another iteration adds x cubed over six.
+
+These polynomials are building the exponential series. A finite iterate is generally an approximation, not the exact solution. In this example the limit is e to the x.
+
+Existence and uniqueness theorems provide conditions under which an initial-value problem has a solution and whether that solution is locally unique. Continuity of the right side together with continuity of its partial derivative with respect to y near the initial point is one common sufficient condition for local uniqueness. It does not promise that a solution exists for every possible time; a solution can encounter a singularity later.
+
+At the desk, use a dummy integration variable such as t. Keep the iteration labels separate so you always integrate the previous approximation.
+
+Brief review. Answer each question before hearing the response.
+
+When forming the next Picard approximation, which function goes inside the integral?
+
+[PAUSE: 15 seconds]
+
+The previous approximation.
+
+Does a local existence and uniqueness result automatically guarantee a solution for all time?
+
+[PAUSE: 15 seconds]
+
+No. It guarantees a suitable interval near the initial point under its hypotheses, not unlimited continuation.

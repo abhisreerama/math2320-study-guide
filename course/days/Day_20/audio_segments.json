@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-20",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 338,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 186.0,
+    "actual_seconds": 166.255,
+    "spoken_seconds": 129.705
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty. Repeated and complex characteristic roots."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Two distinct real characteristic roots give two different exponential solutions. A repeated root does not give two independent functions merely by writing the same exponential twice. Instead, for a repeated root r, use e to the r x and x times e to the r x. The general solution is the quantity C one plus C two x, multiplied by e to the r x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For complex roots, write them as alpha plus or minus beta i. The real solution form is e to the alpha x times the quantity C one cosine of beta x plus C two sine of beta x. Alpha controls the exponential envelope. The magnitude of beta controls the oscillation frequency."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a worked example, take y double prime plus two y prime plus five y equals zero. The characteristic polynomial is r squared plus two r plus five. Completing the square gives the quantity r plus one squared equal to negative four, so the roots are negative one plus or minus two i."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The solution is e to the negative x times the quantity C one cosine of two x plus C two sine of two x. This is a decaying oscillation: the negative real part shrinks the envelope while the imaginary part produces sine and cosine."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "If the real part were positive, the envelope would grow. If it were zero, the oscillation would have a constant envelope. These observations are useful checks, but the actual solution still comes from the characteristic equation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, classify the root type before choosing a formula. Keep the exponential envelope separate from the sine and cosine arguments so their roles do not get mixed up."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What supplies the second independent function for a repeated root?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Multiply the exponential by x."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "For roots negative two plus or minus three i, what determines the decay envelope?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The real part, negative two. The envelope is e to the negative two x."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty. Repeated and complex characteristic roots."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Two distinct real characteristic roots give two different exponential solutions. A repeated root does not give two independent functions merely by writing the same exponential twice. Instead, for a repeated root r, use e to the r x and x times e to the r x. The general solution is the quantity C one plus C two x, multiplied by e to the r x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For complex roots, write them as alpha plus or minus beta i. The real solution form is e to the alpha x times the quantity C one cosine of beta x plus C two sine of beta x. Alpha controls the exponential envelope. The magnitude of beta controls the oscillation frequency."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a worked example, take y double prime plus two y prime plus five y equals zero. The characteristic polynomial is r squared plus two r plus five. Completing the square gives the quantity r plus one squared equal to negative four, so the roots are negative one plus or minus two i."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The solution is e to the negative x times the quantity C one cosine of two x plus C two sine of two x. This is a decaying oscillation: the negative real part shrinks the envelope while the imaginary part produces sine and cosine."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "If the real part were positive, the envelope would grow. If it were zero, the oscillation would have a constant envelope. These observations are useful checks, but the actual solution still comes from the characteristic equation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, classify the root type before choosing a formula. Keep the exponential envelope separate from the sine and cosine arguments so their roles do not get mixed up."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What supplies the second independent function for a repeated root?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Multiply the exponential by x."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "For roots negative two plus or minus three i, what determines the decay envelope?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The real part, negative two. The envelope is e to the negative two x."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 114.781,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.559,
+        "text": "Day twenty. Repeated and complex characteristic roots."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.209,
+        "duration_seconds": 24.885,
+        "text": "Two distinct real characteristic roots give two different exponential solutions. A repeated root does not give two independent functions merely by writing the same exponential twice. Instead, for a repeated root r, use e to the r x and x times e to the r x. The general solution is the quantity C one plus C two x, multiplied by e to the r x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 29.744,
+        "duration_seconds": 19.962,
+        "text": "For complex roots, write them as alpha plus or minus beta i. The real solution form is e to the alpha x times the quantity C one cosine of beta x plus C two sine of beta x. Alpha controls the exponential envelope. The magnitude of beta controls the oscillation frequency."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 50.357,
+        "duration_seconds": 19.53,
+        "text": "For a worked example, take y double prime plus two y prime plus five y equals zero. The characteristic polynomial is r squared plus two r plus five. Completing the square gives the quantity r plus one squared equal to negative four, so the roots are negative one plus or minus two i."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 70.537,
+        "duration_seconds": 16.181,
+        "text": "The solution is e to the negative x times the quantity C one cosine of two x plus C two sine of two x. This is a decaying oscillation: the negative real part shrinks the envelope while the imaginary part produces sine and cosine."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 87.368,
+        "duration_seconds": 14.724,
+        "text": "If the real part were positive, the envelope would grow. If it were zero, the oscillation would have a constant envelope. These observations are useful checks, but the actual solution still comes from the characteristic equation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 102.742,
+        "duration_seconds": 11.039,
+        "text": "At the desk, classify the root type before choosing a formula. Keep the exponential envelope separate from the sine and cosine arguments so their roles do not get mixed up."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 114.781,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 119.186,
+        "duration_seconds": 3.83,
+        "text": "What supplies the second independent function for a repeated root?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 123.016,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 138.016,
+        "duration_seconds": 2.044,
+        "text": "Multiply the exponential by x."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 141.06,
+        "duration_seconds": 5.372,
+        "text": "For roots negative two plus or minus three i, what determines the decay envelope?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 146.432,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 161.432,
+        "duration_seconds": 4.824,
+        "text": "The real part, negative two. The envelope is e to the negative two x."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.559,
+        "text": "Day twenty. Repeated and complex characteristic roots."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.209,
+        "duration_seconds": 24.885,
+        "text": "Two distinct real characteristic roots give two different exponential solutions. A repeated root does not give two independent functions merely by writing the same exponential twice. Instead, for a repeated root r, use e to the r x and x times e to the r x. The general solution is the quantity C one plus C two x, multiplied by e to the r x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 29.744,
+        "duration_seconds": 19.962,
+        "text": "For complex roots, write them as alpha plus or minus beta i. The real solution form is e to the alpha x times the quantity C one cosine of beta x plus C two sine of beta x. Alpha controls the exponential envelope. The magnitude of beta controls the oscillation frequency."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 50.357,
+        "duration_seconds": 19.53,
+        "text": "For a worked example, take y double prime plus two y prime plus five y equals zero. The characteristic polynomial is r squared plus two r plus five. Completing the square gives the quantity r plus one squared equal to negative four, so the roots are negative one plus or minus two i."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 70.537,
+        "duration_seconds": 16.181,
+        "text": "The solution is e to the negative x times the quantity C one cosine of two x plus C two sine of two x. This is a decaying oscillation: the negative real part shrinks the envelope while the imaginary part produces sine and cosine."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 87.368,
+        "duration_seconds": 14.724,
+        "text": "If the real part were positive, the envelope would grow. If it were zero, the oscillation would have a constant envelope. These observations are useful checks, but the actual solution still comes from the characteristic equation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 102.742,
+        "duration_seconds": 11.039,
+        "text": "At the desk, classify the root type before choosing a formula. Keep the exponential envelope separate from the sine and cosine arguments so their roles do not get mixed up."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 3.83,
+        "text": "What supplies the second independent function for a repeated root?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 8.235,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 23.235,
+        "duration_seconds": 2.044,
+        "text": "Multiply the exponential by x."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 26.278,
+        "duration_seconds": 5.372,
+        "text": "For roots negative two plus or minus three i, what determines the decay envelope?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 31.65,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 46.65,
+        "duration_seconds": 4.824,
+        "text": "The real part, negative two. The envelope is e to the negative two x."
+      }
+    ]
+  }
+}

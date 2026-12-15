@@ -1,0 +1,13 @@
+Day six. Reading and checking differential equations.
+
+A differential equation relates an unknown function to one or more of its derivatives. Its order is the highest derivative appearing. An equation containing y double prime but no higher derivative is second order.
+
+Linearity concerns the unknown function and its derivatives. They must appear to the first power, not multiplied together and not inside nonlinear operations. A coefficient can depend on x without making the equation nonlinear. For example, x times y prime is allowed in a linear equation. But y squared, or y times y prime, makes an equation nonlinear.
+
+For a first-order linear equation, the usual normalized form is y prime plus p of x times y equals q of x. The functions p and q are known. This form will matter when we introduce a solving method.
+
+To verify a proposed solution, you do not need to solve the equation from scratch. Differentiate the proposed function, substitute it and its derivatives into the equation, and check whether both sides agree throughout the relevant interval. Then test the initial condition separately.
+
+For example, suppose y is two times e to the three x, and the equation requires y prime to equal two y, with y at zero equal to two. Its derivative is six times e to the three x. But two y is four times e to the three x. The differential equation fails, even though substituting zero gives the required starting value.
+
+Passing the initial condition alone is not enough. At the desk, use two separate lines labeled equation check and initial-value check.

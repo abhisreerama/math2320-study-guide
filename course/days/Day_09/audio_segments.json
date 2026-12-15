@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-09",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 309,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 172.6,
+    "actual_seconds": 164.456,
+    "spoken_seconds": 127.906
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day nine. Partial fractions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A rational expression is a ratio of polynomials. Partial fractions rewrites some rational expressions as sums of simpler fractions. Those pieces are often easy to integrate, and the same algebra will later help with inverse Laplace transforms."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Start by factoring the denominator. For two distinct linear factors, propose one unknown constant over each factor. Clear the denominators, determine the constants, and check by recombining the fractions. If the numerator's degree is at least as large as the denominator's, polynomial division should come first."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Take one divided by the product of x and x plus one. Propose A over x plus B over x plus one. Multiplying by the full denominator gives the polynomial identity: one equals A times the quantity x plus one, plus B times x. Setting x to zero gives A equal to one. Setting x to negative one gives B equal to negative one."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The decomposition is therefore one over x minus one over x plus one. Integrating each term gives the logarithm of the absolute value of x minus the logarithm of the absolute value of x plus one, plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The original expression is undefined at zero and negative one. Substituting those values into the cleared polynomial identity is legitimate algebra, but it does not restore them to the original domain. Use the antiderivative on an interval that avoids both points."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, keep the denominator factored until you have chosen the decomposition. Recombining your fractions is a quick way to catch a wrong sign."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What should you do before choosing the partial-fraction form?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Check whether division is needed, then factor the denominator."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Do excluded denominator zeros become valid inputs after you clear denominators?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "No. They can help solve the polynomial identity, but the original expression is still undefined there."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day nine. Partial fractions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A rational expression is a ratio of polynomials. Partial fractions rewrites some rational expressions as sums of simpler fractions. Those pieces are often easy to integrate, and the same algebra will later help with inverse Laplace transforms."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Start by factoring the denominator. For two distinct linear factors, propose one unknown constant over each factor. Clear the denominators, determine the constants, and check by recombining the fractions. If the numerator's degree is at least as large as the denominator's, polynomial division should come first."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Take one divided by the product of x and x plus one. Propose A over x plus B over x plus one. Multiplying by the full denominator gives the polynomial identity: one equals A times the quantity x plus one, plus B times x. Setting x to zero gives A equal to one. Setting x to negative one gives B equal to negative one."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The decomposition is therefore one over x minus one over x plus one. Integrating each term gives the logarithm of the absolute value of x minus the logarithm of the absolute value of x plus one, plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The original expression is undefined at zero and negative one. Substituting those values into the cleared polynomial identity is legitimate algebra, but it does not restore them to the original domain. Use the antiderivative on an interval that avoids both points."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, keep the denominator factored until you have chosen the decomposition. Recombining your fractions is a quick way to catch a wrong sign."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What should you do before choosing the partial-fraction form?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Check whether division is needed, then factor the denominator."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Do excluded denominator zeros become valid inputs after you clear denominators?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "No. They can help solve the polynomial identity, but the original expression is still undefined there."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 110.417,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 1.97,
+        "text": "Day nine. Partial fractions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 2.62,
+        "duration_seconds": 16.093,
+        "text": "A rational expression is a ratio of polynomials. Partial fractions rewrites some rational expressions as sums of simpler fractions. Those pieces are often easy to integrate, and the same algebra will later help with inverse Laplace transforms."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 19.362,
+        "duration_seconds": 20.576,
+        "text": "Start by factoring the denominator. For two distinct linear factors, propose one unknown constant over each factor. Clear the denominators, determine the constants, and check by recombining the fractions. If the numerator's degree is at least as large as the denominator's, polynomial division should come first."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 40.589,
+        "duration_seconds": 24.099,
+        "text": "Take one divided by the product of x and x plus one. Propose A over x plus B over x plus one. Multiplying by the full denominator gives the polynomial identity: one equals A times the quantity x plus one, plus B times x. Setting x to zero gives A equal to one. Setting x to negative one gives B equal to negative one."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 65.338,
+        "duration_seconds": 15.338,
+        "text": "The decomposition is therefore one over x minus one over x plus one. Integrating each term gives the logarithm of the absolute value of x minus the logarithm of the absolute value of x plus one, plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 81.326,
+        "duration_seconds": 17.927,
+        "text": "The original expression is undefined at zero and negative one. Substituting those values into the cleared polynomial identity is legitimate algebra, but it does not restore them to the original domain. Use the antiderivative on an interval that avoids both points."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 99.903,
+        "duration_seconds": 9.515,
+        "text": "At the desk, keep the denominator factored until you have chosen the decomposition. Recombining your fractions is a quick way to catch a wrong sign."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 110.417,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 114.822,
+        "duration_seconds": 2.995,
+        "text": "What should you do before choosing the partial-fraction form?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 117.817,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 132.817,
+        "duration_seconds": 3.572,
+        "text": "Check whether division is needed, then factor the denominator."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 137.389,
+        "duration_seconds": 5.726,
+        "text": "Do excluded denominator zeros become valid inputs after you clear denominators?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 143.114,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 158.114,
+        "duration_seconds": 6.342,
+        "text": "No. They can help solve the polynomial identity, but the original expression is still undefined there."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 1.97,
+        "text": "Day nine. Partial fractions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 2.62,
+        "duration_seconds": 16.093,
+        "text": "A rational expression is a ratio of polynomials. Partial fractions rewrites some rational expressions as sums of simpler fractions. Those pieces are often easy to integrate, and the same algebra will later help with inverse Laplace transforms."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 19.362,
+        "duration_seconds": 20.576,
+        "text": "Start by factoring the denominator. For two distinct linear factors, propose one unknown constant over each factor. Clear the denominators, determine the constants, and check by recombining the fractions. If the numerator's degree is at least as large as the denominator's, polynomial division should come first."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 40.589,
+        "duration_seconds": 24.099,
+        "text": "Take one divided by the product of x and x plus one. Propose A over x plus B over x plus one. Multiplying by the full denominator gives the polynomial identity: one equals A times the quantity x plus one, plus B times x. Setting x to zero gives A equal to one. Setting x to negative one gives B equal to negative one."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 65.338,
+        "duration_seconds": 15.338,
+        "text": "The decomposition is therefore one over x minus one over x plus one. Integrating each term gives the logarithm of the absolute value of x minus the logarithm of the absolute value of x plus one, plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 81.326,
+        "duration_seconds": 17.927,
+        "text": "The original expression is undefined at zero and negative one. Substituting those values into the cleared polynomial identity is legitimate algebra, but it does not restore them to the original domain. Use the antiderivative on an interval that avoids both points."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 99.903,
+        "duration_seconds": 9.515,
+        "text": "At the desk, keep the denominator factored until you have chosen the decomposition. Recombining your fractions is a quick way to catch a wrong sign."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 2.995,
+        "text": "What should you do before choosing the partial-fraction form?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 7.399,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 22.399,
+        "duration_seconds": 3.572,
+        "text": "Check whether division is needed, then factor the denominator."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 26.971,
+        "duration_seconds": 5.726,
+        "text": "Do excluded denominator zeros become valid inputs after you clear denominators?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 32.697,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 47.697,
+        "duration_seconds": 6.342,
+        "text": "No. They can help solve the polynomial identity, but the original expression is still undefined there."
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+Day fourteen. Normalize first, then solve.
+
+The integrating-factor method begins before you calculate an exponential. You must first divide every term by the coefficient of y prime, on an interval where that coefficient is nonzero.
+
+For two y prime plus four y equals eight, division by two gives y prime plus two y equals four. The integrating factor is e to the two x, not e to the four x. Forgetting to divide the right side is another version of the same error.
+
+Variable coefficients are allowed in a linear equation. Consider x times y prime plus y equals x squared, with y at one equal to zero. Work on the interval x greater than zero. Divide by x to get y prime plus one over x times y equals x.
+
+The integral of one over x is log x on this interval, so an integrating factor is x. Multiplying through gives the derivative of x y equal to x squared. Integrate: x y equals x cubed over three plus C. Divide by x to obtain y equal to x squared over three plus C over x.
+
+At x equal to one, the initial condition gives zero equals one third plus C. Thus C is negative one third. The solution is x squared over three minus one over three x, on the positive interval.
+
+The original left side happened to be a product derivative already. Recognizing that can save time, but the normalization explains why it works and why the interval matters. At the desk, write the normalized equation as a separate line before identifying p.

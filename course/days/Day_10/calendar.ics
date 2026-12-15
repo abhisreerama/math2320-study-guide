@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320//Condensed and expanded v3//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - revised
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v3-day-10-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261223T073000
+DTEND;TZID=America/Chicago:20261223T073400
+SUMMARY:MATH 2320 | Day 10 | Commute (4 min): Separable equations: your fi
+ rst full solving method
+DESCRIPTION:DAY 10 | 2026-12-23 | CONDENSED LISTENING\nSeparable equations
+ : your first full solving method\nGOAL: Solve a separable first-order ini
+ tial-value problem and verify it.\n\nBudget: 4 minutes (estimated\, not p
+ added). Actual voice runtime may differ.\nOne explanation and worked exam
+ ple\; one brief two-question review. Every explicit pause is 15 seconds. 
+ No repeat loops.\n\nFull script: days/Day_10/commute_transcript.txt\nGene
+ ration segments: days/Day_10/audio_segments.json\nExpected generated audi
+ o: days/Day_10/audio/00_commute.mp3\nNo audio is included. Use the full l
+ esson OR teaching plus recall\, not all three.\n\nREVIEW:\nWhy check cons
+ tant solutions before dividing by a y-dependent factor?\nIn y equal to C 
+ times e to the three x\, which constant fixes the starting value at x equ
+ al to zero?\n\nQueue while parked. Skip recall when driving needs your at
+ tention.\nNo reading\, writing\, or screen interaction while driving.\nLo
+ cal viewer: START_HERE.html#day-10\nTimes are editable placeholders in Am
+ erica/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-10
+X-STUDY-LOCAL-PATH:days/Day_10
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-10-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261223T080000
+DTEND;TZID=America/Chicago:20261223T084100
+SUMMARY:MATH 2320 | Day 10 | Desk (41 min): Separable equations: your firs
+ t full solving method
+DESCRIPTION:DAY 10 | 2026-12-23 | DESK 41 MINUTES\nSeparable equations: yo
+ ur first full solving method\nGOAL: Solve a separable first-order initial
+ -value problem and verify it.\n\n15 min: Complete and check the original 
+ P questions first. On checkpoints\, work independently before revealing a
+ nswers.\n20 min: Attempt the four added X questions in order\, or use thi
+ s block to repair a missed core skill. Treat the set as a bank\, not a qu
+ ota.\n6 min: Check added solutions\, correct the first wrong step\, and r
+ etry one missed step without looking. Stop at the daily cap.\n\nCORE QUES
+ TIONS (P):\nD10-P01: Solve y'=2y\, y(0)=3.\nD10-P02: Solve y'=-y\, y(0)=4
+ .\n\nADDED QUESTION BANK (X):\nD10-X01: Solve y'=4y\, y(0)=2.\nD10-X02: S
+ olve y'=-2y\, y(1)=3.\nD10-X03: Solve y'=3xy\, y(0)=1.\nD10-X04: Solve y'
+ =2y\, y(0)=-3.\n\nGate: Mark each item independent\, repaired\, or not ye
+ t. A repaired item is progress but not an independent pass. Use the next 
+ review block for unresolved core errors. Additional X problems do not cou
+ nt toward the core gate.\n\nQuestions: days/Day_10/practice.md\nAnswers w
+ ith steps: days/Day_10/solutions.md\nLocal viewer: START_HERE.html#day-10
+ \nStop at the cap\; do not force every question. Repair a core gap before
+  optional preview work.\nThe listening and desk budgets sum to 45 minutes
+ . Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-10
+X-STUDY-LOCAL-PATH:days/Day_10
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

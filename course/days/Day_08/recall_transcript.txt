@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+Which derivative rule does integration by parts reverse?
+
+[PAUSE: 15 seconds]
+
+The product rule.
+
+For x times e to the x, why is x a useful choice for u?
+
+[PAUSE: 15 seconds]
+
+Differentiating x makes it one, so the remaining integral becomes simpler.

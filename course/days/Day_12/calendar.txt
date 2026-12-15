@@ -1,0 +1,48 @@
+DAY 12 | 2026-12-25 | CONDENSED LISTENING
+Consolidation day: foundations and separable equations
+GOAL: Repair one weak skill and complete a short mixed review without extending the time budget.
+
+Budget: 3 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_12/commute_transcript.txt
+Generation segments: days/Day_12/audio_segments.json
+Expected generated audio: days/Day_12/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+Which method is more direct for two x times e to the x squared?
+When checking a proposed solution, what should you do before choosing a solving method?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-12
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 12 | 2026-12-25 | DESK 42 MINUTES
+Consolidation day: foundations and separable equations
+GOAL: Repair one weak skill and complete a short mixed review without extending the time budget.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+7 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D12-P01: Solve y'=-2y, y(0)=5.
+D12-P02: Evaluate integral  3/(3x+2) dx.
+
+ADDED QUESTION BANK (X):
+D12-X01: Differentiate y=e^{-x^2}.
+D12-X02: Evaluate integral  4x/(2x^2+7) dx.
+D12-X03: Solve y'=3y, y(0)=4.
+D12-X04: Evaluate integral  xe^{3x} dx.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_12/practice.md
+Answers with steps: days/Day_12/solutions.md
+Local viewer: START_HERE.html#day-12
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

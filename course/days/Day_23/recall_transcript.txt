@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+What is three factorial?
+
+[PAUSE: 15 seconds]
+
+Six: three times two times one.
+
+Does a cubic Taylor polynomial equal the original exponential at every input?
+
+[PAUSE: 15 seconds]
+
+No. It is a finite approximation; equality with an infinite series is a separate convergence statement.

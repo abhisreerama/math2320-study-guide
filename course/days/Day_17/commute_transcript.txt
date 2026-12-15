@@ -1,0 +1,27 @@
+Day seventeen. Euler's method.
+
+An exact formula is not always available. Euler's method approximates a solution by taking short steps along the slope predicted by the differential equation. At the current point, evaluate the rate, multiply it by the step size, and add that estimated change to the current value.
+
+For y prime equal to f of x and y, the next y value is the current y value plus the step size times f evaluated at the current point. Advance x by the same step size. Ordinary Euler uses the old point's slope, not the slope at the endpoint you are trying to find.
+
+Take y prime equals y, starting at x zero with y equal to one, and use a step size of one tenth. The first slope is one. Multiply by one tenth and add to the starting value to get one point one. For the second step, use the updated slope one point one. Add one tenth of that to obtain one point two one at x equal to two tenths.
+
+The exact exponential is slightly larger in this example. Its slope increases during each step, while Euler holds the beginning slope fixed. This example does not mean Euler always underestimates; the error direction depends on the equation and solution.
+
+Smaller steps often improve the approximation for a well-behaved problem, but more steps mean more computations. Accuracy and stability still matter; an approximate value should not be presented as exact.
+
+At the desk, organize columns for x, y, slope, and change. Update the point only after computing the whole step, and avoid rounding until you need to report the final result.
+
+Brief review. Answer each question before hearing the response.
+
+Does ordinary Euler use the old point's slope or the new point's slope?
+
+[PAUSE: 15 seconds]
+
+The old point's slope.
+
+Why was the second slope one point one rather than one in the example?
+
+[PAUSE: 15 seconds]
+
+The approximate y value changed after the first step, and the rate depends on y.

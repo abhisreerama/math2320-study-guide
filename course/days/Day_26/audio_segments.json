@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-26",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 319,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 177.2,
+    "actual_seconds": 167.967,
+    "spoken_seconds": 131.417
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-six. Solving an initial-value problem with Laplace transforms."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The process is to transform the equation, solve algebraically for the transform of the unknown function, then invert the transform. Write Y of s for the transform of y of t. Keep that distinction clear throughout the calculation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Take y prime plus y equals two, with y at zero equal to zero. The derivative transforms to s Y minus the initial value. The y term transforms to Y, and the constant forcing transforms to two over s. Because the initial value is zero, the transformed equation is the quantity s plus one times Y equals two over s."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Divide to get Y equal to two divided by s times s plus one. Partial fractions rewrites it as two over s minus two over s plus one. Inverting term by term gives y equal to two minus two e to the negative t."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Check it in the original equation. The derivative is two e to the negative t. Adding y cancels the exponentials and leaves two. At zero, the solution is zero. The constant term is the equilibrium and the exponential term sets the starting point."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a nonzero initial value, do not drop it or change its sign accidentally. Write the complete derivative transform before simplifying. For a second derivative the rule includes both initial conditions: s squared Y minus s times y at zero minus y prime at zero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "This method uses the same algebra, exponential recognition, and initial-value checks already practiced. Today's goal is to follow one full transform-and-invert cycle. More difficult inverse transforms and discontinuous forcing can wait for the course."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why do partial fractions appear in a Laplace solution?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "They rewrite the rational transform into pieces with recognizable inverse transforms."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Where should the final answer be checked?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "In the original time-domain differential equation and its initial conditions."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-six. Solving an initial-value problem with Laplace transforms."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The process is to transform the equation, solve algebraically for the transform of the unknown function, then invert the transform. Write Y of s for the transform of y of t. Keep that distinction clear throughout the calculation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Take y prime plus y equals two, with y at zero equal to zero. The derivative transforms to s Y minus the initial value. The y term transforms to Y, and the constant forcing transforms to two over s. Because the initial value is zero, the transformed equation is the quantity s plus one times Y equals two over s."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Divide to get Y equal to two divided by s times s plus one. Partial fractions rewrites it as two over s minus two over s plus one. Inverting term by term gives y equal to two minus two e to the negative t."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Check it in the original equation. The derivative is two e to the negative t. Adding y cancels the exponentials and leaves two. At zero, the solution is zero. The constant term is the equilibrium and the exponential term sets the starting point."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a nonzero initial value, do not drop it or change its sign accidentally. Write the complete derivative transform before simplifying. For a second derivative the rule includes both initial conditions: s squared Y minus s times y at zero minus y prime at zero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "This method uses the same algebra, exponential recognition, and initial-value checks already practiced. Today's goal is to follow one full transform-and-invert cycle. More difficult inverse transforms and discontinuous forcing can wait for the course."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why do partial fractions appear in a Laplace solution?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "They rewrite the rational transform into pieces with recognizable inverse transforms."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Where should the final answer be checked?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "In the original time-domain differential equation and its initial conditions."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 117.033,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 4.984,
+        "text": "Day twenty-six. Solving an initial-value problem with Laplace transforms."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 5.634,
+        "duration_seconds": 15.508,
+        "text": "The process is to transform the equation, solve algebraically for the transform of the unknown function, then invert the transform. Write Y of s for the transform of y of t. Keep that distinction clear throughout the calculation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 21.792,
+        "duration_seconds": 23.521,
+        "text": "Take y prime plus y equals two, with y at zero equal to zero. The derivative transforms to s Y minus the initial value. The y term transforms to Y, and the constant forcing transforms to two over s. Because the initial value is zero, the transformed equation is the quantity s plus one times Y equals two over s."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 45.963,
+        "duration_seconds": 15.726,
+        "text": "Divide to get Y equal to two divided by s times s plus one. Partial fractions rewrites it as two over s minus two over s plus one. Inverting term by term gives y equal to two minus two e to the negative t."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 62.339,
+        "duration_seconds": 16.378,
+        "text": "Check it in the original equation. The derivative is two e to the negative t. Adding y cancels the exponentials and leaves two. At zero, the solution is zero. The constant term is the equilibrium and the exponential term sets the starting point."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 79.368,
+        "duration_seconds": 18.956,
+        "text": "For a nonzero initial value, do not drop it or change its sign accidentally. Write the complete derivative transform before simplifying. For a second derivative the rule includes both initial conditions: s squared Y minus s times y at zero minus y prime at zero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 98.974,
+        "duration_seconds": 17.06,
+        "text": "This method uses the same algebra, exponential recognition, and initial-value checks already practiced. Today's goal is to follow one full transform-and-invert cycle. More difficult inverse transforms and discontinuous forcing can wait for the course."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 117.033,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 121.438,
+        "duration_seconds": 3.151,
+        "text": "Why do partial fractions appear in a Laplace solution?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 124.589,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 139.589,
+        "duration_seconds": 5.544,
+        "text": "They rewrite the rational transform into pieces with recognizable inverse transforms."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 146.133,
+        "duration_seconds": 1.776,
+        "text": "Where should the final answer be checked?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 147.909,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 162.909,
+        "duration_seconds": 5.058,
+        "text": "In the original time-domain differential equation and its initial conditions."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 4.984,
+        "text": "Day twenty-six. Solving an initial-value problem with Laplace transforms."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 5.634,
+        "duration_seconds": 15.508,
+        "text": "The process is to transform the equation, solve algebraically for the transform of the unknown function, then invert the transform. Write Y of s for the transform of y of t. Keep that distinction clear throughout the calculation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 21.792,
+        "duration_seconds": 23.521,
+        "text": "Take y prime plus y equals two, with y at zero equal to zero. The derivative transforms to s Y minus the initial value. The y term transforms to Y, and the constant forcing transforms to two over s. Because the initial value is zero, the transformed equation is the quantity s plus one times Y equals two over s."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 45.963,
+        "duration_seconds": 15.726,
+        "text": "Divide to get Y equal to two divided by s times s plus one. Partial fractions rewrites it as two over s minus two over s plus one. Inverting term by term gives y equal to two minus two e to the negative t."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 62.339,
+        "duration_seconds": 16.378,
+        "text": "Check it in the original equation. The derivative is two e to the negative t. Adding y cancels the exponentials and leaves two. At zero, the solution is zero. The constant term is the equilibrium and the exponential term sets the starting point."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 79.368,
+        "duration_seconds": 18.956,
+        "text": "For a nonzero initial value, do not drop it or change its sign accidentally. Write the complete derivative transform before simplifying. For a second derivative the rule includes both initial conditions: s squared Y minus s times y at zero minus y prime at zero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 98.974,
+        "duration_seconds": 17.06,
+        "text": "This method uses the same algebra, exponential recognition, and initial-value checks already practiced. Today's goal is to follow one full transform-and-invert cycle. More difficult inverse transforms and discontinuous forcing can wait for the course."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 3.151,
+        "text": "Why do partial fractions appear in a Laplace solution?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 7.556,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 22.556,
+        "duration_seconds": 5.544,
+        "text": "They rewrite the rational transform into pieces with recognizable inverse transforms."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 29.099,
+        "duration_seconds": 1.776,
+        "text": "Where should the final answer be checked?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 30.875,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 45.875,
+        "duration_seconds": 5.058,
+        "text": "In the original time-domain differential equation and its initial conditions."
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+DAY 11 | 2026-12-24 | CONDENSED LISTENING
+Separable equations: domains and equilibrium solutions
+GOAL: Keep lost equilibria and identify the solution interval containing the initial point.
+
+Budget: 4 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_11/commute_transcript.txt
+Generation segments: days/Day_11/audio_segments.json
+Expected generated audio: days/Day_11/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+For y equal to one over one minus x, which finite input blocks the interval containing zero?
+How do you find constant solutions of y prime equals a function of y?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-11
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 11 | 2026-12-24 | DESK 41 MINUTES
+Separable equations: domains and equilibrium solutions
+GOAL: Keep lost equilibria and identify the solution interval containing the initial point.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+6 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D11-P01: Solve y'=xy, y(0)=2.
+D11-P02: Find all constant solutions of y'=y(1-y).
+
+ADDED QUESTION BANK (X):
+D11-X01: Solve y'=y^2, y(0)=2, giving the maximal interval containing 0.
+D11-X02: Find all equilibrium solutions of y'=y(3-y).
+D11-X03: Solve y'=x(y-1), y(0)=3.
+D11-X04: Solve y'=y^2, y(0)=0.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_11/practice.md
+Answers with steps: days/Day_11/solutions.md
+Local viewer: START_HERE.html#day-11
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

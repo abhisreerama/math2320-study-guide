@@ -1,0 +1,389 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-10",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 330,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 182.3,
+    "actual_seconds": 170.19,
+    "spoken_seconds": 132.99
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day ten. Separable differential equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "An equation is separable when its right side can be written as a function of the independent variable times a function of the unknown function. You can then arrange the equation so that the y-dependent part is integrated with respect to y and the x-dependent part with respect to x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Before dividing by a function of y, check whether that function can be zero. Those zeros may give constant solutions that would otherwise be lost."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a worked example, solve y prime equals three y, starting with y at zero equal to two. The zero function solves the rate equation, but it does not meet this initial condition. For a nonzero solution, divide by y and write d y over y equals three d x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Integrating gives the logarithm of the absolute value of y equals three x plus a constant. Exponentiating leads to y equal to C times e to the three x. The constant absorbs both magnitude and sign. At zero, the exponential is one, so C equals two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "To verify, differentiate two times e to the three x. The result is six times that exponential, which is also three times y. The initial-value check also passes."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "This method explains exponential growth and decay rather than merely guessing an exponential answer. A positive proportionality constant produces growth in magnitude for a nonzero solution as x increases; a negative one produces decay toward zero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, follow the sequence: check constant solutions, separate, integrate, apply the initial value, and verify. Do not treat the separation step as permission to divide by zero."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why check constant solutions before dividing by a y-dependent factor?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Division could discard a solution for which that factor is zero."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "In y equal to C times e to the three x, which constant fixes the starting value at x equal to zero?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "C does, because the exponential equals one at zero."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day ten. Separable differential equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "An equation is separable when its right side can be written as a function of the independent variable times a function of the unknown function. You can then arrange the equation so that the y-dependent part is integrated with respect to y and the x-dependent part with respect to x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Before dividing by a function of y, check whether that function can be zero. Those zeros may give constant solutions that would otherwise be lost."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a worked example, solve y prime equals three y, starting with y at zero equal to two. The zero function solves the rate equation, but it does not meet this initial condition. For a nonzero solution, divide by y and write d y over y equals three d x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Integrating gives the logarithm of the absolute value of y equals three x plus a constant. Exponentiating leads to y equal to C times e to the three x. The constant absorbs both magnitude and sign. At zero, the exponential is one, so C equals two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "To verify, differentiate two times e to the three x. The result is six times that exponential, which is also three times y. The initial-value check also passes."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "This method explains exponential growth and decay rather than merely guessing an exponential answer. A positive proportionality constant produces growth in magnitude for a nonzero solution as x increases; a negative one produces decay toward zero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, follow the sequence: check constant solutions, separate, integrate, apply the initial value, and verify. Do not treat the separation step as permission to divide by zero."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why check constant solutions before dividing by a y-dependent factor?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Division could discard a solution for which that factor is zero."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "In y equal to C times e to the three x, which constant fixes the starting value at x equal to zero?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "C does, because the exponential equals one at zero."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 115.697,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.726,
+        "text": "Day ten. Separable differential equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.376,
+        "duration_seconds": 18.181,
+        "text": "An equation is separable when its right side can be written as a function of the independent variable times a function of the unknown function. You can then arrange the equation so that the y-dependent part is integrated with respect to y and the x-dependent part with respect to x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 22.207,
+        "duration_seconds": 9.415,
+        "text": "Before dividing by a function of y, check whether that function can be zero. Those zeros may give constant solutions that would otherwise be lost."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 32.272,
+        "duration_seconds": 18.791,
+        "text": "For a worked example, solve y prime equals three y, starting with y at zero equal to two. The zero function solves the rate equation, but it does not meet this initial condition. For a nonzero solution, divide by y and write d y over y equals three d x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 51.713,
+        "duration_seconds": 18.88,
+        "text": "Integrating gives the logarithm of the absolute value of y equals three x plus a constant. Exponentiating leads to y equal to C times e to the three x. The constant absorbs both magnitude and sign. At zero, the exponential is one, so C equals two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 71.243,
+        "duration_seconds": 11.847,
+        "text": "To verify, differentiate two times e to the three x. The result is six times that exponential, which is also three times y. The initial-value check also passes."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 83.74,
+        "duration_seconds": 17.639,
+        "text": "This method explains exponential growth and decay rather than merely guessing an exponential answer. A positive proportionality constant produces growth in magnitude for a nonzero solution as x increases; a negative one produces decay toward zero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 102.029,
+        "duration_seconds": 12.668,
+        "text": "At the desk, follow the sequence: check constant solutions, separate, integrate, apply the initial value, and verify. Do not treat the separation step as permission to divide by zero."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 115.697,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 120.101,
+        "duration_seconds": 4.611,
+        "text": "Why check constant solutions before dividing by a y-dependent factor?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 124.712,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 139.712,
+        "duration_seconds": 3.948,
+        "text": "Division could discard a solution for which that factor is zero."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 144.661,
+        "duration_seconds": 7.104,
+        "text": "In y equal to C times e to the three x, which constant fixes the starting value at x equal to zero?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 151.765,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 166.765,
+        "duration_seconds": 3.426,
+        "text": "C does, because the exponential equals one at zero."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.726,
+        "text": "Day ten. Separable differential equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.376,
+        "duration_seconds": 18.181,
+        "text": "An equation is separable when its right side can be written as a function of the independent variable times a function of the unknown function. You can then arrange the equation so that the y-dependent part is integrated with respect to y and the x-dependent part with respect to x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 22.207,
+        "duration_seconds": 9.415,
+        "text": "Before dividing by a function of y, check whether that function can be zero. Those zeros may give constant solutions that would otherwise be lost."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 32.272,
+        "duration_seconds": 18.791,
+        "text": "For a worked example, solve y prime equals three y, starting with y at zero equal to two. The zero function solves the rate equation, but it does not meet this initial condition. For a nonzero solution, divide by y and write d y over y equals three d x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 51.713,
+        "duration_seconds": 18.88,
+        "text": "Integrating gives the logarithm of the absolute value of y equals three x plus a constant. Exponentiating leads to y equal to C times e to the three x. The constant absorbs both magnitude and sign. At zero, the exponential is one, so C equals two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 71.243,
+        "duration_seconds": 11.847,
+        "text": "To verify, differentiate two times e to the three x. The result is six times that exponential, which is also three times y. The initial-value check also passes."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 83.74,
+        "duration_seconds": 17.639,
+        "text": "This method explains exponential growth and decay rather than merely guessing an exponential answer. A positive proportionality constant produces growth in magnitude for a nonzero solution as x increases; a negative one produces decay toward zero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 102.029,
+        "duration_seconds": 12.668,
+        "text": "At the desk, follow the sequence: check constant solutions, separate, integrate, apply the initial value, and verify. Do not treat the separation step as permission to divide by zero."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 4.611,
+        "text": "Why check constant solutions before dividing by a y-dependent factor?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 9.016,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 24.016,
+        "duration_seconds": 3.948,
+        "text": "Division could discard a solution for which that factor is zero."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 28.964,
+        "duration_seconds": 7.104,
+        "text": "In y equal to C times e to the three x, which constant fixes the starting value at x equal to zero?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 36.068,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 51.068,
+        "duration_seconds": 3.426,
+        "text": "C does, because the exponential equals one at zero."
+      }
+    ]
+  }
+}

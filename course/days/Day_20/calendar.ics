@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320//Condensed and expanded v3//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - revised
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v3-day-20-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270102T073000
+DTEND;TZID=America/Chicago:20270102T073400
+SUMMARY:MATH 2320 | Day 20 | Commute (4 min): Repeated roots and complex r
+ oots
+DESCRIPTION:DAY 20 | 2027-01-02 | CONDENSED LISTENING\nRepeated roots and 
+ complex roots\nGOAL: Write the correct two-function solution form for eac
+ h quadratic root pattern.\n\nBudget: 4 minutes (estimated\, not padded). 
+ Actual voice runtime may differ.\nOne explanation and worked example\; on
+ e brief two-question review. Every explicit pause is 15 seconds. No repea
+ t loops.\n\nFull script: days/Day_20/commute_transcript.txt\nGeneration s
+ egments: days/Day_20/audio_segments.json\nExpected generated audio: days/
+ Day_20/audio/00_commute.mp3\nNo audio is included. Use the full lesson OR
+  teaching plus recall\, not all three.\n\nREVIEW:\nWhat supplies the seco
+ nd independent function for a repeated root?\nFor roots negative two plus
+  or minus three i\, what determines the decay envelope?\n\nQueue while pa
+ rked. Skip recall when driving needs your attention.\nNo reading\, writin
+ g\, or screen interaction while driving.\nLocal viewer: START_HERE.html#d
+ ay-20\nTimes are editable placeholders in America/Chicago. Relative paths
+  are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-20
+X-STUDY-LOCAL-PATH:days/Day_20
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-20-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20270102T080000
+DTEND;TZID=America/Chicago:20270102T084100
+SUMMARY:MATH 2320 | Day 20 | Desk (41 min): Repeated roots and complex roo
+ ts
+DESCRIPTION:DAY 20 | 2027-01-02 | DESK 41 MINUTES\nRepeated roots and comp
+ lex roots\nGOAL: Write the correct two-function solution form for each qu
+ adratic root pattern.\n\n15 min: Complete and check the original P questi
+ ons first. On checkpoints\, work independently before revealing answers.\
+ n20 min: Attempt the four added X questions in order\, or use this block 
+ to repair a missed core skill. Treat the set as a bank\, not a quota.\n6 
+ min: Check added solutions\, correct the first wrong step\, and retry one
+  missed step without looking. Stop at the daily cap.\n\nCORE QUESTIONS (P
+ ):\nD20-P01: Find the general solution of y''-4y'+4y=0.\nD20-P02: Find th
+ e general solution of y''+9y=0.\n\nADDED QUESTION BANK (X):\nD20-X01: Fin
+ d the general solution of y''+6y'+9y=0.\nD20-X02: Find the general soluti
+ on of y''+4y'+13y=0.\nD20-X03: Solve y''-2y'+y=0\, y(0)=1\, y'(0)=0.\nD20
+ -X04: For characteristic roots 2+/- i\, describe the forward-time envelop
+ e of nonzero real solutions.\n\nGate: Mark each item independent\, repair
+ ed\, or not yet. A repaired item is progress but not an independent pass.
+  Use the next review block for unresolved core errors. Additional X probl
+ ems do not count toward the core gate.\n\nQuestions: days/Day_20/practice
+ .md\nAnswers with steps: days/Day_20/solutions.md\nLocal viewer: START_HE
+ RE.html#day-20\nStop at the cap\; do not force every question. Repair a c
+ ore gap before optional preview work.\nThe listening and desk budgets sum
+  to 45 minutes. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-20
+X-STUDY-LOCAL-PATH:days/Day_20
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

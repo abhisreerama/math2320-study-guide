@@ -1,0 +1,48 @@
+DAY 24 | 2027-01-06 | CONDENSED LISTENING
+Preview: a series solution by matching coefficients
+GOAL: Derive a simple coefficient recurrence and use an initial value to start it.
+
+Budget: 4 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_24/commute_transcript.txt
+Generation segments: days/Day_24/audio_segments.json
+Expected generated audio: days/Day_24/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+If y begins a zero plus a one x plus a two x squared, what is y double prime at zero?
+What does the initial condition y at zero equal to three tell you immediately?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-24
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 24 | 2027-01-06 | DESK 41 MINUTES
+Preview: a series solution by matching coefficients
+GOAL: Derive a simple coefficient recurrence and use an initial value to start it.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+6 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D24-P01: Find the terms through x^3 for y'=2y, y(0)=1.
+D24-P02: If y=a_0+a_1x+a_2x^2+... and y'(0)=3, what is a_1?
+
+ADDED QUESTION BANK (X):
+D24-X01: Find the terms through x^3 in the power-series solution of y'=3y, y(0)=2.
+D24-X02: If y=a_0+a_1x+a_2x^2+... and y''(0)=8, find a_2.
+D24-X03: Derive the coefficient recurrence for a power-series solution of y'=xy about zero.
+D24-X04: Find the terms through x^3 for y''+y=0, y(0)=1, y'(0)=2.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_24/practice.md
+Answers with steps: days/Day_24/solutions.md
+Local viewer: START_HERE.html#day-24
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

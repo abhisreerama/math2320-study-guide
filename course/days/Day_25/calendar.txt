@@ -1,0 +1,48 @@
+DAY 25 | 2027-01-07 | CONDENSED LISTENING
+Laplace transforms and improper integrals
+GOAL: Understand the transform as a weighted improper integral and use three basic pairs.
+
+Budget: 3 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_25/commute_transcript.txt
+Generation segments: days/Day_25/audio_segments.json
+Expected generated audio: days/Day_25/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+For the transform of e to the three t, what real condition on s ensures convergence?
+What initial-value term appears in the transform of y prime?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-25
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 25 | 2027-01-07 | DESK 42 MINUTES
+Laplace transforms and improper integrals
+GOAL: Understand the transform as a weighted improper integral and use three basic pairs.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+7 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D25-P01: Evaluate integral _0^infinity e^{-3t} dt.
+D25-P02: Find Laplace{3+2e^{-t}}.
+
+ADDED QUESTION BANK (X):
+D25-X01: Evaluate integral _0^{infinity}e^{-5t} dt.
+D25-X02: Find Laplace{4e^{2t}} and its real convergence condition.
+D25-X03: Find Laplace{2t+5} and its real convergence condition.
+D25-X04: Determine whether integral _0^{infinity}e^t dt converges.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_25/practice.md
+Answers with steps: days/Day_25/solutions.md
+Local viewer: START_HERE.html#day-25
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

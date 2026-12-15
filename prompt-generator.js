@@ -45,40 +45,54 @@ window.generateStudyPrompt = function generateStudyPrompt({
   ];
   const angle = angles[variant % angles.length];
 
+  const coreProblems = day.practice.filter((p) => p.group !== 'additional');
+  const extraProblems = day.practice.filter((p) => p.group === 'additional');
+
   // Build dynamic learner status block if enabled
   const progressLines = [];
   if (includeProgress && record) {
-    const ind = [];
-    const rep = [];
-    const notYet = [];
-    for (const p of day.practice) {
+    const coreInd = [];
+    const coreRep = [];
+    const coreNotYet = [];
+    const extraRepOrMiss = [];
+    let extraIndCount = 0;
+    for (const p of coreProblems) {
       const status = record.answers?.[p.id] || 'unattempted';
-      if (status === 'independent') ind.push(`${p.id} (${p.skill_id})`);
-      else if (status === 'repaired') rep.push(`${p.id} (${p.skill_id}: ${p.prompt})`);
-      else if (status === 'not_yet') notYet.push(`${p.id} (${p.skill_id}: ${p.prompt})`);
+      if (status === 'independent') coreInd.push(`${p.id} (${p.skill_id})`);
+      else if (status === 'repaired') coreRep.push(`${p.id} (${p.skill_id}: ${p.prompt})`);
+      else if (status === 'not_yet') coreNotYet.push(`${p.id} (${p.skill_id}: ${p.prompt})`);
     }
-    if (ind.length) progressLines.push(`- Already solved independently today: ${ind.join(', ')}`);
-    if (rep.length) progressLines.push(`- Needed a hint/repair today (needs fresh independent reps): ${rep.join('; ')}`);
-    if (notYet.length) progressLines.push(`- Not yet correct today (highest priority): ${notYet.join('; ')}`);
+    for (const p of extraProblems) {
+      const status = record.answers?.[p.id] || 'unattempted';
+      if (status === 'independent') extraIndCount += 1;
+      else if (status === 'repaired' || status === 'not_yet') extraRepOrMiss.push(`${p.id} (${p.skill_id})`);
+    }
+    if (coreInd.length) progressLines.push(`- Core (gate) solved independently: ${coreInd.join(', ')}`);
+    if (coreRep.length) progressLines.push(`- Core (gate) needed hint/repair (needs fresh independent reps): ${coreRep.join('; ')}`);
+    if (coreNotYet.length) progressLines.push(`- Core (gate) NOT YET correct (highest priority — extra problems cannot replace missed core skills): ${coreNotYet.join('; ')}`);
+    if (extraIndCount) progressLines.push(`- Additional practice bank: ${extraIndCount}/${extraProblems.length} solved independently`);
+    if (extraRepOrMiss.length) progressLines.push(`- Additional bank items flagged for retry: ${extraRepOrMiss.join(', ')}`);
     if (record.error_note && record.error_note.trim()) {
       progressLines.push(`- My error log note: "${record.error_note.trim()}"`);
     }
 
-    // Check prerequisite days for unresolved gaps
+    // Check prerequisite days for unresolved core gaps
     if (day.prerequisite_day_ids && day.prerequisite_day_ids.length && allDays && allRecords) {
       const weakPrereqs = [];
       for (const pid of day.prerequisite_day_ids) {
         const pd = allDays.find((d) => d.id === pid);
         const pr = allRecords[pid];
         if (!pd || !pr) continue;
-        const missed = pd.practice.some((q) => {
-          const s = pr.answers?.[q.id];
-          return s === 'not_yet' || s === 'repaired';
-        });
+        const missed = pd.practice
+          .filter((q) => q.group !== 'additional')
+          .some((q) => {
+            const s = pr.answers?.[q.id];
+            return s === 'not_yet' || s === 'repaired';
+          });
         if (missed) weakPrereqs.push(`Day ${String(pd.number).padStart(2, '0')} (${pd.title})`);
       }
       if (weakPrereqs.length) {
-        progressLines.push(`- Earlier prerequisite days with flagged repairs: ${weakPrereqs.join(', ')}`);
+        progressLines.push(`- Earlier prerequisite days with flagged core repairs: ${weakPrereqs.join(', ')}`);
       }
     }
   }
@@ -135,8 +149,8 @@ window.generateStudyPrompt = function generateStudyPrompt({
     lines.push('4. Isolate the exact FIRST step that breaks down (rule choice vs. sign/constant vs. algebra) and give me 2 targeted micro-reps on just that bottleneck.');
     lines.push('5. Distinguish clearly whether I solved each rep independently or needed a hint.');
   } else if (mode === 'quiz') {
-    const count = Math.max(3, day.practice.length);
-    lines.push(`1. Run a closed-notes mini checkpoint with ${count} original problems covering today's objective (${day.gate.type === 'checkpoint' ? 'matching a formal checkpoint gate' : 'testing independent execution'}).`);
+    const count = Math.max(3, coreProblems.length);
+    lines.push(`1. Run a closed-notes mini checkpoint with ${count} original problems covering today's core objective (${day.gate.type === 'checkpoint' ? 'matching a formal core checkpoint gate' : 'testing independent execution'}).`);
     lines.push(`2. ${difficultyGuidance}`);
     lines.push('3. Present all problems upfront with NO hints and NO solutions yet, and tell me to reply with my full attempts.');
     lines.push('4. Grade each response strictly as Independent (correct method + result on first try), Repaired (needed nudge), or Not Yet. Identify the first wrong step on any missed item and recommend one concrete repair drill.');
@@ -144,7 +158,7 @@ window.generateStudyPrompt = function generateStudyPrompt({
 
   if (shortSession) {
     lines.push('');
-    lines.push('Constraint: Keep your replies concise and scannable so we can finish this practice block within a focused 15-minute desk session.');
+    lines.push('Constraint: Keep your replies concise and scannable so we fit cleanly inside a focused 20-minute additional practice block (within my 45-minute daily cap).');
   }
 
   lines.push('');

@@ -1,0 +1,248 @@
+{
+  "number": 2,
+  "id": "day-02",
+  "date": "2026-12-15",
+  "title": "Chain rule for logarithms and nested functions",
+  "stage": "Foundation",
+  "zill": "Calculus bridge; prepares Chapters 1-2",
+  "objective": "Recognize an outside and an inside function, including logarithms.",
+  "concept": "A composition means that one operation is performed inside another. In the logarithm of x squared plus one, the inside is x squared plus one and the outside is the natural logarithm. The chain rule differentiates the outside with respect to its input and then multiplies by the derivative of the inside. Naming the pieces is often more important than doing the arithmetic.\n\nFor the natural logarithm of a positive input, the outside derivative is one divided by that input. With a changing input, the whole derivative is the derivative of the inside divided by the inside. The same formula holds for the logarithm of the absolute value of a nonzero differentiable input, on an interval where it does not vanish. The absolute value is a domain safeguard, not decoration.\n\nFor an exponential with a nonlinear exponent, the inside derivative need not be a constant. In e to the x squared, the new multiplier is two x. Keeping only the exponential would ignore the changing speed of its exponent. The same chain rule also applies to a power of a whole expression, such as the square of three x plus one.\n\nDo not confuse a composition with a product. An exponential of x squared is a composition; x times an exponential is a product. Tomorrow you will handle products explicitly. Today build the habit of asking what operation is being done last. That last operation is the outside function.\n\nThe logarithm derivative will become an integration recognition pattern in two days. A numerator that is the derivative of the denominator is a signal that the antiderivative may be a logarithm. Today derive that pattern rather than memorize an isolated trick.",
+  "rules": [
+    "\\frac{d}{dx}\\ln|g(x)|=\\frac{g'(x)}{g(x)}\\quad(g(x)\\ne0)",
+    "\\frac{d}{dx}[g(x)]^n=n[g(x)]^{n-1}g'(x)"
+  ],
+  "example": {
+    "prompt": "Differentiate $y=\\ln(x^2+1)$.",
+    "steps": [
+      "The input is $u=x^2+1$ and $u'=2x$.",
+      "The outside derivative is $1/u$.",
+      "$y'=(1/u)u'=2x/(x^2+1)$. The input is positive for every real $x$."
+    ]
+  },
+  "spoken_example": "Consider the logarithm of x squared plus one. Imagine replacing the whole input by the letter u. The outside is simply log u, whose derivative with respect to u is one over u. Now restore the actual input and multiply by its derivative, two x. The result is two x over x squared plus one. The numerator is not arbitrary; it came from differentiating the denominator. For comparison, the derivative of e to the x squared is two x times e to the x squared. Both problems use the same inside derivative but different outside rules. That comparison is the point of today's lesson.",
+  "checks": [
+    {
+      "question": "In the logarithm of three x plus two, what derivative goes in the numerator?",
+      "answer": "Three, because three is the derivative of the input."
+    },
+    {
+      "question": "For e to the x cubed, what extra multiplier does the chain rule require?",
+      "answer": "Three x squared, the derivative of the exponent."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Differentiate $y=e^{x^2}$.",
+      "answer": "$y'=2xe^{x^2}$.",
+      "steps": [
+        "Inside: $x^2$; inside derivative: $2x$.",
+        "Multiply the unchanged exponential by $2x$."
+      ],
+      "hint": "The inner derivative is not a constant.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 5,
+      "id": "D02-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Differentiate $y=\\ln(x^2+9)$.",
+      "answer": "$y'=2x/(x^2+9)$.",
+      "steps": [
+        "Use $g'/g$ with $g=x^2+9$.",
+        "$g'=2x$, and $x^2+9>0$ for all real $x$."
+      ],
+      "hint": "Differentiate the input, then divide by the input.",
+      "skill_id": "chain-log",
+      "estimated_minutes": 5,
+      "id": "D02-P02",
+      "group": "core"
+    },
+    {
+      "id": "D02-X01",
+      "prompt": "Differentiate $y=e^{3x^2}$.",
+      "answer": "$y'=6xe^{3x^2}$.",
+      "steps": [
+        "$g(x)=3x^2$, so $g'(x)=6x$.",
+        "Multiply the unchanged exponential by $6x$."
+      ],
+      "hint": "The inner derivative depends on x.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D02-X02",
+      "prompt": "Differentiate $y=\\ln(5x+2)$ on its real domain.",
+      "answer": "$y'=5/(5x+2)$ for $x>-2/5$.",
+      "steps": [
+        "For a real logarithm, $5x+2>0$.",
+        "Use the inside derivative divided by the inside: $5/(5x+2)$."
+      ],
+      "hint": "Check the logarithm input before applying its derivative rule.",
+      "skill_id": "chain-log",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D02-X03",
+      "prompt": "Differentiate $y=(2x-1)^4$.",
+      "answer": "$y'=8(2x-1)^3$.",
+      "steps": [
+        "Differentiate the outside fourth power: $4(2x-1)^3$.",
+        "Multiply by the inner derivative $2$."
+      ],
+      "hint": "The power applies to the whole expression.",
+      "skill_id": "chain-power",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D02-X04",
+      "prompt": "Differentiate $y=\\ln(1+e^{2x})$.",
+      "answer": "$y'=2e^{2x}/(1+e^{2x})$.",
+      "steps": [
+        "Use $g'/g$ with $g=1+e^{2x}$.",
+        "The inner derivative is $2e^{2x}$.",
+        "The logarithm input is positive for every real $x$."
+      ],
+      "hint": "The numerator needs the exponential chain rule as well.",
+      "skill_id": "chain-log",
+      "estimated_minutes": 5,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Keeping the outside derivative but forgetting the inside derivative changes the answer.",
+  "repair": {
+    "prompt": "Differentiate $\\ln(3x)$ for $x>0$.",
+    "answer": "$3/(3x)=1/x$.",
+    "action": "Write the unsimplified chain-rule expression before simplifying."
+  },
+  "retrieval_from_days": [
+    1
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-01"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D02-P01",
+      "D02-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-calculus"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 313,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 174.5,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_02/audio/00_commute.mp3",
+      "duration_seconds": 159.289,
+      "estimated_duration_seconds": 174.5,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_02/audio/01_teaching.mp3",
+      "duration_seconds": 107.607,
+      "estimated_duration_seconds": 119.5,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_02/audio/02_recall.mp3",
+      "duration_seconds": 50.682,
+      "estimated_duration_seconds": 54.9,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 123.39,
+    "review_start_seconds": 108.607
+  },
+  "folder": "days/Day_02",
+  "assets": {
+    "lesson": "days/Day_02/lesson.md",
+    "practice": "days/Day_02/practice.md",
+    "solutions": "days/Day_02/solutions.md",
+    "repair": "days/Day_02/repair.md",
+    "calendar": "days/Day_02/calendar.ics",
+    "calendar_text": "days/Day_02/calendar.txt",
+    "transcript": "days/Day_02/commute_transcript.txt",
+    "audio_segments": "days/Day_02/audio_segments.json",
+    "teaching_transcript": "days/Day_02/teaching_transcript.txt",
+    "recall_transcript": "days/Day_02/recall_transcript.txt",
+    "additional_practice": "days/Day_02/additional_practice.md",
+    "additional_solutions": "days/Day_02/additional_solutions.md",
+    "core_practice": "days/Day_02/core_practice.md",
+    "core_solutions": "days/Day_02/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D02-P01",
+    "D02-P02"
+  ],
+  "additional_problem_ids": [
+    "D02-X01",
+    "D02-X02",
+    "D02-X03",
+    "D02-X04"
+  ],
+  "teaching_transcript": "Day two. The chain rule for logarithms and nested functions.\n\nA composition puts one function inside another. To identify the outside function, ask which operation happens last. For the natural logarithm of x squared plus one, squaring and adding happen first; taking the logarithm happens last.\n\nThe chain rule differentiates the outside while leaving its input in place, then multiplies by the derivative of the inside. For the natural logarithm, the outside derivative is one divided by its input. The complete derivative is therefore the inside derivative divided by the inside.\n\nTake the natural logarithm of x squared plus one. The inside derivative is two x. Divide that by x squared plus one. The result is two x over the quantity x squared plus one. Here the logarithm is defined for every real x because its input is always positive. For the logarithm of an absolute value, the same derivative pattern works wherever the inside is nonzero, on an interval that does not cross a zero.\n\nThe same process applies to other outside functions. For e to the x squared, the outside derivative leaves the exponential unchanged, while the inside derivative supplies two x. For the cube of a whole expression, bring down the three, square the whole expression, and then multiply by its derivative.\n\nA composition is different from a product. In x times e to the x, multiplication is the outermost operation, so the product rule is needed. At your desk, name the outermost operation before calculating. That decision usually tells you which rule to start with.",
+  "audio_review": [
+    {
+      "question": "In the logarithm of three x plus two, what derivative goes in the numerator?",
+      "answer": "Three, because three is the derivative of the input."
+    },
+    {
+      "question": "For e to the x cubed, what extra multiplier does the chain rule require?",
+      "answer": "Three x squared, the derivative of the exponent."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

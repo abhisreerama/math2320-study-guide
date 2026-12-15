@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-19",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 318,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 176.8,
+    "actual_seconds": 174.783,
+    "spoken_seconds": 138.233
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day nineteen. Method-selection consolidation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Today is for choosing and checking methods, not collecting another formula. Before doing algebra, identify the order, linearity, and structure of the equation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A first-order equation whose right side factors into separate x and y pieces suggests separation. A first-order linear equation, normalized so the coefficient of y prime is one, suggests an integrating factor. A homogeneous second-order linear equation with constant coefficients suggests a characteristic polynomial."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For example, y prime equals x y is separable. Y prime plus y equals two is linear and can also be separated. Y double prime minus five y prime plus six y equals zero belongs to the characteristic-root method. More than one method may work for a particular equation; the goal is a justified choice, not an exclusive label."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A reliable check is independent of your solving method. Substitute the proposed function and its derivatives into the original equation, then check all supplied conditions. Do not verify against an intermediate equation that may already contain your mistake."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, begin with one earlier problem that was not independently correct. Solve it from a blank page and describe the first step in words. Use the original assignment and added practice only after addressing that priority. A difficult first-order problem is a more valuable repair target than rushing into later previews while its prerequisites remain uncertain."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Keep the mistake record specific. For example, write that you used the unnormalized coefficient in the integrating factor, rather than saying you are bad at linear equations. A precise diagnosis gives you a precise next action."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What feature makes the characteristic-polynomial method appropriate in its current form?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "A homogeneous linear second-order equation with constant coefficients."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Should you check an answer in the original equation or only in a transformed intermediate line?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "In the original equation, then in every supplied initial or boundary condition."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day nineteen. Method-selection consolidation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Today is for choosing and checking methods, not collecting another formula. Before doing algebra, identify the order, linearity, and structure of the equation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A first-order equation whose right side factors into separate x and y pieces suggests separation. A first-order linear equation, normalized so the coefficient of y prime is one, suggests an integrating factor. A homogeneous second-order linear equation with constant coefficients suggests a characteristic polynomial."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For example, y prime equals x y is separable. Y prime plus y equals two is linear and can also be separated. Y double prime minus five y prime plus six y equals zero belongs to the characteristic-root method. More than one method may work for a particular equation; the goal is a justified choice, not an exclusive label."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A reliable check is independent of your solving method. Substitute the proposed function and its derivatives into the original equation, then check all supplied conditions. Do not verify against an intermediate equation that may already contain your mistake."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, begin with one earlier problem that was not independently correct. Solve it from a blank page and describe the first step in words. Use the original assignment and added practice only after addressing that priority. A difficult first-order problem is a more valuable repair target than rushing into later previews while its prerequisites remain uncertain."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Keep the mistake record specific. For example, write that you used the unnormalized coefficient in the integrating factor, rather than saying you are bad at linear equations. A precise diagnosis gives you a precise next action."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What feature makes the characteristic-polynomial method appropriate in its current form?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "A homogeneous linear second-order equation with constant coefficients."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Should you check an answer in the original equation or only in a transformed intermediate line?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "In the original equation, then in every supplied initial or boundary condition."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 119.04,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.136,
+        "text": "Day nineteen. Method-selection consolidation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.786,
+        "duration_seconds": 10.187,
+        "text": "Today is for choosing and checking methods, not collecting another formula. Before doing algebra, identify the order, linearity, and structure of the equation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 14.623,
+        "duration_seconds": 22.211,
+        "text": "A first-order equation whose right side factors into separate x and y pieces suggests separation. A first-order linear equation, normalized so the coefficient of y prime is one, suggests an integrating factor. A homogeneous second-order linear equation with constant coefficients suggests a characteristic polynomial."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 37.484,
+        "duration_seconds": 23.271,
+        "text": "For example, y prime equals x y is separable. Y prime plus y equals two is linear and can also be separated. Y double prime minus five y prime plus six y equals zero belongs to the characteristic-root method. More than one method may work for a particular equation; the goal is a justified choice, not an exclusive label."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 61.405,
+        "duration_seconds": 16.616,
+        "text": "A reliable check is independent of your solving method. Substitute the proposed function and its derivatives into the original equation, then check all supplied conditions. Do not verify against an intermediate equation that may already contain your mistake."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 78.671,
+        "duration_seconds": 23.415,
+        "text": "At the desk, begin with one earlier problem that was not independently correct. Solve it from a blank page and describe the first step in words. Use the original assignment and added practice only after addressing that priority. A difficult first-order problem is a more valuable repair target than rushing into later previews while its prerequisites remain uncertain."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 102.736,
+        "duration_seconds": 15.304,
+        "text": "Keep the mistake record specific. For example, write that you used the unnormalized coefficient in the integrating factor, rather than saying you are bad at linear equations. A precise diagnosis gives you a precise next action."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 119.04,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 123.444,
+        "duration_seconds": 5.157,
+        "text": "What feature makes the characteristic-polynomial method appropriate in its current form?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 128.601,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 143.601,
+        "duration_seconds": 4.627,
+        "text": "A homogeneous linear second-order equation with constant coefficients."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 149.228,
+        "duration_seconds": 5.545,
+        "text": "Should you check an answer in the original equation or only in a transformed intermediate line?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 154.774,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 169.774,
+        "duration_seconds": 5.009,
+        "text": "In the original equation, then in every supplied initial or boundary condition."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.136,
+        "text": "Day nineteen. Method-selection consolidation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.786,
+        "duration_seconds": 10.187,
+        "text": "Today is for choosing and checking methods, not collecting another formula. Before doing algebra, identify the order, linearity, and structure of the equation."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 14.623,
+        "duration_seconds": 22.211,
+        "text": "A first-order equation whose right side factors into separate x and y pieces suggests separation. A first-order linear equation, normalized so the coefficient of y prime is one, suggests an integrating factor. A homogeneous second-order linear equation with constant coefficients suggests a characteristic polynomial."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 37.484,
+        "duration_seconds": 23.271,
+        "text": "For example, y prime equals x y is separable. Y prime plus y equals two is linear and can also be separated. Y double prime minus five y prime plus six y equals zero belongs to the characteristic-root method. More than one method may work for a particular equation; the goal is a justified choice, not an exclusive label."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 61.405,
+        "duration_seconds": 16.616,
+        "text": "A reliable check is independent of your solving method. Substitute the proposed function and its derivatives into the original equation, then check all supplied conditions. Do not verify against an intermediate equation that may already contain your mistake."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 78.671,
+        "duration_seconds": 23.415,
+        "text": "At the desk, begin with one earlier problem that was not independently correct. Solve it from a blank page and describe the first step in words. Use the original assignment and added practice only after addressing that priority. A difficult first-order problem is a more valuable repair target than rushing into later previews while its prerequisites remain uncertain."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 102.736,
+        "duration_seconds": 15.304,
+        "text": "Keep the mistake record specific. For example, write that you used the unnormalized coefficient in the integrating factor, rather than saying you are bad at linear equations. A precise diagnosis gives you a precise next action."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 5.157,
+        "text": "What feature makes the characteristic-polynomial method appropriate in its current form?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 9.562,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 24.562,
+        "duration_seconds": 4.627,
+        "text": "A homogeneous linear second-order equation with constant coefficients."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 30.189,
+        "duration_seconds": 5.545,
+        "text": "Should you check an answer in the original equation or only in a transformed intermediate line?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 35.734,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 50.734,
+        "duration_seconds": 5.009,
+        "text": "In the original equation, then in every supplied initial or boundary condition."
+      }
+    ]
+  }
+}

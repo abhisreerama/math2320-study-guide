@@ -1,0 +1,27 @@
+Day eighteen. Second-order equations and characteristic roots.
+
+A homogeneous linear second-order equation with constant coefficients has a useful exponential trial. Write y as e to the r x. Its first derivative brings down r and its second derivative brings down r squared. Substituting turns the differential equation into an algebraic equation for r, called the characteristic equation.
+
+For y double prime minus three y prime plus two y equals zero, the characteristic polynomial is r squared minus three r plus two. It factors into r minus one times r minus two, giving roots one and two. Because these roots are distinct, the general solution is C one times e to the x plus C two times e to the two x.
+
+Apply y at zero equal to one and y prime at zero equal to zero. The first condition gives C one plus C two equals one. Differentiate before using the second condition: it gives C one plus two C two equals zero. Subtracting the equations gives C two equal to negative one, then C one equal to two.
+
+The solution is two e to the x minus e to the two x. Two independent solution functions supplied two constants, and the two initial conditions determined them.
+
+This technique depends on constant coefficients and homogeneity in the form used here. Do not apply the same polynomial shortcut without checking the equation's structure. Repeated roots and complex roots require related solution forms that we will cover next.
+
+At the desk, check both the characteristic factorization and the derivative used for the second initial condition. A correct general family can still produce a wrong particular solution if the chain-rule multiplier is lost.
+
+Brief review. Answer each question before hearing the response.
+
+What replaces y double prime in the characteristic polynomial?
+
+[PAUSE: 15 seconds]
+
+R squared, after the nonzero exponential factor is canceled.
+
+Why do you differentiate the general solution before applying the initial velocity?
+
+[PAUSE: 15 seconds]
+
+The second condition specifies y prime, not y, and differentiating changes the exponential coefficients.

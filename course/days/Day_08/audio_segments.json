@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-08",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 309,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 172.6,
+    "actual_seconds": 149.978,
+    "spoken_seconds": 113.428
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day eight. Integration by parts."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Substitution reverses the chain rule. Integration by parts reverses the product rule. It is useful when an integrand is a product and differentiating one factor makes that factor simpler."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Split the integrand into u and d v. Differentiate u to obtain d u, and integrate d v to obtain v. The rule is u times v, minus the integral of v times d u. The subtraction comes from rearranging the integrated product rule."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For the integral of x times e to the x, choose u equal to x and d v equal to e to the x times d x. Then d u is d x and v is e to the x. The product term is x times e to the x. Subtract the integral of e to the x. The answer is x times e to the x minus e to the x, plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Check by differentiating. The product term produces e to the x plus x times e to the x. Differentiating the subtracted exponential cancels the first of those terms, leaving the original integrand."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Not every product needs integration by parts. Two x times e to the x squared has a direct substitution match, so substitution is simpler. Parts is helpful for x times e to the x because differentiating x removes it while the exponential integrates easily."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, write u, d v, d u, and v before substituting into the formula. Preserve the minus sign, and remember that integrating e to a constant times x introduces division by that constant."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Which derivative rule does integration by parts reverse?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The product rule."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "For x times e to the x, why is x a useful choice for u?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Differentiating x makes it one, so the remaining integral becomes simpler."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day eight. Integration by parts."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Substitution reverses the chain rule. Integration by parts reverses the product rule. It is useful when an integrand is a product and differentiating one factor makes that factor simpler."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Split the integrand into u and d v. Differentiate u to obtain d u, and integrate d v to obtain v. The rule is u times v, minus the integral of v times d u. The subtraction comes from rearranging the integrated product rule."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For the integral of x times e to the x, choose u equal to x and d v equal to e to the x times d x. Then d u is d x and v is e to the x. The product term is x times e to the x. Subtract the integral of e to the x. The answer is x times e to the x minus e to the x, plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Check by differentiating. The product term produces e to the x plus x times e to the x. Differentiating the subtracted exponential cancels the first of those terms, leaving the original integrand."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Not every product needs integration by parts. Two x times e to the x squared has a direct substitution match, so substitution is simpler. Parts is helpful for x times e to the x because differentiating x removes it while the exponential integrates easily."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, write u, d v, d u, and v before substituting into the formula. Preserve the minus sign, and remember that integrating e to a constant times x introduces division by that constant."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Which derivative rule does integration by parts reverse?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The product rule."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "For x times e to the x, why is x a useful choice for u?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Differentiating x makes it one, so the remaining integral becomes simpler."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 101.67,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.305,
+        "text": "Day eight. Integration by parts."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 2.955,
+        "duration_seconds": 12.282,
+        "text": "Substitution reverses the chain rule. Integration by parts reverses the product rule. It is useful when an integrand is a product and differentiating one factor makes that factor simpler."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 15.887,
+        "duration_seconds": 16.936,
+        "text": "Split the integrand into u and d v. Differentiate u to obtain d u, and integrate d v to obtain v. The rule is u times v, minus the integral of v times d u. The subtraction comes from rearranging the integrated product rule."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 33.473,
+        "duration_seconds": 20.597,
+        "text": "For the integral of x times e to the x, choose u equal to x and d v equal to e to the x times d x. Then d u is d x and v is e to the x. The product term is x times e to the x. Subtract the integral of e to the x. The answer is x times e to the x minus e to the x, plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 54.72,
+        "duration_seconds": 13.293,
+        "text": "Check by differentiating. The product term produces e to the x plus x times e to the x. Differentiating the subtracted exponential cancels the first of those terms, leaving the original integrand."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 68.663,
+        "duration_seconds": 17.706,
+        "text": "Not every product needs integration by parts. Two x times e to the x squared has a direct substitution match, so substitution is simpler. Parts is helpful for x times e to the x because differentiating x removes it while the exponential integrates easily."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 87.019,
+        "duration_seconds": 13.651,
+        "text": "At the desk, write u, d v, d u, and v before substituting into the formula. Preserve the minus sign, and remember that integrating e to a constant times x introduces division by that constant."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 101.67,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 106.075,
+        "duration_seconds": 3.564,
+        "text": "Which derivative rule does integration by parts reverse?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 109.639,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 124.639,
+        "duration_seconds": 0.887,
+        "text": "The product rule."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 126.526,
+        "duration_seconds": 4.022,
+        "text": "For x times e to the x, why is x a useful choice for u?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 130.548,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 145.548,
+        "duration_seconds": 4.431,
+        "text": "Differentiating x makes it one, so the remaining integral becomes simpler."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.305,
+        "text": "Day eight. Integration by parts."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 2.955,
+        "duration_seconds": 12.282,
+        "text": "Substitution reverses the chain rule. Integration by parts reverses the product rule. It is useful when an integrand is a product and differentiating one factor makes that factor simpler."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 15.887,
+        "duration_seconds": 16.936,
+        "text": "Split the integrand into u and d v. Differentiate u to obtain d u, and integrate d v to obtain v. The rule is u times v, minus the integral of v times d u. The subtraction comes from rearranging the integrated product rule."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 33.473,
+        "duration_seconds": 20.597,
+        "text": "For the integral of x times e to the x, choose u equal to x and d v equal to e to the x times d x. Then d u is d x and v is e to the x. The product term is x times e to the x. Subtract the integral of e to the x. The answer is x times e to the x minus e to the x, plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 54.72,
+        "duration_seconds": 13.293,
+        "text": "Check by differentiating. The product term produces e to the x plus x times e to the x. Differentiating the subtracted exponential cancels the first of those terms, leaving the original integrand."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 68.663,
+        "duration_seconds": 17.706,
+        "text": "Not every product needs integration by parts. Two x times e to the x squared has a direct substitution match, so substitution is simpler. Parts is helpful for x times e to the x because differentiating x removes it while the exponential integrates easily."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 87.019,
+        "duration_seconds": 13.651,
+        "text": "At the desk, write u, d v, d u, and v before substituting into the formula. Preserve the minus sign, and remember that integrating e to a constant times x introduces division by that constant."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 3.564,
+        "text": "Which derivative rule does integration by parts reverse?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 7.969,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 22.969,
+        "duration_seconds": 0.887,
+        "text": "The product rule."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 24.856,
+        "duration_seconds": 4.022,
+        "text": "For x times e to the x, why is x a useful choice for u?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 28.878,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 43.878,
+        "duration_seconds": 4.431,
+        "text": "Differentiating x makes it one, so the remaining integral becomes simpler."
+      }
+    ]
+  }
+}

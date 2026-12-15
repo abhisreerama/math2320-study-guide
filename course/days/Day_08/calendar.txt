@@ -1,0 +1,48 @@
+DAY 08 | 2026-12-21 | CONDENSED LISTENING
+Integration by parts: reverse the product rule
+GOAL: Use integration by parts on a polynomial times an exponential.
+
+Budget: 3 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_08/commute_transcript.txt
+Generation segments: days/Day_08/audio_segments.json
+Expected generated audio: days/Day_08/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+Which derivative rule does integration by parts reverse?
+For x times e to the x, why is x a useful choice for u?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-08
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 08 | 2026-12-21 | DESK 42 MINUTES
+Integration by parts: reverse the product rule
+GOAL: Use integration by parts on a polynomial times an exponential.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+7 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D08-P01: Evaluate integral  xe^{2x} dx.
+D08-P02: Evaluate integral  e^{-3x} dx.
+
+ADDED QUESTION BANK (X):
+D08-X01: Evaluate integral  xe^{-x} dx.
+D08-X02: Evaluate integral  xcos x dx.
+D08-X03: Evaluate integral  x^2e^x dx.
+D08-X04: Evaluate integral  2xe^{x^2+1} dx using the most direct method.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_08/practice.md
+Answers with steps: days/Day_08/solutions.md
+Local viewer: START_HERE.html#day-08
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

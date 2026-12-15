@@ -1,0 +1,27 @@
+Day eight. Integration by parts.
+
+Substitution reverses the chain rule. Integration by parts reverses the product rule. It is useful when an integrand is a product and differentiating one factor makes that factor simpler.
+
+Split the integrand into u and d v. Differentiate u to obtain d u, and integrate d v to obtain v. The rule is u times v, minus the integral of v times d u. The subtraction comes from rearranging the integrated product rule.
+
+For the integral of x times e to the x, choose u equal to x and d v equal to e to the x times d x. Then d u is d x and v is e to the x. The product term is x times e to the x. Subtract the integral of e to the x. The answer is x times e to the x minus e to the x, plus C.
+
+Check by differentiating. The product term produces e to the x plus x times e to the x. Differentiating the subtracted exponential cancels the first of those terms, leaving the original integrand.
+
+Not every product needs integration by parts. Two x times e to the x squared has a direct substitution match, so substitution is simpler. Parts is helpful for x times e to the x because differentiating x removes it while the exponential integrates easily.
+
+At the desk, write u, d v, d u, and v before substituting into the formula. Preserve the minus sign, and remember that integrating e to a constant times x introduces division by that constant.
+
+Brief review. Answer each question before hearing the response.
+
+Which derivative rule does integration by parts reverse?
+
+[PAUSE: 15 seconds]
+
+The product rule.
+
+For x times e to the x, why is x a useful choice for u?
+
+[PAUSE: 15 seconds]
+
+Differentiating x makes it one, so the remaining integral becomes simpler.

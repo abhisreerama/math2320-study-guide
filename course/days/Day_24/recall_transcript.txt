@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+If y begins a zero plus a one x plus a two x squared, what is y double prime at zero?
+
+[PAUSE: 15 seconds]
+
+Two times a two, not just a two.
+
+What does the initial condition y at zero equal to three tell you immediately?
+
+[PAUSE: 15 seconds]
+
+The constant coefficient a zero is three.

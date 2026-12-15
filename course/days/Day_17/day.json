@@ -1,0 +1,250 @@
+{
+  "number": 17,
+  "id": "day-17",
+  "date": "2026-12-30",
+  "title": "Euler steps and numerical approximation",
+  "stage": "Head start",
+  "zill": "Chapter 2 numerical introduction; Chapter 9 numerical methods",
+  "objective": "Compute two Euler steps and explain why a step-size check matters.",
+  "concept": "Euler's method advances from one point to the next using the slope given by the differential equation. The change in the dependent variable is approximately slope times step size. Add that change to the current value, and advance the independent variable by the same step size.\n\nThe slope must be evaluated at the current point, including the current approximate y value. Reusing the original y at every step would create a different and usually incorrect calculation. A small table with the step number, x, y, and slope keeps the update order clear.\n\nThe method uses a tangent-line approximation over each step. A curved solution does not exactly follow that straight line, so error is introduced. Under ordinary smoothness and stability conditions, reducing the step size improves accuracy, but a smaller step is not an unconditional cure for every problem. Stiff or unstable numerical situations require more care than this preview covers.\n\nFor y prime equal to y, starting at one, a step size of one tenth first gives one point one. The next slope is then one point one, not one. The next approximate value is one point two one. The exact value at two tenths is e to the one fifth, slightly larger. This comparison separates the exact solution from a numerical estimate.\n\nMore advanced methods improve how the slope is sampled. Improved Euler methods combine slope information, and Runge-Kutta methods use several evaluations per step. You are not being asked to memorize those formulas today. The head start is understanding the repeated update and checking whether changes in step size materially change the answer.",
+  "rules": [
+    "x_{n+1}=x_n+h,\\qquad y_{n+1}=y_n+h f(x_n,y_n)"
+  ],
+  "example": {
+    "prompt": "Use Euler with $h=0.1$ for $y'=y$, $y(0)=1$, through $x=0.2$.",
+    "steps": [
+      "$y_1=1+0.1(1)=1.1$ at $x_1=0.1$.",
+      "$y_2=1.1+0.1(1.1)=1.21$ at $x_2=0.2$.",
+      "The exact value is $e^{0.2}\\approx1.22140$; Euler undershoots here by about $0.01140$."
+    ]
+  },
+  "spoken_example": "Imagine moving along a curve by short straight-line steps. At the starting point, read the slope from the differential equation, multiply by the step size, and add to the current height. Then recompute the slope at the new point. In the example with rate equal to the current amount, the amount grows after the first step, so the next slope grows too. Holding the original slope fixed would miss that change. The resulting numbers are approximations, even though the arithmetic in each update may be exact. A written table makes the difference between an exact formula and an estimated value visible.",
+  "checks": [
+    {
+      "question": "Does ordinary Euler use the old point's slope or the new point's slope?",
+      "answer": "The old point's slope."
+    },
+    {
+      "question": "Why was the second slope one point one rather than one in the example?",
+      "answer": "The approximate y value changed after the first step, and the rate depends on y."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Use Euler with $h=0.1$ for $y'=x+y$, $y(0)=1$, to estimate $y(0.2)$.",
+      "answer": "$y(0.2)\\approx1.22$.",
+      "steps": [
+        "At $(0,1)$, the slope is $1$, so $y_1=1.1$.",
+        "At $(0.1,1.1)$, the slope is $1.2$, so $y_2=1.1+0.1(1.2)=1.22$."
+      ],
+      "hint": "Update both x and y before evaluating the next slope.",
+      "skill_id": "euler",
+      "estimated_minutes": 6,
+      "id": "D17-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Use one Euler step with $h=0.2$ for $y'=-2y$, $y(0)=3$.",
+      "answer": "$y(0.2)\\approx1.8$.",
+      "steps": [
+        "The starting slope is $-2(3)=-6$.",
+        "$y_1=3+0.2(-6)=1.8$."
+      ],
+      "hint": "A negative slope produces a negative increment.",
+      "skill_id": "euler",
+      "estimated_minutes": 3,
+      "id": "D17-P02",
+      "group": "core"
+    },
+    {
+      "id": "D17-X01",
+      "prompt": "Use two Euler steps with $h=0.2$ for $y'=y$, $y(0)=1$, to estimate $y(0.4)$.",
+      "answer": "$y(0.4)\\approx1.44$.",
+      "steps": [
+        "$y_1=1+0.2(1)=1.2$.",
+        "$y_2=1.2+0.2(1.2)=1.44$."
+      ],
+      "hint": "Update y before evaluating the second slope.",
+      "skill_id": "euler",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D17-X02",
+      "prompt": "Use two Euler steps with $h=0.25$ for $y'=-y$, $y(0)=2$, to estimate $y(0.5)$.",
+      "answer": "$y(0.5)\\approx1.125$.",
+      "steps": [
+        "$y_1=2+0.25(-2)=1.5$.",
+        "$y_2=1.5+0.25(-1.5)=1.125$."
+      ],
+      "hint": "The slope remains negative, but its magnitude changes.",
+      "skill_id": "euler",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D17-X03",
+      "prompt": "Use two Euler steps with $h=0.1$ for $y'=x-y$, $y(0)=1$, to estimate $y(0.2)$.",
+      "answer": "$y(0.2)\\approx0.82$.",
+      "steps": [
+        "At $(0,1)$, the slope is $-1$, so $y_1=0.9$.",
+        "At $(0.1,0.9)$, the slope is $0.1-0.9=-0.8$.",
+        "$y_2=0.9+0.1(-0.8)=0.82$."
+      ],
+      "hint": "Both x and y must be updated.",
+      "skill_id": "euler",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D17-X04",
+      "prompt": "For $y'=y$, $y(0)=1$, compare one $h=0.2$ Euler step with two $h=0.1$ steps at $x=0.2$. Which is closer to $e^{0.2}\\approx1.22140$?",
+      "answer": "Two $h=0.1$ steps: $1.21$ is closer than $1.20$.",
+      "steps": [
+        "One large step gives $1+0.2(1)=1.20$.",
+        "Two smaller steps give $1.1$, then $1.21$.",
+        "The approximate absolute errors are $0.02140$ and $0.01140$."
+      ],
+      "hint": "Compare both estimates at the same final x.",
+      "skill_id": "euler-error",
+      "estimated_minutes": 5,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Do not reuse the original slope or original y after advancing to a new point.",
+  "repair": {
+    "prompt": "Use one Euler step with $h=0.1$ for $y'=y$, $y(0)=2$.",
+    "answer": "$y(0.1)\\approx2.2$.",
+    "action": "Write current value plus step size times current slope before substituting numbers."
+  },
+  "retrieval_from_days": [
+    16,
+    14
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-06"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D17-P01",
+      "D17-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de",
+    "paul-euler"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/EulersMethod.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 330,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 182.3,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_17/audio/00_commute.mp3",
+      "duration_seconds": 159.775,
+      "estimated_duration_seconds": 182.3,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_17/audio/01_teaching.mp3",
+      "duration_seconds": 108.432,
+      "estimated_duration_seconds": 126.9,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_17/audio/02_recall.mp3",
+      "duration_seconds": 50.343,
+      "estimated_duration_seconds": 55.4,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 123.23,
+    "review_start_seconds": 109.432
+  },
+  "folder": "days/Day_17",
+  "assets": {
+    "lesson": "days/Day_17/lesson.md",
+    "practice": "days/Day_17/practice.md",
+    "solutions": "days/Day_17/solutions.md",
+    "repair": "days/Day_17/repair.md",
+    "calendar": "days/Day_17/calendar.ics",
+    "calendar_text": "days/Day_17/calendar.txt",
+    "transcript": "days/Day_17/commute_transcript.txt",
+    "audio_segments": "days/Day_17/audio_segments.json",
+    "teaching_transcript": "days/Day_17/teaching_transcript.txt",
+    "recall_transcript": "days/Day_17/recall_transcript.txt",
+    "additional_practice": "days/Day_17/additional_practice.md",
+    "additional_solutions": "days/Day_17/additional_solutions.md",
+    "core_practice": "days/Day_17/core_practice.md",
+    "core_solutions": "days/Day_17/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D17-P01",
+    "D17-P02"
+  ],
+  "additional_problem_ids": [
+    "D17-X01",
+    "D17-X02",
+    "D17-X03",
+    "D17-X04"
+  ],
+  "teaching_transcript": "Day seventeen. Euler's method.\n\nAn exact formula is not always available. Euler's method approximates a solution by taking short steps along the slope predicted by the differential equation. At the current point, evaluate the rate, multiply it by the step size, and add that estimated change to the current value.\n\nFor y prime equal to f of x and y, the next y value is the current y value plus the step size times f evaluated at the current point. Advance x by the same step size. Ordinary Euler uses the old point's slope, not the slope at the endpoint you are trying to find.\n\nTake y prime equals y, starting at x zero with y equal to one, and use a step size of one tenth. The first slope is one. Multiply by one tenth and add to the starting value to get one point one. For the second step, use the updated slope one point one. Add one tenth of that to obtain one point two one at x equal to two tenths.\n\nThe exact exponential is slightly larger in this example. Its slope increases during each step, while Euler holds the beginning slope fixed. This example does not mean Euler always underestimates; the error direction depends on the equation and solution.\n\nSmaller steps often improve the approximation for a well-behaved problem, but more steps mean more computations. Accuracy and stability still matter; an approximate value should not be presented as exact.\n\nAt the desk, organize columns for x, y, slope, and change. Update the point only after computing the whole step, and avoid rounding until you need to report the final result.",
+  "audio_review": [
+    {
+      "question": "Does ordinary Euler use the old point's slope or the new point's slope?",
+      "answer": "The old point's slope."
+    },
+    {
+      "question": "Why was the second slope one point one rather than one in the example?",
+      "answer": "The approximate y value changed after the first step, and the rate depends on y."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

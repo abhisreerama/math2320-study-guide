@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+For the transform of e to the three t, what real condition on s ensures convergence?
+
+[PAUSE: 15 seconds]
+
+S must be greater than three.
+
+What initial-value term appears in the transform of y prime?
+
+[PAUSE: 15 seconds]
+
+Subtract y at zero from s times the transform of y.

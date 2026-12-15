@@ -1,0 +1,13 @@
+Day thirteen. First-order linear equations.
+
+Some first-order equations are not conveniently separable. A linear equation has a standard form: y prime plus p of x times y equals q of x. First make the coefficient of y prime equal to one. Only then identify p and q.
+
+The integrating factor is e raised to an antiderivative of p. Its purpose is to turn the left side into the derivative of a product. If the factor is called mu, its derivative equals p times mu. The product rule then says that the derivative of mu times y is mu times y prime plus p times mu times y. Those are exactly the two terms you obtain after multiplying the normalized equation by mu.
+
+Consider y prime plus two y equals six, with y at zero equal to one. Here p is two, so choose the integrating factor e to the two x. Multiply every term by it. The left side is now the derivative of the product e to the two x times y.
+
+Integrate both sides. The right side becomes three times e to the two x plus C. Divide by the integrating factor to get y equal to three plus C times e to the negative two x. At zero, one equals three plus C, so C is negative two.
+
+The constant term three is an equilibrium: substituting it into the original equation gives zero rate of change. The exponential term adjusts the starting value and decays in forward time.
+
+At the desk, do not multiply only the y term by the integrating factor. Multiply the entire equation, recognize the product derivative, integrate, divide, and then apply the initial value.

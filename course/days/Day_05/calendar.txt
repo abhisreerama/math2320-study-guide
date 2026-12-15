@@ -1,0 +1,48 @@
+DAY 05 | 2026-12-18 | CONDENSED LISTENING
+Substitution with exponentials and initial values
+GOAL: Reverse the exponential chain rule and determine an integration constant.
+
+Budget: 3 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_05/commute_transcript.txt
+Generation segments: days/Day_05/audio_segments.json
+Expected generated audio: days/Day_05/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+When integrating e to the four x, do you multiply or divide by four?
+If y equals e to the x plus C and y at zero is five, what is C?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-05
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 05 | 2026-12-18 | DESK 42 MINUTES
+Substitution with exponentials and initial values
+GOAL: Reverse the exponential chain rule and determine an integration constant.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+7 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D05-P01: Evaluate integral  2xe^{x^2} dx.
+D05-P02: Solve y'=4e^{2x} with y(0)=3.
+
+ADDED QUESTION BANK (X):
+D05-X01: Evaluate integral  3e^{-2x} dx.
+D05-X02: Evaluate integral  xe^{x^2} dx.
+D05-X03: Solve y'=6e^{3x}, y(0)=4.
+D05-X04: Solve y'=2xe^{x^2}, y(0)=-1.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_05/practice.md
+Answers with steps: days/Day_05/solutions.md
+Local viewer: START_HERE.html#day-05
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

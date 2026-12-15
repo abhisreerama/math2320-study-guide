@@ -1,0 +1,27 @@
+Day twenty-five. Laplace transforms and improper integrals.
+
+A Laplace transform converts a function of time into a function of a new variable, s. It is defined by integrating the original function times e to the negative s t from zero to infinity, wherever that improper integral converges.
+
+The exponential weight can make an otherwise growing function integrable. For a worked example, transform e to the two t. Multiplying by the weight combines the exponents into negative the quantity s minus two, times t. The integral converges for real s greater than two, when that weighted exponential decays. Evaluating it gives one divided by s minus two.
+
+The convergence condition matters. At s equal to two the weighted integrand is one, and its integral over all nonnegative time is infinite. A formula without its valid range can hide this restriction.
+
+The basic transform pairs for today are: one becomes one over s, t becomes one over s squared, and e to the a t becomes one over s minus a. Their usual real convergence conditions are s positive for the first two and s greater than a for the exponential. Linearity lets you transform a sum term by term and keep constant multipliers.
+
+The reason this helps with differential equations is the derivative rule. The transform of y prime is s times the transform of y, minus y at zero. A derivative becomes algebra, with the initial value included explicitly.
+
+At the desk, distinguish the time variable from the transform variable. Do not replace t with s in a function and call that its transform. Use the definition or a valid transform pair.
+
+Brief review. Answer each question before hearing the response.
+
+For the transform of e to the three t, what real condition on s ensures convergence?
+
+[PAUSE: 15 seconds]
+
+S must be greater than three.
+
+What initial-value term appears in the transform of y prime?
+
+[PAUSE: 15 seconds]
+
+Subtract y at zero from s times the transform of y.

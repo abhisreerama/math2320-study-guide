@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-23",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 321,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 178.2,
+    "actual_seconds": 167.552,
+    "spoken_seconds": 131.002
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-three. Taylor series and factorials."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A Taylor polynomial uses derivatives at one point to build a local polynomial approximation. Centered at zero, it is called a Maclaurin polynomial. The constant coefficient is the function value at zero, the linear coefficient is its first derivative there, and the coefficient of x to the n is its nth derivative at zero divided by n factorial."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Factorial means a descending product of positive integers. Three factorial is six; four factorial is twenty-four. Zero factorial is one. These denominators compensate for the multipliers created by repeatedly differentiating a power."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The exponential e to the x has the same value, one, for every derivative at zero. Its series begins one plus x plus x squared over two plus x cubed over six. For e to the two x, substitute the whole quantity two x into that series. Through the cubic term, the result is one plus two x plus two x squared plus four thirds x cubed."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A finite polynomial is an approximation near its center, not an exact identity for the original exponential. The infinite exponential series converges to the exponential for every real input, but that is not a universal property of power series."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For example, the geometric series one plus x plus x squared and so on equals one over one minus x only when the absolute value of x is less than one. Convergence conditions are part of the statement."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, write the requested degree before expanding. When substituting into a known series, raise the entire substituted expression to each power, and keep approximation signs for numerical estimates from a truncated polynomial."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What is three factorial?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Six: three times two times one."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Does a cubic Taylor polynomial equal the original exponential at every input?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "No. It is a finite approximation; equality with an infinite series is a separate convergence statement."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-three. Taylor series and factorials."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A Taylor polynomial uses derivatives at one point to build a local polynomial approximation. Centered at zero, it is called a Maclaurin polynomial. The constant coefficient is the function value at zero, the linear coefficient is its first derivative there, and the coefficient of x to the n is its nth derivative at zero divided by n factorial."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Factorial means a descending product of positive integers. Three factorial is six; four factorial is twenty-four. Zero factorial is one. These denominators compensate for the multipliers created by repeatedly differentiating a power."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The exponential e to the x has the same value, one, for every derivative at zero. Its series begins one plus x plus x squared over two plus x cubed over six. For e to the two x, substitute the whole quantity two x into that series. Through the cubic term, the result is one plus two x plus two x squared plus four thirds x cubed."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A finite polynomial is an approximation near its center, not an exact identity for the original exponential. The infinite exponential series converges to the exponential for every real input, but that is not a universal property of power series."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For example, the geometric series one plus x plus x squared and so on equals one over one minus x only when the absolute value of x is less than one. Convergence conditions are part of the statement."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, write the requested degree before expanding. When substituting into a known series, raise the entire substituted expression to each power, and keep approximation signs for numerical estimates from a truncated polynomial."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What is three factorial?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Six: three times two times one."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Does a cubic Taylor polynomial equal the original exponential at every input?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "No. It is a finite approximation; equality with an infinite series is a separate convergence statement."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 117.047,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.98,
+        "text": "Day twenty-three. Taylor series and factorials."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.63,
+        "duration_seconds": 24.2,
+        "text": "A Taylor polynomial uses derivatives at one point to build a local polynomial approximation. Centered at zero, it is called a Maclaurin polynomial. The constant coefficient is the function value at zero, the linear coefficient is its first derivative there, and the coefficient of x to the n is its nth derivative at zero divided by n factorial."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 28.48,
+        "duration_seconds": 16.359,
+        "text": "Factorial means a descending product of positive integers. Three factorial is six; four factorial is twenty-four. Zero factorial is one. These denominators compensate for the multipliers created by repeatedly differentiating a power."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 45.489,
+        "duration_seconds": 22.83,
+        "text": "The exponential e to the x has the same value, one, for every derivative at zero. Its series begins one plus x plus x squared over two plus x cubed over six. For e to the two x, substitute the whole quantity two x into that series. Through the cubic term, the result is one plus two x plus two x squared plus four thirds x cubed."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 68.969,
+        "duration_seconds": 16.464,
+        "text": "A finite polynomial is an approximation near its center, not an exact identity for the original exponential. The infinite exponential series converges to the exponential for every real input, but that is not a universal property of power series."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 86.083,
+        "duration_seconds": 14.069,
+        "text": "For example, the geometric series one plus x plus x squared and so on equals one over one minus x only when the absolute value of x is less than one. Convergence conditions are part of the statement."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 100.803,
+        "duration_seconds": 15.244,
+        "text": "At the desk, write the requested degree before expanding. When substituting into a known series, raise the entire substituted expression to each power, and keep approximation signs for numerical estimates from a truncated polynomial."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 117.047,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 121.451,
+        "duration_seconds": 1.25,
+        "text": "What is three factorial?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 122.702,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 137.702,
+        "duration_seconds": 2.112,
+        "text": "Six: three times two times one."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 140.814,
+        "duration_seconds": 4.962,
+        "text": "Does a cubic Taylor polynomial equal the original exponential at every input?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 145.776,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 160.776,
+        "duration_seconds": 6.776,
+        "text": "No. It is a finite approximation; equality with an infinite series is a separate convergence statement."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.98,
+        "text": "Day twenty-three. Taylor series and factorials."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.63,
+        "duration_seconds": 24.2,
+        "text": "A Taylor polynomial uses derivatives at one point to build a local polynomial approximation. Centered at zero, it is called a Maclaurin polynomial. The constant coefficient is the function value at zero, the linear coefficient is its first derivative there, and the coefficient of x to the n is its nth derivative at zero divided by n factorial."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 28.48,
+        "duration_seconds": 16.359,
+        "text": "Factorial means a descending product of positive integers. Three factorial is six; four factorial is twenty-four. Zero factorial is one. These denominators compensate for the multipliers created by repeatedly differentiating a power."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 45.489,
+        "duration_seconds": 22.83,
+        "text": "The exponential e to the x has the same value, one, for every derivative at zero. Its series begins one plus x plus x squared over two plus x cubed over six. For e to the two x, substitute the whole quantity two x into that series. Through the cubic term, the result is one plus two x plus two x squared plus four thirds x cubed."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 68.969,
+        "duration_seconds": 16.464,
+        "text": "A finite polynomial is an approximation near its center, not an exact identity for the original exponential. The infinite exponential series converges to the exponential for every real input, but that is not a universal property of power series."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 86.083,
+        "duration_seconds": 14.069,
+        "text": "For example, the geometric series one plus x plus x squared and so on equals one over one minus x only when the absolute value of x is less than one. Convergence conditions are part of the statement."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 100.803,
+        "duration_seconds": 15.244,
+        "text": "At the desk, write the requested degree before expanding. When substituting into a known series, raise the entire substituted expression to each power, and keep approximation signs for numerical estimates from a truncated polynomial."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 1.25,
+        "text": "What is three factorial?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 5.655,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 20.655,
+        "duration_seconds": 2.112,
+        "text": "Six: three times two times one."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 23.767,
+        "duration_seconds": 4.962,
+        "text": "Does a cubic Taylor polynomial equal the original exponential at every input?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 28.729,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 43.729,
+        "duration_seconds": 6.776,
+        "text": "No. It is a finite approximation; equality with an infinite series is a separate convergence statement."
+      }
+    ]
+  }
+}

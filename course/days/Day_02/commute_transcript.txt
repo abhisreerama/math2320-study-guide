@@ -1,0 +1,25 @@
+Day two. The chain rule for logarithms and nested functions.
+
+A composition puts one function inside another. To identify the outside function, ask which operation happens last. For the natural logarithm of x squared plus one, squaring and adding happen first; taking the logarithm happens last.
+
+The chain rule differentiates the outside while leaving its input in place, then multiplies by the derivative of the inside. For the natural logarithm, the outside derivative is one divided by its input. The complete derivative is therefore the inside derivative divided by the inside.
+
+Take the natural logarithm of x squared plus one. The inside derivative is two x. Divide that by x squared plus one. The result is two x over the quantity x squared plus one. Here the logarithm is defined for every real x because its input is always positive. For the logarithm of an absolute value, the same derivative pattern works wherever the inside is nonzero, on an interval that does not cross a zero.
+
+The same process applies to other outside functions. For e to the x squared, the outside derivative leaves the exponential unchanged, while the inside derivative supplies two x. For the cube of a whole expression, bring down the three, square the whole expression, and then multiply by its derivative.
+
+A composition is different from a product. In x times e to the x, multiplication is the outermost operation, so the product rule is needed. At your desk, name the outermost operation before calculating. That decision usually tells you which rule to start with.
+
+Brief review. Answer each question before hearing the response.
+
+In the logarithm of three x plus two, what derivative goes in the numerator?
+
+[PAUSE: 15 seconds]
+
+Three, because three is the derivative of the input.
+
+For e to the x cubed, what extra multiplier does the chain rule require?
+
+[PAUSE: 15 seconds]
+
+Three x squared, the derivative of the exponent.

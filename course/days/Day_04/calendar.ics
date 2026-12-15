@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320//Condensed and expanded v3//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - revised
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v3-day-04-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261217T073000
+DTEND;TZID=America/Chicago:20261217T073300
+SUMMARY:MATH 2320 | Day 04 | Commute (3 min): Substitution and logarithmic
+  integrals
+DESCRIPTION:DAY 04 | 2026-12-17 | CONDENSED LISTENING\nSubstitution and lo
+ garithmic integrals\nGOAL: Recognize the derivative-over-function pattern
+  and carry out a substitution.\n\nBudget: 3 minutes (estimated\, not padd
+ ed). Actual voice runtime may differ.\nOne explanation and worked example
+ \; one brief two-question review. Every explicit pause is 15 seconds. No 
+ repeat loops.\n\nFull script: days/Day_04/commute_transcript.txt\nGenerat
+ ion segments: days/Day_04/audio_segments.json\nExpected generated audio: 
+ days/Day_04/audio/00_commute.mp3\nNo audio is included. Use the full less
+ on OR teaching plus recall\, not all three.\n\nREVIEW:\nIf u is x squared
+  plus four\, how does x times d x relate to d u?\nWhat is the antiderivat
+ ive of one over u?\n\nQueue while parked. Skip recall when driving needs 
+ your attention.\nNo reading\, writing\, or screen interaction while drivi
+ ng.\nLocal viewer: START_HERE.html#day-04\nTimes are editable placeholder
+ s in America/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-04
+X-STUDY-LOCAL-PATH:days/Day_04
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-04-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261217T080000
+DTEND;TZID=America/Chicago:20261217T084200
+SUMMARY:MATH 2320 | Day 04 | Desk (42 min): Substitution and logarithmic i
+ ntegrals
+DESCRIPTION:DAY 04 | 2026-12-17 | DESK 42 MINUTES\nSubstitution and logari
+ thmic integrals\nGOAL: Recognize the derivative-over-function pattern and
+  carry out a substitution.\n\n15 min: Complete and check the original P q
+ uestions first. On checkpoints\, work independently before revealing answ
+ ers.\n20 min: Attempt the four added X questions in order\, or use this b
+ lock to repair a missed core skill. Treat the set as a bank\, not a quota
+ .\n7 min: Check added solutions\, correct the first wrong step\, and retr
+ y one missed step without looking. Stop at the daily cap.\n\nCORE QUESTIO
+ NS (P):\nD04-P01: Evaluate integral  2x/(x^2+9) dx.\nD04-P02: Evaluate in
+ tegral  x/(x^2+4) dx.\n\nADDED QUESTION BANK (X):\nD04-X01: Evaluate inte
+ gral  6x/(3x^2+5) dx.\nD04-X02: Evaluate integral  3x/(x^2+4) dx.\nD04-X0
+ 3: Evaluate integral  1/(2x-3) dx on an interval not crossing x=3/2.\nD04
+ -X04: Evaluate integral  2x/(x^2+1)^2 dx.\n\nGate: Mark each item indepen
+ dent\, repaired\, or not yet. A repaired item is progress but not an inde
+ pendent pass. Use the next review block for unresolved core errors. Addit
+ ional X problems do not count toward the core gate.\n\nQuestions: days/Da
+ y_04/practice.md\nAnswers with steps: days/Day_04/solutions.md\nLocal vie
+ wer: START_HERE.html#day-04\nStop at the cap\; do not force every questio
+ n. Repair a core gap before optional preview work.\nThe listening and des
+ k budgets sum to 45 minutes. Adjust to your actual generated audio length
+ .
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-04
+X-STUDY-LOCAL-PATH:days/Day_04
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

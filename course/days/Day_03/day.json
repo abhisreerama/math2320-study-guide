@@ -1,0 +1,249 @@
+{
+  "number": 3,
+  "id": "day-03",
+  "date": "2026-12-16",
+  "title": "Products, trigonometry, and second derivatives",
+  "stage": "Foundation",
+  "zill": "Calculus bridge; prepares Chapter 4",
+  "objective": "Differentiate a product and take a second derivative without losing chain-rule factors.",
+  "concept": "When two changing factors are multiplied, both can contribute to the change. The product rule captures both contributions: derivative of the first times the second, plus the first times derivative of the second. Multiplying the two derivatives is not the product rule. A constant factor is simpler because its own derivative is zero.\n\nFor a quotient, a dependable alternative to memorizing another pattern is to rewrite the denominator as a negative power and use the product and chain rules. The quotient formula is included for reference, but today's written work concentrates on products and trigonometric functions because they return in second-order equations.\n\nFor angles measured in radians, sine differentiates to cosine and cosine differentiates to negative sine. If the argument is three times t, each differentiation introduces a factor of three. Taking two derivatives means applying the rules twice, not putting a second prime on the first answer. The sign change after two derivatives is why sine and cosine fit many oscillation equations.\n\nConnect this to your physics work: position, velocity, and acceleration are successive derivatives. A sinusoidal position has an acceleration pointing toward the equilibrium position. The negative sign is not a bookkeeping detail; it is the mathematical signature of that restoring tendency in the simple oscillator model.\n\nAt the desk, leave intermediate lines visible. It is easier to find a missing factor in two short derivative steps than in one compressed expression. Exact trig integrals and more elaborate identities are not a separate assignment today; the goal is a small dependable toolkit.",
+  "rules": [
+    "(uv)'=u' v+uv'",
+    "\\left(\\frac{u}{v}\\right)'=\\frac{u' v-uv'}{v^2}",
+    "(\\sin kt)'=k\\cos kt,\\qquad(\\cos kt)'=-k\\sin kt"
+  ],
+  "example": {
+    "prompt": "Differentiate $y=xe^{2x}$.",
+    "steps": [
+      "Let $u=x$, $v=e^{2x}$. Then $u'=1$ and $v'=2e^{2x}$.",
+      "$y'=1\\cdot e^{2x}+x\\cdot2e^{2x}$.",
+      "$y'=e^{2x}(1+2x)$."
+    ]
+  },
+  "spoken_example": "For x times e to the two x, there are two changing factors. Differentiate x and leave the exponential alone for the first contribution. Then leave x alone and differentiate the exponential for the second contribution. Add the two contributions. The result is e to the two x plus two x times e to the two x. You can factor the exponential, but factoring is optional. Now consider cosine of three t. The first derivative is negative three sine of three t. The second derivative is negative nine cosine of three t. The factor of three appears twice. This will later let you recognize an oscillation equation directly.",
+  "checks": [
+    {
+      "question": "When differentiating a product, do you multiply the two derivatives or add two contributions?",
+      "answer": "Add two contributions: first derivative times second, plus first times second derivative."
+    },
+    {
+      "question": "What is the second derivative of sine of two t?",
+      "answer": "Negative four sine of two t. The first derivative is two cosine of two t."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Differentiate $y=xe^{3x}$.",
+      "answer": "$y'=e^{3x}(1+3x)$.",
+      "steps": [
+        "$u'=1$, $v'=3e^{3x}$.",
+        "$y'=e^{3x}+3xe^{3x}$."
+      ],
+      "hint": "Use two product-rule terms.",
+      "skill_id": "product-rule",
+      "estimated_minutes": 5,
+      "id": "D03-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Find $y''$ for $y=\\cos(2t)$.",
+      "answer": "$y''=-4\\cos(2t)$.",
+      "steps": [
+        "$y'=-2\\sin(2t)$.",
+        "Differentiate again: $y''=-2\\cdot2\\cos(2t)$."
+      ],
+      "hint": "Write the first derivative before the second.",
+      "skill_id": "trig-second",
+      "estimated_minutes": 5,
+      "id": "D03-P02",
+      "group": "core"
+    },
+    {
+      "id": "D03-X01",
+      "prompt": "Differentiate $y=x^2e^{-x}$.",
+      "answer": "$y'=e^{-x}(2x-x^2)$.",
+      "steps": [
+        "Use the product rule: $2xe^{-x}+x^2(-e^{-x})$.",
+        "Factor out $e^{-x}$."
+      ],
+      "hint": "Differentiate each factor in a separate term.",
+      "skill_id": "product",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D03-X02",
+      "prompt": "Differentiate $y=x\\sin(2x)$.",
+      "answer": "$y'=\\sin(2x)+2x\\cos(2x)$.",
+      "steps": [
+        "The first product-rule term is $\\sin(2x)$.",
+        "The second is $x[2\\cos(2x)]$."
+      ],
+      "hint": "Use the product rule outside and the chain rule inside.",
+      "skill_id": "product-trig",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D03-X03",
+      "prompt": "Find $y''$ when $y=\\sin(3t)$.",
+      "answer": "$y''=-9\\sin(3t)$.",
+      "steps": [
+        "$y'=3\\cos(3t)$.",
+        "Differentiate again: $3[-3\\sin(3t)]=-9\\sin(3t)$."
+      ],
+      "hint": "Differentiate twice; do not square the first derivative.",
+      "skill_id": "second-derivative",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D03-X04",
+      "prompt": "Differentiate $y=x/(x+1)$ for $x\\ne-1$.",
+      "answer": "$y'=1/(x+1)^2$.",
+      "steps": [
+        "The quotient rule gives $[(x+1)(1)-x(1)]/(x+1)^2$.",
+        "The numerator simplifies to $1$."
+      ],
+      "hint": "Keep the order of subtraction in the quotient rule.",
+      "skill_id": "quotient",
+      "estimated_minutes": 4,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Do not multiply derivatives of factors, and do not apply the inner multiplier only once when differentiating twice.",
+  "repair": {
+    "prompt": "Find $y''$ for $y=\\sin t$.",
+    "answer": "$y'=\\cos t$, then $y''=-\\sin t$.",
+    "action": "Restore the base trig rules, then add a changing inner argument."
+  },
+  "retrieval_from_days": [
+    2
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-01",
+    "day-02"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D03-P01",
+      "D03-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-calculus"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 307,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 171.7,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_03/audio/00_commute.mp3",
+      "duration_seconds": 163.094,
+      "estimated_duration_seconds": 171.7,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_03/audio/01_teaching.mp3",
+      "duration_seconds": 107.349,
+      "estimated_duration_seconds": 114.0,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_03/audio/02_recall.mp3",
+      "duration_seconds": 54.745,
+      "estimated_duration_seconds": 57.7,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 126.54,
+    "review_start_seconds": 108.349
+  },
+  "folder": "days/Day_03",
+  "assets": {
+    "lesson": "days/Day_03/lesson.md",
+    "practice": "days/Day_03/practice.md",
+    "solutions": "days/Day_03/solutions.md",
+    "repair": "days/Day_03/repair.md",
+    "calendar": "days/Day_03/calendar.ics",
+    "calendar_text": "days/Day_03/calendar.txt",
+    "transcript": "days/Day_03/commute_transcript.txt",
+    "audio_segments": "days/Day_03/audio_segments.json",
+    "teaching_transcript": "days/Day_03/teaching_transcript.txt",
+    "recall_transcript": "days/Day_03/recall_transcript.txt",
+    "additional_practice": "days/Day_03/additional_practice.md",
+    "additional_solutions": "days/Day_03/additional_solutions.md",
+    "core_practice": "days/Day_03/core_practice.md",
+    "core_solutions": "days/Day_03/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D03-P01",
+    "D03-P02"
+  ],
+  "additional_problem_ids": [
+    "D03-X01",
+    "D03-X02",
+    "D03-X03",
+    "D03-X04"
+  ],
+  "teaching_transcript": "Day three. Products, trigonometry, and second derivatives.\n\nWhen two functions of x are multiplied, either factor can change. The product rule includes both contributions: differentiate the first and keep the second, then keep the first and differentiate the second. Add those terms. Multiplying the two derivatives together is not the product rule.\n\nFor x times e to the two x, differentiating the first factor gives e to the two x. Differentiating the second factor gives two x times e to the two x. Add them. You may factor out the exponential, but the unfactored sum is already a correct derivative.\n\nFor a quotient, the rule is denominator times derivative of numerator, minus numerator times derivative of denominator, all over the denominator squared. The order in the subtraction matters. The denominator must be nonzero.\n\nThe trigonometric derivatives you need most often are: sine becomes cosine; cosine becomes negative sine. These formulas assume angles are measured in radians. A changing argument also needs the chain rule. Thus cosine of three t has derivative negative three sine of three t.\n\nA second derivative means differentiate again, not square the first derivative. Differentiating negative three sine of three t gives negative nine cosine of three t. One factor of three came from each differentiation. That relationship will later explain why sine and cosine solve oscillation equations.\n\nAt the desk, keep your first derivative on its own line before finding the second. It helps prevent lost minus signs and missing inner derivatives.",
+  "audio_review": [
+    {
+      "question": "When differentiating a product, do you multiply the two derivatives or add two contributions?",
+      "answer": "Add two contributions: first derivative times second, plus first times second derivative."
+    },
+    {
+      "question": "What is the second derivative of sine of two t?",
+      "answer": "Negative four sine of two t. The first derivative is two cosine of two t."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

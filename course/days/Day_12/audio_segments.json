@@ -1,0 +1,341 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-12",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 318,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 176.8,
+    "actual_seconds": 160.962,
+    "spoken_seconds": 125.062
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twelve. Consolidation and choosing a method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Today introduces no new technique. Start with the earliest unresolved foundation error in your record. A short repair of the chain rule or substitution is more valuable than completing extra problems with the same mistake."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Method selection depends on structure, not on the appearance of a multiplication sign. Compare two integrands. The first is two x times e to the x squared. The derivative of the exponent is already present, so substitution turns it into the integral of e to the u. The second is x times e to the x. Its exponent derivative does not absorb x, but differentiating x simplifies the product, so integration by parts is useful."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a differential equation, look for a rearrangement that separates x and y. For a proposed solution, do not launch into a solving method: differentiate and substitute. For a rational integral, factor the denominator and check whether partial fractions will simplify it."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, work from a blank page. Name the intended method before the first calculation. If you make an error, label its first cause: a missing inner derivative, an incorrect differential multiplier, a lost equilibrium, a wrong integration constant, or a failed check."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The original two questions remain your core assignment. The four added questions offer mixed practice after that. When a core gap needs repair, use the extra desk block to redo a missed type rather than treating the new set as a compulsory quota. Stop at the day's time limit; carry an unresolved skill forward instead of rushing."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Which method is more direct for two x times e to the x squared?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Substitution, because the derivative of the exponent is already present."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "When checking a proposed solution, what should you do before choosing a solving method?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Differentiate and substitute. Verification often requires no solving method at all."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twelve. Consolidation and choosing a method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Today introduces no new technique. Start with the earliest unresolved foundation error in your record. A short repair of the chain rule or substitution is more valuable than completing extra problems with the same mistake."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Method selection depends on structure, not on the appearance of a multiplication sign. Compare two integrands. The first is two x times e to the x squared. The derivative of the exponent is already present, so substitution turns it into the integral of e to the u. The second is x times e to the x. Its exponent derivative does not absorb x, but differentiating x simplifies the product, so integration by parts is useful."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a differential equation, look for a rearrangement that separates x and y. For a proposed solution, do not launch into a solving method: differentiate and substitute. For a rational integral, factor the denominator and check whether partial fractions will simplify it."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, work from a blank page. Name the intended method before the first calculation. If you make an error, label its first cause: a missing inner derivative, an incorrect differential multiplier, a lost equilibrium, a wrong integration constant, or a failed check."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The original two questions remain your core assignment. The four added questions offer mixed practice after that. When a core gap needs repair, use the extra desk block to redo a missed type rather than treating the new set as a compulsory quota. Stop at the day's time limit; carry an unresolved skill forward instead of rushing."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Which method is more direct for two x times e to the x squared?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Substitution, because the derivative of the exponent is already present."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "When checking a proposed solution, what should you do before choosing a solving method?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Differentiate and substitute. Verification often requires no solving method at all."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 107.055,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.08,
+        "text": "Day twelve. Consolidation and choosing a method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.73,
+        "duration_seconds": 14.457,
+        "text": "Today introduces no new technique. Start with the earliest unresolved foundation error in your record. A short repair of the chain rule or substitution is more valuable than completing extra problems with the same mistake."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 18.837,
+        "duration_seconds": 28.819,
+        "text": "Method selection depends on structure, not on the appearance of a multiplication sign. Compare two integrands. The first is two x times e to the x squared. The derivative of the exponent is already present, so substitution turns it into the integral of e to the u. The second is x times e to the x. Its exponent derivative does not absorb x, but differentiating x simplifies the product, so integration by parts is useful."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 48.306,
+        "duration_seconds": 17.421,
+        "text": "For a differential equation, look for a rearrangement that separates x and y. For a proposed solution, do not launch into a solving method: differentiate and substitute. For a rational integral, factor the denominator and check whether partial fractions will simplify it."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 66.376,
+        "duration_seconds": 17.564,
+        "text": "At the desk, work from a blank page. Name the intended method before the first calculation. If you make an error, label its first cause: a missing inner derivative, an incorrect differential multiplier, a lost equilibrium, a wrong integration constant, or a failed check."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 84.59,
+        "duration_seconds": 21.465,
+        "text": "The original two questions remain your core assignment. The four added questions offer mixed practice after that. When a core gap needs repair, use the extra desk block to redo a missed type rather than treating the new set as a compulsory quota. Stop at the day's time limit; carry an unresolved skill forward instead of rushing."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 107.055,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 111.459,
+        "duration_seconds": 3.524,
+        "text": "Which method is more direct for two x times e to the x squared?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 114.983,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 129.983,
+        "duration_seconds": 4.397,
+        "text": "Substitution, because the derivative of the exponent is already present."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 135.38,
+        "duration_seconds": 4.682,
+        "text": "When checking a proposed solution, what should you do before choosing a solving method?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 140.061,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 155.061,
+        "duration_seconds": 5.901,
+        "text": "Differentiate and substitute. Verification often requires no solving method at all."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.08,
+        "text": "Day twelve. Consolidation and choosing a method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.73,
+        "duration_seconds": 14.457,
+        "text": "Today introduces no new technique. Start with the earliest unresolved foundation error in your record. A short repair of the chain rule or substitution is more valuable than completing extra problems with the same mistake."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 18.837,
+        "duration_seconds": 28.819,
+        "text": "Method selection depends on structure, not on the appearance of a multiplication sign. Compare two integrands. The first is two x times e to the x squared. The derivative of the exponent is already present, so substitution turns it into the integral of e to the u. The second is x times e to the x. Its exponent derivative does not absorb x, but differentiating x simplifies the product, so integration by parts is useful."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 48.306,
+        "duration_seconds": 17.421,
+        "text": "For a differential equation, look for a rearrangement that separates x and y. For a proposed solution, do not launch into a solving method: differentiate and substitute. For a rational integral, factor the denominator and check whether partial fractions will simplify it."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 66.376,
+        "duration_seconds": 17.564,
+        "text": "At the desk, work from a blank page. Name the intended method before the first calculation. If you make an error, label its first cause: a missing inner derivative, an incorrect differential multiplier, a lost equilibrium, a wrong integration constant, or a failed check."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 84.59,
+        "duration_seconds": 21.465,
+        "text": "The original two questions remain your core assignment. The four added questions offer mixed practice after that. When a core gap needs repair, use the extra desk block to redo a missed type rather than treating the new set as a compulsory quota. Stop at the day's time limit; carry an unresolved skill forward instead of rushing."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 3.524,
+        "text": "Which method is more direct for two x times e to the x squared?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 7.928,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 22.928,
+        "duration_seconds": 4.397,
+        "text": "Substitution, because the derivative of the exponent is already present."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 28.325,
+        "duration_seconds": 4.682,
+        "text": "When checking a proposed solution, what should you do before choosing a solving method?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 33.007,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 48.007,
+        "duration_seconds": 5.901,
+        "text": "Differentiate and substitute. Verification often requires no solving method at all."
+      }
+    ]
+  }
+}

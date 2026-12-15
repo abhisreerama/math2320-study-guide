@@ -1,0 +1,15 @@
+Day ten. Separable differential equations.
+
+An equation is separable when its right side can be written as a function of the independent variable times a function of the unknown function. You can then arrange the equation so that the y-dependent part is integrated with respect to y and the x-dependent part with respect to x.
+
+Before dividing by a function of y, check whether that function can be zero. Those zeros may give constant solutions that would otherwise be lost.
+
+For a worked example, solve y prime equals three y, starting with y at zero equal to two. The zero function solves the rate equation, but it does not meet this initial condition. For a nonzero solution, divide by y and write d y over y equals three d x.
+
+Integrating gives the logarithm of the absolute value of y equals three x plus a constant. Exponentiating leads to y equal to C times e to the three x. The constant absorbs both magnitude and sign. At zero, the exponential is one, so C equals two.
+
+To verify, differentiate two times e to the three x. The result is six times that exponential, which is also three times y. The initial-value check also passes.
+
+This method explains exponential growth and decay rather than merely guessing an exponential answer. A positive proportionality constant produces growth in magnitude for a nonzero solution as x increases; a negative one produces decay toward zero.
+
+At the desk, follow the sequence: check constant solutions, separate, integrate, apply the initial value, and verify. Do not treat the separation step as permission to divide by zero.

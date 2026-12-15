@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+Is x times y prime plus y a linear expression in y?
+
+[PAUSE: 15 seconds]
+
+Yes. Depending on x is allowed in a coefficient; neither y nor its derivative is squared or multiplied by the other.
+
+Can a candidate meet the initial value but fail to solve the differential equation?
+
+[PAUSE: 15 seconds]
+
+Yes. The starting-point check and the equation check are separate requirements.

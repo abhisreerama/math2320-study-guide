@@ -1,0 +1,250 @@
+{
+  "number": 9,
+  "id": "day-09",
+  "date": "2026-12-22",
+  "title": "Partial fractions and algebraic restrictions",
+  "stage": "Foundation",
+  "zill": "Calculus bridge; supports Chapters 2 and 7",
+  "objective": "Break a simple rational expression into terms that integrate or invert easily.",
+  "concept": "Partial fractions breaks a rational function into simpler fractions. The point is to replace a complicated denominator with pieces whose integrals you already know. Later, the same algebra will help convert a Laplace-transform expression back into a function of time.\n\nStart by factoring the denominator. For distinct linear factors, assign an unknown constant over each factor. Multiply the proposed decomposition by the entire denominator to clear fractions, then determine the constants. Substituting roots of the denominator into this polynomial identity is legal after denominators have been cleared; you are solving an algebraic identity, not evaluating the original undefined rational function there.\n\nOnce the coefficients are known, integrate each simple reciprocal with a logarithm. Keep absolute-value bars when the linear factor can be negative. The result is valid on intervals that do not cross a zero of the original denominator. An initial value selects an interval containing its starting input.\n\nIf the numerator's degree is at least as large as the denominator's, polynomial division usually comes first. Repeated factors and irreducible quadratic factors require additional types of terms; they are outside today's limited practice. You do not need every partial-fractions case to obtain a useful head start.\n\nBe careful with signs. A negative coefficient in a decomposition may look odd even when the original expression is positive on some interval. Verify the decomposition by recombining the fractions. This algebraic check is usually faster than redoing the entire integration.",
+  "rules": [
+    "\\frac{1}{x(x+1)}=\\frac{1}{x}-\\frac{1}{x+1}",
+    "\\int\\frac{1}{x-a}\\,dx=\\ln|x-a|+C"
+  ],
+  "example": {
+    "prompt": "Decompose and integrate $1/[x(x+1)]$.",
+    "steps": [
+      "Write $1/[x(x+1)]=A/x+B/(x+1)$.",
+      "Clear denominators: $1=A(x+1)+Bx$, so $A=1$, $B=-1$.",
+      "The integral is $\\ln|x|-\\ln|x+1|+C$ on intervals avoiding $0$ and $-1$."
+    ]
+  },
+  "spoken_example": "Take one divided by x times x plus one. Propose A over x plus B over x plus one. After clearing denominators, the identity becomes one equals A times x plus one, plus B times x. Set x to zero in this polynomial identity and A is one. Set x to negative one and B is negative one. So the expression is one over x minus one over x plus one. Each piece integrates to a logarithm. The original rational function is still undefined at zero and negative one; clearing denominators did not make those points part of its domain.",
+  "checks": [
+    {
+      "question": "What should you do before choosing the partial-fraction form?",
+      "answer": "Check whether division is needed, then factor the denominator."
+    },
+    {
+      "question": "Do excluded denominator zeros become valid inputs after you clear denominators?",
+      "answer": "No. They can help solve the polynomial identity, but the original expression is still undefined there."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Decompose $1/[(x+1)(x+2)]$.",
+      "answer": "$1/(x+1)-1/(x+2)$.",
+      "steps": [
+        "$1=A(x+2)+B(x+1)$.",
+        "$x=-1$ gives $A=1$; $x=-2$ gives $B=-1$."
+      ],
+      "hint": "Clear denominators before solving for the constants.",
+      "skill_id": "partial-fractions",
+      "estimated_minutes": 4,
+      "id": "D09-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Evaluate $\\int 1/[x(x+2)]\\,dx$.",
+      "answer": "$\\frac12\\ln|x|-\\frac12\\ln|x+2|+C$.",
+      "steps": [
+        "$1=A(x+2)+Bx$ gives $A=1/2$, $B=-1/2$.",
+        "Integrate the two reciprocal terms.",
+        "Use an interval not containing $x=0$ or $x=-2$."
+      ],
+      "hint": "Decompose before integrating.",
+      "skill_id": "partial-fractions",
+      "estimated_minutes": 6,
+      "id": "D09-P02",
+      "group": "core"
+    },
+    {
+      "id": "D09-X01",
+      "prompt": "Decompose $3/[x(x+3)]$ into partial fractions.",
+      "answer": "$1/x-1/(x+3)$ for $x\\ne0,-3$.",
+      "steps": [
+        "Write $3=A(x+3)+Bx$.",
+        "$x=0$ gives $A=1$; $x=-3$ gives $B=-1$.",
+        "Recombine to check the numerator is $3$."
+      ],
+      "hint": "Clear denominators before substituting convenient values.",
+      "skill_id": "partial-fractions",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D09-X02",
+      "prompt": "Evaluate $\\int 1/[(x-1)(x+1)]\\,dx$.",
+      "answer": "$\\frac12\\ln|x-1|-\\frac12\\ln|x+1|+C$, on an interval avoiding $-1$ and $1$.",
+      "steps": [
+        "$1=A(x+1)+B(x-1)$ gives $A=1/2$, $B=-1/2$.",
+        "Integrate the reciprocal terms separately."
+      ],
+      "hint": "Use the two distinct linear factors.",
+      "skill_id": "partial-fractions",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D09-X03",
+      "prompt": "Decompose $(2x+5)/[(x+1)(x+2)]$.",
+      "answer": "$3/(x+1)-1/(x+2)$ for $x\\ne-1,-2$.",
+      "steps": [
+        "$2x+5=A(x+2)+B(x+1)$.",
+        "At $x=-1$, $3=A$; at $x=-2$, $1=-B$."
+      ],
+      "hint": "The numerator is not constant, but the method is unchanged.",
+      "skill_id": "partial-fractions",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D09-X04",
+      "prompt": "Evaluate $\\int x/(x+1)\\,dx$.",
+      "answer": "$x-\\ln|x+1|+C$ for an interval avoiding $-1$.",
+      "steps": [
+        "Divide first: $x/(x+1)=1-1/(x+1)$.",
+        "Integrate the constant and reciprocal terms."
+      ],
+      "hint": "The numerator and denominator have the same degree.",
+      "skill_id": "rational-division",
+      "estimated_minutes": 5,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Denominator zeros remain excluded even when you use them to solve the cleared polynomial identity.",
+  "repair": {
+    "prompt": "Decompose $1/[x(x+1)]$.",
+    "answer": "$1/x-1/(x+1)$.",
+    "action": "Multiply both sides by the denominator and solve the resulting polynomial identity."
+  },
+  "retrieval_from_days": [
+    8,
+    6
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-04"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D09-P01",
+      "D09-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-calculus"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 309,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 172.6,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_09/audio/00_commute.mp3",
+      "duration_seconds": 164.456,
+      "estimated_duration_seconds": 172.6,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_09/audio/01_teaching.mp3",
+      "duration_seconds": 109.417,
+      "estimated_duration_seconds": 117.7,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_09/audio/02_recall.mp3",
+      "duration_seconds": 54.039,
+      "estimated_duration_seconds": 54.9,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 127.91,
+    "review_start_seconds": 110.417
+  },
+  "folder": "days/Day_09",
+  "assets": {
+    "lesson": "days/Day_09/lesson.md",
+    "practice": "days/Day_09/practice.md",
+    "solutions": "days/Day_09/solutions.md",
+    "repair": "days/Day_09/repair.md",
+    "calendar": "days/Day_09/calendar.ics",
+    "calendar_text": "days/Day_09/calendar.txt",
+    "transcript": "days/Day_09/commute_transcript.txt",
+    "audio_segments": "days/Day_09/audio_segments.json",
+    "teaching_transcript": "days/Day_09/teaching_transcript.txt",
+    "recall_transcript": "days/Day_09/recall_transcript.txt",
+    "additional_practice": "days/Day_09/additional_practice.md",
+    "additional_solutions": "days/Day_09/additional_solutions.md",
+    "core_practice": "days/Day_09/core_practice.md",
+    "core_solutions": "days/Day_09/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D09-P01",
+    "D09-P02"
+  ],
+  "additional_problem_ids": [
+    "D09-X01",
+    "D09-X02",
+    "D09-X03",
+    "D09-X04"
+  ],
+  "teaching_transcript": "Day nine. Partial fractions.\n\nA rational expression is a ratio of polynomials. Partial fractions rewrites some rational expressions as sums of simpler fractions. Those pieces are often easy to integrate, and the same algebra will later help with inverse Laplace transforms.\n\nStart by factoring the denominator. For two distinct linear factors, propose one unknown constant over each factor. Clear the denominators, determine the constants, and check by recombining the fractions. If the numerator's degree is at least as large as the denominator's, polynomial division should come first.\n\nTake one divided by the product of x and x plus one. Propose A over x plus B over x plus one. Multiplying by the full denominator gives the polynomial identity: one equals A times the quantity x plus one, plus B times x. Setting x to zero gives A equal to one. Setting x to negative one gives B equal to negative one.\n\nThe decomposition is therefore one over x minus one over x plus one. Integrating each term gives the logarithm of the absolute value of x minus the logarithm of the absolute value of x plus one, plus C.\n\nThe original expression is undefined at zero and negative one. Substituting those values into the cleared polynomial identity is legitimate algebra, but it does not restore them to the original domain. Use the antiderivative on an interval that avoids both points.\n\nAt the desk, keep the denominator factored until you have chosen the decomposition. Recombining your fractions is a quick way to catch a wrong sign.",
+  "audio_review": [
+    {
+      "question": "What should you do before choosing the partial-fraction form?",
+      "answer": "Check whether division is needed, then factor the denominator."
+    },
+    {
+      "question": "Do excluded denominator zeros become valid inputs after you clear denominators?",
+      "answer": "No. They can help solve the polynomial identity, but the original expression is still undefined there."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

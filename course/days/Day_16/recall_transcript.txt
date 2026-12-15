@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+When forming the next Picard approximation, which function goes inside the integral?
+
+[PAUSE: 15 seconds]
+
+The previous approximation.
+
+Does a local existence and uniqueness result automatically guarantee a solution for all time?
+
+[PAUSE: 15 seconds]
+
+No. It guarantees a suitable interval near the initial point under its hypotheses, not unlimited continuation.

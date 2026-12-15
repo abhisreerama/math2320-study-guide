@@ -1,0 +1,50 @@
+DAY 07 | 2026-12-20 | CONDENSED LISTENING
+Checkpoint 1: chain rule, substitution, verification
+GOAL: Complete four short checks independently and select the next repair target.
+
+Budget: 4 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_07/commute_transcript.txt
+Generation segments: days/Day_07/audio_segments.json
+Expected generated audio: days/Day_07/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+An antiderivative differentiates to twice the integrand. What kind of repair should you check first?
+Does getting a question right after reading its solution count as an independent checkpoint pass?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-07
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 07 | 2026-12-20 | DESK 41 MINUTES
+Checkpoint 1: chain rule, substitution, verification
+GOAL: Complete four short checks independently and select the next repair target.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+6 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D07-P01: Differentiate e^{-3x}.
+D07-P02: Evaluate integral  2x/(x^2+4) dx.
+D07-P03: Does y=4e^{2x} solve y'=2y, y(0)=4?
+D07-P04: Solve y'=3x^2, y(0)=2.
+
+ADDED QUESTION BANK (X):
+D07-X01: Differentiate y=ln(x^2+16).
+D07-X02: Evaluate integral  4xe^{2x^2} dx.
+D07-X03: Does y=5e^{-t} solve y'=-2y, y(0)=5?
+D07-X04: Solve y'=6x+2, y(1)=4.
+
+Gate: Pass: at least 3 of 4 independently correct, including P01 and P02. Otherwise repair chain rule/substitution during the next desk block before new integration techniques. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_07/practice.md
+Answers with steps: days/Day_07/solutions.md
+Local viewer: START_HERE.html#day-07
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

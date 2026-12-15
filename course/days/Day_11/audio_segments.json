@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-11",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 330,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 182.3,
+    "actual_seconds": 170.836,
+    "spoken_seconds": 134.286
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day eleven. Domains and equilibrium solutions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Solving a differential equation includes identifying where the solution is valid. A formula that becomes infinite at a finite input cannot be used across that point. An initial condition selects a connected interval containing its starting input."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "An equilibrium solution is a constant function whose derivative is zero. For an autonomous equation, where y prime is a function of y alone, set that right side equal to zero to find equilibrium values. Always check them before dividing by a y-dependent factor."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Consider y prime equals y squared, with y at zero equal to one. The zero function is an equilibrium, but it does not satisfy the initial value. For the nonzero solution, separate to obtain d y over y squared equals d x. Integration gives negative one over y equals x plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Substituting the initial condition gives C equal to negative one. Solve for y to obtain one divided by one minus x. The denominator vanishes at x equal to one. The maximal interval containing zero is all x less than one. The algebraic formula also exists to the right of one, but that disconnected part is not the interval for this initial-value problem."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Contrast that with y prime equals x y. Separation gives the logarithm of the absolute value of y equal to x squared over two plus a constant. The resulting exponential has no finite denominator singularity."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, a complete answer should include any relevant interval restriction. Before accepting a formula, ask what inputs make it undefined and whether any constant solutions were lost."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "For y equal to one over one minus x, which finite input blocks the interval containing zero?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "X equal to one, where the denominator is zero."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "How do you find constant solutions of y prime equals a function of y?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Set the right-hand side equal to zero and check the resulting constant values in the equation."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day eleven. Domains and equilibrium solutions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Solving a differential equation includes identifying where the solution is valid. A formula that becomes infinite at a finite input cannot be used across that point. An initial condition selects a connected interval containing its starting input."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "An equilibrium solution is a constant function whose derivative is zero. For an autonomous equation, where y prime is a function of y alone, set that right side equal to zero to find equilibrium values. Always check them before dividing by a y-dependent factor."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Consider y prime equals y squared, with y at zero equal to one. The zero function is an equilibrium, but it does not satisfy the initial value. For the nonzero solution, separate to obtain d y over y squared equals d x. Integration gives negative one over y equals x plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Substituting the initial condition gives C equal to negative one. Solve for y to obtain one divided by one minus x. The denominator vanishes at x equal to one. The maximal interval containing zero is all x less than one. The algebraic formula also exists to the right of one, but that disconnected part is not the interval for this initial-value problem."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Contrast that with y prime equals x y. Separation gives the logarithm of the absolute value of y equal to x squared over two plus a constant. The resulting exponential has no finite denominator singularity."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, a complete answer should include any relevant interval restriction. Before accepting a formula, ask what inputs make it undefined and whether any constant solutions were lost."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "For y equal to one over one minus x, which finite input blocks the interval containing zero?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "X equal to one, where the denominator is zero."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "How do you find constant solutions of y prime equals a function of y?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Set the right-hand side equal to zero and check the resulting constant values in the equation."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 115.475,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.202,
+        "text": "Day eleven. Domains and equilibrium solutions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.852,
+        "duration_seconds": 15.924,
+        "text": "Solving a differential equation includes identifying where the solution is valid. A formula that becomes infinite at a finite input cannot be used across that point. An initial condition selects a connected interval containing its starting input."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 20.426,
+        "duration_seconds": 18.094,
+        "text": "An equilibrium solution is a constant function whose derivative is zero. For an autonomous equation, where y prime is a function of y alone, set that right side equal to zero to find equilibrium values. Always check them before dividing by a y-dependent factor."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 39.17,
+        "duration_seconds": 21.052,
+        "text": "Consider y prime equals y squared, with y at zero equal to one. The zero function is an equilibrium, but it does not satisfy the initial value. For the nonzero solution, separate to obtain d y over y squared equals d x. Integration gives negative one over y equals x plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 60.872,
+        "duration_seconds": 25.315,
+        "text": "Substituting the initial condition gives C equal to negative one. Solve for y to obtain one divided by one minus x. The denominator vanishes at x equal to one. The maximal interval containing zero is all x less than one. The algebraic formula also exists to the right of one, but that disconnected part is not the interval for this initial-value problem."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 86.837,
+        "duration_seconds": 15.201,
+        "text": "Contrast that with y prime equals x y. Separation gives the logarithm of the absolute value of y equal to x squared over two plus a constant. The resulting exponential has no finite denominator singularity."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 102.689,
+        "duration_seconds": 11.786,
+        "text": "At the desk, a complete answer should include any relevant interval restriction. Before accepting a formula, ask what inputs make it undefined and whether any constant solutions were lost."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 115.475,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 119.879,
+        "duration_seconds": 6.472,
+        "text": "For y equal to one over one minus x, which finite input blocks the interval containing zero?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 126.351,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 141.351,
+        "duration_seconds": 3.079,
+        "text": "X equal to one, where the denominator is zero."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 145.43,
+        "duration_seconds": 4.324,
+        "text": "How do you find constant solutions of y prime equals a function of y?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 149.754,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 164.754,
+        "duration_seconds": 6.082,
+        "text": "Set the right-hand side equal to zero and check the resulting constant values in the equation."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.202,
+        "text": "Day eleven. Domains and equilibrium solutions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.852,
+        "duration_seconds": 15.924,
+        "text": "Solving a differential equation includes identifying where the solution is valid. A formula that becomes infinite at a finite input cannot be used across that point. An initial condition selects a connected interval containing its starting input."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 20.426,
+        "duration_seconds": 18.094,
+        "text": "An equilibrium solution is a constant function whose derivative is zero. For an autonomous equation, where y prime is a function of y alone, set that right side equal to zero to find equilibrium values. Always check them before dividing by a y-dependent factor."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 39.17,
+        "duration_seconds": 21.052,
+        "text": "Consider y prime equals y squared, with y at zero equal to one. The zero function is an equilibrium, but it does not satisfy the initial value. For the nonzero solution, separate to obtain d y over y squared equals d x. Integration gives negative one over y equals x plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 60.872,
+        "duration_seconds": 25.315,
+        "text": "Substituting the initial condition gives C equal to negative one. Solve for y to obtain one divided by one minus x. The denominator vanishes at x equal to one. The maximal interval containing zero is all x less than one. The algebraic formula also exists to the right of one, but that disconnected part is not the interval for this initial-value problem."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 86.837,
+        "duration_seconds": 15.201,
+        "text": "Contrast that with y prime equals x y. Separation gives the logarithm of the absolute value of y equal to x squared over two plus a constant. The resulting exponential has no finite denominator singularity."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 102.689,
+        "duration_seconds": 11.786,
+        "text": "At the desk, a complete answer should include any relevant interval restriction. Before accepting a formula, ask what inputs make it undefined and whether any constant solutions were lost."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 6.472,
+        "text": "For y equal to one over one minus x, which finite input blocks the interval containing zero?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 10.877,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 25.877,
+        "duration_seconds": 3.079,
+        "text": "X equal to one, where the denominator is zero."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 29.956,
+        "duration_seconds": 4.324,
+        "text": "How do you find constant solutions of y prime equals a function of y?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 34.279,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 49.279,
+        "duration_seconds": 6.082,
+        "text": "Set the right-hand side equal to zero and check the resulting constant values in the equation."
+      }
+    ]
+  }
+}

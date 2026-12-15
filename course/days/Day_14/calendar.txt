@@ -1,0 +1,48 @@
+DAY 14 | 2026-12-27 | CONDENSED LISTENING
+Linear equations: normalize first, then solve
+GOAL: Handle a non-unit leading coefficient and a simple variable integrating factor.
+
+Budget: 4 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_14/commute_transcript.txt
+Generation segments: days/Day_14/audio_segments.json
+Expected generated audio: days/Day_14/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+For three y prime plus six y equals nine, what is p after normalization?
+Why was the initial value placed at x equal to one instead of zero in the variable-coefficient example?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-14
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 14 | 2026-12-27 | DESK 41 MINUTES
+Linear equations: normalize first, then solve
+GOAL: Handle a non-unit leading coefficient and a simple variable integrating factor.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+6 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D14-P01: Solve 2y'+4y=8, y(0)=1.
+D14-P02: Solve xy'+y=x^2, y(1)=0, for x>0.
+
+ADDED QUESTION BANK (X):
+D14-X01: Solve 3y'+6y=9, y(0)=0.
+D14-X02: Solve xy'+2y=x^2, y(1)=1, for x>0.
+D14-X03: Solve y'-(1/x)y=x, y(1)=2, for x>0.
+D14-X04: A student chooses e^{6x} as an integrating factor for 2y'+6y=4. Give a correct integrating factor.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_14/practice.md
+Answers with steps: days/Day_14/solutions.md
+Local viewer: START_HERE.html#day-14
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

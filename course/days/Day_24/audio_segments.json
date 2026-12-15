@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-24",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 351,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 192.0,
+    "actual_seconds": 168.486,
+    "spoken_seconds": 131.935
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-four. Finding a solution as a power series."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A series method assumes the unknown function has a power-series expansion near a chosen point. Substitute that series and its derivatives into the equation, then match coefficients of the same powers. The result is a recurrence: a rule connecting later coefficients to earlier ones."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Write y as a zero plus a one times x plus a two times x squared, and so on. Here the phrases a zero and a one are coefficient labels, not numerical values. Differentiating gives a one plus two a two times x plus three a three times x squared, and so on. The constant term of the derivative comes from the linear term of the original function."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For y prime equals y with y at zero equal to one, compare the two series. Matching constants gives a one equal to a zero. Matching the coefficient of x gives two a two equal to a one. Matching x squared gives three a three equal to a two. Since the initial value fixes a zero at one, the first coefficients are one, one, one half, and one sixth."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The resulting series begins one plus x plus x squared over two plus x cubed over six. It matches the exponential solution. In compact form the recurrence says that the next coefficient is the current coefficient divided by its new index."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A second-order equation generally needs two starting coefficients, corresponding to two initial conditions. A complete series method also considers where the series converges; matching coefficients alone does not settle every convergence question."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, write the first few terms explicitly before using summation notation. That makes the index shift visible and helps prevent confusing a coefficient with the corresponding derivative."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "If y begins a zero plus a one x plus a two x squared, what is y double prime at zero?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Two times a two, not just a two."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What does the initial condition y at zero equal to three tell you immediately?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The constant coefficient a zero is three."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-four. Finding a solution as a power series."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A series method assumes the unknown function has a power-series expansion near a chosen point. Substitute that series and its derivatives into the equation, then match coefficients of the same powers. The result is a recurrence: a rule connecting later coefficients to earlier ones."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Write y as a zero plus a one times x plus a two times x squared, and so on. Here the phrases a zero and a one are coefficient labels, not numerical values. Differentiating gives a one plus two a two times x plus three a three times x squared, and so on. The constant term of the derivative comes from the linear term of the original function."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For y prime equals y with y at zero equal to one, compare the two series. Matching constants gives a one equal to a zero. Matching the coefficient of x gives two a two equal to a one. Matching x squared gives three a three equal to a two. Since the initial value fixes a zero at one, the first coefficients are one, one, one half, and one sixth."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The resulting series begins one plus x plus x squared over two plus x cubed over six. It matches the exponential solution. In compact form the recurrence says that the next coefficient is the current coefficient divided by its new index."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A second-order equation generally needs two starting coefficients, corresponding to two initial conditions. A complete series method also considers where the series converges; matching coefficients alone does not settle every convergence question."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, write the first few terms explicitly before using summation notation. That makes the index shift visible and helps prevent confusing a coefficient with the corresponding derivative."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "If y begins a zero plus a one x plus a two x squared, what is y double prime at zero?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Two times a two, not just a two."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What does the initial condition y at zero equal to three tell you immediately?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The constant coefficient a zero is three."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 118.142,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.376,
+        "text": "Day twenty-four. Finding a solution as a power series."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.026,
+        "duration_seconds": 18.674,
+        "text": "A series method assumes the unknown function has a power-series expansion near a chosen point. Substitute that series and its derivatives into the equation, then match coefficients of the same powers. The result is a recurrence: a rule connecting later coefficients to earlier ones."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 23.35,
+        "duration_seconds": 23.591,
+        "text": "Write y as a zero plus a one times x plus a two times x squared, and so on. Here the phrases a zero and a one are coefficient labels, not numerical values. Differentiating gives a one plus two a two times x plus three a three times x squared, and so on. The constant term of the derivative comes from the linear term of the original function."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 47.591,
+        "duration_seconds": 23.619,
+        "text": "For y prime equals y with y at zero equal to one, compare the two series. Matching constants gives a one equal to a zero. Matching the coefficient of x gives two a two equal to a one. Matching x squared gives three a three equal to a two. Since the initial value fixes a zero at one, the first coefficients are one, one, one half, and one sixth."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 71.86,
+        "duration_seconds": 16.199,
+        "text": "The resulting series begins one plus x plus x squared over two plus x cubed over six. It matches the exponential solution. In compact form the recurrence says that the next coefficient is the current coefficient divided by its new index."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 88.709,
+        "duration_seconds": 15.692,
+        "text": "A second-order equation generally needs two starting coefficients, corresponding to two initial conditions. A complete series method also considers where the series converges; matching coefficients alone does not settle every convergence question."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 105.051,
+        "duration_seconds": 12.091,
+        "text": "At the desk, write the first few terms explicitly before using summation notation. That makes the index shift visible and helps prevent confusing a coefficient with the corresponding derivative."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 118.142,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 122.546,
+        "duration_seconds": 6.104,
+        "text": "If y begins a zero plus a one x plus a two x squared, what is y double prime at zero?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 128.65,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 143.65,
+        "duration_seconds": 2.0,
+        "text": "Two times a two, not just a two."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 146.651,
+        "duration_seconds": 4.434,
+        "text": "What does the initial condition y at zero equal to three tell you immediately?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 151.085,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 166.085,
+        "duration_seconds": 2.401,
+        "text": "The constant coefficient a zero is three."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.376,
+        "text": "Day twenty-four. Finding a solution as a power series."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.026,
+        "duration_seconds": 18.674,
+        "text": "A series method assumes the unknown function has a power-series expansion near a chosen point. Substitute that series and its derivatives into the equation, then match coefficients of the same powers. The result is a recurrence: a rule connecting later coefficients to earlier ones."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 23.35,
+        "duration_seconds": 23.591,
+        "text": "Write y as a zero plus a one times x plus a two times x squared, and so on. Here the phrases a zero and a one are coefficient labels, not numerical values. Differentiating gives a one plus two a two times x plus three a three times x squared, and so on. The constant term of the derivative comes from the linear term of the original function."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 47.591,
+        "duration_seconds": 23.619,
+        "text": "For y prime equals y with y at zero equal to one, compare the two series. Matching constants gives a one equal to a zero. Matching the coefficient of x gives two a two equal to a one. Matching x squared gives three a three equal to a two. Since the initial value fixes a zero at one, the first coefficients are one, one, one half, and one sixth."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 71.86,
+        "duration_seconds": 16.199,
+        "text": "The resulting series begins one plus x plus x squared over two plus x cubed over six. It matches the exponential solution. In compact form the recurrence says that the next coefficient is the current coefficient divided by its new index."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 88.709,
+        "duration_seconds": 15.692,
+        "text": "A second-order equation generally needs two starting coefficients, corresponding to two initial conditions. A complete series method also considers where the series converges; matching coefficients alone does not settle every convergence question."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 105.051,
+        "duration_seconds": 12.091,
+        "text": "At the desk, write the first few terms explicitly before using summation notation. That makes the index shift visible and helps prevent confusing a coefficient with the corresponding derivative."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 6.104,
+        "text": "If y begins a zero plus a one x plus a two x squared, what is y double prime at zero?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 10.509,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 25.509,
+        "duration_seconds": 2.0,
+        "text": "Two times a two, not just a two."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 28.509,
+        "duration_seconds": 4.434,
+        "text": "What does the initial condition y at zero equal to three tell you immediately?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 32.943,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 47.943,
+        "duration_seconds": 2.401,
+        "text": "The constant coefficient a zero is three."
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+In the logarithm of three x plus two, what derivative goes in the numerator?
+
+[PAUSE: 15 seconds]
+
+Three, because three is the derivative of the input.
+
+For e to the x cubed, what extra multiplier does the chain rule require?
+
+[PAUSE: 15 seconds]
+
+Three x squared, the derivative of the exponent.

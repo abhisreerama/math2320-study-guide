@@ -1,0 +1,341 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-01",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 319,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 177.2,
+    "actual_seconds": 155.402,
+    "spoken_seconds": 119.502
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day one. Exponential derivatives."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "You already know how to differentiate a power such as x cubed. Today's distinction is where the variable appears. In x cubed, x is the base. In e to the two x, x is in the exponent. These structures need different derivative rules."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The derivative of e to the x is e to the x. When the exponent is a function of x, keep the exponential and multiply by the derivative of that exponent. This is an application of the chain rule: the outside changes as its input changes, and the input changes as x changes. Multiply those two rates."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a worked example, take three times e to the negative two x. The exponent is negative two x, whose derivative is negative two. Keep the original factor of three and the exponential. Multiplying three by negative two gives negative six, so the derivative is negative six times e to the negative two x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Notice that the original function is positive, but its derivative is negative. There is no conflict: the function is above zero while decreasing. Also, the exponent stays negative two x. You do not subtract one from it as you would when differentiating a power of x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "This connects directly to differential equations. A constant times e to the k x has derivative k times the original function. It therefore fits a rule saying that the rate of change is proportional to the current amount. For now, your desk task is to identify the exponent, differentiate it, and keep track of any outside constant."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What is the derivative of e to the five x?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Five times e to the five x. The five comes from differentiating the exponent."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why can a positive exponential have a negative derivative?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "A positive value can be decreasing. The value and the direction of change describe different things."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day one. Exponential derivatives."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "You already know how to differentiate a power such as x cubed. Today's distinction is where the variable appears. In x cubed, x is the base. In e to the two x, x is in the exponent. These structures need different derivative rules."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The derivative of e to the x is e to the x. When the exponent is a function of x, keep the exponential and multiply by the derivative of that exponent. This is an application of the chain rule: the outside changes as its input changes, and the input changes as x changes. Multiply those two rates."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a worked example, take three times e to the negative two x. The exponent is negative two x, whose derivative is negative two. Keep the original factor of three and the exponential. Multiplying three by negative two gives negative six, so the derivative is negative six times e to the negative two x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Notice that the original function is positive, but its derivative is negative. There is no conflict: the function is above zero while decreasing. Also, the exponent stays negative two x. You do not subtract one from it as you would when differentiating a power of x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "This connects directly to differential equations. A constant times e to the k x has derivative k times the original function. It therefore fits a rule saying that the rate of change is proportional to the current amount. For now, your desk task is to identify the exponent, differentiate it, and keep track of any outside constant."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What is the derivative of e to the five x?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Five times e to the five x. The five comes from differentiating the exponent."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why can a positive exponential have a negative derivative?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "A positive value can be decreasing. The value and the direction of change describe different things."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 102.511,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.365,
+        "text": "Day one. Exponential derivatives."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.015,
+        "duration_seconds": 15.437,
+        "text": "You already know how to differentiate a power such as x cubed. Today's distinction is where the variable appears. In x cubed, x is the base. In e to the two x, x is in the exponent. These structures need different derivative rules."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 19.102,
+        "duration_seconds": 20.399,
+        "text": "The derivative of e to the x is e to the x. When the exponent is a function of x, keep the exponential and multiply by the derivative of that exponent. This is an application of the chain rule: the outside changes as its input changes, and the input changes as x changes. Multiply those two rates."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 40.151,
+        "duration_seconds": 20.984,
+        "text": "For a worked example, take three times e to the negative two x. The exponent is negative two x, whose derivative is negative two. Keep the original factor of three and the exponential. Multiplying three by negative two gives negative six, so the derivative is negative six times e to the negative two x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 61.785,
+        "duration_seconds": 17.357,
+        "text": "Notice that the original function is positive, but its derivative is negative. There is no conflict: the function is above zero while decreasing. Also, the exponent stays negative two x. You do not subtract one from it as you would when differentiating a power of x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 79.792,
+        "duration_seconds": 21.719,
+        "text": "This connects directly to differential equations. A constant times e to the k x has derivative k times the original function. It therefore fits a rule saying that the rate of change is proportional to the current amount. For now, your desk task is to identify the exponent, differentiate it, and keep track of any outside constant."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 102.511,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 106.916,
+        "duration_seconds": 2.28,
+        "text": "What is the derivative of e to the five x?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 109.196,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 124.196,
+        "duration_seconds": 5.648,
+        "text": "Five times e to the five x. The five comes from differentiating the exponent."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 130.844,
+        "duration_seconds": 3.654,
+        "text": "Why can a positive exponential have a negative derivative?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 134.498,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 149.498,
+        "duration_seconds": 5.905,
+        "text": "A positive value can be decreasing. The value and the direction of change describe different things."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.365,
+        "text": "Day one. Exponential derivatives."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.015,
+        "duration_seconds": 15.437,
+        "text": "You already know how to differentiate a power such as x cubed. Today's distinction is where the variable appears. In x cubed, x is the base. In e to the two x, x is in the exponent. These structures need different derivative rules."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 19.102,
+        "duration_seconds": 20.399,
+        "text": "The derivative of e to the x is e to the x. When the exponent is a function of x, keep the exponential and multiply by the derivative of that exponent. This is an application of the chain rule: the outside changes as its input changes, and the input changes as x changes. Multiply those two rates."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 40.151,
+        "duration_seconds": 20.984,
+        "text": "For a worked example, take three times e to the negative two x. The exponent is negative two x, whose derivative is negative two. Keep the original factor of three and the exponential. Multiplying three by negative two gives negative six, so the derivative is negative six times e to the negative two x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 61.785,
+        "duration_seconds": 17.357,
+        "text": "Notice that the original function is positive, but its derivative is negative. There is no conflict: the function is above zero while decreasing. Also, the exponent stays negative two x. You do not subtract one from it as you would when differentiating a power of x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 79.792,
+        "duration_seconds": 21.719,
+        "text": "This connects directly to differential equations. A constant times e to the k x has derivative k times the original function. It therefore fits a rule saying that the rate of change is proportional to the current amount. For now, your desk task is to identify the exponent, differentiate it, and keep track of any outside constant."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 2.28,
+        "text": "What is the derivative of e to the five x?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 6.684,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 21.684,
+        "duration_seconds": 5.648,
+        "text": "Five times e to the five x. The five comes from differentiating the exponent."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 28.332,
+        "duration_seconds": 3.654,
+        "text": "Why can a positive exponential have a negative derivative?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 31.986,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 46.986,
+        "duration_seconds": 5.905,
+        "text": "A positive value can be decreasing. The value and the direction of change describe different things."
+      }
+    ]
+  }
+}

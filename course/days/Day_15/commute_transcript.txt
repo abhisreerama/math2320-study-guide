@@ -1,0 +1,27 @@
+Day fifteen. First-order checkpoint and cooling.
+
+You now have two main first-order methods. Separation moves y-dependent and x-dependent factors to opposite sides. An integrating factor converts a normalized linear equation into a product derivative. Some equations fit both descriptions; choose a method you can justify and carry out clearly.
+
+A useful application is cooling toward a constant surrounding temperature. The rate is negative k times the difference between the object and its surroundings, where k is positive. Above the surrounding temperature the object cools; below it the same model predicts warming.
+
+Call the surrounding temperature twenty degrees. If the object starts at eighty degrees, its initial excess temperature is sixty degrees. The solution is twenty plus sixty times e to the negative k t. The first term sets the equilibrium; the exponential describes the remaining difference.
+
+Check the starting point: at time zero the exponential is one, so twenty plus sixty gives eighty. Using eighty as the exponential coefficient would give the wrong initial temperature. Check the sign as well: with a positive excess and positive k, the initial rate is negative.
+
+For the desk checkpoint, attempt the separable and linear initial-value problems independently before revealing any help. They are the core gate. The cooling question tests whether you can connect a formula with its meaning. The added set provides more practice after the checkpoint, not substitute credit for a missed core skill.
+
+For each wrong answer, record whether the error was method choice, integration, the constant, or interpretation. Use the expanded desk time for that repair before advancing into optional previews.
+
+Brief review. Answer each question before hearing the response.
+
+In a cooling formula, does the exponential coefficient equal the initial temperature or the initial excess above the surroundings?
+
+[PAUSE: 15 seconds]
+
+The initial excess above the surroundings.
+
+Can the same first-order equation be both separable and linear?
+
+[PAUSE: 15 seconds]
+
+Yes. These categories overlap, and either justified method can be used.

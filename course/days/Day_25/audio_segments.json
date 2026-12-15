@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-25",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 324,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 179.5,
+    "actual_seconds": 163.987,
+    "spoken_seconds": 127.437
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-five. Laplace transforms and improper integrals."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A Laplace transform converts a function of time into a function of a new variable, s. It is defined by integrating the original function times e to the negative s t from zero to infinity, wherever that improper integral converges."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The exponential weight can make an otherwise growing function integrable. For a worked example, transform e to the two t. Multiplying by the weight combines the exponents into negative the quantity s minus two, times t. The integral converges for real s greater than two, when that weighted exponential decays. Evaluating it gives one divided by s minus two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The convergence condition matters. At s equal to two the weighted integrand is one, and its integral over all nonnegative time is infinite. A formula without its valid range can hide this restriction."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The basic transform pairs for today are: one becomes one over s, t becomes one over s squared, and e to the a t becomes one over s minus a. Their usual real convergence conditions are s positive for the first two and s greater than a for the exponential. Linearity lets you transform a sum term by term and keep constant multipliers."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The reason this helps with differential equations is the derivative rule. The transform of y prime is s times the transform of y, minus y at zero. A derivative becomes algebra, with the initial value included explicitly."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, distinguish the time variable from the transform variable. Do not replace t with s in a function and call that its transform. Use the definition or a valid transform pair."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "For the transform of e to the three t, what real condition on s ensures convergence?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "S must be greater than three."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What initial-value term appears in the transform of y prime?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Subtract y at zero from s times the transform of y."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-five. Laplace transforms and improper integrals."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A Laplace transform converts a function of time into a function of a new variable, s. It is defined by integrating the original function times e to the negative s t from zero to infinity, wherever that improper integral converges."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The exponential weight can make an otherwise growing function integrable. For a worked example, transform e to the two t. Multiplying by the weight combines the exponents into negative the quantity s minus two, times t. The integral converges for real s greater than two, when that weighted exponential decays. Evaluating it gives one divided by s minus two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The convergence condition matters. At s equal to two the weighted integrand is one, and its integral over all nonnegative time is infinite. A formula without its valid range can hide this restriction."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The basic transform pairs for today are: one becomes one over s, t becomes one over s squared, and e to the a t becomes one over s minus a. Their usual real convergence conditions are s positive for the first two and s greater than a for the exponential. Linearity lets you transform a sum term by term and keep constant multipliers."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The reason this helps with differential equations is the derivative rule. The transform of y prime is s times the transform of y, minus y at zero. A derivative becomes algebra, with the initial value included explicitly."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, distinguish the time variable from the transform variable. Do not replace t with s in a function and call that its transform. Use the definition or a valid transform pair."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "For the transform of e to the three t, what real condition on s ensures convergence?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "S must be greater than three."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What initial-value term appears in the transform of y prime?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Subtract y at zero from s times the transform of y."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 113.984,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.98,
+        "text": "Day twenty-five. Laplace transforms and improper integrals."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.63,
+        "duration_seconds": 16.209,
+        "text": "A Laplace transform converts a function of time into a function of a new variable, s. It is defined by integrating the original function times e to the negative s t from zero to infinity, wherever that improper integral converges."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 21.49,
+        "duration_seconds": 24.305,
+        "text": "The exponential weight can make an otherwise growing function integrable. For a worked example, transform e to the two t. Multiplying by the weight combines the exponents into negative the quantity s minus two, times t. The integral converges for real s greater than two, when that weighted exponential decays. Evaluating it gives one divided by s minus two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 46.445,
+        "duration_seconds": 13.104,
+        "text": "The convergence condition matters. At s equal to two the weighted integrand is one, and its integral over all nonnegative time is infinite. A formula without its valid range can hide this restriction."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 60.199,
+        "duration_seconds": 23.276,
+        "text": "The basic transform pairs for today are: one becomes one over s, t becomes one over s squared, and e to the a t becomes one over s minus a. Their usual real convergence conditions are s positive for the first two and s greater than a for the exponential. Linearity lets you transform a sum term by term and keep constant multipliers."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 84.125,
+        "duration_seconds": 15.79,
+        "text": "The reason this helps with differential equations is the derivative rule. The transform of y prime is s times the transform of y, minus y at zero. A derivative becomes algebra, with the initial value included explicitly."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 100.565,
+        "duration_seconds": 12.419,
+        "text": "At the desk, distinguish the time variable from the transform variable. Do not replace t with s in a function and call that its transform. Use the definition or a valid transform pair."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 113.984,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 118.388,
+        "duration_seconds": 5.615,
+        "text": "For the transform of e to the three t, what real condition on s ensures convergence?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 124.003,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 139.003,
+        "duration_seconds": 1.493,
+        "text": "S must be greater than three."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 141.496,
+        "duration_seconds": 3.696,
+        "text": "What initial-value term appears in the transform of y prime?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 145.192,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 160.192,
+        "duration_seconds": 3.794,
+        "text": "Subtract y at zero from s times the transform of y."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.98,
+        "text": "Day twenty-five. Laplace transforms and improper integrals."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.63,
+        "duration_seconds": 16.209,
+        "text": "A Laplace transform converts a function of time into a function of a new variable, s. It is defined by integrating the original function times e to the negative s t from zero to infinity, wherever that improper integral converges."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 21.49,
+        "duration_seconds": 24.305,
+        "text": "The exponential weight can make an otherwise growing function integrable. For a worked example, transform e to the two t. Multiplying by the weight combines the exponents into negative the quantity s minus two, times t. The integral converges for real s greater than two, when that weighted exponential decays. Evaluating it gives one divided by s minus two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 46.445,
+        "duration_seconds": 13.104,
+        "text": "The convergence condition matters. At s equal to two the weighted integrand is one, and its integral over all nonnegative time is infinite. A formula without its valid range can hide this restriction."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 60.199,
+        "duration_seconds": 23.276,
+        "text": "The basic transform pairs for today are: one becomes one over s, t becomes one over s squared, and e to the a t becomes one over s minus a. Their usual real convergence conditions are s positive for the first two and s greater than a for the exponential. Linearity lets you transform a sum term by term and keep constant multipliers."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 84.125,
+        "duration_seconds": 15.79,
+        "text": "The reason this helps with differential equations is the derivative rule. The transform of y prime is s times the transform of y, minus y at zero. A derivative becomes algebra, with the initial value included explicitly."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 100.565,
+        "duration_seconds": 12.419,
+        "text": "At the desk, distinguish the time variable from the transform variable. Do not replace t with s in a function and call that its transform. Use the definition or a valid transform pair."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 5.615,
+        "text": "For the transform of e to the three t, what real condition on s ensures convergence?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 10.02,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 25.02,
+        "duration_seconds": 1.493,
+        "text": "S must be greater than three."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 27.513,
+        "duration_seconds": 3.696,
+        "text": "What initial-value term appears in the transform of y prime?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 31.209,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 46.209,
+        "duration_seconds": 3.794,
+        "text": "Subtract y at zero from s times the transform of y."
+      }
+    ]
+  }
+}

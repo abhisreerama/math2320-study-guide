@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+An antiderivative differentiates to twice the integrand. What kind of repair should you check first?
+
+[PAUSE: 15 seconds]
+
+Check a missing constant factor, especially the conversion between d x and d u.
+
+Does getting a question right after reading its solution count as an independent checkpoint pass?
+
+[PAUSE: 15 seconds]
+
+No. Record it as repaired, then test the skill later with a different problem.

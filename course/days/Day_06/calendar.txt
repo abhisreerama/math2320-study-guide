@@ -1,0 +1,48 @@
+DAY 06 | 2026-12-19 | CONDENSED LISTENING
+Read, classify, and verify a differential equation
+GOAL: Check a proposed solution and distinguish order, linearity, and initial data.
+
+Budget: 4 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_06/commute_transcript.txt
+Generation segments: days/Day_06/audio_segments.json
+Expected generated audio: days/Day_06/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+Is x times y prime plus y a linear expression in y?
+Can a candidate meet the initial value but fail to solve the differential equation?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-06
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 06 | 2026-12-19 | DESK 41 MINUTES
+Read, classify, and verify a differential equation
+GOAL: Check a proposed solution and distinguish order, linearity, and initial data.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+6 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D06-P01: Does y=3e^{2x} solve y'=2y, y(0)=3?
+D06-P02: Classify y''+xy'+y^2=0 by order and linearity.
+
+ADDED QUESTION BANK (X):
+D06-X01: Classify xy'+2y=e^x by order and linearity on x>0.
+D06-X02: Classify y''+yy'=0 by order and linearity.
+D06-X03: Does y=2e^{-x} satisfy both y'=-y and y(0)=2?
+D06-X04: Does y=1+e^x satisfy both y'=y and y(0)=2?
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_06/practice.md
+Answers with steps: days/Day_06/solutions.md
+Local viewer: START_HERE.html#day-06
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

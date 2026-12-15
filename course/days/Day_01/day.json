@@ -1,0 +1,244 @@
+{
+  "number": 1,
+  "id": "day-01",
+  "date": "2026-12-14",
+  "title": "Exponential derivatives: repair the first gap",
+  "stage": "Foundation",
+  "zill": "Calculus bridge; prepares Chapters 1-2",
+  "objective": "Differentiate exponentials with a linear exponent, and explain the extra multiplier.",
+  "concept": "You already differentiated powers correctly. The new distinction is where the variable sits. In x cubed, the variable is the base and the power rule applies. In an exponential with base e, the variable sits in the exponent. The derivative of e to the x is the same exponential. These are different rules, not two versions of the power rule.\n\nThe chain rule accounts for an inner expression that changes as x changes. With e to the two x, the outer exponential stays in place and the derivative of the inner expression supplies a factor of two. Think of two connected rates: how the outside changes with the inside, then how the inside changes with x. Multiply those rates. Do not bring the exponent down as if this were a power of x.\n\nA constant multiplying the entire function stays outside the derivative. Thus three times an exponential still has a factor of three after differentiation. A negative coefficient in the exponent contributes a negative derivative, which corresponds to decay for a positive exponential. The function remains positive even though its rate of change can be negative.\n\nThis is the first link to differential equations. A function of the form C times e to the k x has derivative k times the function. That makes it a natural candidate for a rate law saying the rate is proportional to the current amount. You do not have to solve that equation today. Focus on recognizing why an exponential fits it.\n\nAt the desk, write the exponent on a separate line and differentiate it before differentiating the whole function. Your diagnostic is complete; do not spend this session retaking it.",
+  "rules": [
+    "\\frac{d}{dx}e^{g(x)}=g'(x)e^{g(x)}",
+    "\\frac{d}{dx}\\left(Ce^{kx}\\right)=Ck e^{kx}"
+  ],
+  "example": {
+    "prompt": "Differentiate $y=3e^{-2x}$.",
+    "steps": [
+      "The inner function is $g(x)=-2x$, so $g'(x)=-2$.",
+      "Keep the outer factor $3$ and the exponential: $y'=3(-2)e^{-2x}$.",
+      "Therefore $y'=-6e^{-2x}$."
+    ]
+  },
+  "spoken_example": "Take three times e to the negative two x. First name the inside: negative two x. Its derivative is negative two. The derivative of the exponential is that same exponential times negative two. Finally keep the original factor of three. The derivative is negative six times e to the negative two x. The original function is positive but decreasing. Now compare three times x squared. That is a power of x, so its derivative is six x. The two expressions look similar only because they contain an exponent. Their structures are different. Before calculating, identify the structure. The question is not which rule you remember most quickly, but which rule matches the function.",
+  "checks": [
+    {
+      "question": "What is the derivative of e to the five x?",
+      "answer": "Five times e to the five x. The five comes from differentiating the exponent."
+    },
+    {
+      "question": "Why can a positive exponential have a negative derivative?",
+      "answer": "A positive value can be decreasing. The value and the direction of change describe different things."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Differentiate $y=e^{4x}$.",
+      "answer": "$y'=4e^{4x}$.",
+      "steps": [
+        "$g(x)=4x$, so $g'(x)=4$.",
+        "$y'=g'(x)e^{g(x)}=4e^{4x}$."
+      ],
+      "hint": "Name and differentiate the exponent first.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 5,
+      "id": "D01-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Differentiate $y=5e^{-2x}$.",
+      "answer": "$y'=-10e^{-2x}$.",
+      "steps": [
+        "The original multiplier $5$ stays.",
+        "The exponent has derivative $-2$, so $y'=5(-2)e^{-2x}$."
+      ],
+      "hint": "Keep the outside 5; multiply by the derivative of the exponent.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 5,
+      "id": "D01-P02",
+      "group": "core"
+    },
+    {
+      "id": "D01-X01",
+      "prompt": "Differentiate $y=e^{6x}$.",
+      "answer": "$y'=6e^{6x}$.",
+      "steps": [
+        "The exponent is $6x$, with derivative $6$.",
+        "Keep the exponential and multiply by $6$."
+      ],
+      "hint": "Differentiate the exponent first.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 3,
+      "group": "additional"
+    },
+    {
+      "id": "D01-X02",
+      "prompt": "Differentiate $y=-4e^{-x/2}$.",
+      "answer": "$y'=2e^{-x/2}$.",
+      "steps": [
+        "The outside multiplier is $-4$ and the inner derivative is $-1/2$.",
+        "$y'=(-4)(-1/2)e^{-x/2}=2e^{-x/2}$."
+      ],
+      "hint": "There are two negative multipliers.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D01-X03",
+      "prompt": "Differentiate $y=2e^{3x+1}$.",
+      "answer": "$y'=6e^{3x+1}$.",
+      "steps": [
+        "The derivative of $3x+1$ is $3$.",
+        "The constant $1$ remains in the exponent; it does not add another multiplier.",
+        "$y'=2(3)e^{3x+1}$."
+      ],
+      "hint": "The constant inside the exponent has derivative zero.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D01-X04",
+      "prompt": "A student writes $(e^{2x})'=2x e^{2x-1}$. Correct the derivative and identify the mistaken rule.",
+      "answer": "$(e^{2x})'=2e^{2x}$. The student incorrectly used the power rule for a variable in the exponent.",
+      "steps": [
+        "For $e^{g(x)}$, the exponential remains unchanged.",
+        "Multiply by $g'(x)=2$; do not lower the exponent by one."
+      ],
+      "hint": "Compare a power of x with an exponential in x.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 4,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Do not lower an exponential exponent by one. That is the power rule, not the exponential rule.",
+  "repair": {
+    "prompt": "Differentiate $e^{3x}$.",
+    "answer": "$3e^{3x}$.",
+    "action": "Write inner function, inner derivative, and final derivative on three separate lines."
+  },
+  "retrieval_from_days": [],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D01-P01",
+      "D01-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-calculus"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 319,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 177.2,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_01/audio/00_commute.mp3",
+      "duration_seconds": 155.402,
+      "estimated_duration_seconds": 177.2,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_01/audio/01_teaching.mp3",
+      "duration_seconds": 101.511,
+      "estimated_duration_seconds": 120.5,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_01/audio/02_recall.mp3",
+      "duration_seconds": 52.891,
+      "estimated_duration_seconds": 56.8,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 119.5,
+    "review_start_seconds": 102.511
+  },
+  "folder": "days/Day_01",
+  "assets": {
+    "lesson": "days/Day_01/lesson.md",
+    "practice": "days/Day_01/practice.md",
+    "solutions": "days/Day_01/solutions.md",
+    "repair": "days/Day_01/repair.md",
+    "calendar": "days/Day_01/calendar.ics",
+    "calendar_text": "days/Day_01/calendar.txt",
+    "transcript": "days/Day_01/commute_transcript.txt",
+    "audio_segments": "days/Day_01/audio_segments.json",
+    "teaching_transcript": "days/Day_01/teaching_transcript.txt",
+    "recall_transcript": "days/Day_01/recall_transcript.txt",
+    "additional_practice": "days/Day_01/additional_practice.md",
+    "additional_solutions": "days/Day_01/additional_solutions.md",
+    "core_practice": "days/Day_01/core_practice.md",
+    "core_solutions": "days/Day_01/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D01-P01",
+    "D01-P02"
+  ],
+  "additional_problem_ids": [
+    "D01-X01",
+    "D01-X02",
+    "D01-X03",
+    "D01-X04"
+  ],
+  "teaching_transcript": "Day one. Exponential derivatives.\n\nYou already know how to differentiate a power such as x cubed. Today's distinction is where the variable appears. In x cubed, x is the base. In e to the two x, x is in the exponent. These structures need different derivative rules.\n\nThe derivative of e to the x is e to the x. When the exponent is a function of x, keep the exponential and multiply by the derivative of that exponent. This is an application of the chain rule: the outside changes as its input changes, and the input changes as x changes. Multiply those two rates.\n\nFor a worked example, take three times e to the negative two x. The exponent is negative two x, whose derivative is negative two. Keep the original factor of three and the exponential. Multiplying three by negative two gives negative six, so the derivative is negative six times e to the negative two x.\n\nNotice that the original function is positive, but its derivative is negative. There is no conflict: the function is above zero while decreasing. Also, the exponent stays negative two x. You do not subtract one from it as you would when differentiating a power of x.\n\nThis connects directly to differential equations. A constant times e to the k x has derivative k times the original function. It therefore fits a rule saying that the rate of change is proportional to the current amount. For now, your desk task is to identify the exponent, differentiate it, and keep track of any outside constant.",
+  "audio_review": [
+    {
+      "question": "What is the derivative of e to the five x?",
+      "answer": "Five times e to the five x. The five comes from differentiating the exponent."
+    },
+    {
+      "question": "Why can a positive exponential have a negative derivative?",
+      "answer": "A positive value can be decreasing. The value and the direction of change describe different things."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

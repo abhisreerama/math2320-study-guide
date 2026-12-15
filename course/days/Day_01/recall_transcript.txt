@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+What is the derivative of e to the five x?
+
+[PAUSE: 15 seconds]
+
+Five times e to the five x. The five comes from differentiating the exponent.
+
+Why can a positive exponential have a negative derivative?
+
+[PAUSE: 15 seconds]
+
+A positive value can be decreasing. The value and the direction of change describe different things.

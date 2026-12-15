@@ -1,0 +1,48 @@
+DAY 01 | 2026-12-14 | CONDENSED LISTENING
+Exponential derivatives: repair the first gap
+GOAL: Differentiate exponentials with a linear exponent, and explain the extra multiplier.
+
+Budget: 3 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_01/commute_transcript.txt
+Generation segments: days/Day_01/audio_segments.json
+Expected generated audio: days/Day_01/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+What is the derivative of e to the five x?
+Why can a positive exponential have a negative derivative?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-01
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 01 | 2026-12-14 | DESK 42 MINUTES
+Exponential derivatives: repair the first gap
+GOAL: Differentiate exponentials with a linear exponent, and explain the extra multiplier.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+7 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D01-P01: Differentiate y=e^{4x}.
+D01-P02: Differentiate y=5e^{-2x}.
+
+ADDED QUESTION BANK (X):
+D01-X01: Differentiate y=e^{6x}.
+D01-X02: Differentiate y=-4e^{-x/2}.
+D01-X03: Differentiate y=2e^{3x+1}.
+D01-X04: A student writes (e^{2x})'=2x e^{2x-1}. Correct the derivative and identify the mistaken rule.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_01/practice.md
+Answers with steps: days/Day_01/solutions.md
+Local viewer: START_HERE.html#day-01
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

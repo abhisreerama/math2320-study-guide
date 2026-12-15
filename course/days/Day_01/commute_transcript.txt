@@ -1,0 +1,25 @@
+Day one. Exponential derivatives.
+
+You already know how to differentiate a power such as x cubed. Today's distinction is where the variable appears. In x cubed, x is the base. In e to the two x, x is in the exponent. These structures need different derivative rules.
+
+The derivative of e to the x is e to the x. When the exponent is a function of x, keep the exponential and multiply by the derivative of that exponent. This is an application of the chain rule: the outside changes as its input changes, and the input changes as x changes. Multiply those two rates.
+
+For a worked example, take three times e to the negative two x. The exponent is negative two x, whose derivative is negative two. Keep the original factor of three and the exponential. Multiplying three by negative two gives negative six, so the derivative is negative six times e to the negative two x.
+
+Notice that the original function is positive, but its derivative is negative. There is no conflict: the function is above zero while decreasing. Also, the exponent stays negative two x. You do not subtract one from it as you would when differentiating a power of x.
+
+This connects directly to differential equations. A constant times e to the k x has derivative k times the original function. It therefore fits a rule saying that the rate of change is proportional to the current amount. For now, your desk task is to identify the exponent, differentiate it, and keep track of any outside constant.
+
+Brief review. Answer each question before hearing the response.
+
+What is the derivative of e to the five x?
+
+[PAUSE: 15 seconds]
+
+Five times e to the five x. The five comes from differentiating the exponent.
+
+Why can a positive exponential have a negative derivative?
+
+[PAUSE: 15 seconds]
+
+A positive value can be decreasing. The value and the direction of change describe different things.

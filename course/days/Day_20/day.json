@@ -1,0 +1,250 @@
+{
+  "number": 20,
+  "id": "day-20",
+  "date": "2027-01-02",
+  "title": "Repeated roots and complex roots",
+  "stage": "Head start",
+  "zill": "Chapter 4, constant-coefficient homogeneous equations",
+  "objective": "Write the correct two-function solution form for each quadratic root pattern.",
+  "concept": "The characteristic polynomial can produce two distinct real roots, one repeated real root, or a complex-conjugate pair. You already know the distinct-real case. The other two cases require different pairs of independent real solution functions.\n\nWith a repeated root r, writing two copies of the same exponential does not produce two independent solutions. The constants would combine into one. A second independent solution is x times that exponential, so the general form is a linear expression in x multiplied by e to the r x.\n\nWith roots alpha plus or minus beta i, the real solution form is e to the alpha x multiplying a combination of cosine beta x and sine beta x. The real part alpha controls exponential growth or decay. The imaginary frequency beta controls the oscillation. A zero real part produces an undamped sine-cosine combination in the simple constant-coefficient model.\n\nThis connects directly to oscillations from physics. A restoring-force equation can produce sine and cosine because their second derivatives are negative multiples of the original functions. Damping introduces an exponential envelope in the oscillatory case. Do not interpret every negative real root as an oscillation; real roots alone produce exponential terms without the sine-cosine factor.\n\nAt the desk, classify the roots first and choose the matching template. Do not force the distinct-real template onto a repeated-root equation. Today's questions ask only for general solutions so that the limited written block can focus on this structural choice.",
+  "rules": [
+    "\\text{Repeated }r:\\quad y=(C_1+C_2x)e^{rx}",
+    "r=\\alpha\\pm\\beta i:\\quad y=e^{\\alpha x}[C_1\\cos(\\beta x)+C_2\\sin(\\beta x)]"
+  ],
+  "example": {
+    "prompt": "Find the general solution of $y''+2y'+5y=0$.",
+    "steps": [
+      "The characteristic equation is $r^2+2r+5=0$.",
+      "The roots are $-1\\pm2i$.",
+      "$y=e^{-x}[C_1\\cos(2x)+C_2\\sin(2x)]$."
+    ]
+  },
+  "spoken_example": "Consider roots negative one plus or minus two i. The real part is negative one, so the envelope is e to the negative x. The imaginary magnitude is two, so the sine and cosine arguments are two x. The result is a decaying oscillation, with two constants still available for initial conditions. Now compare a repeated root of positive two. Its solution has the form C one plus C two times x, all multiplied by e to the two x. Repeating the same exponential twice would not supply two independent choices.",
+  "checks": [
+    {
+      "question": "What supplies the second independent function for a repeated root?",
+      "answer": "Multiply the exponential by x."
+    },
+    {
+      "question": "For roots negative two plus or minus three i, what determines the decay envelope?",
+      "answer": "The real part, negative two. The envelope is e to the negative two x."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Find the general solution of $y''-4y'+4y=0$.",
+      "answer": "$y=(C_1+C_2x)e^{2x}$.",
+      "steps": [
+        "$r^2-4r+4=(r-2)^2$.",
+        "Use the repeated-root form with $r=2$."
+      ],
+      "hint": "Do not use two copies of e to the 2x as independent solutions.",
+      "skill_id": "repeated-roots",
+      "estimated_minutes": 4,
+      "id": "D20-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Find the general solution of $y''+9y=0$.",
+      "answer": "$y=C_1\\cos(3x)+C_2\\sin(3x)$.",
+      "steps": [
+        "$r^2+9=0$, so $r=\\pm3i$.",
+        "The real part is zero and the oscillation factor is 3."
+      ],
+      "hint": "Use sine and cosine with the imaginary root magnitude.",
+      "skill_id": "complex-roots",
+      "estimated_minutes": 4,
+      "id": "D20-P02",
+      "group": "core"
+    },
+    {
+      "id": "D20-X01",
+      "prompt": "Find the general solution of $y''+6y'+9y=0$.",
+      "answer": "$y=(C_1+C_2x)e^{-3x}$.",
+      "steps": [
+        "The characteristic polynomial is $(r+3)^2$.",
+        "The repeated root $-3$ needs $e^{-3x}$ and $xe^{-3x}$."
+      ],
+      "hint": "A repeated root requires a second independent function.",
+      "skill_id": "repeated-root",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D20-X02",
+      "prompt": "Find the general solution of $y''+4y'+13y=0$.",
+      "answer": "$y=e^{-2x}[C_1\\cos(3x)+C_2\\sin(3x)]$.",
+      "steps": [
+        "$(r+2)^2=-9$, so $r=-2\\pm3i$.",
+        "The real part gives $e^{-2x}$; the imaginary magnitude gives frequency $3$."
+      ],
+      "hint": "Separate envelope and oscillation frequency.",
+      "skill_id": "complex-solution",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D20-X03",
+      "prompt": "Solve $y''-2y'+y=0$, $y(0)=1$, $y'(0)=0$.",
+      "answer": "$y=(1-x)e^x$.",
+      "steps": [
+        "The repeated root is $1$, so $y=(A+Bx)e^x$.",
+        "$y(0)=A=1$.",
+        "$y'=(A+B+Bx)e^x$, so $A+B=0$ and $B=-1$."
+      ],
+      "hint": "Use the product rule when differentiating the repeated-root form.",
+      "skill_id": "repeated-ivp",
+      "estimated_minutes": 6,
+      "group": "additional"
+    },
+    {
+      "id": "D20-X04",
+      "prompt": "For characteristic roots $2\\pm i$, describe the forward-time envelope of nonzero real solutions.",
+      "answer": "The envelope grows like $e^{2x}$; the angular frequency is $1$.",
+      "steps": [
+        "The real part $2$ gives a growing exponential factor.",
+        "The imaginary magnitude $1$ determines the sine and cosine arguments.",
+        "The solution oscillates within that growing envelope; it need not increase monotonically."
+      ],
+      "hint": "Growth of the envelope is not the same as monotonic growth of y.",
+      "skill_id": "interpret-roots",
+      "estimated_minutes": 4,
+      "group": "additional"
+    }
+  ],
+  "common_error": "The oscillation argument is the imaginary magnitude times x, not the coefficient of y itself.",
+  "repair": {
+    "prompt": "Find the general solution of $y''+4y=0$.",
+    "answer": "$C_1\\cos(2x)+C_2\\sin(2x)$.",
+    "action": "Take the square root when converting r squared plus a positive constant into imaginary roots."
+  },
+  "retrieval_from_days": [
+    19,
+    17
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-18"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D20-P01",
+      "D20-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 338,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 186.0,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_20/audio/00_commute.mp3",
+      "duration_seconds": 166.255,
+      "estimated_duration_seconds": 186.0,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_20/audio/01_teaching.mp3",
+      "duration_seconds": 113.781,
+      "estimated_duration_seconds": 132.0,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_20/audio/02_recall.mp3",
+      "duration_seconds": 51.474,
+      "estimated_duration_seconds": 54.0,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 129.71,
+    "review_start_seconds": 114.781
+  },
+  "folder": "days/Day_20",
+  "assets": {
+    "lesson": "days/Day_20/lesson.md",
+    "practice": "days/Day_20/practice.md",
+    "solutions": "days/Day_20/solutions.md",
+    "repair": "days/Day_20/repair.md",
+    "calendar": "days/Day_20/calendar.ics",
+    "calendar_text": "days/Day_20/calendar.txt",
+    "transcript": "days/Day_20/commute_transcript.txt",
+    "audio_segments": "days/Day_20/audio_segments.json",
+    "teaching_transcript": "days/Day_20/teaching_transcript.txt",
+    "recall_transcript": "days/Day_20/recall_transcript.txt",
+    "additional_practice": "days/Day_20/additional_practice.md",
+    "additional_solutions": "days/Day_20/additional_solutions.md",
+    "core_practice": "days/Day_20/core_practice.md",
+    "core_solutions": "days/Day_20/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D20-P01",
+    "D20-P02"
+  ],
+  "additional_problem_ids": [
+    "D20-X01",
+    "D20-X02",
+    "D20-X03",
+    "D20-X04"
+  ],
+  "teaching_transcript": "Day twenty. Repeated and complex characteristic roots.\n\nTwo distinct real characteristic roots give two different exponential solutions. A repeated root does not give two independent functions merely by writing the same exponential twice. Instead, for a repeated root r, use e to the r x and x times e to the r x. The general solution is the quantity C one plus C two x, multiplied by e to the r x.\n\nFor complex roots, write them as alpha plus or minus beta i. The real solution form is e to the alpha x times the quantity C one cosine of beta x plus C two sine of beta x. Alpha controls the exponential envelope. The magnitude of beta controls the oscillation frequency.\n\nFor a worked example, take y double prime plus two y prime plus five y equals zero. The characteristic polynomial is r squared plus two r plus five. Completing the square gives the quantity r plus one squared equal to negative four, so the roots are negative one plus or minus two i.\n\nThe solution is e to the negative x times the quantity C one cosine of two x plus C two sine of two x. This is a decaying oscillation: the negative real part shrinks the envelope while the imaginary part produces sine and cosine.\n\nIf the real part were positive, the envelope would grow. If it were zero, the oscillation would have a constant envelope. These observations are useful checks, but the actual solution still comes from the characteristic equation.\n\nAt the desk, classify the root type before choosing a formula. Keep the exponential envelope separate from the sine and cosine arguments so their roles do not get mixed up.",
+  "audio_review": [
+    {
+      "question": "What supplies the second independent function for a repeated root?",
+      "answer": "Multiply the exponential by x."
+    },
+    {
+      "question": "For roots negative two plus or minus three i, what determines the decay envelope?",
+      "answer": "The real part, negative two. The envelope is e to the negative two x."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

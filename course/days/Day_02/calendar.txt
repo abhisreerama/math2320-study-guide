@@ -1,0 +1,48 @@
+DAY 02 | 2026-12-15 | CONDENSED LISTENING
+Chain rule for logarithms and nested functions
+GOAL: Recognize an outside and an inside function, including logarithms.
+
+Budget: 3 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_02/commute_transcript.txt
+Generation segments: days/Day_02/audio_segments.json
+Expected generated audio: days/Day_02/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+In the logarithm of three x plus two, what derivative goes in the numerator?
+For e to the x cubed, what extra multiplier does the chain rule require?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-02
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 02 | 2026-12-15 | DESK 42 MINUTES
+Chain rule for logarithms and nested functions
+GOAL: Recognize an outside and an inside function, including logarithms.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+7 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D02-P01: Differentiate y=e^{x^2}.
+D02-P02: Differentiate y=ln(x^2+9).
+
+ADDED QUESTION BANK (X):
+D02-X01: Differentiate y=e^{3x^2}.
+D02-X02: Differentiate y=ln(5x+2) on its real domain.
+D02-X03: Differentiate y=(2x-1)^4.
+D02-X04: Differentiate y=ln(1+e^{2x}).
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_02/practice.md
+Answers with steps: days/Day_02/solutions.md
+Local viewer: START_HERE.html#day-02
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

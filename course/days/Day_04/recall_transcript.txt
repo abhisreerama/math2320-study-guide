@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+If u is x squared plus four, how does x times d x relate to d u?
+
+[PAUSE: 15 seconds]
+
+It is one half of d u.
+
+What is the antiderivative of one over u?
+
+[PAUSE: 15 seconds]
+
+The natural logarithm of the absolute value of u, plus a constant, on an interval not containing zero.

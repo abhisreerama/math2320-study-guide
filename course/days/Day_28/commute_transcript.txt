@@ -1,0 +1,27 @@
+Day twenty-eight. Final readiness check.
+
+The aim of this preparation has been dependable prerequisite skills and a head start on introductory differential equations, not complete mastery of every course topic. Your core test is whether you can differentiate an exponential composition, solve a separable initial-value problem, and solve a first-order linear initial-value problem independently.
+
+Start the desk session with the original four checkpoint questions without hints. The first three measure core readiness. The fourth, a second-order initial-value problem, measures the head start. The added problems are follow-up practice and do not change that scoring rule.
+
+Use a consistent solution workflow. Identify the structure, choose a justified method, carry the integration constants, apply every supplied condition, and check the final result in the original equation. For second-order work, differentiate the general solution before applying an initial derivative.
+
+Interpretation can provide an extra check. Suppose a solution of y prime plus two y equals six approaches three as time increases. That equilibrium is plausible because setting the rate to zero gives two y equal to six. But the shape alone is not proof: you must still substitute the exact formula and test the starting value.
+
+After checking the test, use the remaining desk time for the earliest failed core skill. A missing chain-rule factor should be repaired before a more advanced transform exercise. An answer completed after help should be marked repaired and tested again on a new problem.
+
+During the first week of class, carry forward a short error log and the same checking habit. The preview topics will give you landmarks when the instructor reaches them. Independent performance on the foundations is the strongest evidence that this preparation is doing its job.
+
+Brief review. Answer each question before hearing the response.
+
+Which three skills form the core readiness gate?
+
+[PAUSE: 15 seconds]
+
+Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem.
+
+Does an answer that has a plausible graph still need algebraic verification?
+
+[PAUSE: 15 seconds]
+
+Yes. Qualitative behavior is a useful check, but substitution and the conditions establish whether the formula works.

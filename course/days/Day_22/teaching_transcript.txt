@@ -1,0 +1,13 @@
+Day twenty-two. Forcing and a particular solution.
+
+A nonhomogeneous linear equation has a nonzero forcing term on the right. Its general solution is a homogeneous solution plus one particular solution. The homogeneous part carries arbitrary constants; the particular part is any one function that reproduces the forcing when substituted.
+
+For y double prime plus y equals two, the homogeneous equation has cosine and sine solutions. To find a particular solution, try a constant. Its derivatives are zero, so substitution asks the constant itself to equal two. It works. The general solution is C one cosine x plus C two sine x plus two.
+
+The particular solution alone is not usually the general answer. You still need the homogeneous family to satisfy arbitrary initial conditions.
+
+For certain forcing types, the method of undetermined coefficients chooses a trial with the same general shape as the forcing: a polynomial, exponential, sine, cosine, or an appropriate combination. You substitute the trial to determine its coefficients.
+
+There is an important exception. A trial already contained in the homogeneous solution is canceled by the left side. For forcing sine x in y double prime plus y equals sine x, the ordinary sine-cosine trial overlaps the homogeneous family. Multiply that trial by x. This adjusted trial avoids the overlap; further powers of x can be needed when a root has higher multiplicity.
+
+Today's goal is recognition, not mastery of every forcing case. At the desk, identify the homogeneous solution first, choose a reasonable trial, and check for overlap before calculating coefficients. Use this preview block for first-order repair instead when a core skill is still unresolved.

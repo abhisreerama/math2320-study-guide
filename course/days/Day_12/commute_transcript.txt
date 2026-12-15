@@ -1,0 +1,25 @@
+Day twelve. Consolidation and choosing a method.
+
+Today introduces no new technique. Start with the earliest unresolved foundation error in your record. A short repair of the chain rule or substitution is more valuable than completing extra problems with the same mistake.
+
+Method selection depends on structure, not on the appearance of a multiplication sign. Compare two integrands. The first is two x times e to the x squared. The derivative of the exponent is already present, so substitution turns it into the integral of e to the u. The second is x times e to the x. Its exponent derivative does not absorb x, but differentiating x simplifies the product, so integration by parts is useful.
+
+For a differential equation, look for a rearrangement that separates x and y. For a proposed solution, do not launch into a solving method: differentiate and substitute. For a rational integral, factor the denominator and check whether partial fractions will simplify it.
+
+At the desk, work from a blank page. Name the intended method before the first calculation. If you make an error, label its first cause: a missing inner derivative, an incorrect differential multiplier, a lost equilibrium, a wrong integration constant, or a failed check.
+
+The original two questions remain your core assignment. The four added questions offer mixed practice after that. When a core gap needs repair, use the extra desk block to redo a missed type rather than treating the new set as a compulsory quota. Stop at the day's time limit; carry an unresolved skill forward instead of rushing.
+
+Brief review. Answer each question before hearing the response.
+
+Which method is more direct for two x times e to the x squared?
+
+[PAUSE: 15 seconds]
+
+Substitution, because the derivative of the exponent is already present.
+
+When checking a proposed solution, what should you do before choosing a solving method?
+
+[PAUSE: 15 seconds]
+
+Differentiate and substitute. Verification often requires no solving method at all.

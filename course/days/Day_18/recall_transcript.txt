@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+What replaces y double prime in the characteristic polynomial?
+
+[PAUSE: 15 seconds]
+
+R squared, after the nonzero exponential factor is canceled.
+
+Why do you differentiate the general solution before applying the initial velocity?
+
+[PAUSE: 15 seconds]
+
+The second condition specifies y prime, not y, and differentiating changes the exponential coefficients.

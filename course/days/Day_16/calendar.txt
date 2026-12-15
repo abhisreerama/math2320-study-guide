@@ -1,0 +1,48 @@
+DAY 16 | 2026-12-29 | CONDENSED LISTENING
+Picard iteration and local existence
+GOAL: Compute the first two Picard approximations and distinguish a local guarantee from a global claim.
+
+Budget: 4 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_16/commute_transcript.txt
+Generation segments: days/Day_16/audio_segments.json
+Expected generated audio: days/Day_16/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+When forming the next Picard approximation, which function goes inside the integral?
+Does a local existence and uniqueness result automatically guarantee a solution for all time?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-16
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 16 | 2026-12-29 | DESK 41 MINUTES
+Picard iteration and local existence
+GOAL: Compute the first two Picard approximations and distinguish a local guarantee from a global claim.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+6 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D16-P01: For y'=y, y(0)=1, y_0(x)=1, find y_2(x) by Picard iteration.
+D16-P02: For y'=x+y, y(0)=0, start with y_0(x)=0. Find y_1(x).
+
+ADDED QUESTION BANK (X):
+D16-X01: For y'=2y, y(0)=1, start with y_0=1 and find the second Picard iterate y_2(x).
+D16-X02: For y'=x+y, y(0)=0, start with y_0=0 and find y_2(x).
+D16-X03: For y'=x, y(0)=2, start with y_0=2 and find y_1(x).
+D16-X04: A student says local uniqueness guarantees the solution of y'=y^2, y(0)=1 exists for all x. Is that conclusion valid?
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_16/practice.md
+Answers with steps: days/Day_16/solutions.md
+Local viewer: START_HERE.html#day-16
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

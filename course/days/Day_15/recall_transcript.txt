@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+In a cooling formula, does the exponential coefficient equal the initial temperature or the initial excess above the surroundings?
+
+[PAUSE: 15 seconds]
+
+The initial excess above the surroundings.
+
+Can the same first-order equation be both separable and linear?
+
+[PAUSE: 15 seconds]
+
+Yes. These categories overlap, and either justified method can be used.

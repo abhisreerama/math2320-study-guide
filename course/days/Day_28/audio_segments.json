@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-28",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 340,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 186.9,
+    "actual_seconds": 179.157,
+    "spoken_seconds": 142.607
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-eight. Final readiness check."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The aim of this preparation has been dependable prerequisite skills and a head start on introductory differential equations, not complete mastery of every course topic. Your core test is whether you can differentiate an exponential composition, solve a separable initial-value problem, and solve a first-order linear initial-value problem independently."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Start the desk session with the original four checkpoint questions without hints. The first three measure core readiness. The fourth, a second-order initial-value problem, measures the head start. The added problems are follow-up practice and do not change that scoring rule."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Use a consistent solution workflow. Identify the structure, choose a justified method, carry the integration constants, apply every supplied condition, and check the final result in the original equation. For second-order work, differentiate the general solution before applying an initial derivative."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Interpretation can provide an extra check. Suppose a solution of y prime plus two y equals six approaches three as time increases. That equilibrium is plausible because setting the rate to zero gives two y equal to six. But the shape alone is not proof: you must still substitute the exact formula and test the starting value."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "After checking the test, use the remaining desk time for the earliest failed core skill. A missing chain-rule factor should be repaired before a more advanced transform exercise. An answer completed after help should be marked repaired and tested again on a new problem."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "During the first week of class, carry forward a short error log and the same checking habit. The preview topics will give you landmarks when the instructor reaches them. Independent performance on the foundations is the strongest evidence that this preparation is doing its job."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Which three skills form the core readiness gate?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Does an answer that has a plausible graph still need algebraic verification?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Yes. Qualitative behavior is a useful check, but substitution and the conditions establish whether the formula works."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-eight. Final readiness check."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The aim of this preparation has been dependable prerequisite skills and a head start on introductory differential equations, not complete mastery of every course topic. Your core test is whether you can differentiate an exponential composition, solve a separable initial-value problem, and solve a first-order linear initial-value problem independently."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Start the desk session with the original four checkpoint questions without hints. The first three measure core readiness. The fourth, a second-order initial-value problem, measures the head start. The added problems are follow-up practice and do not change that scoring rule."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Use a consistent solution workflow. Identify the structure, choose a justified method, carry the integration constants, apply every supplied condition, and check the final result in the original equation. For second-order work, differentiate the general solution before applying an initial derivative."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Interpretation can provide an extra check. Suppose a solution of y prime plus two y equals six approaches three as time increases. That equilibrium is plausible because setting the rate to zero gives two y equal to six. But the shape alone is not proof: you must still substitute the exact formula and test the starting value."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "After checking the test, use the remaining desk time for the earliest failed core skill. A missing chain-rule factor should be repaired before a more advanced transform exercise. An answer completed after help should be marked repaired and tested again on a new problem."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "During the first week of class, carry forward a short error log and the same checking habit. The preview topics will give you landmarks when the instructor reaches them. Independent performance on the foundations is the strongest evidence that this preparation is doing its job."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Which three skills form the core readiness gate?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Does an answer that has a plausible graph still need algebraic verification?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Yes. Qualitative behavior is a useful check, but substitution and the conditions establish whether the formula works."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 121.988,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.415,
+        "text": "Day twenty-eight. Final readiness check."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.065,
+        "duration_seconds": 22.325,
+        "text": "The aim of this preparation has been dependable prerequisite skills and a head start on introductory differential equations, not complete mastery of every course topic. Your core test is whether you can differentiate an exponential composition, solve a separable initial-value problem, and solve a first-order linear initial-value problem independently."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 26.04,
+        "duration_seconds": 16.889,
+        "text": "Start the desk session with the original four checkpoint questions without hints. The first three measure core readiness. The fourth, a second-order initial-value problem, measures the head start. The added problems are follow-up practice and do not change that scoring rule."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 43.578,
+        "duration_seconds": 19.745,
+        "text": "Use a consistent solution workflow. Identify the structure, choose a justified method, carry the integration constants, apply every supplied condition, and check the final result in the original equation. For second-order work, differentiate the general solution before applying an initial derivative."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 63.974,
+        "duration_seconds": 22.798,
+        "text": "Interpretation can provide an extra check. Suppose a solution of y prime plus two y equals six approaches three as time increases. That equilibrium is plausible because setting the rate to zero gives two y equal to six. But the shape alone is not proof: you must still substitute the exact formula and test the starting value."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 87.421,
+        "duration_seconds": 16.281,
+        "text": "After checking the test, use the remaining desk time for the earliest failed core skill. A missing chain-rule factor should be repaired before a more advanced transform exercise. An answer completed after help should be marked repaired and tested again on a new problem."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 104.352,
+        "duration_seconds": 16.636,
+        "text": "During the first week of class, carry forward a short error log and the same checking habit. The preview topics will give you landmarks when the instructor reaches them. Independent performance on the foundations is the strongest evidence that this preparation is doing its job."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 121.988,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 126.393,
+        "duration_seconds": 2.404,
+        "text": "Which three skills form the core readiness gate?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 128.797,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 143.797,
+        "duration_seconds": 6.995,
+        "text": "Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 151.791,
+        "duration_seconds": 4.936,
+        "text": "Does an answer that has a plausible graph still need algebraic verification?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 156.727,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 171.727,
+        "duration_seconds": 7.43,
+        "text": "Yes. Qualitative behavior is a useful check, but substitution and the conditions establish whether the formula works."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.415,
+        "text": "Day twenty-eight. Final readiness check."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.065,
+        "duration_seconds": 22.325,
+        "text": "The aim of this preparation has been dependable prerequisite skills and a head start on introductory differential equations, not complete mastery of every course topic. Your core test is whether you can differentiate an exponential composition, solve a separable initial-value problem, and solve a first-order linear initial-value problem independently."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 26.04,
+        "duration_seconds": 16.889,
+        "text": "Start the desk session with the original four checkpoint questions without hints. The first three measure core readiness. The fourth, a second-order initial-value problem, measures the head start. The added problems are follow-up practice and do not change that scoring rule."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 43.578,
+        "duration_seconds": 19.745,
+        "text": "Use a consistent solution workflow. Identify the structure, choose a justified method, carry the integration constants, apply every supplied condition, and check the final result in the original equation. For second-order work, differentiate the general solution before applying an initial derivative."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 63.974,
+        "duration_seconds": 22.798,
+        "text": "Interpretation can provide an extra check. Suppose a solution of y prime plus two y equals six approaches three as time increases. That equilibrium is plausible because setting the rate to zero gives two y equal to six. But the shape alone is not proof: you must still substitute the exact formula and test the starting value."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 87.421,
+        "duration_seconds": 16.281,
+        "text": "After checking the test, use the remaining desk time for the earliest failed core skill. A missing chain-rule factor should be repaired before a more advanced transform exercise. An answer completed after help should be marked repaired and tested again on a new problem."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 104.352,
+        "duration_seconds": 16.636,
+        "text": "During the first week of class, carry forward a short error log and the same checking habit. The preview topics will give you landmarks when the instructor reaches them. Independent performance on the foundations is the strongest evidence that this preparation is doing its job."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 2.404,
+        "text": "Which three skills form the core readiness gate?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 6.809,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 21.809,
+        "duration_seconds": 6.995,
+        "text": "Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 29.803,
+        "duration_seconds": 4.936,
+        "text": "Does an answer that has a plausible graph still need algebraic verification?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 34.739,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 49.739,
+        "duration_seconds": 7.43,
+        "text": "Yes. Qualitative behavior is a useful check, but substitution and the conditions establish whether the formula works."
+      }
+    ]
+  }
+}

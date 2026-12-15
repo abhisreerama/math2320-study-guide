@@ -1,0 +1,341 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-05",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 320,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 177.7,
+    "actual_seconds": 154.254,
+    "spoken_seconds": 118.354
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day five. Exponential integrals and initial values."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Differentiating e to the k x multiplies by k. To integrate it, undo that multiplier by dividing by k, provided k is nonzero. Integrating e to the negative three x therefore gives negative one third times that exponential, plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a nonlinear exponent, look for its derivative as a separate factor. In the integral of two x times e to the x squared, choosing u equal to x squared changes two x times d x into d u. The integral becomes e to the u, so the answer is e to the x squared plus C. You cannot generally use that shortcut when the needed inner derivative is absent."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Now consider an initial-value problem: y prime equals two times e to the two x, with y at zero equal to three. First integrate the rate. The family of solutions is e to the two x plus C. Next apply the initial value. At zero, the exponential is one. Three equals one plus C, so C equals two. The particular solution is e to the two x plus two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The initial value and the integration constant are not always the same number. The constant is whatever makes the complete function pass through the required starting point."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A useful interpretation is that a current value equals its initial value plus accumulated change. That is why integrating a rate produces a function, and why one starting value picks out a particular member of the family. At the desk, check both the derivative and the initial value."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "When integrating e to the four x, do you multiply or divide by four?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Divide by four, to undo the multiplier that differentiation would introduce."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "If y equals e to the x plus C and y at zero is five, what is C?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Four. The exponential contributes one at zero."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day five. Exponential integrals and initial values."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Differentiating e to the k x multiplies by k. To integrate it, undo that multiplier by dividing by k, provided k is nonzero. Integrating e to the negative three x therefore gives negative one third times that exponential, plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a nonlinear exponent, look for its derivative as a separate factor. In the integral of two x times e to the x squared, choosing u equal to x squared changes two x times d x into d u. The integral becomes e to the u, so the answer is e to the x squared plus C. You cannot generally use that shortcut when the needed inner derivative is absent."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Now consider an initial-value problem: y prime equals two times e to the two x, with y at zero equal to three. First integrate the rate. The family of solutions is e to the two x plus C. Next apply the initial value. At zero, the exponential is one. Three equals one plus C, so C equals two. The particular solution is e to the two x plus two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The initial value and the integration constant are not always the same number. The constant is whatever makes the complete function pass through the required starting point."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A useful interpretation is that a current value equals its initial value plus accumulated change. That is why integrating a rate produces a function, and why one starting value picks out a particular member of the family. At the desk, check both the derivative and the initial value."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "When integrating e to the four x, do you multiply or divide by four?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Divide by four, to undo the multiplier that differentiation would introduce."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "If y equals e to the x plus C and y at zero is five, what is C?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Four. The exponential contributes one at zero."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 102.052,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.454,
+        "text": "Day five. Exponential integrals and initial values."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.104,
+        "duration_seconds": 17.745,
+        "text": "Differentiating e to the k x multiplies by k. To integrate it, undo that multiplier by dividing by k, provided k is nonzero. Integrating e to the negative three x therefore gives negative one third times that exponential, plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 22.5,
+        "duration_seconds": 23.579,
+        "text": "For a nonlinear exponent, look for its derivative as a separate factor. In the integral of two x times e to the x squared, choosing u equal to x squared changes two x times d x into d u. The integral becomes e to the u, so the answer is e to the x squared plus C. You cannot generally use that shortcut when the needed inner derivative is absent."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 46.729,
+        "duration_seconds": 24.952,
+        "text": "Now consider an initial-value problem: y prime equals two times e to the two x, with y at zero equal to three. First integrate the rate. The family of solutions is e to the two x plus C. Next apply the initial value. At zero, the exponential is one. Three equals one plus C, so C equals two. The particular solution is e to the two x plus two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 72.331,
+        "duration_seconds": 10.351,
+        "text": "The initial value and the integration constant are not always the same number. The constant is whatever makes the complete function pass through the required starting point."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 83.331,
+        "duration_seconds": 17.721,
+        "text": "A useful interpretation is that a current value equals its initial value plus accumulated change. That is why integrating a rate produces a function, and why one starting value picks out a particular member of the family. At the desk, check both the derivative and the initial value."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 102.052,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 106.457,
+        "duration_seconds": 4.504,
+        "text": "When integrating e to the four x, do you multiply or divide by four?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 110.961,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 125.961,
+        "duration_seconds": 4.583,
+        "text": "Divide by four, to undo the multiplier that differentiation would introduce."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 131.544,
+        "duration_seconds": 4.638,
+        "text": "If y equals e to the x plus C and y at zero is five, what is C?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 136.182,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 151.182,
+        "duration_seconds": 3.072,
+        "text": "Four. The exponential contributes one at zero."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.454,
+        "text": "Day five. Exponential integrals and initial values."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.104,
+        "duration_seconds": 17.745,
+        "text": "Differentiating e to the k x multiplies by k. To integrate it, undo that multiplier by dividing by k, provided k is nonzero. Integrating e to the negative three x therefore gives negative one third times that exponential, plus C."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 22.5,
+        "duration_seconds": 23.579,
+        "text": "For a nonlinear exponent, look for its derivative as a separate factor. In the integral of two x times e to the x squared, choosing u equal to x squared changes two x times d x into d u. The integral becomes e to the u, so the answer is e to the x squared plus C. You cannot generally use that shortcut when the needed inner derivative is absent."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 46.729,
+        "duration_seconds": 24.952,
+        "text": "Now consider an initial-value problem: y prime equals two times e to the two x, with y at zero equal to three. First integrate the rate. The family of solutions is e to the two x plus C. Next apply the initial value. At zero, the exponential is one. Three equals one plus C, so C equals two. The particular solution is e to the two x plus two."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 72.331,
+        "duration_seconds": 10.351,
+        "text": "The initial value and the integration constant are not always the same number. The constant is whatever makes the complete function pass through the required starting point."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 83.331,
+        "duration_seconds": 17.721,
+        "text": "A useful interpretation is that a current value equals its initial value plus accumulated change. That is why integrating a rate produces a function, and why one starting value picks out a particular member of the family. At the desk, check both the derivative and the initial value."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 4.504,
+        "text": "When integrating e to the four x, do you multiply or divide by four?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 8.909,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 23.909,
+        "duration_seconds": 4.583,
+        "text": "Divide by four, to undo the multiplier that differentiation would introduce."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 29.492,
+        "duration_seconds": 4.638,
+        "text": "If y equals e to the x plus C and y at zero is five, what is C?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 34.13,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 49.13,
+        "duration_seconds": 3.072,
+        "text": "Four. The exponential contributes one at zero."
+      }
+    ]
+  }
+}

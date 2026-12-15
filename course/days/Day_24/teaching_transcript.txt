@@ -1,0 +1,13 @@
+Day twenty-four. Finding a solution as a power series.
+
+A series method assumes the unknown function has a power-series expansion near a chosen point. Substitute that series and its derivatives into the equation, then match coefficients of the same powers. The result is a recurrence: a rule connecting later coefficients to earlier ones.
+
+Write y as a zero plus a one times x plus a two times x squared, and so on. Here the phrases a zero and a one are coefficient labels, not numerical values. Differentiating gives a one plus two a two times x plus three a three times x squared, and so on. The constant term of the derivative comes from the linear term of the original function.
+
+For y prime equals y with y at zero equal to one, compare the two series. Matching constants gives a one equal to a zero. Matching the coefficient of x gives two a two equal to a one. Matching x squared gives three a three equal to a two. Since the initial value fixes a zero at one, the first coefficients are one, one, one half, and one sixth.
+
+The resulting series begins one plus x plus x squared over two plus x cubed over six. It matches the exponential solution. In compact form the recurrence says that the next coefficient is the current coefficient divided by its new index.
+
+A second-order equation generally needs two starting coefficients, corresponding to two initial conditions. A complete series method also considers where the series converges; matching coefficients alone does not settle every convergence question.
+
+At the desk, write the first few terms explicitly before using summation notation. That makes the index shift visible and helps prevent confusing a coefficient with the corresponding derivative.

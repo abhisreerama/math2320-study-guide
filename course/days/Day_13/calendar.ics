@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320//Condensed and expanded v3//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - revised
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v3-day-13-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261226T073000
+DTEND;TZID=America/Chicago:20261226T073400
+SUMMARY:MATH 2320 | Day 13 | Commute (4 min): First-order linear equations
+  and the integrating factor
+DESCRIPTION:DAY 13 | 2026-12-26 | CONDENSED LISTENING\nFirst-order linear 
+ equations and the integrating factor\nGOAL: Understand why an integrating
+  factor creates a product derivative\, then solve a basic linear IVP.\n\n
+ Budget: 4 minutes (estimated\, not padded). Actual voice runtime may diff
+ er.\nOne explanation and worked example\; one brief two-question review. 
+ Every explicit pause is 15 seconds. No repeat loops.\n\nFull script: days
+ /Day_13/commute_transcript.txt\nGeneration segments: days/Day_13/audio_se
+ gments.json\nExpected generated audio: days/Day_13/audio/00_commute.mp3\n
+ No audio is included. Use the full lesson OR teaching plus recall\, not a
+ ll three.\n\nREVIEW:\nWhat is the integrating factor for y prime minus th
+ ree y equals a known forcing?\nWhy does the integrating factor help?\n\nQ
+ ueue while parked. Skip recall when driving needs your attention.\nNo rea
+ ding\, writing\, or screen interaction while driving.\nLocal viewer: STAR
+ T_HERE.html#day-13\nTimes are editable placeholders in America/Chicago. R
+ elative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-13
+X-STUDY-LOCAL-PATH:days/Day_13
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-13-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261226T080000
+DTEND;TZID=America/Chicago:20261226T084100
+SUMMARY:MATH 2320 | Day 13 | Desk (41 min): First-order linear equations a
+ nd the integrating factor
+DESCRIPTION:DAY 13 | 2026-12-26 | DESK 41 MINUTES\nFirst-order linear equa
+ tions and the integrating factor\nGOAL: Understand why an integrating fac
+ tor creates a product derivative\, then solve a basic linear IVP.\n\n15 m
+ in: Complete and check the original P questions first. On checkpoints\, w
+ ork independently before revealing answers.\n20 min: Attempt the four add
+ ed X questions in order\, or use this block to repair a missed core skill
+ . Treat the set as a bank\, not a quota.\n6 min: Check added solutions\, 
+ correct the first wrong step\, and retry one missed step without looking.
+  Stop at the daily cap.\n\nCORE QUESTIONS (P):\nD13-P01: Solve y'+2y=6\, 
+ y(0)=0.\nD13-P02: Identify an integrating factor for y'-3y=x.\n\nADDED QU
+ ESTION BANK (X):\nD13-X01: Solve y'+3y=6\, y(0)=5.\nD13-X02: Find an inte
+ grating factor for y'+2xy=x.\nD13-X03: Solve y'+y=e^x\, y(0)=0.\nD13-X04:
+  Verify that y=4+Ce^{-2x} solves y'+2y=8 for every constant C.\n\nGate: M
+ ark each item independent\, repaired\, or not yet. A repaired item is pro
+ gress but not an independent pass. Use the next review block for unresolv
+ ed core errors. Additional X problems do not count toward the core gate.\
+ n\nQuestions: days/Day_13/practice.md\nAnswers with steps: days/Day_13/so
+ lutions.md\nLocal viewer: START_HERE.html#day-13\nStop at the cap\; do no
+ t force every question. Repair a core gap before optional preview work.\n
+ The listening and desk budgets sum to 45 minutes. Adjust to your actual g
+ enerated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-13
+X-STUDY-LOCAL-PATH:days/Day_13
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

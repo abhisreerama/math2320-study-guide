@@ -1,0 +1,48 @@
+DAY 26 | 2027-01-08 | CONDENSED LISTENING
+Preview: solve an IVP with Laplace transforms
+GOAL: Transform a short initial-value problem, solve for Y, and invert simple fractions.
+
+Budget: 3 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_26/commute_transcript.txt
+Generation segments: days/Day_26/audio_segments.json
+Expected generated audio: days/Day_26/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+Why do partial fractions appear in a Laplace solution?
+Where should the final answer be checked?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-26
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 26 | 2027-01-08 | DESK 42 MINUTES
+Preview: solve an IVP with Laplace transforms
+GOAL: Transform a short initial-value problem, solve for Y, and invert simple fractions.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+7 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D26-P01: Solve y'+2y=0, y(0)=3, using Laplace transforms.
+D26-P02: Solve y'+y=2, y(0)=0, using Laplace transforms.
+
+ADDED QUESTION BANK (X):
+D26-X01: Solve y'+3y=0, y(0)=2, using Laplace transforms.
+D26-X02: Solve y'+2y=4, y(0)=1, using Laplace transforms.
+D26-X03: Find Laplace^{-1}{1/[s(s+2)]}.
+D26-X04: Transform y''+4y=0, y(0)=1, y'(0)=2, and solve for Y(s) only.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_26/practice.md
+Answers with steps: days/Day_26/solutions.md
+Local viewer: START_HERE.html#day-26
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

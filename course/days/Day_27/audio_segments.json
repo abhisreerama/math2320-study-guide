@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-27",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 325,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 180.0,
+    "actual_seconds": 165.489,
+    "spoken_seconds": 128.939
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-seven. Boundary values and initial values."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a second-order initial-value problem, the function and its first derivative are typically specified at the same input. A boundary-value problem instead imposes conditions at different points, such as the value at the left and right ends of an interval."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Two written boundary conditions do not automatically guarantee one solution. Depending on the equation and endpoint values, there can be one solution, no solution, or infinitely many."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For y double prime equals zero, integrate twice to obtain a line: A x plus B. Requiring y at zero to be two sets B equal to two. Requiring y at one to be five then sets A equal to three. Here the boundary conditions select a unique line."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Contrast this with y double prime plus y equals zero, with y at zero and y at pi both zero. The general solution is A cosine x plus B sine x. The first condition sets A equal to zero. At pi, sine is also zero, so every choice of B satisfies the second condition. There are infinitely many solutions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Change the value required at pi to one while keeping the value at zero equal to zero. Every remaining sine solution is still zero at pi, so none can satisfy that changed condition. There is no solution."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The distinction is not simply the number of conditions; it is how those conditions interact with the solution family. At the desk, first find the general solution, then substitute each endpoint condition. Do not assume the resulting equations for the constants are independent or consistent."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Are conditions on y at zero and y at one usually initial conditions at a single point?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "No. They specify endpoint values at different points, making a boundary-value problem."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What happens when both boundary conditions leave the same free amplitude undetermined?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "There may be infinitely many solutions, as in the sine-family example."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day twenty-seven. Boundary values and initial values."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a second-order initial-value problem, the function and its first derivative are typically specified at the same input. A boundary-value problem instead imposes conditions at different points, such as the value at the left and right ends of an interval."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Two written boundary conditions do not automatically guarantee one solution. Depending on the equation and endpoint values, there can be one solution, no solution, or infinitely many."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For y double prime equals zero, integrate twice to obtain a line: A x plus B. Requiring y at zero to be two sets B equal to two. Requiring y at one to be five then sets A equal to three. Here the boundary conditions select a unique line."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Contrast this with y double prime plus y equals zero, with y at zero and y at pi both zero. The general solution is A cosine x plus B sine x. The first condition sets A equal to zero. At pi, sine is also zero, so every choice of B satisfies the second condition. There are infinitely many solutions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Change the value required at pi to one while keeping the value at zero equal to zero. Every remaining sine solution is still zero at pi, so none can satisfy that changed condition. There is no solution."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The distinction is not simply the number of conditions; it is how those conditions interact with the solution family. At the desk, first find the general solution, then substitute each endpoint condition. Do not assume the resulting equations for the constants are independent or consistent."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Are conditions on y at zero and y at one usually initial conditions at a single point?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "No. They specify endpoint values at different points, making a boundary-value problem."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What happens when both boundary conditions leave the same free amplitude undetermined?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "There may be infinitely many solutions, as in the sine-family example."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 109.18,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.53,
+        "text": "Day twenty-seven. Boundary values and initial values."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.18,
+        "duration_seconds": 15.291,
+        "text": "For a second-order initial-value problem, the function and its first derivative are typically specified at the same input. A boundary-value problem instead imposes conditions at different points, such as the value at the left and right ends of an interval."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 20.121,
+        "duration_seconds": 12.382,
+        "text": "Two written boundary conditions do not automatically guarantee one solution. Depending on the equation and endpoint values, there can be one solution, no solution, or infinitely many."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 33.153,
+        "duration_seconds": 17.338,
+        "text": "For y double prime equals zero, integrate twice to obtain a line: A x plus B. Requiring y at zero to be two sets B equal to two. Requiring y at one to be five then sets A equal to three. Here the boundary conditions select a unique line."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 51.141,
+        "duration_seconds": 22.886,
+        "text": "Contrast this with y double prime plus y equals zero, with y at zero and y at pi both zero. The general solution is A cosine x plus B sine x. The first condition sets A equal to zero. At pi, sine is also zero, so every choice of B satisfies the second condition. There are infinitely many solutions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 74.677,
+        "duration_seconds": 14.108,
+        "text": "Change the value required at pi to one while keeping the value at zero equal to zero. Every remaining sine solution is still zero at pi, so none can satisfy that changed condition. There is no solution."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 89.435,
+        "duration_seconds": 18.745,
+        "text": "The distinction is not simply the number of conditions; it is how those conditions interact with the solution family. At the desk, first find the general solution, then substitute each endpoint condition. Do not assume the resulting equations for the constants are independent or consistent."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 109.18,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 113.585,
+        "duration_seconds": 5.703,
+        "text": "Are conditions on y at zero and y at one usually initial conditions at a single point?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 119.288,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 134.288,
+        "duration_seconds": 5.561,
+        "text": "No. They specify endpoint values at different points, making a boundary-value problem."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 140.848,
+        "duration_seconds": 5.373,
+        "text": "What happens when both boundary conditions leave the same free amplitude undetermined?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 146.221,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 161.221,
+        "duration_seconds": 4.268,
+        "text": "There may be infinitely many solutions, as in the sine-family example."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.53,
+        "text": "Day twenty-seven. Boundary values and initial values."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.18,
+        "duration_seconds": 15.291,
+        "text": "For a second-order initial-value problem, the function and its first derivative are typically specified at the same input. A boundary-value problem instead imposes conditions at different points, such as the value at the left and right ends of an interval."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 20.121,
+        "duration_seconds": 12.382,
+        "text": "Two written boundary conditions do not automatically guarantee one solution. Depending on the equation and endpoint values, there can be one solution, no solution, or infinitely many."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 33.153,
+        "duration_seconds": 17.338,
+        "text": "For y double prime equals zero, integrate twice to obtain a line: A x plus B. Requiring y at zero to be two sets B equal to two. Requiring y at one to be five then sets A equal to three. Here the boundary conditions select a unique line."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 51.141,
+        "duration_seconds": 22.886,
+        "text": "Contrast this with y double prime plus y equals zero, with y at zero and y at pi both zero. The general solution is A cosine x plus B sine x. The first condition sets A equal to zero. At pi, sine is also zero, so every choice of B satisfies the second condition. There are infinitely many solutions."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 74.677,
+        "duration_seconds": 14.108,
+        "text": "Change the value required at pi to one while keeping the value at zero equal to zero. Every remaining sine solution is still zero at pi, so none can satisfy that changed condition. There is no solution."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 89.435,
+        "duration_seconds": 18.745,
+        "text": "The distinction is not simply the number of conditions; it is how those conditions interact with the solution family. At the desk, first find the general solution, then substitute each endpoint condition. Do not assume the resulting equations for the constants are independent or consistent."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 5.703,
+        "text": "Are conditions on y at zero and y at one usually initial conditions at a single point?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 10.107,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 25.107,
+        "duration_seconds": 5.561,
+        "text": "No. They specify endpoint values at different points, making a boundary-value problem."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 31.668,
+        "duration_seconds": 5.373,
+        "text": "What happens when both boundary conditions leave the same free amplitude undetermined?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 37.041,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 52.041,
+        "duration_seconds": 4.268,
+        "text": "There may be infinitely many solutions, as in the sine-family example."
+      }
+    ]
+  }
+}

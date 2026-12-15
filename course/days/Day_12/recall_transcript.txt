@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+Which method is more direct for two x times e to the x squared?
+
+[PAUSE: 15 seconds]
+
+Substitution, because the derivative of the exponent is already present.
+
+When checking a proposed solution, what should you do before choosing a solving method?
+
+[PAUSE: 15 seconds]
+
+Differentiate and substitute. Verification often requires no solving method at all.

@@ -1,0 +1,13 @@
+Day three. Products, trigonometry, and second derivatives.
+
+When two functions of x are multiplied, either factor can change. The product rule includes both contributions: differentiate the first and keep the second, then keep the first and differentiate the second. Add those terms. Multiplying the two derivatives together is not the product rule.
+
+For x times e to the two x, differentiating the first factor gives e to the two x. Differentiating the second factor gives two x times e to the two x. Add them. You may factor out the exponential, but the unfactored sum is already a correct derivative.
+
+For a quotient, the rule is denominator times derivative of numerator, minus numerator times derivative of denominator, all over the denominator squared. The order in the subtraction matters. The denominator must be nonzero.
+
+The trigonometric derivatives you need most often are: sine becomes cosine; cosine becomes negative sine. These formulas assume angles are measured in radians. A changing argument also needs the chain rule. Thus cosine of three t has derivative negative three sine of three t.
+
+A second derivative means differentiate again, not square the first derivative. Differentiating negative three sine of three t gives negative nine cosine of three t. One factor of three came from each differentiation. That relationship will later explain why sine and cosine solve oscillation equations.
+
+At the desk, keep your first derivative on its own line before finding the second. It helps prevent lost minus signs and missing inner derivatives.

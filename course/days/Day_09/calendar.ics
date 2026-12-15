@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320//Condensed and expanded v3//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - revised
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v3-day-09-commute@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261222T073000
+DTEND;TZID=America/Chicago:20261222T073300
+SUMMARY:MATH 2320 | Day 09 | Commute (3 min): Partial fractions and algebr
+ aic restrictions
+DESCRIPTION:DAY 09 | 2026-12-22 | CONDENSED LISTENING\nPartial fractions a
+ nd algebraic restrictions\nGOAL: Break a simple rational expression into 
+ terms that integrate or invert easily.\n\nBudget: 3 minutes (estimated\, 
+ not padded). Actual voice runtime may differ.\nOne explanation and worked
+  example\; one brief two-question review. Every explicit pause is 15 seco
+ nds. No repeat loops.\n\nFull script: days/Day_09/commute_transcript.txt\
+ nGeneration segments: days/Day_09/audio_segments.json\nExpected generated
+  audio: days/Day_09/audio/00_commute.mp3\nNo audio is included. Use the f
+ ull lesson OR teaching plus recall\, not all three.\n\nREVIEW:\nWhat shou
+ ld you do before choosing the partial-fraction form?\nDo excluded denomin
+ ator zeros become valid inputs after you clear denominators?\n\nQueue whi
+ le parked. Skip recall when driving needs your attention.\nNo reading\, w
+ riting\, or screen interaction while driving.\nLocal viewer: START_HERE.h
+ tml#day-09\nTimes are editable placeholders in America/Chicago. Relative 
+ paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-09
+X-STUDY-LOCAL-PATH:days/Day_09
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v3-day-09-desk@study.local
+DTSTAMP:20261215T120000Z
+SEQUENCE:3
+DTSTART;TZID=America/Chicago:20261222T080000
+DTEND;TZID=America/Chicago:20261222T084200
+SUMMARY:MATH 2320 | Day 09 | Desk (42 min): Partial fractions and algebrai
+ c restrictions
+DESCRIPTION:DAY 09 | 2026-12-22 | DESK 42 MINUTES\nPartial fractions and a
+ lgebraic restrictions\nGOAL: Break a simple rational expression into term
+ s that integrate or invert easily.\n\n15 min: Complete and check the orig
+ inal P questions first. On checkpoints\, work independently before reveal
+ ing answers.\n20 min: Attempt the four added X questions in order\, or us
+ e this block to repair a missed core skill. Treat the set as a bank\, not
+  a quota.\n7 min: Check added solutions\, correct the first wrong step\, 
+ and retry one missed step without looking. Stop at the daily cap.\n\nCORE
+  QUESTIONS (P):\nD09-P01: Decompose 1/[(x+1)(x+2)].\nD09-P02: Evaluate in
+ tegral  1/[x(x+2)] dx.\n\nADDED QUESTION BANK (X):\nD09-X01: Decompose 3/
+ [x(x+3)] into partial fractions.\nD09-X02: Evaluate integral  1/[(x-1)(x+
+ 1)] dx.\nD09-X03: Decompose (2x+5)/[(x+1)(x+2)].\nD09-X04: Evaluate integ
+ ral  x/(x+1) dx.\n\nGate: Mark each item independent\, repaired\, or not 
+ yet. A repaired item is progress but not an independent pass. Use the nex
+ t review block for unresolved core errors. Additional X problems do not c
+ ount toward the core gate.\n\nQuestions: days/Day_09/practice.md\nAnswers
+  with steps: days/Day_09/solutions.md\nLocal viewer: START_HERE.html#day-
+ 09\nStop at the cap\; do not force every question. Repair a core gap befo
+ re optional preview work.\nThe listening and desk budgets sum to 45 minut
+ es. Adjust to your actual generated audio length.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-09
+X-STUDY-LOCAL-PATH:days/Day_09
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

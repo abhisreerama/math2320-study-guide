@@ -1,0 +1,48 @@
+DAY 03 | 2026-12-16 | CONDENSED LISTENING
+Products, trigonometry, and second derivatives
+GOAL: Differentiate a product and take a second derivative without losing chain-rule factors.
+
+Budget: 3 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_03/commute_transcript.txt
+Generation segments: days/Day_03/audio_segments.json
+Expected generated audio: days/Day_03/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+When differentiating a product, do you multiply the two derivatives or add two contributions?
+What is the second derivative of sine of two t?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-03
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 03 | 2026-12-16 | DESK 42 MINUTES
+Products, trigonometry, and second derivatives
+GOAL: Differentiate a product and take a second derivative without losing chain-rule factors.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+7 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D03-P01: Differentiate y=xe^{3x}.
+D03-P02: Find y'' for y=cos(2t).
+
+ADDED QUESTION BANK (X):
+D03-X01: Differentiate y=x^2e^{-x}.
+D03-X02: Differentiate y=xsin(2x).
+D03-X03: Find y'' when y=sin(3t).
+D03-X04: Differentiate y=x/(x+1) for x!=-1.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_03/practice.md
+Answers with steps: days/Day_03/solutions.md
+Local viewer: START_HERE.html#day-03
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

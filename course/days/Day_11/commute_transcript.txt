@@ -1,0 +1,27 @@
+Day eleven. Domains and equilibrium solutions.
+
+Solving a differential equation includes identifying where the solution is valid. A formula that becomes infinite at a finite input cannot be used across that point. An initial condition selects a connected interval containing its starting input.
+
+An equilibrium solution is a constant function whose derivative is zero. For an autonomous equation, where y prime is a function of y alone, set that right side equal to zero to find equilibrium values. Always check them before dividing by a y-dependent factor.
+
+Consider y prime equals y squared, with y at zero equal to one. The zero function is an equilibrium, but it does not satisfy the initial value. For the nonzero solution, separate to obtain d y over y squared equals d x. Integration gives negative one over y equals x plus C.
+
+Substituting the initial condition gives C equal to negative one. Solve for y to obtain one divided by one minus x. The denominator vanishes at x equal to one. The maximal interval containing zero is all x less than one. The algebraic formula also exists to the right of one, but that disconnected part is not the interval for this initial-value problem.
+
+Contrast that with y prime equals x y. Separation gives the logarithm of the absolute value of y equal to x squared over two plus a constant. The resulting exponential has no finite denominator singularity.
+
+At the desk, a complete answer should include any relevant interval restriction. Before accepting a formula, ask what inputs make it undefined and whether any constant solutions were lost.
+
+Brief review. Answer each question before hearing the response.
+
+For y equal to one over one minus x, which finite input blocks the interval containing zero?
+
+[PAUSE: 15 seconds]
+
+X equal to one, where the denominator is zero.
+
+How do you find constant solutions of y prime equals a function of y?
+
+[PAUSE: 15 seconds]
+
+Set the right-hand side equal to zero and check the resulting constant values in the equation.

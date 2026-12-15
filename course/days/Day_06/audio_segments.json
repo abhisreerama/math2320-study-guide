@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-06",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 332,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 183.2,
+    "actual_seconds": 166.676,
+    "spoken_seconds": 130.126
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day six. Reading and checking differential equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A differential equation relates an unknown function to one or more of its derivatives. Its order is the highest derivative appearing. An equation containing y double prime but no higher derivative is second order."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Linearity concerns the unknown function and its derivatives. They must appear to the first power, not multiplied together and not inside nonlinear operations. A coefficient can depend on x without making the equation nonlinear. For example, x times y prime is allowed in a linear equation. But y squared, or y times y prime, makes an equation nonlinear."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a first-order linear equation, the usual normalized form is y prime plus p of x times y equals q of x. The functions p and q are known. This form will matter when we introduce a solving method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "To verify a proposed solution, you do not need to solve the equation from scratch. Differentiate the proposed function, substitute it and its derivatives into the equation, and check whether both sides agree throughout the relevant interval. Then test the initial condition separately."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For example, suppose y is two times e to the three x, and the equation requires y prime to equal two y, with y at zero equal to two. Its derivative is six times e to the three x. But two y is four times e to the three x. The differential equation fails, even though substituting zero gives the required starting value."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Passing the initial condition alone is not enough. At the desk, use two separate lines labeled equation check and initial-value check."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Is x times y prime plus y a linear expression in y?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Yes. Depending on x is allowed in a coefficient; neither y nor its derivative is squared or multiplied by the other."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Can a candidate meet the initial value but fail to solve the differential equation?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Yes. The starting-point check and the equation check are separate requirements."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day six. Reading and checking differential equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A differential equation relates an unknown function to one or more of its derivatives. Its order is the highest derivative appearing. An equation containing y double prime but no higher derivative is second order."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Linearity concerns the unknown function and its derivatives. They must appear to the first power, not multiplied together and not inside nonlinear operations. A coefficient can depend on x without making the equation nonlinear. For example, x times y prime is allowed in a linear equation. But y squared, or y times y prime, makes an equation nonlinear."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a first-order linear equation, the usual normalized form is y prime plus p of x times y equals q of x. The functions p and q are known. This form will matter when we introduce a solving method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "To verify a proposed solution, you do not need to solve the equation from scratch. Differentiate the proposed function, substitute it and its derivatives into the equation, and check whether both sides agree throughout the relevant interval. Then test the initial condition separately."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For example, suppose y is two times e to the three x, and the equation requires y prime to equal two y, with y at zero equal to two. Its derivative is six times e to the three x. But two y is four times e to the three x. The differential equation fails, even though substituting zero gives the required starting value."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Passing the initial condition alone is not enough. At the desk, use two separate lines labeled equation check and initial-value check."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Is x times y prime plus y a linear expression in y?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Yes. Depending on x is allowed in a coefficient; neither y nor its derivative is squared or multiplied by the other."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Can a candidate meet the initial value but fail to solve the differential equation?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Yes. The starting-point check and the equation check are separate requirements."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 109.92,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.315,
+        "text": "Day six. Reading and checking differential equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.965,
+        "duration_seconds": 14.15,
+        "text": "A differential equation relates an unknown function to one or more of its derivatives. Its order is the highest derivative appearing. An equation containing y double prime but no higher derivative is second order."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 18.765,
+        "duration_seconds": 24.673,
+        "text": "Linearity concerns the unknown function and its derivatives. They must appear to the first power, not multiplied together and not inside nonlinear operations. A coefficient can depend on x without making the equation nonlinear. For example, x times y prime is allowed in a linear equation. But y squared, or y times y prime, makes an equation nonlinear."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 44.088,
+        "duration_seconds": 13.822,
+        "text": "For a first-order linear equation, the usual normalized form is y prime plus p of x times y equals q of x. The functions p and q are known. This form will matter when we introduce a solving method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 58.56,
+        "duration_seconds": 17.622,
+        "text": "To verify a proposed solution, you do not need to solve the equation from scratch. Differentiate the proposed function, substitute it and its derivatives into the equation, and check whether both sides agree throughout the relevant interval. Then test the initial condition separately."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 76.832,
+        "duration_seconds": 22.729,
+        "text": "For example, suppose y is two times e to the three x, and the equation requires y prime to equal two y, with y at zero equal to two. Its derivative is six times e to the three x. But two y is four times e to the three x. The differential equation fails, even though substituting zero gives the required starting value."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 100.211,
+        "duration_seconds": 8.709,
+        "text": "Passing the initial condition alone is not enough. At the desk, use two separate lines labeled equation check and initial-value check."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 109.92,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 114.325,
+        "duration_seconds": 3.694,
+        "text": "Is x times y prime plus y a linear expression in y?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 118.019,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 133.019,
+        "duration_seconds": 8.054,
+        "text": "Yes. Depending on x is allowed in a coefficient; neither y nor its derivative is squared or multiplied by the other."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 142.073,
+        "duration_seconds": 4.928,
+        "text": "Can a candidate meet the initial value but fail to solve the differential equation?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 147.002,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 162.002,
+        "duration_seconds": 4.674,
+        "text": "Yes. The starting-point check and the equation check are separate requirements."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.315,
+        "text": "Day six. Reading and checking differential equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.965,
+        "duration_seconds": 14.15,
+        "text": "A differential equation relates an unknown function to one or more of its derivatives. Its order is the highest derivative appearing. An equation containing y double prime but no higher derivative is second order."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 18.765,
+        "duration_seconds": 24.673,
+        "text": "Linearity concerns the unknown function and its derivatives. They must appear to the first power, not multiplied together and not inside nonlinear operations. A coefficient can depend on x without making the equation nonlinear. For example, x times y prime is allowed in a linear equation. But y squared, or y times y prime, makes an equation nonlinear."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 44.088,
+        "duration_seconds": 13.822,
+        "text": "For a first-order linear equation, the usual normalized form is y prime plus p of x times y equals q of x. The functions p and q are known. This form will matter when we introduce a solving method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 58.56,
+        "duration_seconds": 17.622,
+        "text": "To verify a proposed solution, you do not need to solve the equation from scratch. Differentiate the proposed function, substitute it and its derivatives into the equation, and check whether both sides agree throughout the relevant interval. Then test the initial condition separately."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 76.832,
+        "duration_seconds": 22.729,
+        "text": "For example, suppose y is two times e to the three x, and the equation requires y prime to equal two y, with y at zero equal to two. Its derivative is six times e to the three x. But two y is four times e to the three x. The differential equation fails, even though substituting zero gives the required starting value."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 100.211,
+        "duration_seconds": 8.709,
+        "text": "Passing the initial condition alone is not enough. At the desk, use two separate lines labeled equation check and initial-value check."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 3.694,
+        "text": "Is x times y prime plus y a linear expression in y?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 8.099,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 23.099,
+        "duration_seconds": 8.054,
+        "text": "Yes. Depending on x is allowed in a coefficient; neither y nor its derivative is squared or multiplied by the other."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 32.153,
+        "duration_seconds": 4.928,
+        "text": "Can a candidate meet the initial value but fail to solve the differential equation?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 37.082,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 52.082,
+        "duration_seconds": 4.674,
+        "text": "Yes. The starting-point check and the equation check are separate requirements."
+      }
+    ]
+  }
+}

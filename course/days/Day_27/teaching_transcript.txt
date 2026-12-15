@@ -1,0 +1,13 @@
+Day twenty-seven. Boundary values and initial values.
+
+For a second-order initial-value problem, the function and its first derivative are typically specified at the same input. A boundary-value problem instead imposes conditions at different points, such as the value at the left and right ends of an interval.
+
+Two written boundary conditions do not automatically guarantee one solution. Depending on the equation and endpoint values, there can be one solution, no solution, or infinitely many.
+
+For y double prime equals zero, integrate twice to obtain a line: A x plus B. Requiring y at zero to be two sets B equal to two. Requiring y at one to be five then sets A equal to three. Here the boundary conditions select a unique line.
+
+Contrast this with y double prime plus y equals zero, with y at zero and y at pi both zero. The general solution is A cosine x plus B sine x. The first condition sets A equal to zero. At pi, sine is also zero, so every choice of B satisfies the second condition. There are infinitely many solutions.
+
+Change the value required at pi to one while keeping the value at zero equal to zero. Every remaining sine solution is still zero at pi, so none can satisfy that changed condition. There is no solution.
+
+The distinction is not simply the number of conditions; it is how those conditions interact with the solution family. At the desk, first find the general solution, then substitute each endpoint condition. Do not assume the resulting equations for the constants are independent or consistent.

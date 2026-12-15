@@ -1,0 +1,48 @@
+DAY 09 | 2026-12-22 | CONDENSED LISTENING
+Partial fractions and algebraic restrictions
+GOAL: Break a simple rational expression into terms that integrate or invert easily.
+
+Budget: 3 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_09/commute_transcript.txt
+Generation segments: days/Day_09/audio_segments.json
+Expected generated audio: days/Day_09/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+What should you do before choosing the partial-fraction form?
+Do excluded denominator zeros become valid inputs after you clear denominators?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-09
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 09 | 2026-12-22 | DESK 42 MINUTES
+Partial fractions and algebraic restrictions
+GOAL: Break a simple rational expression into terms that integrate or invert easily.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+7 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D09-P01: Decompose 1/[(x+1)(x+2)].
+D09-P02: Evaluate integral  1/[x(x+2)] dx.
+
+ADDED QUESTION BANK (X):
+D09-X01: Decompose 3/[x(x+3)] into partial fractions.
+D09-X02: Evaluate integral  1/[(x-1)(x+1)] dx.
+D09-X03: Decompose (2x+5)/[(x+1)(x+2)].
+D09-X04: Evaluate integral  x/(x+1) dx.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_09/practice.md
+Answers with steps: days/Day_09/solutions.md
+Local viewer: START_HERE.html#day-09
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

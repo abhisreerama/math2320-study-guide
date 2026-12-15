@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+When differentiating a product, do you multiply the two derivatives or add two contributions?
+
+[PAUSE: 15 seconds]
+
+Add two contributions: first derivative times second, plus first times second derivative.
+
+What is the second derivative of sine of two t?
+
+[PAUSE: 15 seconds]
+
+Negative four sine of two t. The first derivative is two cosine of two t.

@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+What should you do before choosing the partial-fraction form?
+
+[PAUSE: 15 seconds]
+
+Check whether division is needed, then factor the denominator.
+
+Do excluded denominator zeros become valid inputs after you clear denominators?
+
+[PAUSE: 15 seconds]
+
+No. They can help solve the polynomial identity, but the original expression is still undefined there.

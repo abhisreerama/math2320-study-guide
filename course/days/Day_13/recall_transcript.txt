@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+What is the integrating factor for y prime minus three y equals a known forcing?
+
+[PAUSE: 15 seconds]
+
+E to the negative three x, because the coefficient of y is negative three.
+
+Why does the integrating factor help?
+
+[PAUSE: 15 seconds]
+
+It makes the left side a product derivative, so one integration produces the product of the factor and y.

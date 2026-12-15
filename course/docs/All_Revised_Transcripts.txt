@@ -1,0 +1,920 @@
+REVISED NARRATION SCRIPTS
+
+28 independent lessons. Each day is narrated once. [PAUSE: 15 seconds] is a production instruction, not spoken text. The audio itself is not included.
+
+======================================================================
+DAY 01 | Exponential derivatives: repair the first gap
+======================================================================
+
+Day one. Exponential derivatives.
+
+You already know how to differentiate a power such as x cubed. Today's distinction is where the variable appears. In x cubed, x is the base. In e to the two x, x is in the exponent. These structures need different derivative rules.
+
+The derivative of e to the x is e to the x. When the exponent is a function of x, keep the exponential and multiply by the derivative of that exponent. This is an application of the chain rule: the outside changes as its input changes, and the input changes as x changes. Multiply those two rates.
+
+For a worked example, take three times e to the negative two x. The exponent is negative two x, whose derivative is negative two. Keep the original factor of three and the exponential. Multiplying three by negative two gives negative six, so the derivative is negative six times e to the negative two x.
+
+Notice that the original function is positive, but its derivative is negative. There is no conflict: the function is above zero while decreasing. Also, the exponent stays negative two x. You do not subtract one from it as you would when differentiating a power of x.
+
+This connects directly to differential equations. A constant times e to the k x has derivative k times the original function. It therefore fits a rule saying that the rate of change is proportional to the current amount. For now, your desk task is to identify the exponent, differentiate it, and keep track of any outside constant.
+
+Brief review. Answer each question before hearing the response.
+
+What is the derivative of e to the five x?
+
+[PAUSE: 15 seconds]
+
+Five times e to the five x. The five comes from differentiating the exponent.
+
+Why can a positive exponential have a negative derivative?
+
+[PAUSE: 15 seconds]
+
+A positive value can be decreasing. The value and the direction of change describe different things.
+
+
+======================================================================
+DAY 02 | Chain rule for logarithms and nested functions
+======================================================================
+
+Day two. The chain rule for logarithms and nested functions.
+
+A composition puts one function inside another. To identify the outside function, ask which operation happens last. For the natural logarithm of x squared plus one, squaring and adding happen first; taking the logarithm happens last.
+
+The chain rule differentiates the outside while leaving its input in place, then multiplies by the derivative of the inside. For the natural logarithm, the outside derivative is one divided by its input. The complete derivative is therefore the inside derivative divided by the inside.
+
+Take the natural logarithm of x squared plus one. The inside derivative is two x. Divide that by x squared plus one. The result is two x over the quantity x squared plus one. Here the logarithm is defined for every real x because its input is always positive. For the logarithm of an absolute value, the same derivative pattern works wherever the inside is nonzero, on an interval that does not cross a zero.
+
+The same process applies to other outside functions. For e to the x squared, the outside derivative leaves the exponential unchanged, while the inside derivative supplies two x. For the cube of a whole expression, bring down the three, square the whole expression, and then multiply by its derivative.
+
+A composition is different from a product. In x times e to the x, multiplication is the outermost operation, so the product rule is needed. At your desk, name the outermost operation before calculating. That decision usually tells you which rule to start with.
+
+Brief review. Answer each question before hearing the response.
+
+In the logarithm of three x plus two, what derivative goes in the numerator?
+
+[PAUSE: 15 seconds]
+
+Three, because three is the derivative of the input.
+
+For e to the x cubed, what extra multiplier does the chain rule require?
+
+[PAUSE: 15 seconds]
+
+Three x squared, the derivative of the exponent.
+
+
+======================================================================
+DAY 03 | Products, trigonometry, and second derivatives
+======================================================================
+
+Day three. Products, trigonometry, and second derivatives.
+
+When two functions of x are multiplied, either factor can change. The product rule includes both contributions: differentiate the first and keep the second, then keep the first and differentiate the second. Add those terms. Multiplying the two derivatives together is not the product rule.
+
+For x times e to the two x, differentiating the first factor gives e to the two x. Differentiating the second factor gives two x times e to the two x. Add them. You may factor out the exponential, but the unfactored sum is already a correct derivative.
+
+For a quotient, the rule is denominator times derivative of numerator, minus numerator times derivative of denominator, all over the denominator squared. The order in the subtraction matters. The denominator must be nonzero.
+
+The trigonometric derivatives you need most often are: sine becomes cosine; cosine becomes negative sine. These formulas assume angles are measured in radians. A changing argument also needs the chain rule. Thus cosine of three t has derivative negative three sine of three t.
+
+A second derivative means differentiate again, not square the first derivative. Differentiating negative three sine of three t gives negative nine cosine of three t. One factor of three came from each differentiation. That relationship will later explain why sine and cosine solve oscillation equations.
+
+At the desk, keep your first derivative on its own line before finding the second. It helps prevent lost minus signs and missing inner derivatives.
+
+Brief review. Answer each question before hearing the response.
+
+When differentiating a product, do you multiply the two derivatives or add two contributions?
+
+[PAUSE: 15 seconds]
+
+Add two contributions: first derivative times second, plus first times second derivative.
+
+What is the second derivative of sine of two t?
+
+[PAUSE: 15 seconds]
+
+Negative four sine of two t. The first derivative is two cosine of two t.
+
+
+======================================================================
+DAY 04 | Substitution and logarithmic integrals
+======================================================================
+
+Day four. Substitution and logarithmic integrals.
+
+Integration reverses differentiation. Substitution is useful when an integrand contains an inside function together with its derivative. Giving that inside function a temporary name makes the reverse chain rule easier to see.
+
+A particularly important pattern is the derivative of a function divided by the function itself. Its antiderivative is the natural logarithm of the absolute value of that function, plus a constant. The denominator must not vanish on the interval you are using.
+
+Consider the integral of x divided by x squared plus one. Let u be x squared plus one. Then d u equals two x times d x. The integrand contains only x times d x, so replace that piece by one half of d u. The transformed integral is one half times the integral of one over u.
+
+The integral of one over u is the natural logarithm of the absolute value of u. Substitute back to obtain one half times the logarithm of x squared plus one, plus C. The absolute value can be omitted here because x squared plus one is positive.
+
+That factor of one half is essential. Differentiate the proposed answer: the chain rule produces two x in the numerator, and the one half reduces it to x. You recover the original integrand.
+
+Substitution must replace the entire integral consistently. Do not leave an unexplained x alongside d u. At the desk, write the equation for d u before changing variables, and verify your final answer by differentiation.
+
+Brief review. Answer each question before hearing the response.
+
+If u is x squared plus four, how does x times d x relate to d u?
+
+[PAUSE: 15 seconds]
+
+It is one half of d u.
+
+What is the antiderivative of one over u?
+
+[PAUSE: 15 seconds]
+
+The natural logarithm of the absolute value of u, plus a constant, on an interval not containing zero.
+
+
+======================================================================
+DAY 05 | Substitution with exponentials and initial values
+======================================================================
+
+Day five. Exponential integrals and initial values.
+
+Differentiating e to the k x multiplies by k. To integrate it, undo that multiplier by dividing by k, provided k is nonzero. Integrating e to the negative three x therefore gives negative one third times that exponential, plus C.
+
+For a nonlinear exponent, look for its derivative as a separate factor. In the integral of two x times e to the x squared, choosing u equal to x squared changes two x times d x into d u. The integral becomes e to the u, so the answer is e to the x squared plus C. You cannot generally use that shortcut when the needed inner derivative is absent.
+
+Now consider an initial-value problem: y prime equals two times e to the two x, with y at zero equal to three. First integrate the rate. The family of solutions is e to the two x plus C. Next apply the initial value. At zero, the exponential is one. Three equals one plus C, so C equals two. The particular solution is e to the two x plus two.
+
+The initial value and the integration constant are not always the same number. The constant is whatever makes the complete function pass through the required starting point.
+
+A useful interpretation is that a current value equals its initial value plus accumulated change. That is why integrating a rate produces a function, and why one starting value picks out a particular member of the family. At the desk, check both the derivative and the initial value.
+
+Brief review. Answer each question before hearing the response.
+
+When integrating e to the four x, do you multiply or divide by four?
+
+[PAUSE: 15 seconds]
+
+Divide by four, to undo the multiplier that differentiation would introduce.
+
+If y equals e to the x plus C and y at zero is five, what is C?
+
+[PAUSE: 15 seconds]
+
+Four. The exponential contributes one at zero.
+
+
+======================================================================
+DAY 06 | Read, classify, and verify a differential equation
+======================================================================
+
+Day six. Reading and checking differential equations.
+
+A differential equation relates an unknown function to one or more of its derivatives. Its order is the highest derivative appearing. An equation containing y double prime but no higher derivative is second order.
+
+Linearity concerns the unknown function and its derivatives. They must appear to the first power, not multiplied together and not inside nonlinear operations. A coefficient can depend on x without making the equation nonlinear. For example, x times y prime is allowed in a linear equation. But y squared, or y times y prime, makes an equation nonlinear.
+
+For a first-order linear equation, the usual normalized form is y prime plus p of x times y equals q of x. The functions p and q are known. This form will matter when we introduce a solving method.
+
+To verify a proposed solution, you do not need to solve the equation from scratch. Differentiate the proposed function, substitute it and its derivatives into the equation, and check whether both sides agree throughout the relevant interval. Then test the initial condition separately.
+
+For example, suppose y is two times e to the three x, and the equation requires y prime to equal two y, with y at zero equal to two. Its derivative is six times e to the three x. But two y is four times e to the three x. The differential equation fails, even though substituting zero gives the required starting value.
+
+Passing the initial condition alone is not enough. At the desk, use two separate lines labeled equation check and initial-value check.
+
+Brief review. Answer each question before hearing the response.
+
+Is x times y prime plus y a linear expression in y?
+
+[PAUSE: 15 seconds]
+
+Yes. Depending on x is allowed in a coefficient; neither y nor its derivative is squared or multiplied by the other.
+
+Can a candidate meet the initial value but fail to solve the differential equation?
+
+[PAUSE: 15 seconds]
+
+Yes. The starting-point check and the equation check are separate requirements.
+
+
+======================================================================
+DAY 07 | Checkpoint 1: chain rule, substitution, verification
+======================================================================
+
+Day seven. The first foundations checkpoint.
+
+Today tests the three gaps from your diagnostic: exponential derivatives, substitution, and checking solutions. The checkpoint should be attempted without looking at hints or worked answers. An answer corrected after a hint is useful progress, but it is not an independent pass.
+
+Choose the method from the structure. A variable in an exponential calls for the exponential rule with a chain-rule multiplier. An inside function paired with its derivative suggests substitution. A proposed differential-equation solution calls for differentiation and substitution, not a new solving method.
+
+Here is a way to diagnose an error. Suppose a student integrates x over x squared plus one and obtains the logarithm of x squared plus one. Differentiating that answer produces two x over the denominator, which is twice the integrand. The logarithm was the right idea, but the differential conversion lost a factor of one half. The repair is to write d u equals two x d x, and solve explicitly for x d x.
+
+Different errors need different repairs. Choosing the wrong rule is not the same as making an arithmetic slip. Record the first incorrect step, not simply that the whole problem was wrong.
+
+The core gate is three of four questions correct independently, including the exponential derivative and the substitution integral. Do those four first. The added problems are a separate practice bank and do not replace the gate. Use them for targeted repair or a fresh test after checking your work.
+
+There is no new technique today. Reliability with these foundations matters more than moving ahead while the same errors persist.
+
+Brief review. Answer each question before hearing the response.
+
+An antiderivative differentiates to twice the integrand. What kind of repair should you check first?
+
+[PAUSE: 15 seconds]
+
+Check a missing constant factor, especially the conversion between d x and d u.
+
+Does getting a question right after reading its solution count as an independent checkpoint pass?
+
+[PAUSE: 15 seconds]
+
+No. Record it as repaired, then test the skill later with a different problem.
+
+
+======================================================================
+DAY 08 | Integration by parts: reverse the product rule
+======================================================================
+
+Day eight. Integration by parts.
+
+Substitution reverses the chain rule. Integration by parts reverses the product rule. It is useful when an integrand is a product and differentiating one factor makes that factor simpler.
+
+Split the integrand into u and d v. Differentiate u to obtain d u, and integrate d v to obtain v. The rule is u times v, minus the integral of v times d u. The subtraction comes from rearranging the integrated product rule.
+
+For the integral of x times e to the x, choose u equal to x and d v equal to e to the x times d x. Then d u is d x and v is e to the x. The product term is x times e to the x. Subtract the integral of e to the x. The answer is x times e to the x minus e to the x, plus C.
+
+Check by differentiating. The product term produces e to the x plus x times e to the x. Differentiating the subtracted exponential cancels the first of those terms, leaving the original integrand.
+
+Not every product needs integration by parts. Two x times e to the x squared has a direct substitution match, so substitution is simpler. Parts is helpful for x times e to the x because differentiating x removes it while the exponential integrates easily.
+
+At the desk, write u, d v, d u, and v before substituting into the formula. Preserve the minus sign, and remember that integrating e to a constant times x introduces division by that constant.
+
+Brief review. Answer each question before hearing the response.
+
+Which derivative rule does integration by parts reverse?
+
+[PAUSE: 15 seconds]
+
+The product rule.
+
+For x times e to the x, why is x a useful choice for u?
+
+[PAUSE: 15 seconds]
+
+Differentiating x makes it one, so the remaining integral becomes simpler.
+
+
+======================================================================
+DAY 09 | Partial fractions and algebraic restrictions
+======================================================================
+
+Day nine. Partial fractions.
+
+A rational expression is a ratio of polynomials. Partial fractions rewrites some rational expressions as sums of simpler fractions. Those pieces are often easy to integrate, and the same algebra will later help with inverse Laplace transforms.
+
+Start by factoring the denominator. For two distinct linear factors, propose one unknown constant over each factor. Clear the denominators, determine the constants, and check by recombining the fractions. If the numerator's degree is at least as large as the denominator's, polynomial division should come first.
+
+Take one divided by the product of x and x plus one. Propose A over x plus B over x plus one. Multiplying by the full denominator gives the polynomial identity: one equals A times the quantity x plus one, plus B times x. Setting x to zero gives A equal to one. Setting x to negative one gives B equal to negative one.
+
+The decomposition is therefore one over x minus one over x plus one. Integrating each term gives the logarithm of the absolute value of x minus the logarithm of the absolute value of x plus one, plus C.
+
+The original expression is undefined at zero and negative one. Substituting those values into the cleared polynomial identity is legitimate algebra, but it does not restore them to the original domain. Use the antiderivative on an interval that avoids both points.
+
+At the desk, keep the denominator factored until you have chosen the decomposition. Recombining your fractions is a quick way to catch a wrong sign.
+
+Brief review. Answer each question before hearing the response.
+
+What should you do before choosing the partial-fraction form?
+
+[PAUSE: 15 seconds]
+
+Check whether division is needed, then factor the denominator.
+
+Do excluded denominator zeros become valid inputs after you clear denominators?
+
+[PAUSE: 15 seconds]
+
+No. They can help solve the polynomial identity, but the original expression is still undefined there.
+
+
+======================================================================
+DAY 10 | Separable equations: your first full solving method
+======================================================================
+
+Day ten. Separable differential equations.
+
+An equation is separable when its right side can be written as a function of the independent variable times a function of the unknown function. You can then arrange the equation so that the y-dependent part is integrated with respect to y and the x-dependent part with respect to x.
+
+Before dividing by a function of y, check whether that function can be zero. Those zeros may give constant solutions that would otherwise be lost.
+
+For a worked example, solve y prime equals three y, starting with y at zero equal to two. The zero function solves the rate equation, but it does not meet this initial condition. For a nonzero solution, divide by y and write d y over y equals three d x.
+
+Integrating gives the logarithm of the absolute value of y equals three x plus a constant. Exponentiating leads to y equal to C times e to the three x. The constant absorbs both magnitude and sign. At zero, the exponential is one, so C equals two.
+
+To verify, differentiate two times e to the three x. The result is six times that exponential, which is also three times y. The initial-value check also passes.
+
+This method explains exponential growth and decay rather than merely guessing an exponential answer. A positive proportionality constant produces growth in magnitude for a nonzero solution as x increases; a negative one produces decay toward zero.
+
+At the desk, follow the sequence: check constant solutions, separate, integrate, apply the initial value, and verify. Do not treat the separation step as permission to divide by zero.
+
+Brief review. Answer each question before hearing the response.
+
+Why check constant solutions before dividing by a y-dependent factor?
+
+[PAUSE: 15 seconds]
+
+Division could discard a solution for which that factor is zero.
+
+In y equal to C times e to the three x, which constant fixes the starting value at x equal to zero?
+
+[PAUSE: 15 seconds]
+
+C does, because the exponential equals one at zero.
+
+
+======================================================================
+DAY 11 | Separable equations: domains and equilibrium solutions
+======================================================================
+
+Day eleven. Domains and equilibrium solutions.
+
+Solving a differential equation includes identifying where the solution is valid. A formula that becomes infinite at a finite input cannot be used across that point. An initial condition selects a connected interval containing its starting input.
+
+An equilibrium solution is a constant function whose derivative is zero. For an autonomous equation, where y prime is a function of y alone, set that right side equal to zero to find equilibrium values. Always check them before dividing by a y-dependent factor.
+
+Consider y prime equals y squared, with y at zero equal to one. The zero function is an equilibrium, but it does not satisfy the initial value. For the nonzero solution, separate to obtain d y over y squared equals d x. Integration gives negative one over y equals x plus C.
+
+Substituting the initial condition gives C equal to negative one. Solve for y to obtain one divided by one minus x. The denominator vanishes at x equal to one. The maximal interval containing zero is all x less than one. The algebraic formula also exists to the right of one, but that disconnected part is not the interval for this initial-value problem.
+
+Contrast that with y prime equals x y. Separation gives the logarithm of the absolute value of y equal to x squared over two plus a constant. The resulting exponential has no finite denominator singularity.
+
+At the desk, a complete answer should include any relevant interval restriction. Before accepting a formula, ask what inputs make it undefined and whether any constant solutions were lost.
+
+Brief review. Answer each question before hearing the response.
+
+For y equal to one over one minus x, which finite input blocks the interval containing zero?
+
+[PAUSE: 15 seconds]
+
+X equal to one, where the denominator is zero.
+
+How do you find constant solutions of y prime equals a function of y?
+
+[PAUSE: 15 seconds]
+
+Set the right-hand side equal to zero and check the resulting constant values in the equation.
+
+
+======================================================================
+DAY 12 | Consolidation day: foundations and separable equations
+======================================================================
+
+Day twelve. Consolidation and choosing a method.
+
+Today introduces no new technique. Start with the earliest unresolved foundation error in your record. A short repair of the chain rule or substitution is more valuable than completing extra problems with the same mistake.
+
+Method selection depends on structure, not on the appearance of a multiplication sign. Compare two integrands. The first is two x times e to the x squared. The derivative of the exponent is already present, so substitution turns it into the integral of e to the u. The second is x times e to the x. Its exponent derivative does not absorb x, but differentiating x simplifies the product, so integration by parts is useful.
+
+For a differential equation, look for a rearrangement that separates x and y. For a proposed solution, do not launch into a solving method: differentiate and substitute. For a rational integral, factor the denominator and check whether partial fractions will simplify it.
+
+At the desk, work from a blank page. Name the intended method before the first calculation. If you make an error, label its first cause: a missing inner derivative, an incorrect differential multiplier, a lost equilibrium, a wrong integration constant, or a failed check.
+
+The original two questions remain your core assignment. The four added questions offer mixed practice after that. When a core gap needs repair, use the extra desk block to redo a missed type rather than treating the new set as a compulsory quota. Stop at the day's time limit; carry an unresolved skill forward instead of rushing.
+
+Brief review. Answer each question before hearing the response.
+
+Which method is more direct for two x times e to the x squared?
+
+[PAUSE: 15 seconds]
+
+Substitution, because the derivative of the exponent is already present.
+
+When checking a proposed solution, what should you do before choosing a solving method?
+
+[PAUSE: 15 seconds]
+
+Differentiate and substitute. Verification often requires no solving method at all.
+
+
+======================================================================
+DAY 13 | First-order linear equations and the integrating factor
+======================================================================
+
+Day thirteen. First-order linear equations.
+
+Some first-order equations are not conveniently separable. A linear equation has a standard form: y prime plus p of x times y equals q of x. First make the coefficient of y prime equal to one. Only then identify p and q.
+
+The integrating factor is e raised to an antiderivative of p. Its purpose is to turn the left side into the derivative of a product. If the factor is called mu, its derivative equals p times mu. The product rule then says that the derivative of mu times y is mu times y prime plus p times mu times y. Those are exactly the two terms you obtain after multiplying the normalized equation by mu.
+
+Consider y prime plus two y equals six, with y at zero equal to one. Here p is two, so choose the integrating factor e to the two x. Multiply every term by it. The left side is now the derivative of the product e to the two x times y.
+
+Integrate both sides. The right side becomes three times e to the two x plus C. Divide by the integrating factor to get y equal to three plus C times e to the negative two x. At zero, one equals three plus C, so C is negative two.
+
+The constant term three is an equilibrium: substituting it into the original equation gives zero rate of change. The exponential term adjusts the starting value and decays in forward time.
+
+At the desk, do not multiply only the y term by the integrating factor. Multiply the entire equation, recognize the product derivative, integrate, divide, and then apply the initial value.
+
+Brief review. Answer each question before hearing the response.
+
+What is the integrating factor for y prime minus three y equals a known forcing?
+
+[PAUSE: 15 seconds]
+
+E to the negative three x, because the coefficient of y is negative three.
+
+Why does the integrating factor help?
+
+[PAUSE: 15 seconds]
+
+It makes the left side a product derivative, so one integration produces the product of the factor and y.
+
+
+======================================================================
+DAY 14 | Linear equations: normalize first, then solve
+======================================================================
+
+Day fourteen. Normalize first, then solve.
+
+The integrating-factor method begins before you calculate an exponential. You must first divide every term by the coefficient of y prime, on an interval where that coefficient is nonzero.
+
+For two y prime plus four y equals eight, division by two gives y prime plus two y equals four. The integrating factor is e to the two x, not e to the four x. Forgetting to divide the right side is another version of the same error.
+
+Variable coefficients are allowed in a linear equation. Consider x times y prime plus y equals x squared, with y at one equal to zero. Work on the interval x greater than zero. Divide by x to get y prime plus one over x times y equals x.
+
+The integral of one over x is log x on this interval, so an integrating factor is x. Multiplying through gives the derivative of x y equal to x squared. Integrate: x y equals x cubed over three plus C. Divide by x to obtain y equal to x squared over three plus C over x.
+
+At x equal to one, the initial condition gives zero equals one third plus C. Thus C is negative one third. The solution is x squared over three minus one over three x, on the positive interval.
+
+The original left side happened to be a product derivative already. Recognizing that can save time, but the normalization explains why it works and why the interval matters. At the desk, write the normalized equation as a separate line before identifying p.
+
+Brief review. Answer each question before hearing the response.
+
+For three y prime plus six y equals nine, what is p after normalization?
+
+[PAUSE: 15 seconds]
+
+Two. Divide every term by three first.
+
+Why was the initial value placed at x equal to one instead of zero in the variable-coefficient example?
+
+[PAUSE: 15 seconds]
+
+The chosen normalization divides by x, and the resulting solution contains one over x. Zero is outside that interval.
+
+
+======================================================================
+DAY 15 | Checkpoint 2: first-order methods and cooling
+======================================================================
+
+Day fifteen. First-order checkpoint and cooling.
+
+You now have two main first-order methods. Separation moves y-dependent and x-dependent factors to opposite sides. An integrating factor converts a normalized linear equation into a product derivative. Some equations fit both descriptions; choose a method you can justify and carry out clearly.
+
+A useful application is cooling toward a constant surrounding temperature. The rate is negative k times the difference between the object and its surroundings, where k is positive. Above the surrounding temperature the object cools; below it the same model predicts warming.
+
+Call the surrounding temperature twenty degrees. If the object starts at eighty degrees, its initial excess temperature is sixty degrees. The solution is twenty plus sixty times e to the negative k t. The first term sets the equilibrium; the exponential describes the remaining difference.
+
+Check the starting point: at time zero the exponential is one, so twenty plus sixty gives eighty. Using eighty as the exponential coefficient would give the wrong initial temperature. Check the sign as well: with a positive excess and positive k, the initial rate is negative.
+
+For the desk checkpoint, attempt the separable and linear initial-value problems independently before revealing any help. They are the core gate. The cooling question tests whether you can connect a formula with its meaning. The added set provides more practice after the checkpoint, not substitute credit for a missed core skill.
+
+For each wrong answer, record whether the error was method choice, integration, the constant, or interpretation. Use the expanded desk time for that repair before advancing into optional previews.
+
+Brief review. Answer each question before hearing the response.
+
+In a cooling formula, does the exponential coefficient equal the initial temperature or the initial excess above the surroundings?
+
+[PAUSE: 15 seconds]
+
+The initial excess above the surroundings.
+
+Can the same first-order equation be both separable and linear?
+
+[PAUSE: 15 seconds]
+
+Yes. These categories overlap, and either justified method can be used.
+
+
+======================================================================
+DAY 16 | Picard iteration and local existence
+======================================================================
+
+Day sixteen. Picard iteration and local existence.
+
+An initial-value problem can be written as an integral equation: the current value equals the starting value plus the integral of the rate from the starting input to the current input. The complication is that the rate may depend on the unknown function itself.
+
+Picard iteration starts with a simple guess and repeatedly substitutes the previous guess into that integral. Each new function is built from the previous function, not from itself. This is a sequence of approximations, not ordinary algebraic substitution into an explicit answer.
+
+Take y prime equals y with y at zero equal to one. The integral equation says y at x equals one plus the integral of y at t from zero to x. Begin with the constant guess y zero equal to one. Substituting that guess gives y one equal to one plus x. Substituting one plus t next gives y two equal to one plus x plus x squared over two. Another iteration adds x cubed over six.
+
+These polynomials are building the exponential series. A finite iterate is generally an approximation, not the exact solution. In this example the limit is e to the x.
+
+Existence and uniqueness theorems provide conditions under which an initial-value problem has a solution and whether that solution is locally unique. Continuity of the right side together with continuity of its partial derivative with respect to y near the initial point is one common sufficient condition for local uniqueness. It does not promise that a solution exists for every possible time; a solution can encounter a singularity later.
+
+At the desk, use a dummy integration variable such as t. Keep the iteration labels separate so you always integrate the previous approximation.
+
+Brief review. Answer each question before hearing the response.
+
+When forming the next Picard approximation, which function goes inside the integral?
+
+[PAUSE: 15 seconds]
+
+The previous approximation.
+
+Does a local existence and uniqueness result automatically guarantee a solution for all time?
+
+[PAUSE: 15 seconds]
+
+No. It guarantees a suitable interval near the initial point under its hypotheses, not unlimited continuation.
+
+
+======================================================================
+DAY 17 | Euler steps and numerical approximation
+======================================================================
+
+Day seventeen. Euler's method.
+
+An exact formula is not always available. Euler's method approximates a solution by taking short steps along the slope predicted by the differential equation. At the current point, evaluate the rate, multiply it by the step size, and add that estimated change to the current value.
+
+For y prime equal to f of x and y, the next y value is the current y value plus the step size times f evaluated at the current point. Advance x by the same step size. Ordinary Euler uses the old point's slope, not the slope at the endpoint you are trying to find.
+
+Take y prime equals y, starting at x zero with y equal to one, and use a step size of one tenth. The first slope is one. Multiply by one tenth and add to the starting value to get one point one. For the second step, use the updated slope one point one. Add one tenth of that to obtain one point two one at x equal to two tenths.
+
+The exact exponential is slightly larger in this example. Its slope increases during each step, while Euler holds the beginning slope fixed. This example does not mean Euler always underestimates; the error direction depends on the equation and solution.
+
+Smaller steps often improve the approximation for a well-behaved problem, but more steps mean more computations. Accuracy and stability still matter; an approximate value should not be presented as exact.
+
+At the desk, organize columns for x, y, slope, and change. Update the point only after computing the whole step, and avoid rounding until you need to report the final result.
+
+Brief review. Answer each question before hearing the response.
+
+Does ordinary Euler use the old point's slope or the new point's slope?
+
+[PAUSE: 15 seconds]
+
+The old point's slope.
+
+Why was the second slope one point one rather than one in the example?
+
+[PAUSE: 15 seconds]
+
+The approximate y value changed after the first step, and the rate depends on y.
+
+
+======================================================================
+DAY 18 | Second-order equations and characteristic roots
+======================================================================
+
+Day eighteen. Second-order equations and characteristic roots.
+
+A homogeneous linear second-order equation with constant coefficients has a useful exponential trial. Write y as e to the r x. Its first derivative brings down r and its second derivative brings down r squared. Substituting turns the differential equation into an algebraic equation for r, called the characteristic equation.
+
+For y double prime minus three y prime plus two y equals zero, the characteristic polynomial is r squared minus three r plus two. It factors into r minus one times r minus two, giving roots one and two. Because these roots are distinct, the general solution is C one times e to the x plus C two times e to the two x.
+
+Apply y at zero equal to one and y prime at zero equal to zero. The first condition gives C one plus C two equals one. Differentiate before using the second condition: it gives C one plus two C two equals zero. Subtracting the equations gives C two equal to negative one, then C one equal to two.
+
+The solution is two e to the x minus e to the two x. Two independent solution functions supplied two constants, and the two initial conditions determined them.
+
+This technique depends on constant coefficients and homogeneity in the form used here. Do not apply the same polynomial shortcut without checking the equation's structure. Repeated roots and complex roots require related solution forms that we will cover next.
+
+At the desk, check both the characteristic factorization and the derivative used for the second initial condition. A correct general family can still produce a wrong particular solution if the chain-rule multiplier is lost.
+
+Brief review. Answer each question before hearing the response.
+
+What replaces y double prime in the characteristic polynomial?
+
+[PAUSE: 15 seconds]
+
+R squared, after the nonzero exponential factor is canceled.
+
+Why do you differentiate the general solution before applying the initial velocity?
+
+[PAUSE: 15 seconds]
+
+The second condition specifies y prime, not y, and differentiating changes the exponential coefficients.
+
+
+======================================================================
+DAY 19 | Consolidation day: first-order repair and method selection
+======================================================================
+
+Day nineteen. Method-selection consolidation.
+
+Today is for choosing and checking methods, not collecting another formula. Before doing algebra, identify the order, linearity, and structure of the equation.
+
+A first-order equation whose right side factors into separate x and y pieces suggests separation. A first-order linear equation, normalized so the coefficient of y prime is one, suggests an integrating factor. A homogeneous second-order linear equation with constant coefficients suggests a characteristic polynomial.
+
+For example, y prime equals x y is separable. Y prime plus y equals two is linear and can also be separated. Y double prime minus five y prime plus six y equals zero belongs to the characteristic-root method. More than one method may work for a particular equation; the goal is a justified choice, not an exclusive label.
+
+A reliable check is independent of your solving method. Substitute the proposed function and its derivatives into the original equation, then check all supplied conditions. Do not verify against an intermediate equation that may already contain your mistake.
+
+At the desk, begin with one earlier problem that was not independently correct. Solve it from a blank page and describe the first step in words. Use the original assignment and added practice only after addressing that priority. A difficult first-order problem is a more valuable repair target than rushing into later previews while its prerequisites remain uncertain.
+
+Keep the mistake record specific. For example, write that you used the unnormalized coefficient in the integrating factor, rather than saying you are bad at linear equations. A precise diagnosis gives you a precise next action.
+
+Brief review. Answer each question before hearing the response.
+
+What feature makes the characteristic-polynomial method appropriate in its current form?
+
+[PAUSE: 15 seconds]
+
+A homogeneous linear second-order equation with constant coefficients.
+
+Should you check an answer in the original equation or only in a transformed intermediate line?
+
+[PAUSE: 15 seconds]
+
+In the original equation, then in every supplied initial or boundary condition.
+
+
+======================================================================
+DAY 20 | Repeated roots and complex roots
+======================================================================
+
+Day twenty. Repeated and complex characteristic roots.
+
+Two distinct real characteristic roots give two different exponential solutions. A repeated root does not give two independent functions merely by writing the same exponential twice. Instead, for a repeated root r, use e to the r x and x times e to the r x. The general solution is the quantity C one plus C two x, multiplied by e to the r x.
+
+For complex roots, write them as alpha plus or minus beta i. The real solution form is e to the alpha x times the quantity C one cosine of beta x plus C two sine of beta x. Alpha controls the exponential envelope. The magnitude of beta controls the oscillation frequency.
+
+For a worked example, take y double prime plus two y prime plus five y equals zero. The characteristic polynomial is r squared plus two r plus five. Completing the square gives the quantity r plus one squared equal to negative four, so the roots are negative one plus or minus two i.
+
+The solution is e to the negative x times the quantity C one cosine of two x plus C two sine of two x. This is a decaying oscillation: the negative real part shrinks the envelope while the imaginary part produces sine and cosine.
+
+If the real part were positive, the envelope would grow. If it were zero, the oscillation would have a constant envelope. These observations are useful checks, but the actual solution still comes from the characteristic equation.
+
+At the desk, classify the root type before choosing a formula. Keep the exponential envelope separate from the sine and cosine arguments so their roles do not get mixed up.
+
+Brief review. Answer each question before hearing the response.
+
+What supplies the second independent function for a repeated root?
+
+[PAUSE: 15 seconds]
+
+Multiply the exponential by x.
+
+For roots negative two plus or minus three i, what determines the decay envelope?
+
+[PAUSE: 15 seconds]
+
+The real part, negative two. The envelope is e to the negative two x.
+
+
+======================================================================
+DAY 21 | Second-order initial values and oscillations
+======================================================================
+
+Day twenty-one. Oscillations and two initial values.
+
+For y double prime plus omega squared times y equal to zero, with positive omega, the general solution is C one cosine of omega t plus C two sine of omega t. The two constants represent independent ways of setting the starting motion.
+
+At time zero, cosine is one and sine is zero, so the initial position equals C one. To use an initial velocity, differentiate the whole solution. The derivative is negative omega C one sine of omega t plus omega C two cosine of omega t. At zero, the initial velocity is omega times C two. Therefore C two is the initial velocity divided by omega.
+
+For example, solve y double prime plus four y equals zero with initial position one and initial velocity four. Omega is two, because its square is four. The cosine coefficient is one. The sine coefficient is four divided by two, which is two. The solution is cosine of two t plus two sine of two t.
+
+Checking the position gives one at zero. Differentiating and checking the velocity gives four. Missing the chain-rule factor would have produced the wrong sine coefficient, even if the position check passed.
+
+A general oscillation can be described in terms of amplitude and phase, but that conversion is not necessary for these initial-value problems. First become reliable at identifying omega and applying both conditions.
+
+At the desk, do not confuse the coefficient of y with omega itself. When that coefficient is nine, omega is three. Write the general family, its derivative, and the two initial-value equations on separate lines.
+
+Brief review. Answer each question before hearing the response.
+
+For y double prime plus nine y equals zero, what is omega?
+
+[PAUSE: 15 seconds]
+
+Three, because omega squared is nine.
+
+If the initial velocity is six and omega is three, what is the sine coefficient?
+
+[PAUSE: 15 seconds]
+
+Two. Divide the initial velocity by omega.
+
+
+======================================================================
+DAY 22 | Preview: forcing and a particular solution
+======================================================================
+
+Day twenty-two. Forcing and a particular solution.
+
+A nonhomogeneous linear equation has a nonzero forcing term on the right. Its general solution is a homogeneous solution plus one particular solution. The homogeneous part carries arbitrary constants; the particular part is any one function that reproduces the forcing when substituted.
+
+For y double prime plus y equals two, the homogeneous equation has cosine and sine solutions. To find a particular solution, try a constant. Its derivatives are zero, so substitution asks the constant itself to equal two. It works. The general solution is C one cosine x plus C two sine x plus two.
+
+The particular solution alone is not usually the general answer. You still need the homogeneous family to satisfy arbitrary initial conditions.
+
+For certain forcing types, the method of undetermined coefficients chooses a trial with the same general shape as the forcing: a polynomial, exponential, sine, cosine, or an appropriate combination. You substitute the trial to determine its coefficients.
+
+There is an important exception. A trial already contained in the homogeneous solution is canceled by the left side. For forcing sine x in y double prime plus y equals sine x, the ordinary sine-cosine trial overlaps the homogeneous family. Multiply that trial by x. This adjusted trial avoids the overlap; further powers of x can be needed when a root has higher multiplicity.
+
+Today's goal is recognition, not mastery of every forcing case. At the desk, identify the homogeneous solution first, choose a reasonable trial, and check for overlap before calculating coefficients. Use this preview block for first-order repair instead when a core skill is still unresolved.
+
+Brief review. Answer each question before hearing the response.
+
+Does a particular solution by itself contain all possible initial conditions?
+
+[PAUSE: 15 seconds]
+
+No. Add the homogeneous solution with its arbitrary constants.
+
+What is wrong with trying only A cosine x plus B sine x for forcing sine x in y double prime plus y equals sine x?
+
+[PAUSE: 15 seconds]
+
+That trial is already homogeneous, so the left side cancels it. Multiply the trial by x.
+
+
+======================================================================
+DAY 23 | Taylor series and factorials
+======================================================================
+
+Day twenty-three. Taylor series and factorials.
+
+A Taylor polynomial uses derivatives at one point to build a local polynomial approximation. Centered at zero, it is called a Maclaurin polynomial. The constant coefficient is the function value at zero, the linear coefficient is its first derivative there, and the coefficient of x to the n is its nth derivative at zero divided by n factorial.
+
+Factorial means a descending product of positive integers. Three factorial is six; four factorial is twenty-four. Zero factorial is one. These denominators compensate for the multipliers created by repeatedly differentiating a power.
+
+The exponential e to the x has the same value, one, for every derivative at zero. Its series begins one plus x plus x squared over two plus x cubed over six. For e to the two x, substitute the whole quantity two x into that series. Through the cubic term, the result is one plus two x plus two x squared plus four thirds x cubed.
+
+A finite polynomial is an approximation near its center, not an exact identity for the original exponential. The infinite exponential series converges to the exponential for every real input, but that is not a universal property of power series.
+
+For example, the geometric series one plus x plus x squared and so on equals one over one minus x only when the absolute value of x is less than one. Convergence conditions are part of the statement.
+
+At the desk, write the requested degree before expanding. When substituting into a known series, raise the entire substituted expression to each power, and keep approximation signs for numerical estimates from a truncated polynomial.
+
+Brief review. Answer each question before hearing the response.
+
+What is three factorial?
+
+[PAUSE: 15 seconds]
+
+Six: three times two times one.
+
+Does a cubic Taylor polynomial equal the original exponential at every input?
+
+[PAUSE: 15 seconds]
+
+No. It is a finite approximation; equality with an infinite series is a separate convergence statement.
+
+
+======================================================================
+DAY 24 | Preview: a series solution by matching coefficients
+======================================================================
+
+Day twenty-four. Finding a solution as a power series.
+
+A series method assumes the unknown function has a power-series expansion near a chosen point. Substitute that series and its derivatives into the equation, then match coefficients of the same powers. The result is a recurrence: a rule connecting later coefficients to earlier ones.
+
+Write y as a zero plus a one times x plus a two times x squared, and so on. Here the phrases a zero and a one are coefficient labels, not numerical values. Differentiating gives a one plus two a two times x plus three a three times x squared, and so on. The constant term of the derivative comes from the linear term of the original function.
+
+For y prime equals y with y at zero equal to one, compare the two series. Matching constants gives a one equal to a zero. Matching the coefficient of x gives two a two equal to a one. Matching x squared gives three a three equal to a two. Since the initial value fixes a zero at one, the first coefficients are one, one, one half, and one sixth.
+
+The resulting series begins one plus x plus x squared over two plus x cubed over six. It matches the exponential solution. In compact form the recurrence says that the next coefficient is the current coefficient divided by its new index.
+
+A second-order equation generally needs two starting coefficients, corresponding to two initial conditions. A complete series method also considers where the series converges; matching coefficients alone does not settle every convergence question.
+
+At the desk, write the first few terms explicitly before using summation notation. That makes the index shift visible and helps prevent confusing a coefficient with the corresponding derivative.
+
+Brief review. Answer each question before hearing the response.
+
+If y begins a zero plus a one x plus a two x squared, what is y double prime at zero?
+
+[PAUSE: 15 seconds]
+
+Two times a two, not just a two.
+
+What does the initial condition y at zero equal to three tell you immediately?
+
+[PAUSE: 15 seconds]
+
+The constant coefficient a zero is three.
+
+
+======================================================================
+DAY 25 | Laplace transforms and improper integrals
+======================================================================
+
+Day twenty-five. Laplace transforms and improper integrals.
+
+A Laplace transform converts a function of time into a function of a new variable, s. It is defined by integrating the original function times e to the negative s t from zero to infinity, wherever that improper integral converges.
+
+The exponential weight can make an otherwise growing function integrable. For a worked example, transform e to the two t. Multiplying by the weight combines the exponents into negative the quantity s minus two, times t. The integral converges for real s greater than two, when that weighted exponential decays. Evaluating it gives one divided by s minus two.
+
+The convergence condition matters. At s equal to two the weighted integrand is one, and its integral over all nonnegative time is infinite. A formula without its valid range can hide this restriction.
+
+The basic transform pairs for today are: one becomes one over s, t becomes one over s squared, and e to the a t becomes one over s minus a. Their usual real convergence conditions are s positive for the first two and s greater than a for the exponential. Linearity lets you transform a sum term by term and keep constant multipliers.
+
+The reason this helps with differential equations is the derivative rule. The transform of y prime is s times the transform of y, minus y at zero. A derivative becomes algebra, with the initial value included explicitly.
+
+At the desk, distinguish the time variable from the transform variable. Do not replace t with s in a function and call that its transform. Use the definition or a valid transform pair.
+
+Brief review. Answer each question before hearing the response.
+
+For the transform of e to the three t, what real condition on s ensures convergence?
+
+[PAUSE: 15 seconds]
+
+S must be greater than three.
+
+What initial-value term appears in the transform of y prime?
+
+[PAUSE: 15 seconds]
+
+Subtract y at zero from s times the transform of y.
+
+
+======================================================================
+DAY 26 | Preview: solve an IVP with Laplace transforms
+======================================================================
+
+Day twenty-six. Solving an initial-value problem with Laplace transforms.
+
+The process is to transform the equation, solve algebraically for the transform of the unknown function, then invert the transform. Write Y of s for the transform of y of t. Keep that distinction clear throughout the calculation.
+
+Take y prime plus y equals two, with y at zero equal to zero. The derivative transforms to s Y minus the initial value. The y term transforms to Y, and the constant forcing transforms to two over s. Because the initial value is zero, the transformed equation is the quantity s plus one times Y equals two over s.
+
+Divide to get Y equal to two divided by s times s plus one. Partial fractions rewrites it as two over s minus two over s plus one. Inverting term by term gives y equal to two minus two e to the negative t.
+
+Check it in the original equation. The derivative is two e to the negative t. Adding y cancels the exponentials and leaves two. At zero, the solution is zero. The constant term is the equilibrium and the exponential term sets the starting point.
+
+For a nonzero initial value, do not drop it or change its sign accidentally. Write the complete derivative transform before simplifying. For a second derivative the rule includes both initial conditions: s squared Y minus s times y at zero minus y prime at zero.
+
+This method uses the same algebra, exponential recognition, and initial-value checks already practiced. Today's goal is to follow one full transform-and-invert cycle. More difficult inverse transforms and discontinuous forcing can wait for the course.
+
+Brief review. Answer each question before hearing the response.
+
+Why do partial fractions appear in a Laplace solution?
+
+[PAUSE: 15 seconds]
+
+They rewrite the rational transform into pieces with recognizable inverse transforms.
+
+Where should the final answer be checked?
+
+[PAUSE: 15 seconds]
+
+In the original time-domain differential equation and its initial conditions.
+
+
+======================================================================
+DAY 27 | Preview: boundary values versus initial values
+======================================================================
+
+Day twenty-seven. Boundary values and initial values.
+
+For a second-order initial-value problem, the function and its first derivative are typically specified at the same input. A boundary-value problem instead imposes conditions at different points, such as the value at the left and right ends of an interval.
+
+Two written boundary conditions do not automatically guarantee one solution. Depending on the equation and endpoint values, there can be one solution, no solution, or infinitely many.
+
+For y double prime equals zero, integrate twice to obtain a line: A x plus B. Requiring y at zero to be two sets B equal to two. Requiring y at one to be five then sets A equal to three. Here the boundary conditions select a unique line.
+
+Contrast this with y double prime plus y equals zero, with y at zero and y at pi both zero. The general solution is A cosine x plus B sine x. The first condition sets A equal to zero. At pi, sine is also zero, so every choice of B satisfies the second condition. There are infinitely many solutions.
+
+Change the value required at pi to one while keeping the value at zero equal to zero. Every remaining sine solution is still zero at pi, so none can satisfy that changed condition. There is no solution.
+
+The distinction is not simply the number of conditions; it is how those conditions interact with the solution family. At the desk, first find the general solution, then substitute each endpoint condition. Do not assume the resulting equations for the constants are independent or consistent.
+
+Brief review. Answer each question before hearing the response.
+
+Are conditions on y at zero and y at one usually initial conditions at a single point?
+
+[PAUSE: 15 seconds]
+
+No. They specify endpoint values at different points, making a boundary-value problem.
+
+What happens when both boundary conditions leave the same free amplitude undetermined?
+
+[PAUSE: 15 seconds]
+
+There may be infinitely many solutions, as in the sine-family example.
+
+
+======================================================================
+DAY 28 | Final readiness check and the first week of class
+======================================================================
+
+Day twenty-eight. Final readiness check.
+
+The aim of this preparation has been dependable prerequisite skills and a head start on introductory differential equations, not complete mastery of every course topic. Your core test is whether you can differentiate an exponential composition, solve a separable initial-value problem, and solve a first-order linear initial-value problem independently.
+
+Start the desk session with the original four checkpoint questions without hints. The first three measure core readiness. The fourth, a second-order initial-value problem, measures the head start. The added problems are follow-up practice and do not change that scoring rule.
+
+Use a consistent solution workflow. Identify the structure, choose a justified method, carry the integration constants, apply every supplied condition, and check the final result in the original equation. For second-order work, differentiate the general solution before applying an initial derivative.
+
+Interpretation can provide an extra check. Suppose a solution of y prime plus two y equals six approaches three as time increases. That equilibrium is plausible because setting the rate to zero gives two y equal to six. But the shape alone is not proof: you must still substitute the exact formula and test the starting value.
+
+After checking the test, use the remaining desk time for the earliest failed core skill. A missing chain-rule factor should be repaired before a more advanced transform exercise. An answer completed after help should be marked repaired and tested again on a new problem.
+
+During the first week of class, carry forward a short error log and the same checking habit. The preview topics will give you landmarks when the instructor reaches them. Independent performance on the foundations is the strongest evidence that this preparation is doing its job.
+
+Brief review. Answer each question before hearing the response.
+
+Which three skills form the core readiness gate?
+
+[PAUSE: 15 seconds]
+
+Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem.
+
+Does an answer that has a plausible graph still need algebraic verification?
+
+[PAUSE: 15 seconds]
+
+Yes. Qualitative behavior is a useful check, but substitution and the conditions establish whether the formula works.

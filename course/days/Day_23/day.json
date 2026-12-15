@@ -1,0 +1,251 @@
+{
+  "number": 23,
+  "id": "day-23",
+  "date": "2027-01-05",
+  "title": "Taylor series and factorials",
+  "stage": "Foundation preview",
+  "zill": "Chapter 6, power-series review",
+  "objective": "Build a short Taylor polynomial and keep coefficients distinct from derivatives.",
+  "concept": "A power series represents a function through powers of the distance from a chosen center. A Taylor series chooses its coefficients from the derivatives of the function at that center, divided by factorials. At center zero it is often called a Maclaurin series. A finite truncation is a polynomial approximation, not automatically an exact equality.\n\nA factorial multiplies the positive integers up to its argument, with zero factorial defined as one. The factorial denominator compensates for the repeated differentiation of a power. That is why a coefficient is not simply the corresponding derivative value. For the exponential, every derivative equals the exponential, so the derivatives at zero are all one and the factorial pattern is especially transparent.\n\nFor e to the x, the opening terms are one, x, x squared over two, and x cubed over six. Replacing x by two x introduces powers of two into each nonconstant term. Keep the entire substituted expression raised to the relevant power before simplifying; otherwise it is easy to lose a coefficient.\n\nA power series can converge only on part of the real line, depending on the function. The exponential series converges for every real input, but the geometric series represents one divided by one minus x only when the absolute value of x is less than one. Formal algebra with an infinite sum must be paired with a convergence domain when claiming a function identity.\n\nThis lesson prepares the series-solution method: instead of guessing one familiar function, write an unknown coefficient series and let the differential equation determine the coefficients. Tomorrow you will see that process on a short example.",
+  "rules": [
+    "f(x)=\\sum_{n=0}^{\\infty}\\frac{f^{(n)}(a)}{n!}(x-a)^n\\quad\\text{where the Taylor series represents }f",
+    "e^x=\\sum_{n=0}^{\\infty}\\frac{x^n}{n!},\\qquad\\frac1{1-x}=\\sum_{n=0}^{\\infty}x^n\\ (|x|<1)"
+  ],
+  "example": {
+    "prompt": "Find the degree-3 Maclaurin polynomial for $e^{2x}$.",
+    "steps": [
+      "Begin with $1+u+u^2/2+u^3/6$ for $e^u$.",
+      "Substitute $u=2x$ before simplifying powers.",
+      "$P_3(x)=1+2x+2x^2+\\frac43x^3$."
+    ]
+  },
+  "spoken_example": "Take the first four terms of the exponential series and substitute two x for the input. The square term contains the whole quantity two x squared, so it becomes four x squared divided by two. The cubic term contains eight x cubed divided by six. Simplifying gives coefficients two for the square term and four thirds for the cubic term. The polynomial approximates e to the two x near zero, while the infinite series equals the exponential for every real x. Those are different claims. Keep the approximation sign for a truncated numerical estimate.",
+  "checks": [
+    {
+      "question": "What is three factorial?",
+      "answer": "Six: three times two times one."
+    },
+    {
+      "question": "Does a cubic Taylor polynomial equal the original exponential at every input?",
+      "answer": "No. It is a finite approximation; equality with an infinite series is a separate convergence statement."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Write the degree-3 Maclaurin polynomial for $e^x$.",
+      "answer": "$P_3(x)=1+x+x^2/2+x^3/6$.",
+      "steps": [
+        "The first four derivative values at zero are all $1$.",
+        "Divide by $0!,1!,2!,3!$ to obtain the coefficients."
+      ],
+      "hint": "Use factorial denominators.",
+      "skill_id": "taylor",
+      "estimated_minutes": 4,
+      "id": "D23-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Write the degree-2 Maclaurin polynomial for $e^{2x}$.",
+      "answer": "$P_2(x)=1+2x+2x^2$.",
+      "steps": [
+        "Use $1+u+u^2/2$ with $u=2x$.",
+        "$(2x)^2/2=2x^2$."
+      ],
+      "hint": "Substitute before simplifying powers.",
+      "skill_id": "taylor",
+      "estimated_minutes": 4,
+      "id": "D23-P02",
+      "group": "core"
+    },
+    {
+      "id": "D23-X01",
+      "prompt": "Write the degree-3 Maclaurin polynomial for $e^{-x}$.",
+      "answer": "$P_3(x)=1-x+x^2/2-x^3/6$.",
+      "steps": [
+        "Substitute $-x$ into the first four exponential-series terms.",
+        "Odd powers change sign; even powers do not."
+      ],
+      "hint": "Raise the entire input -x to each power.",
+      "skill_id": "taylor",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D23-X02",
+      "prompt": "Use the degree-2 Maclaurin polynomial for $e^x$ to estimate $e^{0.1}$.",
+      "answer": "$e^{0.1}\\approx1.105$.",
+      "steps": [
+        "$P_2(x)=1+x+x^2/2$.",
+        "$P_2(0.1)=1+0.1+0.01/2=1.105$.",
+        "This is a polynomial estimate, not an exact equality."
+      ],
+      "hint": "Keep the quadratic term even though the input is small.",
+      "skill_id": "taylor-estimate",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D23-X03",
+      "prompt": "Write the degree-3 Maclaurin polynomial for $e^{3x}$.",
+      "answer": "$P_3(x)=1+3x+\\frac92x^2+\\frac92x^3$.",
+      "steps": [
+        "Substitute $3x$ into $1+u+u^2/2+u^3/6$.",
+        "The squared coefficient is $9/2$; the cubic coefficient is $27/6=9/2$."
+      ],
+      "hint": "The cubic numerator is 27, not 3.",
+      "skill_id": "taylor",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D23-X04",
+      "prompt": "Give the real interval where $\\sum_{n=0}^{\\infty}(2x)^n=1/(1-2x)$.",
+      "answer": "$-1/2<x<1/2$.",
+      "steps": [
+        "A geometric series requires the absolute value of its ratio to be less than one.",
+        "$|2x|<1$ gives $|x|<1/2$.",
+        "At either endpoint, the terms do not tend to zero."
+      ],
+      "hint": "Apply the geometric-series condition to the entire ratio.",
+      "skill_id": "series-convergence",
+      "estimated_minutes": 4,
+      "group": "additional"
+    }
+  ],
+  "common_error": "A Taylor coefficient is the derivative value divided by n factorial, not the derivative value alone.",
+  "repair": {
+    "prompt": "What is $3!$, and what coefficient does $x^3$ have in the series for $e^x$?",
+    "answer": "$3!=6$ and the coefficient is $1/6$.",
+    "action": "Rebuild the factorial pattern before manipulating an entire series."
+  },
+  "retrieval_from_days": [
+    22,
+    20
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-03",
+    "day-05"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D23-P01",
+      "D23-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 321,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 178.2,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_23/audio/00_commute.mp3",
+      "duration_seconds": 167.552,
+      "estimated_duration_seconds": 178.2,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_23/audio/01_teaching.mp3",
+      "duration_seconds": 116.047,
+      "estimated_duration_seconds": 126.5,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_23/audio/02_recall.mp3",
+      "duration_seconds": 50.505,
+      "estimated_duration_seconds": 51.7,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 131.0,
+    "review_start_seconds": 117.047
+  },
+  "folder": "days/Day_23",
+  "assets": {
+    "lesson": "days/Day_23/lesson.md",
+    "practice": "days/Day_23/practice.md",
+    "solutions": "days/Day_23/solutions.md",
+    "repair": "days/Day_23/repair.md",
+    "calendar": "days/Day_23/calendar.ics",
+    "calendar_text": "days/Day_23/calendar.txt",
+    "transcript": "days/Day_23/commute_transcript.txt",
+    "audio_segments": "days/Day_23/audio_segments.json",
+    "teaching_transcript": "days/Day_23/teaching_transcript.txt",
+    "recall_transcript": "days/Day_23/recall_transcript.txt",
+    "additional_practice": "days/Day_23/additional_practice.md",
+    "additional_solutions": "days/Day_23/additional_solutions.md",
+    "core_practice": "days/Day_23/core_practice.md",
+    "core_solutions": "days/Day_23/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D23-P01",
+    "D23-P02"
+  ],
+  "additional_problem_ids": [
+    "D23-X01",
+    "D23-X02",
+    "D23-X03",
+    "D23-X04"
+  ],
+  "teaching_transcript": "Day twenty-three. Taylor series and factorials.\n\nA Taylor polynomial uses derivatives at one point to build a local polynomial approximation. Centered at zero, it is called a Maclaurin polynomial. The constant coefficient is the function value at zero, the linear coefficient is its first derivative there, and the coefficient of x to the n is its nth derivative at zero divided by n factorial.\n\nFactorial means a descending product of positive integers. Three factorial is six; four factorial is twenty-four. Zero factorial is one. These denominators compensate for the multipliers created by repeatedly differentiating a power.\n\nThe exponential e to the x has the same value, one, for every derivative at zero. Its series begins one plus x plus x squared over two plus x cubed over six. For e to the two x, substitute the whole quantity two x into that series. Through the cubic term, the result is one plus two x plus two x squared plus four thirds x cubed.\n\nA finite polynomial is an approximation near its center, not an exact identity for the original exponential. The infinite exponential series converges to the exponential for every real input, but that is not a universal property of power series.\n\nFor example, the geometric series one plus x plus x squared and so on equals one over one minus x only when the absolute value of x is less than one. Convergence conditions are part of the statement.\n\nAt the desk, write the requested degree before expanding. When substituting into a known series, raise the entire substituted expression to each power, and keep approximation signs for numerical estimates from a truncated polynomial.",
+  "audio_review": [
+    {
+      "question": "What is three factorial?",
+      "answer": "Six: three times two times one."
+    },
+    {
+      "question": "Does a cubic Taylor polynomial equal the original exponential at every input?",
+      "answer": "No. It is a finite approximation; equality with an infinite series is a separate convergence statement."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

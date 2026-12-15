@@ -1,0 +1,252 @@
+{
+  "number": 21,
+  "id": "day-21",
+  "date": "2027-01-03",
+  "title": "Second-order initial values and oscillations",
+  "stage": "Head start",
+  "zill": "Chapters 4-5, second-order IVPs and models",
+  "objective": "Apply position and derivative conditions to a sine-cosine solution.",
+  "concept": "The general second-order solution is only the starting point for an initial-value problem. Write the solution form, differentiate it carefully, and then apply the value and derivative conditions. The derivative condition usually contains factors from the chain rule, so it cannot be read directly from the coefficients in the original solution.\n\nFor y double prime plus four y equal to zero, the general solution is a cosine and sine combination with argument two t. At t equal to zero, cosine is one and sine is zero. The initial position therefore identifies the cosine coefficient. After differentiating, the initial velocity identifies twice the sine coefficient, not the sine coefficient itself.\n\nIn a mass-spring interpretation, the equation says acceleration is proportional to the negative of displacement. If the mass is displaced and released with zero initial velocity, the cosine term naturally describes that starting state. A nonzero initial velocity adds a sine contribution. You need not memorize a separate physics formula when the general solution and initial conditions already determine the motion.\n\nFor a damped oscillation, an exponential factor multiplies the sine-cosine part, and the product rule becomes necessary when applying a derivative condition. That more elaborate calculation is not today's required desk task. The useful preview is recognizing which derivative rules would be needed.\n\nAlways finish with a quick check. Does the value at zero match? Does the first derivative at zero match? Does the second derivative cancel the restoring term? Because the examples are short, these checks fit inside the final three minutes rather than becoming another assignment.",
+  "rules": [
+    "y''+\\omega^2y=0\\ \\Longrightarrow\\ y=C_1\\cos(\\omega t)+C_2\\sin(\\omega t)",
+    "y(0)=A,\\ y'(0)=V\\ \\Longrightarrow\\ C_1=A,\\ C_2=V/\\omega\\quad(\\omega>0)"
+  ],
+  "example": {
+    "prompt": "Solve $y''+4y=0$, $y(0)=1$, $y'(0)=6$.",
+    "steps": [
+      "$y=C_1\\cos(2t)+C_2\\sin(2t)$.",
+      "$y'=-2C_1\\sin(2t)+2C_2\\cos(2t)$.",
+      "$C_1=1$ and $2C_2=6$, so $y=\\cos(2t)+3\\sin(2t)$."
+    ]
+  },
+  "spoken_example": "Start with cosine of two t times one constant, plus sine of two t times another. At zero, the cosine term survives and the sine term vanishes, so the first constant is the initial position. Differentiate next. The sine term becomes twice its constant times cosine of two t. At zero, that surviving term must equal the initial velocity. Therefore the sine coefficient is half the initial velocity in this example. The factor of two is exactly the chain-rule factor from your first week. Missing it would satisfy the position condition but not the velocity condition.",
+  "checks": [
+    {
+      "question": "For y double prime plus nine y equals zero, what is omega?",
+      "answer": "Three, because omega squared is nine."
+    },
+    {
+      "question": "If the initial velocity is six and omega is three, what is the sine coefficient?",
+      "answer": "Two. Divide the initial velocity by omega."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Solve $y''+4y=0$, $y(0)=3$, $y'(0)=0$.",
+      "answer": "$y=3\\cos(2t)$.",
+      "steps": [
+        "$y=C_1\\cos(2t)+C_2\\sin(2t)$.",
+        "$C_1=3$; differentiating gives $y'(0)=2C_2=0$.",
+        "Thus $C_2=0$."
+      ],
+      "hint": "Use t as the independent variable in both conditions.",
+      "skill_id": "second-order-ivp",
+      "estimated_minutes": 6,
+      "id": "D21-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Solve $y''+9y=0$, $y(0)=0$, $y'(0)=6$.",
+      "answer": "$y=2\\sin(3t)$.",
+      "steps": [
+        "$y=C_1\\cos(3t)+C_2\\sin(3t)$.",
+        "$C_1=0$ and $3C_2=6$, so $C_2=2$."
+      ],
+      "hint": "The derivative condition includes the frequency 3.",
+      "skill_id": "second-order-ivp",
+      "estimated_minutes": 4,
+      "id": "D21-P02",
+      "group": "core"
+    },
+    {
+      "id": "D21-X01",
+      "prompt": "Solve $y''+16y=0$, $y(0)=2$, $y'(0)=8$ with independent variable $t$.",
+      "answer": "$y=2\\cos(4t)+2\\sin(4t)$.",
+      "steps": [
+        "$\\omega=4$, so $y=A\\cos(4t)+B\\sin(4t)$.",
+        "$A=2$ from the position condition.",
+        "$4B=8$, hence $B=2$."
+      ],
+      "hint": "The sine coefficient is velocity divided by omega.",
+      "skill_id": "oscillation-ivp",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D21-X02",
+      "prompt": "Solve $y''+y=0$, $y(0)=-1$, $y'(0)=3$ with independent variable $t$.",
+      "answer": "$y=-\\cos t+3\\sin t$.",
+      "steps": [
+        "The general family is $A\\cos t+B\\sin t$.",
+        "$A=-1$ and $B=3$ because $\\omega=1$."
+      ],
+      "hint": "Use the special values of sine and cosine at zero.",
+      "skill_id": "oscillation-ivp",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D21-X03",
+      "prompt": "Find the initial velocity $y'(0)$ for $y=2\\cos(3t)+4\\sin(3t)$.",
+      "answer": "$y'(0)=12$.",
+      "steps": [
+        "$y'=-6\\sin(3t)+12\\cos(3t)$.",
+        "At zero, sine vanishes and cosine equals one."
+      ],
+      "hint": "Do not read the sine coefficient as the velocity without multiplying by frequency.",
+      "skill_id": "initial-velocity",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D21-X04",
+      "prompt": "Solve $y''+2y'+5y=0$, $y(0)=1$, $y'(0)=0$ with independent variable $t$.",
+      "answer": "$y=e^{-t}[\\cos(2t)+\\frac12\\sin(2t)]$.",
+      "steps": [
+        "The roots are $-1\\pm2i$, so $y=e^{-t}[A\\cos(2t)+B\\sin(2t)]$.",
+        "The initial position gives $A=1$.",
+        "The product rule gives $y'(0)=-A+2B=0$, hence $B=1/2$."
+      ],
+      "hint": "Differentiate the exponential envelope as well as the oscillation.",
+      "skill_id": "damped-ivp",
+      "estimated_minutes": 6,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Do not assign the initial velocity directly to the sine coefficient without its frequency factor.",
+  "repair": {
+    "prompt": "For $y=C_1\\cos(2t)+C_2\\sin(2t)$, express $y'(0)$.",
+    "answer": "$y'(0)=2C_2$.",
+    "action": "Differentiate before substituting t=0; write the frequency factor explicitly."
+  },
+  "retrieval_from_days": [
+    20,
+    18
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-03",
+    "day-20"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D21-P01",
+      "D21-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 318,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 176.8,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_21/audio/00_commute.mp3",
+      "duration_seconds": 167.769,
+      "estimated_duration_seconds": 176.8,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_21/audio/01_teaching.mp3",
+      "duration_seconds": 116.393,
+      "estimated_duration_seconds": 124.2,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_21/audio/02_recall.mp3",
+      "duration_seconds": 50.376,
+      "estimated_duration_seconds": 52.6,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 131.22,
+    "review_start_seconds": 117.393
+  },
+  "folder": "days/Day_21",
+  "assets": {
+    "lesson": "days/Day_21/lesson.md",
+    "practice": "days/Day_21/practice.md",
+    "solutions": "days/Day_21/solutions.md",
+    "repair": "days/Day_21/repair.md",
+    "calendar": "days/Day_21/calendar.ics",
+    "calendar_text": "days/Day_21/calendar.txt",
+    "transcript": "days/Day_21/commute_transcript.txt",
+    "audio_segments": "days/Day_21/audio_segments.json",
+    "teaching_transcript": "days/Day_21/teaching_transcript.txt",
+    "recall_transcript": "days/Day_21/recall_transcript.txt",
+    "additional_practice": "days/Day_21/additional_practice.md",
+    "additional_solutions": "days/Day_21/additional_solutions.md",
+    "core_practice": "days/Day_21/core_practice.md",
+    "core_solutions": "days/Day_21/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D21-P01",
+    "D21-P02"
+  ],
+  "additional_problem_ids": [
+    "D21-X01",
+    "D21-X02",
+    "D21-X03",
+    "D21-X04"
+  ],
+  "teaching_transcript": "Day twenty-one. Oscillations and two initial values.\n\nFor y double prime plus omega squared times y equal to zero, with positive omega, the general solution is C one cosine of omega t plus C two sine of omega t. The two constants represent independent ways of setting the starting motion.\n\nAt time zero, cosine is one and sine is zero, so the initial position equals C one. To use an initial velocity, differentiate the whole solution. The derivative is negative omega C one sine of omega t plus omega C two cosine of omega t. At zero, the initial velocity is omega times C two. Therefore C two is the initial velocity divided by omega.\n\nFor example, solve y double prime plus four y equals zero with initial position one and initial velocity four. Omega is two, because its square is four. The cosine coefficient is one. The sine coefficient is four divided by two, which is two. The solution is cosine of two t plus two sine of two t.\n\nChecking the position gives one at zero. Differentiating and checking the velocity gives four. Missing the chain-rule factor would have produced the wrong sine coefficient, even if the position check passed.\n\nA general oscillation can be described in terms of amplitude and phase, but that conversion is not necessary for these initial-value problems. First become reliable at identifying omega and applying both conditions.\n\nAt the desk, do not confuse the coefficient of y with omega itself. When that coefficient is nine, omega is three. Write the general family, its derivative, and the two initial-value equations on separate lines.",
+  "audio_review": [
+    {
+      "question": "For y double prime plus nine y equals zero, what is omega?",
+      "answer": "Three, because omega squared is nine."
+    },
+    {
+      "question": "If the initial velocity is six and omega is three, what is the sine coefficient?",
+      "answer": "Two. Divide the initial velocity by omega."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

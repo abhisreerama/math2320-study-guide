@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-17",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 330,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 182.3,
+    "actual_seconds": 159.775,
+    "spoken_seconds": 123.225
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day seventeen. Euler's method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "An exact formula is not always available. Euler's method approximates a solution by taking short steps along the slope predicted by the differential equation. At the current point, evaluate the rate, multiply it by the step size, and add that estimated change to the current value."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For y prime equal to f of x and y, the next y value is the current y value plus the step size times f evaluated at the current point. Advance x by the same step size. Ordinary Euler uses the old point's slope, not the slope at the endpoint you are trying to find."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Take y prime equals y, starting at x zero with y equal to one, and use a step size of one tenth. The first slope is one. Multiply by one tenth and add to the starting value to get one point one. For the second step, use the updated slope one point one. Add one tenth of that to obtain one point two one at x equal to two tenths."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The exact exponential is slightly larger in this example. Its slope increases during each step, while Euler holds the beginning slope fixed. This example does not mean Euler always underestimates; the error direction depends on the equation and solution."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Smaller steps often improve the approximation for a well-behaved problem, but more steps mean more computations. Accuracy and stability still matter; an approximate value should not be presented as exact."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, organize columns for x, y, slope, and change. Update the point only after computing the whole step, and avoid rounding until you need to report the final result."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Does ordinary Euler use the old point's slope or the new point's slope?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The old point's slope."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why was the second slope one point one rather than one in the example?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The approximate y value changed after the first step, and the rate depends on y."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day seventeen. Euler's method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "An exact formula is not always available. Euler's method approximates a solution by taking short steps along the slope predicted by the differential equation. At the current point, evaluate the rate, multiply it by the step size, and add that estimated change to the current value."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For y prime equal to f of x and y, the next y value is the current y value plus the step size times f evaluated at the current point. Advance x by the same step size. Ordinary Euler uses the old point's slope, not the slope at the endpoint you are trying to find."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Take y prime equals y, starting at x zero with y equal to one, and use a step size of one tenth. The first slope is one. Multiply by one tenth and add to the starting value to get one point one. For the second step, use the updated slope one point one. Add one tenth of that to obtain one point two one at x equal to two tenths."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The exact exponential is slightly larger in this example. Its slope increases during each step, while Euler holds the beginning slope fixed. This example does not mean Euler always underestimates; the error direction depends on the equation and solution."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Smaller steps often improve the approximation for a well-behaved problem, but more steps mean more computations. Accuracy and stability still matter; an approximate value should not be presented as exact."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, organize columns for x, y, slope, and change. Update the point only after computing the whole step, and avoid rounding until you need to report the final result."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Does ordinary Euler use the old point's slope or the new point's slope?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The old point's slope."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Why was the second slope one point one rather than one in the example?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The approximate y value changed after the first step, and the rate depends on y."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 109.432,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.082,
+        "text": "Day seventeen. Euler's method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 2.732,
+        "duration_seconds": 18.31,
+        "text": "An exact formula is not always available. Euler's method approximates a solution by taking short steps along the slope predicted by the differential equation. At the current point, evaluate the rate, multiply it by the step size, and add that estimated change to the current value."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 21.692,
+        "duration_seconds": 18.491,
+        "text": "For y prime equal to f of x and y, the next y value is the current y value plus the step size times f evaluated at the current point. Advance x by the same step size. Ordinary Euler uses the old point's slope, not the slope at the endpoint you are trying to find."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 40.833,
+        "duration_seconds": 23.792,
+        "text": "Take y prime equals y, starting at x zero with y equal to one, and use a step size of one tenth. The first slope is one. Multiply by one tenth and add to the starting value to get one point one. For the second step, use the updated slope one point one. Add one tenth of that to obtain one point two one at x equal to two tenths."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 65.275,
+        "duration_seconds": 16.369,
+        "text": "The exact exponential is slightly larger in this example. Its slope increases during each step, while Euler holds the beginning slope fixed. This example does not mean Euler always underestimates; the error direction depends on the equation and solution."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 82.294,
+        "duration_seconds": 13.622,
+        "text": "Smaller steps often improve the approximation for a well-behaved problem, but more steps mean more computations. Accuracy and stability still matter; an approximate value should not be presented as exact."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 96.566,
+        "duration_seconds": 11.866,
+        "text": "At the desk, organize columns for x, y, slope, and change. Update the point only after computing the whole step, and avoid rounding until you need to report the final result."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 109.432,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 113.837,
+        "duration_seconds": 4.333,
+        "text": "Does ordinary Euler use the old point's slope or the new point's slope?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 118.17,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 133.17,
+        "duration_seconds": 1.189,
+        "text": "The old point's slope."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 135.359,
+        "duration_seconds": 4.204,
+        "text": "Why was the second slope one point one rather than one in the example?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 139.564,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 154.564,
+        "duration_seconds": 5.212,
+        "text": "The approximate y value changed after the first step, and the rate depends on y."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.082,
+        "text": "Day seventeen. Euler's method."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 2.732,
+        "duration_seconds": 18.31,
+        "text": "An exact formula is not always available. Euler's method approximates a solution by taking short steps along the slope predicted by the differential equation. At the current point, evaluate the rate, multiply it by the step size, and add that estimated change to the current value."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 21.692,
+        "duration_seconds": 18.491,
+        "text": "For y prime equal to f of x and y, the next y value is the current y value plus the step size times f evaluated at the current point. Advance x by the same step size. Ordinary Euler uses the old point's slope, not the slope at the endpoint you are trying to find."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 40.833,
+        "duration_seconds": 23.792,
+        "text": "Take y prime equals y, starting at x zero with y equal to one, and use a step size of one tenth. The first slope is one. Multiply by one tenth and add to the starting value to get one point one. For the second step, use the updated slope one point one. Add one tenth of that to obtain one point two one at x equal to two tenths."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 65.275,
+        "duration_seconds": 16.369,
+        "text": "The exact exponential is slightly larger in this example. Its slope increases during each step, while Euler holds the beginning slope fixed. This example does not mean Euler always underestimates; the error direction depends on the equation and solution."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 82.294,
+        "duration_seconds": 13.622,
+        "text": "Smaller steps often improve the approximation for a well-behaved problem, but more steps mean more computations. Accuracy and stability still matter; an approximate value should not be presented as exact."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 96.566,
+        "duration_seconds": 11.866,
+        "text": "At the desk, organize columns for x, y, slope, and change. Update the point only after computing the whole step, and avoid rounding until you need to report the final result."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 4.333,
+        "text": "Does ordinary Euler use the old point's slope or the new point's slope?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 8.738,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 23.738,
+        "duration_seconds": 1.189,
+        "text": "The old point's slope."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 25.927,
+        "duration_seconds": 4.204,
+        "text": "Why was the second slope one point one rather than one in the example?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 30.131,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 45.131,
+        "duration_seconds": 5.212,
+        "text": "The approximate y value changed after the first step, and the rate depends on y."
+      }
+    ]
+  }
+}

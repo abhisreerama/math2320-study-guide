@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+Are conditions on y at zero and y at one usually initial conditions at a single point?
+
+[PAUSE: 15 seconds]
+
+No. They specify endpoint values at different points, making a boundary-value problem.
+
+What happens when both boundary conditions leave the same free amplitude undetermined?
+
+[PAUSE: 15 seconds]
+
+There may be infinitely many solutions, as in the sine-family example.

@@ -1,0 +1,49 @@
+DAY 15 | 2026-12-28 | CONDENSED LISTENING
+Checkpoint 2: first-order methods and cooling
+GOAL: Choose separable or linear methods independently and interpret a cooling solution.
+
+Budget: 3 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_15/commute_transcript.txt
+Generation segments: days/Day_15/audio_segments.json
+Expected generated audio: days/Day_15/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+In a cooling formula, does the exponential coefficient equal the initial temperature or the initial excess above the surroundings?
+Can the same first-order equation be both separable and linear?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-15
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 15 | 2026-12-28 | DESK 42 MINUTES
+Checkpoint 2: first-order methods and cooling
+GOAL: Choose separable or linear methods independently and interpret a cooling solution.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+7 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D15-P01: Solve y'=2xy, y(0)=1.
+D15-P02: Solve y'+y=3, y(0)=0.
+D15-P03: Find T(t) if T'=-0.1(T-20) and T(0)=70.
+
+ADDED QUESTION BANK (X):
+D15-X01: Solve y'=4xy, y(0)=2.
+D15-X02: Solve y'+2y=10, y(0)=1.
+D15-X03: Find T(t) if T'=-0.2(T-25) and T(0)=85.
+D15-X04: Find T(t) if T'=-0.5(T-20) and T(0)=10.
+
+Gate: Core gate: P01 and P02 independently correct. P03 checks modeling. Missed core work takes priority on Day 19 and over later previews. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_15/practice.md
+Answers with steps: days/Day_15/solutions.md
+Local viewer: START_HERE.html#day-15
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

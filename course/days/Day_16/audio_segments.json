@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-16",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 344,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 188.8,
+    "actual_seconds": 176.337,
+    "spoken_seconds": 139.787
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day sixteen. Picard iteration and local existence."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "An initial-value problem can be written as an integral equation: the current value equals the starting value plus the integral of the rate from the starting input to the current input. The complication is that the rate may depend on the unknown function itself."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Picard iteration starts with a simple guess and repeatedly substitutes the previous guess into that integral. Each new function is built from the previous function, not from itself. This is a sequence of approximations, not ordinary algebraic substitution into an explicit answer."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Take y prime equals y with y at zero equal to one. The integral equation says y at x equals one plus the integral of y at t from zero to x. Begin with the constant guess y zero equal to one. Substituting that guess gives y one equal to one plus x. Substituting one plus t next gives y two equal to one plus x plus x squared over two. Another iteration adds x cubed over six."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "These polynomials are building the exponential series. A finite iterate is generally an approximation, not the exact solution. In this example the limit is e to the x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Existence and uniqueness theorems provide conditions under which an initial-value problem has a solution and whether that solution is locally unique. Continuity of the right side together with continuity of its partial derivative with respect to y near the initial point is one common sufficient condition for local uniqueness. It does not promise that a solution exists for every possible time; a solution can encounter a singularity later."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, use a dummy integration variable such as t. Keep the iteration labels separate so you always integrate the previous approximation."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "When forming the next Picard approximation, which function goes inside the integral?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The previous approximation."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Does a local existence and uniqueness result automatically guarantee a solution for all time?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "No. It guarantees a suitable interval near the initial point under its hypotheses, not unlimited continuation."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day sixteen. Picard iteration and local existence."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "An initial-value problem can be written as an integral equation: the current value equals the starting value plus the integral of the rate from the starting input to the current input. The complication is that the rate may depend on the unknown function itself."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Picard iteration starts with a simple guess and repeatedly substitutes the previous guess into that integral. Each new function is built from the previous function, not from itself. This is a sequence of approximations, not ordinary algebraic substitution into an explicit answer."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Take y prime equals y with y at zero equal to one. The integral equation says y at x equals one plus the integral of y at t from zero to x. Begin with the constant guess y zero equal to one. Substituting that guess gives y one equal to one plus x. Substituting one plus t next gives y two equal to one plus x plus x squared over two. Another iteration adds x cubed over six."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "These polynomials are building the exponential series. A finite iterate is generally an approximation, not the exact solution. In this example the limit is e to the x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Existence and uniqueness theorems provide conditions under which an initial-value problem has a solution and whether that solution is locally unique. Continuity of the right side together with continuity of its partial derivative with respect to y near the initial point is one common sufficient condition for local uniqueness. It does not promise that a solution exists for every possible time; a solution can encounter a singularity later."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, use a dummy integration variable such as t. Keep the iteration labels separate so you always integrate the previous approximation."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "When forming the next Picard approximation, which function goes inside the integral?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The previous approximation."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Does a local existence and uniqueness result automatically guarantee a solution for all time?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "No. It guarantees a suitable interval near the initial point under its hypotheses, not unlimited continuation."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 120.673,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.469,
+        "text": "Day sixteen. Picard iteration and local existence."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.119,
+        "duration_seconds": 16.271,
+        "text": "An initial-value problem can be written as an integral equation: the current value equals the starting value plus the integral of the rate from the starting input to the current input. The complication is that the rate may depend on the unknown function itself."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 21.04,
+        "duration_seconds": 17.931,
+        "text": "Picard iteration starts with a simple guess and repeatedly substitutes the previous guess into that integral. Each new function is built from the previous function, not from itself. This is a sequence of approximations, not ordinary algebraic substitution into an explicit answer."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 39.62,
+        "duration_seconds": 28.96,
+        "text": "Take y prime equals y with y at zero equal to one. The integral equation says y at x equals one plus the integral of y at t from zero to x. Begin with the constant guess y zero equal to one. Substituting that guess gives y one equal to one plus x. Substituting one plus t next gives y two equal to one plus x plus x squared over two. Another iteration adds x cubed over six."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 69.231,
+        "duration_seconds": 11.623,
+        "text": "These polynomials are building the exponential series. A finite iterate is generally an approximation, not the exact solution. In this example the limit is e to the x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 81.504,
+        "duration_seconds": 28.43,
+        "text": "Existence and uniqueness theorems provide conditions under which an initial-value problem has a solution and whether that solution is locally unique. Continuity of the right side together with continuity of its partial derivative with respect to y near the initial point is one common sufficient condition for local uniqueness. It does not promise that a solution exists for every possible time; a solution can encounter a singularity later."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 110.585,
+        "duration_seconds": 9.088,
+        "text": "At the desk, use a dummy integration variable such as t. Keep the iteration labels separate so you always integrate the previous approximation."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 120.673,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 125.077,
+        "duration_seconds": 4.969,
+        "text": "When forming the next Picard approximation, which function goes inside the integral?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 130.046,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 145.046,
+        "duration_seconds": 1.591,
+        "text": "The previous approximation."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 147.637,
+        "duration_seconds": 6.01,
+        "text": "Does a local existence and uniqueness result automatically guarantee a solution for all time?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 153.647,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 168.647,
+        "duration_seconds": 7.69,
+        "text": "No. It guarantees a suitable interval near the initial point under its hypotheses, not unlimited continuation."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.469,
+        "text": "Day sixteen. Picard iteration and local existence."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.119,
+        "duration_seconds": 16.271,
+        "text": "An initial-value problem can be written as an integral equation: the current value equals the starting value plus the integral of the rate from the starting input to the current input. The complication is that the rate may depend on the unknown function itself."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 21.04,
+        "duration_seconds": 17.931,
+        "text": "Picard iteration starts with a simple guess and repeatedly substitutes the previous guess into that integral. Each new function is built from the previous function, not from itself. This is a sequence of approximations, not ordinary algebraic substitution into an explicit answer."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 39.62,
+        "duration_seconds": 28.96,
+        "text": "Take y prime equals y with y at zero equal to one. The integral equation says y at x equals one plus the integral of y at t from zero to x. Begin with the constant guess y zero equal to one. Substituting that guess gives y one equal to one plus x. Substituting one plus t next gives y two equal to one plus x plus x squared over two. Another iteration adds x cubed over six."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 69.231,
+        "duration_seconds": 11.623,
+        "text": "These polynomials are building the exponential series. A finite iterate is generally an approximation, not the exact solution. In this example the limit is e to the x."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 81.504,
+        "duration_seconds": 28.43,
+        "text": "Existence and uniqueness theorems provide conditions under which an initial-value problem has a solution and whether that solution is locally unique. Continuity of the right side together with continuity of its partial derivative with respect to y near the initial point is one common sufficient condition for local uniqueness. It does not promise that a solution exists for every possible time; a solution can encounter a singularity later."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 110.585,
+        "duration_seconds": 9.088,
+        "text": "At the desk, use a dummy integration variable such as t. Keep the iteration labels separate so you always integrate the previous approximation."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 4.969,
+        "text": "When forming the next Picard approximation, which function goes inside the integral?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 9.373,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 24.373,
+        "duration_seconds": 1.591,
+        "text": "The previous approximation."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 26.964,
+        "duration_seconds": 6.01,
+        "text": "Does a local existence and uniqueness result automatically guarantee a solution for all time?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 32.975,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 47.975,
+        "duration_seconds": 7.69,
+        "text": "No. It guarantees a suitable interval near the initial point under its hypotheses, not unlimited continuation."
+      }
+    ]
+  }
+}

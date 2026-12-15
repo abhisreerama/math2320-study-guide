@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+Does ordinary Euler use the old point's slope or the new point's slope?
+
+[PAUSE: 15 seconds]
+
+The old point's slope.
+
+Why was the second slope one point one rather than one in the example?
+
+[PAUSE: 15 seconds]
+
+The approximate y value changed after the first step, and the rate depends on y.

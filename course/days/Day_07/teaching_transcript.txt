@@ -1,0 +1,13 @@
+Day seven. The first foundations checkpoint.
+
+Today tests the three gaps from your diagnostic: exponential derivatives, substitution, and checking solutions. The checkpoint should be attempted without looking at hints or worked answers. An answer corrected after a hint is useful progress, but it is not an independent pass.
+
+Choose the method from the structure. A variable in an exponential calls for the exponential rule with a chain-rule multiplier. An inside function paired with its derivative suggests substitution. A proposed differential-equation solution calls for differentiation and substitution, not a new solving method.
+
+Here is a way to diagnose an error. Suppose a student integrates x over x squared plus one and obtains the logarithm of x squared plus one. Differentiating that answer produces two x over the denominator, which is twice the integrand. The logarithm was the right idea, but the differential conversion lost a factor of one half. The repair is to write d u equals two x d x, and solve explicitly for x d x.
+
+Different errors need different repairs. Choosing the wrong rule is not the same as making an arithmetic slip. Record the first incorrect step, not simply that the whole problem was wrong.
+
+The core gate is three of four questions correct independently, including the exponential derivative and the substitution integral. Do those four first. The added problems are a separate practice bank and do not replace the gate. Use them for targeted repair or a fresh test after checking your work.
+
+There is no new technique today. Reliability with these foundations matters more than moving ahead while the same errors persist.

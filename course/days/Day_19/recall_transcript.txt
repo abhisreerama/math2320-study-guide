@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+What feature makes the characteristic-polynomial method appropriate in its current form?
+
+[PAUSE: 15 seconds]
+
+A homogeneous linear second-order equation with constant coefficients.
+
+Should you check an answer in the original equation or only in a transformed intermediate line?
+
+[PAUSE: 15 seconds]
+
+In the original equation, then in every supplied initial or boundary condition.

@@ -1,0 +1,250 @@
+{
+  "number": 19,
+  "id": "day-19",
+  "date": "2027-01-01",
+  "title": "Consolidation day: first-order repair and method selection",
+  "stage": "Review",
+  "zill": "Chapters 1-4 review; no new method",
+  "objective": "Resolve a missed first-order problem, then keep the second-order structure familiar.",
+  "concept": "Today protects your readiness goal. The main question is whether you can complete a separable or linear first-order initial-value problem without seeing the solution. If the second checkpoint exposed a weakness, that weakness is the desk assignment. The default questions are used only when the repair is already complete.\n\nBefore choosing a method, read the equation. Determine its order and whether it is linear. For a first-order equation, check whether variables separate or whether standard linear form is convenient. For the constant-coefficient homogeneous second-order equations you just met, construct the characteristic polynomial. These are choices based on structure, not on whichever formula was most recently studied.\n\nThe same verification routine crosses method boundaries. Substitute the proposed function and its required derivatives into the original equation. Then check the initial conditions. For a second-order initial-value problem, that often means a value and a derivative value at the same input. For a first-order problem, it usually means one value.\n\nUse the commute coach to contrast methods, not to perform long mental calculations. At the desk, solve from a blank page, compare with the worked answer only after an attempt, and write a one-line correction. A result that becomes correct after a hint should be marked repaired rather than independently mastered.\n\nThe later syllabus previews remain flexible. Replacing a preview with an essential repair is part of the plan, not falling behind. There is no benefit in recognizing the word Laplace while still missing the chain-rule multiplier in an exponential derivative.",
+  "rules": [
+    "\\text{Classify}\\ \\to\\ \\text{choose a method}\\ \\to\\ \\text{solve}\\ \\to\\ \\text{verify}"
+  ],
+  "example": {
+    "prompt": "Choose a method for $y'=xy$, $y'+2y=x$, and $y''+4y=0$.",
+    "steps": [
+      "$y'=xy$: separation is convenient.",
+      "$y'+2y=x$: use first-order linear form and an integrating factor.",
+      "$y''+4y=0$: use a characteristic polynomial."
+    ]
+  },
+  "spoken_example": "Think of three different structures. A product of x and y on the right side of a first-order rate equation allows separation. A first-order equation with y prime plus a coefficient times y suggests an integrating factor. A homogeneous second-order equation with constant coefficients suggests a characteristic polynomial. The point is not that each equation has exactly one possible method. The point is to choose a justified method and carry it through. If you cannot explain why a method applies, pause before filling the page with algebra.",
+  "checks": [
+    {
+      "question": "What feature makes the characteristic-polynomial method appropriate in its current form?",
+      "answer": "A homogeneous linear second-order equation with constant coefficients."
+    },
+    {
+      "question": "Should you check an answer in the original equation or only in a transformed intermediate line?",
+      "answer": "In the original equation, then in every supplied initial or boundary condition."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Solve $y'+y=2$, $y(0)=1$.",
+      "answer": "$y=2-e^{-x}$.",
+      "steps": [
+        "$\\mu=e^x$ gives $(e^xy)'=2e^x$.",
+        "$y=2+Ce^{-x}$ and $1=2+C$, so $C=-1$."
+      ],
+      "hint": "Use the integrating-factor workflow.",
+      "skill_id": "linear-first",
+      "estimated_minutes": 6,
+      "id": "D19-P01",
+      "group": "core"
+    },
+    {
+      "prompt": "Write the general solution of $y''-5y'+6y=0$.",
+      "answer": "$y=C_1e^{2x}+C_2e^{3x}$.",
+      "steps": [
+        "$r^2-5r+6=(r-2)(r-3)$.",
+        "Each distinct real root produces an exponential."
+      ],
+      "hint": "Your diagnostic already showed that you can factor this quadratic.",
+      "skill_id": "second-order",
+      "estimated_minutes": 3,
+      "id": "D19-P02",
+      "group": "core"
+    },
+    {
+      "id": "D19-X01",
+      "prompt": "Solve $y'=2x(y+1)$, $y(0)=0$.",
+      "answer": "$y=e^{x^2}-1$.",
+      "steps": [
+        "Separate to $dy/(y+1)=2x\\,dx$.",
+        "$\\ln|y+1|=x^2+C$, giving $y+1=Ke^{x^2}$.",
+        "The initial value gives $K=1$."
+      ],
+      "hint": "The equilibrium y=-1 does not meet the given initial value.",
+      "skill_id": "separable",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D19-X02",
+      "prompt": "Solve $y'-y=2$, $y(0)=0$.",
+      "answer": "$y=2e^x-2$.",
+      "steps": [
+        "Use $\\mu=e^{-x}$: $(e^{-x}y)\\prime=2e^{-x}$.",
+        "Integrate to $e^{-x}y=-2e^{-x}+C$.",
+        "$y=-2+Ce^x$ and $C=2$."
+      ],
+      "hint": "The coefficient p is negative one.",
+      "skill_id": "linear-ivp",
+      "estimated_minutes": 5,
+      "group": "additional"
+    },
+    {
+      "id": "D19-X03",
+      "prompt": "Find the general solution of $y''-4y'+3y=0$.",
+      "answer": "$y=C_1e^x+C_2e^{3x}$.",
+      "steps": [
+        "$r^2-4r+3=(r-1)(r-3)$.",
+        "Use one exponential for each distinct real root."
+      ],
+      "hint": "This equation is homogeneous with constant coefficients.",
+      "skill_id": "second-order-real",
+      "estimated_minutes": 4,
+      "group": "additional"
+    },
+    {
+      "id": "D19-X04",
+      "prompt": "Choose a standard method for $y'+xy=x^2$ and justify it without solving.",
+      "answer": "Use a first-order linear integrating factor, with $\\mu=e^{x^2/2}$.",
+      "steps": [
+        "The normalized equation has $p(x)=x$, $q(x)=x^2$.",
+        "$\\mu=e^{\\int xdx}=e^{x^2/2}$ makes the left side a product derivative."
+      ],
+      "hint": "Identify the normalized linear form.",
+      "skill_id": "method-selection",
+      "estimated_minutes": 4,
+      "group": "additional"
+    }
+  ],
+  "common_error": "Do not replace independent written repair with simply replaying an explanation.",
+  "repair": {
+    "prompt": "Solve $y'=2y$, $y(0)=1$.",
+    "answer": "$y=e^{2x}$.",
+    "action": "Redo the weaker Checkpoint 2 method; use Day 22 or Day 26 for a further repair if still needed."
+  },
+  "retrieval_from_days": [
+    18,
+    16
+  ],
+  "spaced_checks": [],
+  "teachback_prompts": [],
+  "prerequisite_day_ids": [
+    "day-15",
+    "day-18"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 15,
+      "task": "Complete and check the original P questions first. On checkpoints, work independently before revealing answers."
+    },
+    {
+      "minutes": 20,
+      "task": "Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota."
+    },
+    {
+      "minutes": 7,
+      "task": "Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.",
+    "assessed_problem_ids": [
+      "D19-P01",
+      "D19-P02"
+    ]
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 3,
+  "desk_minutes": 42,
+  "commute_plan": [
+    {
+      "task": "Listen to the revised explanation and worked example once."
+    },
+    {
+      "task": "Complete one two-question review, with 15 seconds to think before each answer."
+    },
+    {
+      "task": "Stop when the lesson ends. Do not replay automatically or fill the remainder with silence."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "availability": "generated",
+    "voice": "Kokoro-82M (af_bella)",
+    "timing_is_estimated": false,
+    "word_count_full": 318,
+    "pause_seconds_full": 30.0,
+    "estimated_seconds_full": 176.8,
+    "words_per_minute_assumption": 130,
+    "full_session": {
+      "path": "days/Day_19/audio/00_commute.mp3",
+      "duration_seconds": 174.783,
+      "estimated_duration_seconds": 176.8,
+      "title": "Full condensed lesson",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "teaching": {
+      "path": "days/Day_19/audio/01_teaching.mp3",
+      "duration_seconds": 118.04,
+      "estimated_duration_seconds": 120.9,
+      "title": "Teaching only",
+      "includes_reflection_pauses": false,
+      "generated": true
+    },
+    "recall": {
+      "path": "days/Day_19/audio/02_recall.mp3",
+      "duration_seconds": 55.743,
+      "estimated_duration_seconds": 55.8,
+      "title": "Review only",
+      "includes_reflection_pauses": true,
+      "generated": true
+    },
+    "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+    "spoken_seconds_full": 138.23,
+    "review_start_seconds": 119.04
+  },
+  "folder": "days/Day_19",
+  "assets": {
+    "lesson": "days/Day_19/lesson.md",
+    "practice": "days/Day_19/practice.md",
+    "solutions": "days/Day_19/solutions.md",
+    "repair": "days/Day_19/repair.md",
+    "calendar": "days/Day_19/calendar.ics",
+    "calendar_text": "days/Day_19/calendar.txt",
+    "transcript": "days/Day_19/commute_transcript.txt",
+    "audio_segments": "days/Day_19/audio_segments.json",
+    "teaching_transcript": "days/Day_19/teaching_transcript.txt",
+    "recall_transcript": "days/Day_19/recall_transcript.txt",
+    "additional_practice": "days/Day_19/additional_practice.md",
+    "additional_solutions": "days/Day_19/additional_solutions.md",
+    "core_practice": "days/Day_19/core_practice.md",
+    "core_solutions": "days/Day_19/core_solutions.md"
+  },
+  "core_problem_ids": [
+    "D19-P01",
+    "D19-P02"
+  ],
+  "additional_problem_ids": [
+    "D19-X01",
+    "D19-X02",
+    "D19-X03",
+    "D19-X04"
+  ],
+  "teaching_transcript": "Day nineteen. Method-selection consolidation.\n\nToday is for choosing and checking methods, not collecting another formula. Before doing algebra, identify the order, linearity, and structure of the equation.\n\nA first-order equation whose right side factors into separate x and y pieces suggests separation. A first-order linear equation, normalized so the coefficient of y prime is one, suggests an integrating factor. A homogeneous second-order linear equation with constant coefficients suggests a characteristic polynomial.\n\nFor example, y prime equals x y is separable. Y prime plus y equals two is linear and can also be separated. Y double prime minus five y prime plus six y equals zero belongs to the characteristic-root method. More than one method may work for a particular equation; the goal is a justified choice, not an exclusive label.\n\nA reliable check is independent of your solving method. Substitute the proposed function and its derivatives into the original equation, then check all supplied conditions. Do not verify against an intermediate equation that may already contain your mistake.\n\nAt the desk, begin with one earlier problem that was not independently correct. Solve it from a blank page and describe the first step in words. Use the original assignment and added practice only after addressing that priority. A difficult first-order problem is a more valuable repair target than rushing into later previews while its prerequisites remain uncertain.\n\nKeep the mistake record specific. For example, write that you used the unnormalized coefficient in the integrating factor, rather than saying you are bad at linear equations. A precise diagnosis gives you a precise next action.",
+  "audio_review": [
+    {
+      "question": "What feature makes the characteristic-polynomial method appropriate in its current form?",
+      "answer": "A homogeneous linear second-order equation with constant coefficients."
+    },
+    {
+      "question": "Should you check an answer in the original equation or only in a transformed intermediate line?",
+      "answer": "In the original equation, then in every supplied initial or boundary condition."
+    }
+  ],
+  "schema_version": "3.0",
+  "core_desk_minutes": 15,
+  "additional_desk_minutes": 27
+}

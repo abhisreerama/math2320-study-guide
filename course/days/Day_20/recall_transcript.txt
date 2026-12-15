@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+What supplies the second independent function for a repeated root?
+
+[PAUSE: 15 seconds]
+
+Multiply the exponential by x.
+
+For roots negative two plus or minus three i, what determines the decay envelope?
+
+[PAUSE: 15 seconds]
+
+The real part, negative two. The envelope is e to the negative two x.

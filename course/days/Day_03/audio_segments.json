@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-03",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 307,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 171.7,
+    "actual_seconds": 163.094,
+    "spoken_seconds": 126.544
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day three. Products, trigonometry, and second derivatives."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "When two functions of x are multiplied, either factor can change. The product rule includes both contributions: differentiate the first and keep the second, then keep the first and differentiate the second. Add those terms. Multiplying the two derivatives together is not the product rule."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For x times e to the two x, differentiating the first factor gives e to the two x. Differentiating the second factor gives two x times e to the two x. Add them. You may factor out the exponential, but the unfactored sum is already a correct derivative."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a quotient, the rule is denominator times derivative of numerator, minus numerator times derivative of denominator, all over the denominator squared. The order in the subtraction matters. The denominator must be nonzero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The trigonometric derivatives you need most often are: sine becomes cosine; cosine becomes negative sine. These formulas assume angles are measured in radians. A changing argument also needs the chain rule. Thus cosine of three t has derivative negative three sine of three t."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A second derivative means differentiate again, not square the first derivative. Differentiating negative three sine of three t gives negative nine cosine of three t. One factor of three came from each differentiation. That relationship will later explain why sine and cosine solve oscillation equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, keep your first derivative on its own line before finding the second. It helps prevent lost minus signs and missing inner derivatives."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "When differentiating a product, do you multiply the two derivatives or add two contributions?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Add two contributions: first derivative times second, plus first times second derivative."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What is the second derivative of sine of two t?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Negative four sine of two t. The first derivative is two cosine of two t."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day three. Products, trigonometry, and second derivatives."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "When two functions of x are multiplied, either factor can change. The product rule includes both contributions: differentiate the first and keep the second, then keep the first and differentiate the second. Add those terms. Multiplying the two derivatives together is not the product rule."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For x times e to the two x, differentiating the first factor gives e to the two x. Differentiating the second factor gives two x times e to the two x. Add them. You may factor out the exponential, but the unfactored sum is already a correct derivative."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For a quotient, the rule is denominator times derivative of numerator, minus numerator times derivative of denominator, all over the denominator squared. The order in the subtraction matters. The denominator must be nonzero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "The trigonometric derivatives you need most often are: sine becomes cosine; cosine becomes negative sine. These formulas assume angles are measured in radians. A changing argument also needs the chain rule. Thus cosine of three t has derivative negative three sine of three t."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A second derivative means differentiate again, not square the first derivative. Differentiating negative three sine of three t gives negative nine cosine of three t. One factor of three came from each differentiation. That relationship will later explain why sine and cosine solve oscillation equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "At the desk, keep your first derivative on its own line before finding the second. It helps prevent lost minus signs and missing inner derivatives."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "When differentiating a product, do you multiply the two derivatives or add two contributions?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Add two contributions: first derivative times second, plus first times second derivative."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "What is the second derivative of sine of two t?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Negative four sine of two t. The first derivative is two cosine of two t."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 108.349,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.64,
+        "text": "Day three. Products, trigonometry, and second derivatives."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.29,
+        "duration_seconds": 18.616,
+        "text": "When two functions of x are multiplied, either factor can change. The product rule includes both contributions: differentiate the first and keep the second, then keep the first and differentiate the second. Add those terms. Multiplying the two derivatives together is not the product rule."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 23.556,
+        "duration_seconds": 16.645,
+        "text": "For x times e to the two x, differentiating the first factor gives e to the two x. Differentiating the second factor gives two x times e to the two x. Add them. You may factor out the exponential, but the unfactored sum is already a correct derivative."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 40.851,
+        "duration_seconds": 15.468,
+        "text": "For a quotient, the rule is denominator times derivative of numerator, minus numerator times derivative of denominator, all over the denominator squared. The order in the subtraction matters. The denominator must be nonzero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 56.969,
+        "duration_seconds": 19.684,
+        "text": "The trigonometric derivatives you need most often are: sine becomes cosine; cosine becomes negative sine. These formulas assume angles are measured in radians. A changing argument also needs the chain rule. Thus cosine of three t has derivative negative three sine of three t."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 77.303,
+        "duration_seconds": 20.444,
+        "text": "A second derivative means differentiate again, not square the first derivative. Differentiating negative three sine of three t gives negative nine cosine of three t. One factor of three came from each differentiation. That relationship will later explain why sine and cosine solve oscillation equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 98.397,
+        "duration_seconds": 8.952,
+        "text": "At the desk, keep your first derivative on its own line before finding the second. It helps prevent lost minus signs and missing inner derivatives."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 108.349,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 112.754,
+        "duration_seconds": 5.819,
+        "text": "When differentiating a product, do you multiply the two derivatives or add two contributions?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 118.573,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 133.573,
+        "duration_seconds": 5.751,
+        "text": "Add two contributions: first derivative times second, plus first times second derivative."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 140.324,
+        "duration_seconds": 2.554,
+        "text": "What is the second derivative of sine of two t?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 142.878,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 157.878,
+        "duration_seconds": 5.216,
+        "text": "Negative four sine of two t. The first derivative is two cosine of two t."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.64,
+        "text": "Day three. Products, trigonometry, and second derivatives."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 4.29,
+        "duration_seconds": 18.616,
+        "text": "When two functions of x are multiplied, either factor can change. The product rule includes both contributions: differentiate the first and keep the second, then keep the first and differentiate the second. Add those terms. Multiplying the two derivatives together is not the product rule."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 23.556,
+        "duration_seconds": 16.645,
+        "text": "For x times e to the two x, differentiating the first factor gives e to the two x. Differentiating the second factor gives two x times e to the two x. Add them. You may factor out the exponential, but the unfactored sum is already a correct derivative."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 40.851,
+        "duration_seconds": 15.468,
+        "text": "For a quotient, the rule is denominator times derivative of numerator, minus numerator times derivative of denominator, all over the denominator squared. The order in the subtraction matters. The denominator must be nonzero."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 56.969,
+        "duration_seconds": 19.684,
+        "text": "The trigonometric derivatives you need most often are: sine becomes cosine; cosine becomes negative sine. These formulas assume angles are measured in radians. A changing argument also needs the chain rule. Thus cosine of three t has derivative negative three sine of three t."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 77.303,
+        "duration_seconds": 20.444,
+        "text": "A second derivative means differentiate again, not square the first derivative. Differentiating negative three sine of three t gives negative nine cosine of three t. One factor of three came from each differentiation. That relationship will later explain why sine and cosine solve oscillation equations."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 98.397,
+        "duration_seconds": 8.952,
+        "text": "At the desk, keep your first derivative on its own line before finding the second. It helps prevent lost minus signs and missing inner derivatives."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 5.819,
+        "text": "When differentiating a product, do you multiply the two derivatives or add two contributions?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 10.223,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 25.223,
+        "duration_seconds": 5.751,
+        "text": "Add two contributions: first derivative times second, plus first times second derivative."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 31.974,
+        "duration_seconds": 2.554,
+        "text": "What is the second derivative of sine of two t?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 34.529,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 49.529,
+        "duration_seconds": 5.216,
+        "text": "Negative four sine of two t. The first derivative is two cosine of two t."
+      }
+    ]
+  }
+}

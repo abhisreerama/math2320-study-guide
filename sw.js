@@ -1,5 +1,5 @@
-const APP_CACHE = 'math2320-guide-v3';
-const AUDIO_CACHE = 'math2320-audio-v2';
+const APP_CACHE = 'math2320-guide-v4';
+const AUDIO_CACHE = 'math2320-audio-v3';
 
 const APP_SHELL = [
   './',
@@ -10,7 +10,7 @@ const APP_SHELL = [
   './app.js',
   './manifest.webmanifest',
   './icons/icon.svg',
-  './Math_2320_45min_App_Ready/app_data.js',
+  './course/app_data.js',
 ];
 
 self.addEventListener('install', (event) => {

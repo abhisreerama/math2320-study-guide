@@ -1,0 +1,365 @@
+{
+  "schema_version": "3.0",
+  "day_id": "day-15",
+  "timing_mode": "ordered_segments_no_absolute_timestamps",
+  "pause_policy": "Every explicit thinking pause is exactly 15 seconds. Do not synthesize pause-marker text as speech.",
+  "playback_policy": "Use the full lesson OR teaching followed by recall. The split files are components of the full lesson, not extra content.",
+  "estimates": {
+    "word_count": 317,
+    "words_per_minute": 130,
+    "pause_seconds": 30,
+    "full_seconds": 176.3,
+    "actual_seconds": 168.572,
+    "spoken_seconds": 132.022
+  },
+  "tracks": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day fifteen. First-order checkpoint and cooling."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "You now have two main first-order methods. Separation moves y-dependent and x-dependent factors to opposite sides. An integrating factor converts a normalized linear equation into a product derivative. Some equations fit both descriptions; choose a method you can justify and carry out clearly."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A useful application is cooling toward a constant surrounding temperature. The rate is negative k times the difference between the object and its surroundings, where k is positive. Above the surrounding temperature the object cools; below it the same model predicts warming."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Call the surrounding temperature twenty degrees. If the object starts at eighty degrees, its initial excess temperature is sixty degrees. The solution is twenty plus sixty times e to the negative k t. The first term sets the equilibrium; the exponential describes the remaining difference."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Check the starting point: at time zero the exponential is one, so twenty plus sixty gives eighty. Using eighty as the exponential coefficient would give the wrong initial temperature. Check the sign as well: with a positive excess and positive k, the initial rate is negative."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For the desk checkpoint, attempt the separable and linear initial-value problems independently before revealing any help. They are the core gate. The cooling question tests whether you can connect a formula with its meaning. The added set provides more practice after the checkpoint, not substitute credit for a missed core skill."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For each wrong answer, record whether the error was method choice, integration, the constant, or interpretation. Use the expanded desk time for that repair before advancing into optional previews."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "In a cooling formula, does the exponential coefficient equal the initial temperature or the initial excess above the surroundings?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The initial excess above the surroundings."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Can the same first-order equation be both separable and linear?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Yes. These categories overlap, and either justified method can be used."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Day fifteen. First-order checkpoint and cooling."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "You now have two main first-order methods. Separation moves y-dependent and x-dependent factors to opposite sides. An integrating factor converts a normalized linear equation into a product derivative. Some equations fit both descriptions; choose a method you can justify and carry out clearly."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "A useful application is cooling toward a constant surrounding temperature. The rate is negative k times the difference between the object and its surroundings, where k is positive. Above the surrounding temperature the object cools; below it the same model predicts warming."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Call the surrounding temperature twenty degrees. If the object starts at eighty degrees, its initial excess temperature is sixty degrees. The solution is twenty plus sixty times e to the negative k t. The first term sets the equilibrium; the exponential describes the remaining difference."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "Check the starting point: at time zero the exponential is one, so twenty plus sixty gives eighty. Using eighty as the exponential coefficient would give the wrong initial temperature. Check the sign as well: with a positive excess and positive k, the initial rate is negative."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For the desk checkpoint, attempt the separable and linear initial-value problems independently before revealing any help. They are the core gate. The cooling question tests whether you can connect a formula with its meaning. The added set provides more practice after the checkpoint, not substitute credit for a missed core skill."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "text": "For each wrong answer, record whether the error was method choice, integration, the constant, or interpretation. Use the expanded desk time for that repair before advancing into optional previews."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "In a cooling formula, does the exponential coefficient equal the initial temperature or the initial excess above the surroundings?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "The initial excess above the surroundings."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "text": "Can the same first-order equation be both separable and linear?"
+      },
+      {
+        "type": "pause",
+        "seconds": 15
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "text": "Yes. These categories overlap, and either justified method can be used."
+      }
+    ]
+  },
+  "voice": "Kokoro-82M (af_bella)",
+  "review_start_seconds": 114.449,
+  "timeline": {
+    "full_session": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.862,
+        "text": "Day fifteen. First-order checkpoint and cooling."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.512,
+        "duration_seconds": 19.68,
+        "text": "You now have two main first-order methods. Separation moves y-dependent and x-dependent factors to opposite sides. An integrating factor converts a normalized linear equation into a product derivative. Some equations fit both descriptions; choose a method you can justify and carry out clearly."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 23.842,
+        "duration_seconds": 17.389,
+        "text": "A useful application is cooling toward a constant surrounding temperature. The rate is negative k times the difference between the object and its surroundings, where k is positive. Above the surrounding temperature the object cools; below it the same model predicts warming."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 41.881,
+        "duration_seconds": 18.706,
+        "text": "Call the surrounding temperature twenty degrees. If the object starts at eighty degrees, its initial excess temperature is sixty degrees. The solution is twenty plus sixty times e to the negative k t. The first term sets the equilibrium; the exponential describes the remaining difference."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 61.237,
+        "duration_seconds": 17.891,
+        "text": "Check the starting point: at time zero the exponential is one, so twenty plus sixty gives eighty. Using eighty as the exponential coefficient would give the wrong initial temperature. Check the sign as well: with a positive excess and positive k, the initial rate is negative."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 79.777,
+        "duration_seconds": 19.723,
+        "text": "For the desk checkpoint, attempt the separable and linear initial-value problems independently before revealing any help. They are the core gate. The cooling question tests whether you can connect a formula with its meaning. The added set provides more practice after the checkpoint, not substitute credit for a missed core skill."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 100.151,
+        "duration_seconds": 13.298,
+        "text": "For each wrong answer, record whether the error was method choice, integration, the constant, or interpretation. Use the expanded desk time for that repair before advancing into optional previews."
+      },
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 114.449,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 118.854,
+        "duration_seconds": 7.943,
+        "text": "In a cooling formula, does the exponential coefficient equal the initial temperature or the initial excess above the surroundings?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 126.797,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 141.797,
+        "duration_seconds": 2.28,
+        "text": "The initial excess above the surroundings."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 145.077,
+        "duration_seconds": 3.732,
+        "text": "Can the same first-order equation be both separable and linear?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 148.809,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 163.809,
+        "duration_seconds": 4.762,
+        "text": "Yes. These categories overlap, and either justified method can be used."
+      }
+    ],
+    "teaching": [
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 0.0,
+        "duration_seconds": 2.862,
+        "text": "Day fifteen. First-order checkpoint and cooling."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 3.512,
+        "duration_seconds": 19.68,
+        "text": "You now have two main first-order methods. Separation moves y-dependent and x-dependent factors to opposite sides. An integrating factor converts a normalized linear equation into a product derivative. Some equations fit both descriptions; choose a method you can justify and carry out clearly."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 23.842,
+        "duration_seconds": 17.389,
+        "text": "A useful application is cooling toward a constant surrounding temperature. The rate is negative k times the difference between the object and its surroundings, where k is positive. Above the surrounding temperature the object cools; below it the same model predicts warming."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 41.881,
+        "duration_seconds": 18.706,
+        "text": "Call the surrounding temperature twenty degrees. If the object starts at eighty degrees, its initial excess temperature is sixty degrees. The solution is twenty plus sixty times e to the negative k t. The first term sets the equilibrium; the exponential describes the remaining difference."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 61.237,
+        "duration_seconds": 17.891,
+        "text": "Check the starting point: at time zero the exponential is one, so twenty plus sixty gives eighty. Using eighty as the exponential coefficient would give the wrong initial temperature. Check the sign as well: with a positive excess and positive k, the initial rate is negative."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 79.777,
+        "duration_seconds": 19.723,
+        "text": "For the desk checkpoint, attempt the separable and linear initial-value problems independently before revealing any help. They are the core gate. The cooling question tests whether you can connect a formula with its meaning. The added set provides more practice after the checkpoint, not substitute credit for a missed core skill."
+      },
+      {
+        "type": "speech",
+        "role": "teaching",
+        "start_seconds": 100.151,
+        "duration_seconds": 13.298,
+        "text": "For each wrong answer, record whether the error was method choice, integration, the constant, or interpretation. Use the expanded desk time for that repair before advancing into optional previews."
+      }
+    ],
+    "recall": [
+      {
+        "type": "speech",
+        "role": "review_intro",
+        "start_seconds": 0.0,
+        "duration_seconds": 3.755,
+        "text": "Brief review. Answer each question before hearing the response."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 4.405,
+        "duration_seconds": 7.943,
+        "text": "In a cooling formula, does the exponential coefficient equal the initial temperature or the initial excess above the surroundings?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 12.348,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 1 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 27.348,
+        "duration_seconds": 2.28,
+        "text": "The initial excess above the surroundings."
+      },
+      {
+        "type": "speech",
+        "role": "review_question",
+        "start_seconds": 30.628,
+        "duration_seconds": 3.732,
+        "text": "Can the same first-order equation be both separable and linear?"
+      },
+      {
+        "type": "pause",
+        "role": "thinking_pause",
+        "start_seconds": 34.36,
+        "duration_seconds": 15.0,
+        "prompt_label": "Thinking pause 2 (15s)"
+      },
+      {
+        "type": "speech",
+        "role": "review_answer",
+        "start_seconds": 49.36,
+        "duration_seconds": 4.762,
+        "text": "Yes. These categories overlap, and either justified method can be used."
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+DAY 04 | 2026-12-17 | CONDENSED LISTENING
+Substitution and logarithmic integrals
+GOAL: Recognize the derivative-over-function pattern and carry out a substitution.
+
+Budget: 3 minutes (estimated, not padded). Actual voice runtime may differ.
+One explanation and worked example; one brief two-question review. Every explicit pause is 15 seconds. No repeat loops.
+
+Full script: days/Day_04/commute_transcript.txt
+Generation segments: days/Day_04/audio_segments.json
+Expected generated audio: days/Day_04/audio/00_commute.mp3
+No audio is included. Use the full lesson OR teaching plus recall, not all three.
+
+REVIEW:
+If u is x squared plus four, how does x times d x relate to d u?
+What is the antiderivative of one over u?
+
+Queue while parked. Skip recall when driving needs your attention.
+No reading, writing, or screen interaction while driving.
+Local viewer: START_HERE.html#day-04
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+============================================================
+
+DAY 04 | 2026-12-17 | DESK 42 MINUTES
+Substitution and logarithmic integrals
+GOAL: Recognize the derivative-over-function pattern and carry out a substitution.
+
+15 min: Complete and check the original P questions first. On checkpoints, work independently before revealing answers.
+20 min: Attempt the four added X questions in order, or use this block to repair a missed core skill. Treat the set as a bank, not a quota.
+7 min: Check added solutions, correct the first wrong step, and retry one missed step without looking. Stop at the daily cap.
+
+CORE QUESTIONS (P):
+D04-P01: Evaluate integral  2x/(x^2+9) dx.
+D04-P02: Evaluate integral  x/(x^2+4) dx.
+
+ADDED QUESTION BANK (X):
+D04-X01: Evaluate integral  6x/(3x^2+5) dx.
+D04-X02: Evaluate integral  3x/(x^2+4) dx.
+D04-X03: Evaluate integral  1/(2x-3) dx on an interval not crossing x=3/2.
+D04-X04: Evaluate integral  2x/(x^2+1)^2 dx.
+
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors. Additional X problems do not count toward the core gate.
+
+Questions: days/Day_04/practice.md
+Answers with steps: days/Day_04/solutions.md
+Local viewer: START_HERE.html#day-04
+Stop at the cap; do not force every question. Repair a core gap before optional preview work.
+The listening and desk budgets sum to 45 minutes. Adjust to your actual generated audio length.

@@ -1,0 +1,13 @@
+Brief review. Answer each question before hearing the response.
+
+Why check constant solutions before dividing by a y-dependent factor?
+
+[PAUSE: 15 seconds]
+
+Division could discard a solution for which that factor is zero.
+
+In y equal to C times e to the three x, which constant fixes the starting value at x equal to zero?
+
+[PAUSE: 15 seconds]
+
+C does, because the exponential equals one at zero.
