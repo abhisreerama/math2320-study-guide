@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 22.585,
+      "text": "Day 25. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 22.585,
+      "duration_seconds": 20.018,
+      "text": "A Laplace transform converts a function of time into a function of a new variable, usually called s. It is defined by integrating the time function multiplied by an exponential weighting factor over nonnegative time. The infinite upper limit makes this an improper integral, which must be interpreted as a limit."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 42.603,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 43.603,
+      "duration_seconds": 20.997,
+      "text": "For a decaying exponential, integrate to a finite upper limit first, then take that limit to infinity. Whether the exponential decays after weighting depends on s. The transform of e to the a t is one over s minus a when s is greater than a. The denominator and the convergence restriction both come from the weighted integral."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 64.601,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 65.601,
+      "duration_seconds": 20.875,
+      "text": "Three basic transform pairs are enough for this preview: the constant one becomes one over s; time t becomes one over s squared; and e to the a t becomes one over s minus a. The transform is linear, so constants and sums can be handled term by term when the transforms exist on a common domain."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 86.476,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 87.476,
+      "duration_seconds": 21.454,
+      "text": "The power of the method appears when transforming derivatives. A first derivative becomes s times the transform of the original function minus its initial value. Thus a differential equation becomes an algebraic equation in the transformed unknown. The initial condition is built into the algebra rather than applied only at the very end."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 108.929,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 109.929,
+      "duration_seconds": 17.679,
+      "text": "Do not treat s as time or assume the transform is simply the original function with its variable renamed. It is a different function created by an integral. Today learn the dictionary and the initial-value term; tomorrow will use them in a complete short example."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 127.608,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 128.608,
+      "duration_seconds": 35.461,
+      "text": "Worked example. The exponential weighting is e to the negative s t. Multiplying it by e to the two t combines the exponents into negative quantity s minus two, times t. That weighted exponential decays only when s is greater than two. Integrating the decay over all nonnegative time yields one over s minus two. This explains both the transform formula and its domain. A table gives the same result quickly, but the integral tells you why the denominator has a minus sign and why a convergence condition is part of the statement."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 164.069,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 168.906,
+      "duration_seconds": 68.205,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 237.111,
+      "duration_seconds": 45.153,
+      "text": "Compare your explanation with this second pass. For a decaying exponential, integrate to a finite upper limit first, then take that limit to infinity. Whether the exponential decays after weighting depends on s. The transform of e to the a t is one over s minus a when s is greater than a. The denominator and the convergence restriction both come from the weighted integral. Three basic transform pairs are enough for this preview: the constant one becomes one over s; time t becomes one over s squared; and e to the a t becomes one over s minus a. The transform is linear, so constants and sums can be handled term by term when the transforms exist on a common domain."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 282.264,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 286.339,
+      "duration_seconds": 68.205,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 354.544,
+      "duration_seconds": 40.545,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. The exponential weighting is e to the negative s t. Multiplying it by e to the two t combines the exponents into negative quantity s minus two, times t. That weighted exponential decays only when s is greater than two. Integrating the decay over all nonnegative time yields one over s minus two. This explains both the transform formula and its domain. A table gives the same result quickly, but the integral tells you why the denominator has a minus sign and why a convergence condition is part of the statement."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 395.089,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 397.714,
+      "duration_seconds": 68.205,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 465.919,
+      "duration_seconds": 10.563,
+      "text": "The error to avoid is this. The transform of y prime is sY minus the initial value, not simply sY. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 476.482,
+      "duration_seconds": 68.205,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 544.687,
+      "duration_seconds": 4.907,
+      "text": "One more check. What makes the Laplace definition an improper integral?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 549.595,
+      "duration_seconds": 68.205,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 617.8,
+      "duration_seconds": 6.403,
+      "text": "Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 624.203,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 631.436,
+      "duration_seconds": 68.205,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 699.641,
+      "duration_seconds": 20.359,
+      "text": "Do not treat s as time or assume the transform is simply the original function with its variable renamed. It is a different function created by an integral. Today learn the dictionary and the initial-value term; tomorrow will use them in a complete short example. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 5.025,
+      "text": "Question 1. What makes the Laplace definition an improper integral?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 735.225,
+      "duration_seconds": 38.736,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 773.961,
+      "duration_seconds": 6.403,
+      "text": "Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 780.365,
+      "duration_seconds": 4.096,
+      "text": "Question 2. Is s simply another name for time?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 784.461,
+      "duration_seconds": 38.736,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 823.197,
+      "duration_seconds": 3.327,
+      "text": "No. It is the new transform variable."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 826.524,
+      "duration_seconds": 6.179,
+      "text": "Question 3. What information accompanies s times Y when transforming y prime?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 832.703,
+      "duration_seconds": 38.736,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 871.44,
+      "duration_seconds": 3.072,
+      "text": "Subtract the initial value y of zero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 874.512,
+      "duration_seconds": 4.139,
+      "text": "Question 4. Why include a convergence restriction?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 878.651,
+      "duration_seconds": 38.736,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 917.388,
+      "duration_seconds": 7.744,
+      "text": "The weighted integral may converge only for part of the s domain; the formula is not valid as that integral everywhere."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 925.132,
+      "duration_seconds": 4.964,
+      "text": "Question 5. What must be aligned before comparing two series?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 930.096,
+      "duration_seconds": 38.736,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 968.832,
+      "duration_seconds": 3.076,
+      "text": "Equal powers of the independent variable."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 971.908,
+      "duration_seconds": 4.574,
+      "text": "Question 6. Where do the arbitrary constants belong?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 976.481,
+      "duration_seconds": 38.736,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1015.218,
+      "duration_seconds": 3.103,
+      "text": "In the homogeneous part of the general solution."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.321,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.423,
+      "duration_seconds": 4.898,
+      "text": "Recall 1. What makes the Laplace definition an improper integral?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1029.32,
+      "duration_seconds": 38.736,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1068.057,
+      "duration_seconds": 3.937,
+      "text": "Recall 2. Is s simply another name for time?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1071.994,
+      "duration_seconds": 38.736,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1110.731,
+      "duration_seconds": 6.031,
+      "text": "Recall 3. What information accompanies s times Y when transforming y prime?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1116.761,
+      "duration_seconds": 38.736,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1155.498,
+      "duration_seconds": 3.979,
+      "text": "Recall 4. Why include a convergence restriction?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1159.477,
+      "duration_seconds": 38.736,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1198.214,
+      "duration_seconds": 4.805,
+      "text": "Recall 5. What must be aligned before comparing two series?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1203.018,
+      "duration_seconds": 38.736,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1241.755,
+      "duration_seconds": 4.415,
+      "text": "Recall 6. Where do the arbitrary constants belong?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1246.169,
+      "duration_seconds": 38.736,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1284.906,
+      "duration_seconds": 28.053,
+      "text": "Review summary. Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals. No. It is the new transform variable. Subtract the initial value y of zero. The weighted integral may converge only for part of the s domain; the formula is not valid as that integral everywhere. Equal powers of the independent variable. In the homogeneous part of the general solution."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 6.551,
+      "text": "Explain the main idea of laplace transforms and improper integrals without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1340.021,
+      "duration_seconds": 63.713,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1403.734,
+      "duration_seconds": 22.042,
+      "text": "Compare with this reminder. A Laplace transform converts a function of time into a function of a new variable, usually called s. It is defined by integrating the time function multiplied by an exponential weighting factor over nonnegative time. The infinite upper limit makes this an improper integral, which must be interpreted as a limit."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1425.776,
+      "duration_seconds": 7.823,
+      "text": "Explain why this common error is wrong: The transform of y prime is sY minus the initial value, not simply sY."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1433.599,
+      "duration_seconds": 63.713,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1497.312,
+      "duration_seconds": 10.683,
+      "text": "Compare with this reminder. The transform of y prime is sY minus the initial value, not simply sY. No. It is the new transform variable."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1507.995,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1514.087,
+      "duration_seconds": 63.713,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1577.799,
+      "duration_seconds": 19.702,
+      "text": "Compare with this reminder. Do not treat s as time or assume the transform is simply the original function with its variable renamed. It is a different function created by an integral. Today learn the dictionary and the initial-value term; tomorrow will use them in a complete short example."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1597.501,
+      "duration_seconds": 39.251,
+      "text": "Review the central example one last time, concentrating on the sequence. The exponential weighting is e to the negative s t. Multiplying it by e to the two t combines the exponents into negative quantity s minus two, times t. That weighted exponential decays only when s is greater than two. Integrating the decay over all nonnegative time yields one over s minus two. This explains both the transform formula and its domain. A table gives the same result quickly, but the integral tells you why the denominator has a minus sign and why a convergence condition is part of the statement."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1636.752,
+      "duration_seconds": 9.111,
+      "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1645.862,
+      "duration_seconds": 63.713,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1709.575,
+      "duration_seconds": 4.846,
+      "text": "Final spaced review. Where do the arbitrary constants belong?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1714.422,
+      "duration_seconds": 63.713,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1778.135,
+      "duration_seconds": 3.103,
+      "text": "In the homogeneous part of the general solution."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1781.238,
+      "duration_seconds": 18.762,
+      "text": "Session close. Understand the transform as a weighted improper integral and use three basic pairs. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

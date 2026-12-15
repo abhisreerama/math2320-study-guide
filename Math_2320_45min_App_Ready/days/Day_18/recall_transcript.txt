@@ -1,0 +1,55 @@
+[00:00] Day 18. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
+
+[00:13] Question 1. Why try an exponential in a constant-coefficient equation?
+
+[00:18] [Intentional thinking pause: 12 seconds]
+
+[00:30] Compare with this answer. Its derivatives remain multiples of the same exponential, so substitution reduces the problem to algebra.
+
+[00:39] [Short pause]
+
+[00:40] Question 2. What does each distinct real characteristic root produce?
+
+[00:46] [Intentional thinking pause: 12 seconds]
+
+[00:58] Compare with this answer. An exponential solution with that root in the exponent.
+
+[01:03] [Short pause]
+
+[01:04] Question 3. Why are two conditions needed in the second-order case?
+
+[01:09] [Intentional thinking pause: 12 seconds]
+
+[01:21] Compare with this answer. The general solution contains two independent constants.
+
+[01:27] [Short pause]
+
+[01:28] Question 4. What does i squared equal?
+
+[01:32] [Intentional thinking pause: 12 seconds]
+
+[01:44] Compare with this answer. Negative one. Complex roots with conjugate imaginary parts will produce a real sine-cosine basis.
+
+[01:53] [Short pause]
+
+[01:54] Question 5. Which point supplies the slope for a forward Euler step?
+
+[01:59] [Intentional thinking pause: 12 seconds]
+
+[02:11] Compare with this answer. The current point, using both the current x and the current approximate y.
+
+[02:18] [Short pause]
+
+[02:19] Question 6. Can an equation be both separable and linear?
+
+[02:24] [Intentional thinking pause: 12 seconds]
+
+[02:36] Compare with this answer. Yes. The categories can overlap; choose a method that is efficient and reliable.
+
+[02:44] [Short pause]
+
+[02:45] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+
+[02:53] [Intentional thinking pause: 20 seconds]
+
+[03:13] Final reminder. Do not use the condition on y prime directly in the formula for y; differentiate first. Listening alone is not completion; the written work tests whether the idea is usable.

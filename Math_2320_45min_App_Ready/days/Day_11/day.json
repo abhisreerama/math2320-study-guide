@@ -1,0 +1,177 @@
+{
+  "number": 11,
+  "id": "day-11",
+  "date": "2026-12-24",
+  "title": "Separable equations: domains and equilibrium solutions",
+  "stage": "Head start",
+  "zill": "Chapter 2, separable and qualitative methods",
+  "objective": "Keep lost equilibria and identify the solution interval containing the initial point.",
+  "concept": "Separation still works when the time-dependent factor is not constant. For example, a rate equal to x times y produces a logarithm on the y side and an integral of x on the other side. The final exponential has a quadratic exponent. Your chain-rule work is exactly what is needed to verify it.\n\nThe solution interval matters. A formula with a denominator that becomes zero cannot define a solution through that point. When an initial condition is given, choose a connected interval containing the initial input and avoiding the singularity. An algebraic expression may make sense again on the other side, but that is not the same connected initial-value solution.\n\nA simple example is a rate equal to y squared with initial value one at zero. Separation gives negative one over y equal to x plus a constant. Solving produces one divided by one minus x, which blows up at x equal to one. The solution exists on the maximal interval extending from negative infinity to one, not on all real inputs.\n\nEquilibria are constant solutions. To find them for an autonomous equation, set the right side equal to zero and solve for the constant value. For y times one minus y, the equilibria are zero and one. You do not need the entire logistic solution to identify those stationary possibilities.\n\nThese checks guard against a common misconception: solving the algebra is not the whole task. The proposed function must be differentiable where it is used, must satisfy the equation, and must live on an interval compatible with its starting condition. Domain restrictions are part of the answer.",
+  "rules": [
+    "y'=xy\\ \\Longrightarrow\\ y=Ce^{x^2/2}",
+    "y'=h(y),\\qquad h(y_*)=0\\ \\Longrightarrow\\ y=y_*"
+  ],
+  "example": {
+    "prompt": "Solve $y'=y^2$, $y(0)=1$, and give its maximal interval.",
+    "steps": [
+      "For nonzero $y$, integrate $y^{-2}dy=dx$ to get $-1/y=x+C$.",
+      "At $x=0$, $y=1$, so $C=-1$ and $y=1/(1-x)$.",
+      "The maximal interval containing $0$ is $(-\\infty,1)$. The separate equilibrium $y=0$ does not meet the initial value."
+    ]
+  },
+  "spoken_example": "For y prime equal to y squared, a constant zero solution is immediately visible. For the initial value one, divide by y squared and integrate. Negative one over y equals x plus a constant. At zero the left side is negative one, so the constant is negative one. Solving gives one over one minus x. The denominator reaches zero at x equal to one, so the solution cannot pass through that input. The interval containing the starting point stops there. The singularity is not a failure of the separation method; it is a feature of this differential equation's solution.",
+  "checks": [
+    {
+      "question": "What is an equilibrium solution?",
+      "answer": "A constant function whose rate is zero everywhere along that solution."
+    },
+    {
+      "question": "Why is the initial point important when selecting a solution interval?",
+      "answer": "The connected interval must contain the given initial input and avoid points where the solution or equation is undefined."
+    },
+    {
+      "question": "Does an algebraic formula valid on both sides of a singularity define one continuous initial-value solution across it?",
+      "answer": "No. A solution cannot cross a point where the required function is undefined."
+    },
+    {
+      "question": "What does the chain rule contribute when an exponential has a quadratic exponent?",
+      "answer": "It supplies a variable multiplier, allowing the derivative to match a rate such as x times the function."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Solve $y'=xy$, $y(0)=2$.",
+      "answer": "$y=2e^{x^2/2}$ for all real $x$.",
+      "steps": [
+        "$dy/y=x\\,dx$, hence $\\ln|y|=x^2/2+C_1$.",
+        "$y=Ce^{x^2/2}$ and $C=2$.",
+        "$y'=2xe^{x^2/2}=xy$."
+      ],
+      "hint": "The x side integrates to x squared over 2.",
+      "skill_id": "separable",
+      "estimated_minutes": 6,
+      "id": "D11-P01"
+    },
+    {
+      "prompt": "Find all constant solutions of $y'=y(1-y)$.",
+      "answer": "$y=0$ and $y=1$.",
+      "steps": [
+        "A constant solution has $y'=0$.",
+        "Solve $y(1-y)=0$ and check each constant in the original equation."
+      ],
+      "hint": "Set the rate to zero; do not divide by either factor.",
+      "skill_id": "equilibrium",
+      "estimated_minutes": 3,
+      "id": "D11-P02"
+    }
+  ],
+  "common_error": "Checking only the formula but not its domain can turn a correct expression into an incorrect initial-value answer.",
+  "repair": {
+    "prompt": "Find the equilibrium solutions of $y'=y(y-2)$.",
+    "answer": "$y=0$ and $y=2$.",
+    "action": "Set the entire right side equal to zero before doing any division."
+  },
+  "retrieval_from_days": [
+    10,
+    8
+  ],
+  "spaced_checks": [
+    {
+      "question": "What should be checked before dividing by a function of y?",
+      "answer": "Its zeros, because they may give constant equilibrium solutions.",
+      "source_day": 10
+    },
+    {
+      "question": "What makes a useful choice of u?",
+      "answer": "Differentiating u simplifies that factor, while the remaining factor can be integrated.",
+      "source_day": 8
+    }
+  ],
+  "teachback_prompts": [
+    "Explain the main idea of separable equations: domains and equilibrium solutions without looking at a formula.",
+    "Explain why this common error is wrong: Checking only the formula but not its domain can turn a correct expression into an incorrect initial-value answer.",
+    "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+  ],
+  "prerequisite_day_ids": [
+    "day-10"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 2,
+      "task": "From memory, write the rule or first step needed today; consult the lesson only after trying."
+    },
+    {
+      "minutes": 10,
+      "task": "Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work."
+    },
+    {
+      "minutes": 3,
+      "task": "Check the solutions, correct the first wrong step, and record one error-log entry."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors."
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 30,
+  "desk_minutes": 15,
+  "commute_plan": [
+    {
+      "start_minute": 0,
+      "end_minute": 12,
+      "task": "The full recording guides the explanation, worked-example review, and reflection. No manual replay is needed."
+    },
+    {
+      "start_minute": 12,
+      "end_minute": 22,
+      "task": "The full recording asks retrieval questions, gives thinking time and feedback, and revisits earlier skills."
+    },
+    {
+      "start_minute": 22,
+      "end_minute": 30,
+      "task": "Follow the spoken teach-back prompts and mentally prepare the first desk step. Skip demanding prompts whenever traffic needs attention."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "full_session": {
+      "path": "days/Day_11/audio/00_commute_30min.mp3",
+      "duration_seconds": 1800.0,
+      "title": "30-minute guided session",
+      "includes_reflection_pauses": true
+    },
+    "teaching": {
+      "path": "days/Day_11/audio/01_teaching.mp3",
+      "duration_seconds": 195.007,
+      "title": "Short teaching track",
+      "includes_reflection_pauses": false
+    },
+    "recall": {
+      "path": "days/Day_11/audio/02_recall.mp3",
+      "duration_seconds": 216.885,
+      "title": "Short recall track",
+      "includes_reflection_pauses": true
+    },
+    "voice": "eSpeak en-us+m3, synthetic",
+    "spoken_seconds_full": 682.79,
+    "reflection_seconds_full": 1112.22
+  },
+  "folder": "days/Day_11",
+  "assets": {
+    "lesson": "days/Day_11/lesson.md",
+    "practice": "days/Day_11/practice.md",
+    "solutions": "days/Day_11/solutions.md",
+    "repair": "days/Day_11/repair.md",
+    "calendar": "days/Day_11/calendar.ics",
+    "calendar_text": "days/Day_11/calendar.txt",
+    "transcript": "days/Day_11/commute_transcript.txt",
+    "audio_segments": "days/Day_11/audio_segments.json"
+  }
+}

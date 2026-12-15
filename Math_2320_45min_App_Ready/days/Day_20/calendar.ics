@@ -1,0 +1,93 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-20-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20270102T073000
+DTEND;TZID=America/Chicago:20270102T080000
+SUMMARY:MATH 2320 | Day 20 | Commute: Repeated roots and complex roots
+DESCRIPTION:DAY 20 | 2027-01-02 | COMMUTE 30 MINUTES\nRepeated roots and c
+ omplex roots\nGOAL: Write the correct two-function solution form for each
+  quadratic root pattern.\n\nQueue while parked: days/Day_20/audio/00_comm
+ ute_30min.mp3\nFull session includes intentional thinking pauses and auto
+ matic review. Short versions are in the same audio folder.\n\n0-12 min: t
+ eaching and worked-example review.\n12-22 min: guided retrieval and space
+ d review.\n22-30 min: teach-back and desk preparation.\n\nRECALL:\nWhy do
+ es a repeated root need an x multiplier?\nWhat does the real part of a co
+ mplex root control?\nWhat does the imaginary magnitude control?\nDoes a n
+ egative real root by itself imply oscillation?\n\nNo reading\, writing\, 
+ device interaction\, or demanding calculation while driving.\nTranscript:
+  days/Day_20/commute_transcript.txt\nLesson: days/Day_20/lesson.md\nLocal
+  viewer: START_HERE.html#day-20\nOptional reference: https://tutorial.mat
+ h.lamar.edu/Classes/DE/DE.aspx\nTimes are editable placeholders in Americ
+ a/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-20
+X-STUDY-LOCAL-PATH:days/Day_20
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-20-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20270102T080000
+DTEND;TZID=America/Chicago:20270102T081500
+SUMMARY:MATH 2320 | Day 20 | Desk: Repeated roots and complex roots
+DESCRIPTION:DAY 20 | 2027-01-02 | DESK 15 MINUTES\nRepeated roots and comp
+ lex roots\nGOAL: Write the correct two-function solution form for each qu
+ adratic root pattern.\n\n2 min: From memory\, write the rule or first ste
+ p needed today\; consult the lesson only after trying.\n10 min: Attempt t
+ he assigned practice. A repair replaces these questions when directed\; i
+ t is not extra work.\n3 min: Check the solutions\, correct the first wron
+ g step\, and record one error-log entry.\n\nPRACTICE:\nD20-P01: Find the 
+ general solution of y''-4y'+4y=0.\nD20-P02: Find the general solution of 
+ y''+9y=0.\n\nWatch for: The oscillation argument is the imaginary magnitu
+ de times x\, not the coefficient of y itself.\nGate: Mark each item indep
+ endent\, repaired\, or not yet. A repaired item is progress but not an in
+ dependent pass. Use the next review block for unresolved core errors.\nRe
+ pair: Take the square root when converting r squared plus a positive cons
+ tant into imaginary roots.\n\nQuestions: days/Day_20/practice.md\nAnswers
+ : days/Day_20/solutions.md\nLocal viewer: START_HERE.html#day-20\nOptiona
+ l reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx\nRepair r
+ eplaces the default assignment\; it is not extra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-20
+X-STUDY-LOCAL-PATH:days/Day_20
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

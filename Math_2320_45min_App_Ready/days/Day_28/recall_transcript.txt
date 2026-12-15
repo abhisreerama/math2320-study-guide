@@ -1,0 +1,55 @@
+[00:00] Day 28. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
+
+[00:13] Question 1. What does this final check establish?
+
+[00:17] [Intentional thinking pause: 12 seconds]
+
+[00:29] Compare with this answer. Readiness on the packet's targeted prerequisite and introductory skills, not mastery of the full course.
+
+[00:38] [Short pause]
+
+[00:39] Question 2. Which three written items form the core gate?
+
+[00:43] [Intentional thinking pause: 12 seconds]
+
+[00:55] Compare with this answer. Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem.
+
+[01:05] [Short pause]
+
+[01:06] Question 3. What should happen to an unresolved error?
+
+[01:10] [Intentional thinking pause: 12 seconds]
+
+[01:22] Compare with this answer. Record its precise cause and make it a targeted first-week repair rather than hiding it behind more preview material.
+
+[01:32] [Short pause]
+
+[01:33] Question 4. Which source sets the actual course order and required workload?
+
+[01:39] [Intentional thinking pause: 12 seconds]
+
+[01:51] Compare with this answer. The instructor syllabus and assignments. This preparation schedule is a bridge, not a replacement.
+
+[02:00] [Short pause]
+
+[02:01] Question 5. What distinguishes the data placement in a boundary-value problem?
+
+[02:06] [Intentional thinking pause: 12 seconds]
+
+[02:18] Compare with this answer. The conditions are imposed at different inputs rather than all at one initial input.
+
+[02:26] [Short pause]
+
+[02:27] Question 6. What makes the Laplace definition an improper integral?
+
+[02:32] [Intentional thinking pause: 12 seconds]
+
+[02:44] Compare with this answer. Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.
+
+[02:52] [Short pause]
+
+[02:53] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+
+[03:00] [Intentional thinking pause: 20 seconds]
+
+[03:20] Final reminder. Do not interpret familiarity with all topic names as independent problem-solving readiness. Listening alone is not completion; the written work tests whether the idea is usable.

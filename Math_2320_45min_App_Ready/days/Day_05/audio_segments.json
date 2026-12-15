@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 22.089,
+      "text": "Day 5. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 22.089,
+      "duration_seconds": 25.455,
+      "text": "The same substitution idea applies when the outside function is exponential rather than logarithmic. An exponential whose exponent is x squared often suggests choosing that exponent as the new variable. If the rest of the integrand contains two x times dx, the chain-rule match is exact. Once the replacement is made, the integral of e to the u is e to the u plus a constant."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 47.544,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 48.544,
+      "duration_seconds": 22.676,
+      "text": "Linear exponents have a useful shortcut. To integrate e to the k x for nonzero constant k, divide by k. Differentiation multiplies by k, so integration must undo that multiplication. A negative k therefore gives a negative coefficient in the antiderivative. That does not mean the original exponential is negative."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 71.22,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 72.22,
+      "duration_seconds": 23.742,
+      "text": "An initial-value problem adds information that selects one member from the antiderivative family. First integrate. Then plug the specified input and output into the resulting formula and solve for the constant. Do not set the constant equal to the initial value automatically. That is true only when the rest of the formula vanishes at the initial input."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 95.962,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 96.962,
+      "duration_seconds": 26.709,
+      "text": "You already solved a power-rule initial-value problem in the diagnostic. Today extends that same reasoning to exponentials. The structure is unchanged: rate, family of functions, starting condition, particular function. Verification still has two parts. Its derivative must satisfy the rate equation, and its value at the specified input must match the given starting value."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 123.672,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 124.672,
+      "duration_seconds": 18.568,
+      "text": "A definite integral accumulates change between two inputs; an indefinite integral describes a family. In an initial-value solution you can alternatively write starting value plus an integral from the starting input to the current input. That form will return when you learn Picard iteration."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 143.24,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 144.24,
+      "duration_seconds": 43.741,
+      "text": "Worked example. Suppose the rate is two times e to the two x and the starting value is three. Integrating the rate gives e to the two x plus a constant, because differentiating that exponential returns the factor of two. At x equal to zero, the exponential is one, not zero. So the equation for the constant is three equals one plus C. The constant is two. This is a useful warning: the initial value is three, but the integration constant is two. Finally, differentiate to check the rate and substitute zero to check the starting value. The same two checks work no matter which integration technique produced the candidate."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 187.981,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 192.818,
+      "duration_seconds": 61.985,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 254.802,
+      "duration_seconds": 49.727,
+      "text": "Compare your explanation with this second pass. Linear exponents have a useful shortcut. To integrate e to the k x for nonzero constant k, divide by k. Differentiation multiplies by k, so integration must undo that multiplication. A negative k therefore gives a negative coefficient in the antiderivative. That does not mean the original exponential is negative. An initial-value problem adds information that selects one member from the antiderivative family. First integrate. Then plug the specified input and output into the resulting formula and solve for the constant. Do not set the constant equal to the initial value automatically. That is true only when the rest of the formula vanishes at the initial input."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 304.529,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 308.604,
+      "duration_seconds": 61.985,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 370.588,
+      "duration_seconds": 48.811,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Suppose the rate is two times e to the two x and the starting value is three. Integrating the rate gives e to the two x plus a constant, because differentiating that exponential returns the factor of two. At x equal to zero, the exponential is one, not zero. So the equation for the constant is three equals one plus C. The constant is two. This is a useful warning: the initial value is three, but the integration constant is two. Finally, differentiate to check the rate and substitute zero to check the starting value. The same two checks work no matter which integration technique produced the candidate."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 419.399,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 422.024,
+      "duration_seconds": 61.985,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 484.009,
+      "duration_seconds": 10.937,
+      "text": "The error to avoid is this. For an exponential, e to the zero is one. Do not treat it as zero when finding C. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 494.946,
+      "duration_seconds": 61.985,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 556.931,
+      "duration_seconds": 4.882,
+      "text": "One more check. Why divide by k when integrating e to the k x?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 561.812,
+      "duration_seconds": 61.985,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 623.797,
+      "duration_seconds": 5.719,
+      "text": "Differentiation would multiply by k. The antiderivative must compensate with one over k."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 629.516,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 636.75,
+      "duration_seconds": 61.985,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 698.734,
+      "duration_seconds": 21.266,
+      "text": "A definite integral accumulates change between two inputs; an indefinite integral describes a family. In an initial-value solution you can alternatively write starting value plus an integral from the starting input to the current input. That form will return when you learn Picard iteration. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 4.999,
+      "text": "Question 1. Why divide by k when integrating e to the k x?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 735.199,
+      "duration_seconds": 36.847,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 772.047,
+      "duration_seconds": 5.719,
+      "text": "Differentiation would multiply by k. The antiderivative must compensate with one over k."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 777.766,
+      "duration_seconds": 5.146,
+      "text": "Question 2. Is the integration constant always the initial value?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 782.912,
+      "duration_seconds": 36.847,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 819.76,
+      "duration_seconds": 7.236,
+      "text": "No. Substitute the initial input into the whole antiderivative first, then solve for the constant."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 826.995,
+      "duration_seconds": 4.757,
+      "text": "Question 3. What does a definite integral of a rate represent?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 831.753,
+      "duration_seconds": 36.847,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 868.6,
+      "duration_seconds": 5.823,
+      "text": "The net change over the interval, rather than the total value including the initial amount."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 874.423,
+      "duration_seconds": 4.454,
+      "text": "Question 4. Why can choosing an exponent as u help?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 878.877,
+      "duration_seconds": 36.847,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 915.724,
+      "duration_seconds": 6.439,
+      "text": "Its derivative may already appear as a factor, converting the integrand into a simple exponential in u."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 922.163,
+      "duration_seconds": 3.29,
+      "text": "Question 5. What does du replace?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 925.453,
+      "duration_seconds": 36.847,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 962.3,
+      "duration_seconds": 8.489,
+      "text": "The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 970.789,
+      "duration_seconds": 4.311,
+      "text": "Question 6. What is the logarithm chain-rule pattern?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 975.1,
+      "duration_seconds": 36.847,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1011.948,
+      "duration_seconds": 6.405,
+      "text": "The derivative of the inside divided by the inside, wherever the input is valid and nonzero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.352,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.454,
+      "duration_seconds": 4.872,
+      "text": "Recall 1. Why divide by k when integrating e to the k x?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1029.326,
+      "duration_seconds": 36.847,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1066.174,
+      "duration_seconds": 4.987,
+      "text": "Recall 2. Is the integration constant always the initial value?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1071.161,
+      "duration_seconds": 36.847,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1108.009,
+      "duration_seconds": 4.598,
+      "text": "Recall 3. What does a definite integral of a rate represent?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1112.606,
+      "duration_seconds": 36.847,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1149.454,
+      "duration_seconds": 4.295,
+      "text": "Recall 4. Why can choosing an exponent as u help?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1153.748,
+      "duration_seconds": 36.847,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1190.596,
+      "duration_seconds": 3.13,
+      "text": "Recall 5. What does du replace?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1193.726,
+      "duration_seconds": 36.847,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1230.574,
+      "duration_seconds": 4.151,
+      "text": "Recall 6. What is the logarithm chain-rule pattern?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1234.725,
+      "duration_seconds": 36.847,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1271.573,
+      "duration_seconds": 41.386,
+      "text": "Review summary. Differentiation would multiply by k. The antiderivative must compensate with one over k. No. Substitute the initial input into the whole antiderivative first, then solve for the constant. The net change over the interval, rather than the total value including the initial amount. Its derivative may already appear as a factor, converting the integrand into a simple exponential in u. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter. The derivative of the inside divided by the inside, wherever the input is valid and nonzero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 7.004,
+      "text": "Explain the main idea of substitution with exponentials and initial values without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1340.473,
+      "duration_seconds": 59.332,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1399.805,
+      "duration_seconds": 27.449,
+      "text": "Compare with this reminder. The same substitution idea applies when the outside function is exponential rather than logarithmic. An exponential whose exponent is x squared often suggests choosing that exponent as the new variable. If the rest of the integrand contains two x times dx, the chain-rule match is exact. Once the replacement is made, the integral of e to the u is e to the u plus a constant."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1427.254,
+      "duration_seconds": 8.194,
+      "text": "Explain why this common error is wrong: For an exponential, e to the zero is one. Do not treat it as zero when finding C."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1435.448,
+      "duration_seconds": 59.332,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1494.78,
+      "duration_seconds": 14.903,
+      "text": "Compare with this reminder. For an exponential, e to the zero is one. Do not treat it as zero when finding C. No. Substitute the initial input into the whole antiderivative first, then solve for the constant."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1509.683,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1515.775,
+      "duration_seconds": 59.332,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1575.107,
+      "duration_seconds": 20.571,
+      "text": "Compare with this reminder. A definite integral accumulates change between two inputs; an indefinite integral describes a family. In an initial-value solution you can alternatively write starting value plus an integral from the starting input to the current input. That form will return when you learn Picard iteration."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1595.678,
+      "duration_seconds": 47.562,
+      "text": "Review the central example one last time, concentrating on the sequence. Suppose the rate is two times e to the two x and the starting value is three. Integrating the rate gives e to the two x plus a constant, because differentiating that exponential returns the factor of two. At x equal to zero, the exponential is one, not zero. So the equation for the constant is three equals one plus C. The constant is two. This is a useful warning: the initial value is three, but the integration constant is two. Finally, differentiate to check the rate and substitute zero to check the starting value. The same two checks work no matter which integration technique produced the candidate."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1643.24,
+      "duration_seconds": 9.111,
+      "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1652.351,
+      "duration_seconds": 59.332,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1711.683,
+      "duration_seconds": 4.584,
+      "text": "Final spaced review. What is the logarithm chain-rule pattern?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1716.266,
+      "duration_seconds": 59.332,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1775.598,
+      "duration_seconds": 6.405,
+      "text": "The derivative of the inside divided by the inside, wherever the input is valid and nonzero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1782.003,
+      "duration_seconds": 17.997,
+      "text": "Session close. Reverse the exponential chain rule and determine an integration constant. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

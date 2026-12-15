@@ -1,0 +1,37 @@
+[
+  {
+    "id": "zill12",
+    "title": "Cengage: Zill, A First Course in Differential Equations with Modeling Applications, 12th edition",
+    "url": "https://www.cengageasia.com/TitleDetails/isbn/9780357760192",
+    "use": "Verified chapter/topic map, not exercise-number assignments.",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "paul-calculus",
+    "title": "Paul's Online Notes: Calculus",
+    "url": "https://tutorial.math.lamar.edu/",
+    "use": "Optional prerequisite explanations.",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "paul-de",
+    "title": "Paul's Online Notes: Differential Equations",
+    "url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+    "use": "Optional instructor-authored explanations.",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "ode-picard",
+    "title": "ODE Project: Existence and Uniqueness",
+    "url": "https://mathbooks.unl.edu/DifferentialEquations/firstlook06.html",
+    "use": "Supplemental Picard iteration and local uniqueness reference.",
+    "checked": "2026-12-14"
+  },
+  {
+    "id": "paul-euler",
+    "title": "Paul's Online Notes: Euler's Method",
+    "url": "https://tutorial.math.lamar.edu/Classes/DE/EulersMethod.aspx",
+    "use": "Optional numerical-method reference.",
+    "checked": "2026-12-14"
+  }
+]

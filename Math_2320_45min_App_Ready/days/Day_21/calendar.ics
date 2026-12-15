@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-21-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20270103T073000
+DTEND;TZID=America/Chicago:20270103T080000
+SUMMARY:MATH 2320 | Day 21 | Commute: Second-order initial values and osci
+ llations
+DESCRIPTION:DAY 21 | 2027-01-03 | COMMUTE 30 MINUTES\nSecond-order initial
+  values and oscillations\nGOAL: Apply position and derivative conditions 
+ to a sine-cosine solution.\n\nQueue while parked: days/Day_21/audio/00_co
+ mmute_30min.mp3\nFull session includes intentional thinking pauses and au
+ tomatic review. Short versions are in the same audio folder.\n\n0-12 min:
+  teaching and worked-example review.\n12-22 min: guided retrieval and spa
+ ced review.\n22-30 min: teach-back and desk preparation.\n\nRECALL:\nWhic
+ h coefficient equals the initial position in a pure sine-cosine solution 
+ centered at zero?\nWhy is the sine coefficient not generally equal to the
+  initial velocity?\nWhat derivative rule is needed when an exponential en
+ velope multiplies an oscillation?\nWhat sign in a restoring-force equatio
+ n is physically important?\n\nNo reading\, writing\, device interaction\,
+  or demanding calculation while driving.\nTranscript: days/Day_21/commute
+ _transcript.txt\nLesson: days/Day_21/lesson.md\nLocal viewer: START_HERE.
+ html#day-21\nOptional reference: https://tutorial.math.lamar.edu/Classes/
+ DE/DE.aspx\nTimes are editable placeholders in America/Chicago. Relative 
+ paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-21
+X-STUDY-LOCAL-PATH:days/Day_21
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-21-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20270103T080000
+DTEND;TZID=America/Chicago:20270103T081500
+SUMMARY:MATH 2320 | Day 21 | Desk: Second-order initial values and oscilla
+ tions
+DESCRIPTION:DAY 21 | 2027-01-03 | DESK 15 MINUTES\nSecond-order initial va
+ lues and oscillations\nGOAL: Apply position and derivative conditions to 
+ a sine-cosine solution.\n\n2 min: From memory\, write the rule or first s
+ tep needed today\; consult the lesson only after trying.\n10 min: Attempt
+  the assigned practice. A repair replaces these questions when directed\;
+  it is not extra work.\n3 min: Check the solutions\, correct the first wr
+ ong step\, and record one error-log entry.\n\nPRACTICE:\nD21-P01: Solve y
+ ''+4y=0\, y(0)=3\, y'(0)=0.\nD21-P02: Solve y''+9y=0\, y(0)=0\, y'(0)=6.\
+ n\nWatch for: Do not assign the initial velocity directly to the sine coe
+ fficient without its frequency factor.\nGate: Mark each item independent\
+ , repaired\, or not yet. A repaired item is progress but not an independe
+ nt pass. Use the next review block for unresolved core errors.\nRepair: D
+ ifferentiate before substituting t=0\; write the frequency factor explici
+ tly.\n\nQuestions: days/Day_21/practice.md\nAnswers: days/Day_21/solution
+ s.md\nLocal viewer: START_HERE.html#day-21\nOptional reference: https://t
+ utorial.math.lamar.edu/Classes/DE/DE.aspx\nRepair replaces the default as
+ signment\; it is not extra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-21
+X-STUDY-LOCAL-PATH:days/Day_21
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

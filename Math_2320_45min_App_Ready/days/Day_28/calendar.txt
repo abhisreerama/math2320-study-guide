@@ -1,0 +1,50 @@
+COMMUTE EVENT
+
+DAY 28 | 2027-01-10 | COMMUTE 30 MINUTES
+Final readiness check and the first week of class
+GOAL: Confirm the core prerequisites and introductory methods, then carry a specific repair list into class.
+
+Queue while parked: days/Day_28/audio/00_commute_30min.mp3
+Full session includes intentional thinking pauses and automatic review. Short versions are in the same audio folder.
+
+0-12 min: teaching and worked-example review.
+12-22 min: guided retrieval and spaced review.
+22-30 min: teach-back and desk preparation.
+
+RECALL:
+What does this final check establish?
+Which three written items form the core gate?
+What should happen to an unresolved error?
+Which source sets the actual course order and required workload?
+
+No reading, writing, device interaction, or demanding calculation while driving.
+Transcript: days/Day_28/commute_transcript.txt
+Lesson: days/Day_28/lesson.md
+Local viewer: START_HERE.html#day-28
+Optional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+DESK EVENT
+
+DAY 28 | 2027-01-10 | DESK 15 MINUTES
+Final readiness check and the first week of class
+GOAL: Confirm the core prerequisites and introductory methods, then carry a specific repair list into class.
+
+12 min: Attempt the checkpoint without notes; stop at twelve minutes.
+3 min: Check the worked solutions, record independent items, and choose one repair.
+
+PRACTICE:
+D28-P01: Differentiate e^{-2t}.
+D28-P02: Solve y'=2ty, y(0)=3.
+D28-P03: Solve y'+2y=6, y(0)=0.
+D28-P04: Solve y''+4y=0, y(0)=1, y'(0)=0.
+
+Watch for: Do not interpret familiarity with all topic names as independent problem-solving readiness.
+Gate: Core readiness: P01, P02, P03 independently correct. P04 measures the second-order head start. Carry missed core skills into the first course week.
+Repair: Carry the exact missed skill into the first course week. A preview gap is secondary to a core gap.
+
+Questions: days/Day_28/practice.md
+Answers: days/Day_28/solutions.md
+Local viewer: START_HERE.html#day-28
+Optional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+Repair replaces the default assignment; it is not extra time.

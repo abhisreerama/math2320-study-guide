@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-09-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261222T073000
+DTEND;TZID=America/Chicago:20261222T080000
+SUMMARY:MATH 2320 | Day 09 | Commute: Partial fractions and algebraic rest
+ rictions
+DESCRIPTION:DAY 09 | 2026-12-22 | COMMUTE 30 MINUTES\nPartial fractions an
+ d algebraic restrictions\nGOAL: Break a simple rational expression into t
+ erms that integrate or invert easily.\n\nQueue while parked: days/Day_09/
+ audio/00_commute_30min.mp3\nFull session includes intentional thinking pa
+ uses and automatic review. Short versions are in the same audio folder.\n
+ \n0-12 min: teaching and worked-example review.\n12-22 min: guided retrie
+ val and spaced review.\n22-30 min: teach-back and desk preparation.\n\nRE
+ CALL:\nWhy factor the denominator first?\nWhat should you check before us
+ ing ordinary partial fractions?\nWhy are excluded denominator zeros still
+  important?\nWhat is a quick check on the decomposition?\n\nNo reading\, 
+ writing\, device interaction\, or demanding calculation while driving.\nT
+ ranscript: days/Day_09/commute_transcript.txt\nLesson: days/Day_09/lesson
+ .md\nLocal viewer: START_HERE.html#day-09\nOptional reference: https://tu
+ torial.math.lamar.edu/Classes/CalcII/CalcII.aspx\nTimes are editable plac
+ eholders in America/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-09
+X-STUDY-LOCAL-PATH:days/Day_09
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-09-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261222T080000
+DTEND;TZID=America/Chicago:20261222T081500
+SUMMARY:MATH 2320 | Day 09 | Desk: Partial fractions and algebraic restric
+ tions
+DESCRIPTION:DAY 09 | 2026-12-22 | DESK 15 MINUTES\nPartial fractions and a
+ lgebraic restrictions\nGOAL: Break a simple rational expression into term
+ s that integrate or invert easily.\n\n2 min: From memory\, write the rule
+  or first step needed today\; consult the lesson only after trying.\n10 m
+ in: Attempt the assigned practice. A repair replaces these questions when
+  directed\; it is not extra work.\n3 min: Check the solutions\, correct t
+ he first wrong step\, and record one error-log entry.\n\nPRACTICE:\nD09-P
+ 01: Decompose 1/[(x+1)(x+2)].\nD09-P02: Evaluate integral  1/[x(x+2)] dx.
+ \n\nWatch for: Denominator zeros remain excluded even when you use them t
+ o solve the cleared polynomial identity.\nGate: Mark each item independen
+ t\, repaired\, or not yet. A repaired item is progress but not an indepen
+ dent pass. Use the next review block for unresolved core errors.\nRepair:
+  Multiply both sides by the denominator and solve the resulting polynomia
+ l identity.\n\nQuestions: days/Day_09/practice.md\nAnswers: days/Day_09/s
+ olutions.md\nLocal viewer: START_HERE.html#day-09\nOptional reference: ht
+ tps://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx\nRepair replaces
+  the default assignment\; it is not extra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-09
+X-STUDY-LOCAL-PATH:days/Day_09
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

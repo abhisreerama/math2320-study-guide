@@ -1,0 +1,49 @@
+COMMUTE EVENT
+
+DAY 23 | 2027-01-05 | COMMUTE 30 MINUTES
+Taylor series and factorials
+GOAL: Build a short Taylor polynomial and keep coefficients distinct from derivatives.
+
+Queue while parked: days/Day_23/audio/00_commute_30min.mp3
+Full session includes intentional thinking pauses and automatic review. Short versions are in the same audio folder.
+
+0-12 min: teaching and worked-example review.
+12-22 min: guided retrieval and spaced review.
+22-30 min: teach-back and desk preparation.
+
+RECALL:
+Why are factorials in Taylor coefficients?
+Is a finite Taylor polynomial generally equal to the original function?
+When replacing x by two x, what must be raised to each power?
+Does every power series converge for all inputs?
+
+No reading, writing, device interaction, or demanding calculation while driving.
+Transcript: days/Day_23/commute_transcript.txt
+Lesson: days/Day_23/lesson.md
+Local viewer: START_HERE.html#day-23
+Optional reference: https://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+DESK EVENT
+
+DAY 23 | 2027-01-05 | DESK 15 MINUTES
+Taylor series and factorials
+GOAL: Build a short Taylor polynomial and keep coefficients distinct from derivatives.
+
+2 min: From memory, write the rule or first step needed today; consult the lesson only after trying.
+10 min: Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work.
+3 min: Check the solutions, correct the first wrong step, and record one error-log entry.
+
+PRACTICE:
+D23-P01: Write the degree-3 Maclaurin polynomial for e^x.
+D23-P02: Write the degree-2 Maclaurin polynomial for e^{2x}.
+
+Watch for: A Taylor coefficient is the derivative value divided by n factorial, not the derivative value alone.
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors.
+Repair: Rebuild the factorial pattern before manipulating an entire series.
+
+Questions: days/Day_23/practice.md
+Answers: days/Day_23/solutions.md
+Local viewer: START_HERE.html#day-23
+Optional reference: https://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx
+Repair replaces the default assignment; it is not extra time.

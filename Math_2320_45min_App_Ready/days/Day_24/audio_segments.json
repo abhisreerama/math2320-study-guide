@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 22.514,
+      "text": "Day 24. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 22.514,
+      "duration_seconds": 21.276,
+      "text": "To solve by a power series, suppose the unknown function is a sum with unknown coefficients. Differentiate that series term by term inside its convergence interval, substitute it into the differential equation, and match coefficients of equal powers. The resulting recurrence links one coefficient to earlier ones."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 43.791,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 44.791,
+      "duration_seconds": 27.818,
+      "text": "For y prime equal to y, write y as a zero plus a one times x plus a two times x squared, and so on. The derivative begins with a one, then two a two times x, then three a three times x squared. Matching constant terms says a one equals a zero. Matching x terms says two a two equals a one. Each next coefficient is the preceding one divided by the next positive integer."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 72.609,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 73.609,
+      "duration_seconds": 20.822,
+      "text": "The initial value at zero supplies a zero. If that initial value is two, every coefficient follows: two, two, one, one third, and so on. The pattern is the series of two times e to the x. In other problems the series may describe a solution that is not one of the elementary functions you know."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 94.431,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 95.431,
+      "duration_seconds": 18.23,
+      "text": "Index shifting is a compact way of aligning powers in general sums. It can be confusing initially, so expand the first few terms explicitly before using sigma notation. You must compare the coefficient of x with the coefficient of x, not with a neighboring power."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 113.661,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 114.661,
+      "duration_seconds": 26.096,
+      "text": "For a normalized second-order linear equation, an ordinary point is one where its coefficient functions are analytic. That setting supports the ordinary power-series approach near the point. Singular-point methods are later course work, not part of this preview. Your goal is to understand how the differential equation determines coefficients, not to master every convergence theorem today."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 140.757,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 141.757,
+      "duration_seconds": 40.133,
+      "text": "Worked example. Write the beginning of the unknown series in full rather than using summation symbols. The function starts with a zero, then a one times x, then a two times x squared. Its derivative starts with a one, then two a two times x. Equal functions must have matching coefficients of the same powers in this series setting. That gives a chain of relations. The initial value fixes the first link, and the recurrence fixes the rest. Notice that the constant term in the derivative comes from the linear term in the function. That shift is the source of the index change in the compact formula."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 181.89,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 186.727,
+      "duration_seconds": 62.495,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 249.222,
+      "duration_seconds": 51.879,
+      "text": "Compare your explanation with this second pass. For y prime equal to y, write y as a zero plus a one times x plus a two times x squared, and so on. The derivative begins with a one, then two a two times x, then three a three times x squared. Matching constant terms says a one equals a zero. Matching x terms says two a two equals a one. Each next coefficient is the preceding one divided by the next positive integer. The initial value at zero supplies a zero. If that initial value is two, every coefficient follows: two, two, one, one third, and so on. The pattern is the series of two times e to the x. In other problems the series may describe a solution that is not one of the elementary functions you know."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 301.101,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 305.175,
+      "duration_seconds": 62.495,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 367.67,
+      "duration_seconds": 45.2,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Write the beginning of the unknown series in full rather than using summation symbols. The function starts with a zero, then a one times x, then a two times x squared. Its derivative starts with a one, then two a two times x. Equal functions must have matching coefficients of the same powers in this series setting. That gives a chain of relations. The initial value fixes the first link, and the recurrence fixes the rest. Notice that the constant term in the derivative comes from the linear term in the function. That shift is the source of the index change in the compact formula."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 412.87,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 415.496,
+      "duration_seconds": 62.495,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 477.991,
+      "duration_seconds": 9.879,
+      "text": "The error to avoid is this. Match the same powers, not the same coefficient subscripts. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 487.87,
+      "duration_seconds": 62.495,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 550.365,
+      "duration_seconds": 5.964,
+      "text": "One more check. What does the initial value y of zero determine in a Maclaurin solution?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 556.33,
+      "duration_seconds": 62.495,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 618.825,
+      "duration_seconds": 2.639,
+      "text": "The constant coefficient a zero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 621.464,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 628.698,
+      "duration_seconds": 62.495,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 691.193,
+      "duration_seconds": 28.807,
+      "text": "For a normalized second-order linear equation, an ordinary point is one where its coefficient functions are analytic. That setting supports the ordinary power-series approach near the point. Singular-point methods are later course work, not part of this preview. Your goal is to understand how the differential equation determines coefficients, not to master every convergence theorem today. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 6.094,
+      "text": "Question 1. What does the initial value y of zero determine in a Maclaurin solution?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 736.294,
+      "duration_seconds": 36.729,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 773.023,
+      "duration_seconds": 2.639,
+      "text": "The constant coefficient a zero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 775.662,
+      "duration_seconds": 4.826,
+      "text": "Question 2. What must be aligned before comparing two series?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 780.489,
+      "duration_seconds": 36.729,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 817.218,
+      "duration_seconds": 3.076,
+      "text": "Equal powers of the independent variable."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 820.293,
+      "duration_seconds": 5.977,
+      "text": "Question 3. Why does a factor of n plus one appear in the derivative coefficient?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 826.27,
+      "duration_seconds": 36.729,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 862.999,
+      "duration_seconds": 7.416,
+      "text": "Differentiating the next power lowers its exponent by one and brings its original exponent down as a factor."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 870.415,
+      "duration_seconds": 5.458,
+      "text": "Question 4. Why expand several terms before using sigma notation?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 875.873,
+      "duration_seconds": 36.729,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 912.602,
+      "duration_seconds": 6.45,
+      "text": "It makes the index shift visible and helps prevent comparing different powers by mistake."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 919.052,
+      "duration_seconds": 4.596,
+      "text": "Question 5. Why are factorials in Taylor coefficients?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 923.648,
+      "duration_seconds": 36.729,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 960.377,
+      "duration_seconds": 7.53,
+      "text": "Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 967.907,
+      "duration_seconds": 7.745,
+      "text": "Question 6. Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 975.652,
+      "duration_seconds": 36.729,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1012.381,
+      "duration_seconds": 5.994,
+      "text": "The cosine coefficient, because cosine of zero is one and sine of zero is zero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.375,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.477,
+      "duration_seconds": 5.967,
+      "text": "Recall 1. What does the initial value y of zero determine in a Maclaurin solution?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1030.445,
+      "duration_seconds": 36.729,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1067.173,
+      "duration_seconds": 4.667,
+      "text": "Recall 2. What must be aligned before comparing two series?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1071.841,
+      "duration_seconds": 36.729,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1108.57,
+      "duration_seconds": 5.818,
+      "text": "Recall 3. Why does a factor of n plus one appear in the derivative coefficient?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1114.387,
+      "duration_seconds": 36.729,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1151.116,
+      "duration_seconds": 5.299,
+      "text": "Recall 4. Why expand several terms before using sigma notation?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1156.415,
+      "duration_seconds": 36.729,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1193.144,
+      "duration_seconds": 4.448,
+      "text": "Recall 5. Why are factorials in Taylor coefficients?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1197.592,
+      "duration_seconds": 36.729,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1234.321,
+      "duration_seconds": 7.586,
+      "text": "Recall 6. Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1241.907,
+      "duration_seconds": 36.729,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1278.636,
+      "duration_seconds": 34.323,
+      "text": "Review summary. The constant coefficient a zero. Equal powers of the independent variable. Differentiating the next power lowers its exponent by one and brings its original exponent down as a factor. It makes the index shift visible and helps prevent comparing different powers by mistake. Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them. The cosine coefficient, because cosine of zero is one and sine of zero is zero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 7.305,
+      "text": "Explain the main idea of preview: a series solution by matching coefficients without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1340.775,
+      "duration_seconds": 59.916,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1400.691,
+      "duration_seconds": 23.277,
+      "text": "Compare with this reminder. To solve by a power series, suppose the unknown function is a sum with unknown coefficients. Differentiate that series term by term inside its convergence interval, substitute it into the differential equation, and match coefficients of equal powers. The resulting recurrence links one coefficient to earlier ones."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1423.968,
+      "duration_seconds": 7.162,
+      "text": "Explain why this common error is wrong: Match the same powers, not the same coefficient subscripts."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1431.13,
+      "duration_seconds": 59.916,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1491.046,
+      "duration_seconds": 9.675,
+      "text": "Compare with this reminder. Match the same powers, not the same coefficient subscripts. Equal powers of the independent variable."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1500.721,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1506.813,
+      "duration_seconds": 59.916,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1566.729,
+      "duration_seconds": 28.099,
+      "text": "Compare with this reminder. For a normalized second-order linear equation, an ordinary point is one where its coefficient functions are analytic. That setting supports the ordinary power-series approach near the point. Singular-point methods are later course work, not part of this preview. Your goal is to understand how the differential equation determines coefficients, not to master every convergence theorem today."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1594.828,
+      "duration_seconds": 43.96,
+      "text": "Review the central example one last time, concentrating on the sequence. Write the beginning of the unknown series in full rather than using summation symbols. The function starts with a zero, then a one times x, then a two times x squared. Its derivative starts with a one, then two a two times x. Equal functions must have matching coefficients of the same powers in this series setting. That gives a chain of relations. The initial value fixes the first link, and the recurrence fixes the rest. Notice that the constant term in the derivative comes from the linear term in the function. That shift is the source of the index change in the compact formula."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1638.788,
+      "duration_seconds": 9.111,
+      "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1647.899,
+      "duration_seconds": 59.916,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1707.815,
+      "duration_seconds": 8.018,
+      "text": "Final spaced review. Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1715.832,
+      "duration_seconds": 59.916,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1775.748,
+      "duration_seconds": 5.994,
+      "text": "The cosine coefficient, because cosine of zero is one and sine of zero is zero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1781.742,
+      "duration_seconds": 18.258,
+      "text": "Session close. Derive a simple coefficient recurrence and use an initial value to start it. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

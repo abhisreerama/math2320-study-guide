@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 22.413,
+      "text": "Day 28. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 22.413,
+      "duration_seconds": 21.438,
+      "text": "The final check measures the skills most useful at the beginning of class. It does not certify mastery of the semester. The core targets are exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem. A second-order oscillation question is included as a head-start measure."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 43.851,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 44.851,
+      "duration_seconds": 25.561,
+      "text": "Use twelve minutes for the four questions and three minutes to check and record the result. The first three are the core gate. Correct independent work on all three indicates that this packet's main preparation targets are in place. Missing the fourth identifies a second-order practice need without erasing the first-order progress. A missed core question becomes a first-week repair priority."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 70.411,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 71.411,
+      "duration_seconds": 35.004,
+      "text": "The listening portion is a method map, not a new lecture. Chain rule explains exponentials and nested functions. Substitution reverses the chain rule; parts reverses the product rule. Separation reorganizes a first-order equation into two integrals. An integrating factor creates a product derivative. Characteristic roots organize constant-coefficient second-order solutions. Picard, Euler, series, Laplace, and boundary values are now familiar ideas rather than unexplained names."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 106.415,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 107.415,
+      "duration_seconds": 21.701,
+      "text": "Before class begins on January eleventh, organize the materials and the error log. Read the instructor's actual syllabus when it becomes available and follow its order, notation, and assignments. The publisher chapter map is an orientation, not a claim that the instructor will teach the chapters in this schedule's order."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 129.116,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 130.116,
+      "duration_seconds": 21.697,
+      "text": "For the first course week, reuse the commute for the current lesson's concepts and the desk block for one representative problem plus checking. The class may require more total time than this preparation budget; adjust to its actual workload rather than treating forty-five minutes as a guaranteed sufficient allowance for the entire semester."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 151.813,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 152.813,
+      "duration_seconds": 39.988,
+      "text": "Worked example. Consider a solution approaching the equilibrium value three, with a negative exponential transient that cancels it at time zero. This makes qualitative sense for a stable first-order linear equation with positive coefficient two and constant forcing six. But a plausible shape is not proof. Differentiate, substitute, and check the starting value. This final example connects interpretation with algebraic verification. In class, use both: the interpretation catches unreasonable behavior, while the substitution checks the exact formula."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 192.801,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 197.638,
+      "duration_seconds": 58.76,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 256.398,
+      "duration_seconds": 63.821,
+      "text": "Compare your explanation with this second pass. Use twelve minutes for the four questions and three minutes to check and record the result. The first three are the core gate. Correct independent work on all three indicates that this packet's main preparation targets are in place. Missing the fourth identifies a second-order practice need without erasing the first-order progress. A missed core question becomes a first-week repair priority. The listening portion is a method map, not a new lecture. Chain rule explains exponentials and nested functions. Substitution reverses the chain rule; parts reverses the product rule. Separation reorganizes a first-order equation into two integrals. An integrating factor creates a product derivative. Characteristic roots organize constant-coefficient second-order solutions. Picard, Euler, series, Laplace, and boundary values are now familiar ideas rather than unexplained names."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 320.219,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 324.293,
+      "duration_seconds": 58.76,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 383.053,
+      "duration_seconds": 45.064,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Consider a solution approaching the equilibrium value three, with a negative exponential transient that cancels it at time zero. This makes qualitative sense for a stable first-order linear equation with positive coefficient two and constant forcing six. But a plausible shape is not proof. Differentiate, substitute, and check the starting value. This final example connects interpretation with algebraic verification. In class, use both: the interpretation catches unreasonable behavior, while the substitution checks the exact formula."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 428.118,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 430.743,
+      "duration_seconds": 58.76,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 489.503,
+      "duration_seconds": 11.448,
+      "text": "The error to avoid is this. Do not interpret familiarity with all topic names as independent problem-solving readiness. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 500.951,
+      "duration_seconds": 58.76,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 559.711,
+      "duration_seconds": 3.996,
+      "text": "One more check. What does this final check establish?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 563.707,
+      "duration_seconds": 58.76,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 622.467,
+      "duration_seconds": 7.118,
+      "text": "Readiness on the packet's targeted prerequisite and introductory skills, not mastery of the full course."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 629.585,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 636.819,
+      "duration_seconds": 58.76,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 695.579,
+      "duration_seconds": 24.421,
+      "text": "For the first course week, reuse the commute for the current lesson's concepts and the desk block for one representative problem plus checking. The class may require more total time than this preparation budget; adjust to its actual workload rather than treating forty-five minutes as a guaranteed sufficient allowance for the entire semester. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 4.113,
+      "text": "Question 1. What does this final check establish?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 734.313,
+      "duration_seconds": 36.209,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 770.523,
+      "duration_seconds": 7.118,
+      "text": "Readiness on the packet's targeted prerequisite and introductory skills, not mastery of the full course."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 777.641,
+      "duration_seconds": 4.417,
+      "text": "Question 2. Which three written items form the core gate?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 782.058,
+      "duration_seconds": 36.209,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 818.268,
+      "duration_seconds": 7.782,
+      "text": "Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 826.05,
+      "duration_seconds": 4.15,
+      "text": "Question 3. What should happen to an unresolved error?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 830.2,
+      "duration_seconds": 36.209,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 866.409,
+      "duration_seconds": 7.541,
+      "text": "Record its precise cause and make it a targeted first-week repair rather than hiding it behind more preview material."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 873.951,
+      "duration_seconds": 5.99,
+      "text": "Question 4. Which source sets the actual course order and required workload?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 879.94,
+      "duration_seconds": 36.209,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 916.15,
+      "duration_seconds": 7.024,
+      "text": "The instructor syllabus and assignments. This preparation schedule is a bridge, not a replacement."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 923.174,
+      "duration_seconds": 5.945,
+      "text": "Question 5. What distinguishes the data placement in a boundary-value problem?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 929.119,
+      "duration_seconds": 36.209,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 965.328,
+      "duration_seconds": 5.225,
+      "text": "The conditions are imposed at different inputs rather than all at one initial input."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 970.553,
+      "duration_seconds": 5.095,
+      "text": "Question 6. What makes the Laplace definition an improper integral?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 975.648,
+      "duration_seconds": 36.209,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1011.857,
+      "duration_seconds": 6.403,
+      "text": "Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.26,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.362,
+      "duration_seconds": 3.986,
+      "text": "Recall 1. What does this final check establish?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1028.349,
+      "duration_seconds": 36.209,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1064.558,
+      "duration_seconds": 4.258,
+      "text": "Recall 2. Which three written items form the core gate?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1068.816,
+      "duration_seconds": 36.209,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1105.026,
+      "duration_seconds": 3.991,
+      "text": "Recall 3. What should happen to an unresolved error?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1109.017,
+      "duration_seconds": 36.209,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1145.226,
+      "duration_seconds": 5.83,
+      "text": "Recall 4. Which source sets the actual course order and required workload?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1151.057,
+      "duration_seconds": 36.209,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1187.266,
+      "duration_seconds": 5.785,
+      "text": "Recall 5. What distinguishes the data placement in a boundary-value problem?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1193.051,
+      "duration_seconds": 36.209,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1229.261,
+      "duration_seconds": 4.935,
+      "text": "Recall 6. What makes the Laplace definition an improper integral?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1234.196,
+      "duration_seconds": 36.209,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1270.406,
+      "duration_seconds": 42.553,
+      "text": "Review summary. Readiness on the packet's targeted prerequisite and introductory skills, not mastery of the full course. Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem. Record its precise cause and make it a targeted first-week repair rather than hiding it behind more preview material. The instructor syllabus and assignments. This preparation schedule is a bridge, not a replacement. The conditions are imposed at different inputs rather than all at one initial input. Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 6.59,
+      "text": "Explain the main idea of final readiness check and the first week of class without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1340.06,
+      "duration_seconds": 59.873,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1399.932,
+      "duration_seconds": 23.42,
+      "text": "Compare with this reminder. The final check measures the skills most useful at the beginning of class. It does not certify mastery of the semester. The core targets are exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem. A second-order oscillation question is included as a head-start measure."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1423.352,
+      "duration_seconds": 8.666,
+      "text": "Explain why this common error is wrong: Do not interpret familiarity with all topic names as independent problem-solving readiness."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1432.018,
+      "duration_seconds": 59.873,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1491.891,
+      "duration_seconds": 15.948,
+      "text": "Compare with this reminder. Do not interpret familiarity with all topic names as independent problem-solving readiness. Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1507.839,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1513.931,
+      "duration_seconds": 59.873,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1573.803,
+      "duration_seconds": 23.708,
+      "text": "Compare with this reminder. For the first course week, reuse the commute for the current lesson's concepts and the desk block for one representative problem plus checking. The class may require more total time than this preparation budget; adjust to its actual workload rather than treating forty-five minutes as a guaranteed sufficient allowance for the entire semester."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1597.512,
+      "duration_seconds": 43.779,
+      "text": "Review the central example one last time, concentrating on the sequence. Consider a solution approaching the equilibrium value three, with a negative exponential transient that cancels it at time zero. This makes qualitative sense for a stable first-order linear equation with positive coefficient two and constant forcing six. But a plausible shape is not proof. Differentiate, substitute, and check the starting value. This final example connects interpretation with algebraic verification. In class, use both: the interpretation catches unreasonable behavior, while the substitution checks the exact formula."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1641.29,
+      "duration_seconds": 6.575,
+      "text": "Plan your first desk step. Attempt the checkpoint for twelve minutes and check for three."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1647.865,
+      "duration_seconds": 59.873,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1707.738,
+      "duration_seconds": 5.367,
+      "text": "Final spaced review. What makes the Laplace definition an improper integral?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1713.105,
+      "duration_seconds": 59.873,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1772.978,
+      "duration_seconds": 6.403,
+      "text": "Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1779.381,
+      "duration_seconds": 20.619,
+      "text": "Session close. Confirm the core prerequisites and introductory methods, then carry a specific repair list into class. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

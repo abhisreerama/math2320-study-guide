@@ -1,0 +1,203 @@
+{
+  "number": 7,
+  "id": "day-07",
+  "date": "2026-12-20",
+  "title": "Checkpoint 1: chain rule, substitution, verification",
+  "stage": "Checkpoint",
+  "zill": "Calculus bridge and Chapter 1 review",
+  "objective": "Complete four short checks independently and select the next repair target.",
+  "concept": "Today measures usable skills rather than how familiar the explanations sound. The three priorities are the same ones revealed by your diagnostic: exponential derivatives, substitution, and solution verification. Basic power integration is included as a maintenance check because it was already a strength.\n\nFor an exponential derivative, ask what the exponent is and how fast it changes. For a substitution integral, identify the inside and look for its derivative in the rest of the integrand. For verification, calculate the derivative and the equation's right side separately, then apply the initial value. These are short procedures you should be able to explain without reading a formula sheet.\n\nThe written checkpoint is limited to twelve minutes. Stop at the limit and mark unanswered items honestly; the remaining three minutes are for checking and selecting a repair. The objective is to locate the first incorrect step, not to copy an entire answer key. An error about a coefficient calls for a different repair from an error about which method applies.\n\nThe progress gate is three out of four correct without help, including both the exponential derivative and the substitution integral. This is a planning rule for this packet, not a prediction of your course grade. A correct answer reached only after looking at a solution is a repaired answer, not an independent pass.\n\nIf the gate is not met, use tomorrow's desk block to redo the two missed foundation types before attempting integration by parts. The December twenty-fifth consolidation day and later optional preview slots can absorb the displaced lesson. Never make up the difference by doubling the next day's time.",
+  "rules": [
+    "(e^{g(x)})'=g'(x)e^{g(x)}",
+    "\\int\\frac{g'(x)}{g(x)}\\,dx=\\ln|g(x)|+C"
+  ],
+  "example": {
+    "prompt": "Identify the error in $\\int 2x/(x^2+1)\\,dx=1/(x^2+1)+C$.",
+    "steps": [
+      "The integrand is of the form $g'/g$, not a power-rule antiderivative of $x$ alone.",
+      "The correct answer is $\\ln(x^2+1)+C$.",
+      "Differentiate the corrected answer to recover the integrand."
+    ]
+  },
+  "spoken_example": "Imagine that you recognize the derivative in the numerator but write a reciprocal as the antiderivative. The recognition was partly right, but the basic integral was wrong. After substituting u, you are integrating one over u, which gives a logarithm, not another reciprocal. A different student writes the right logarithm but misses a factor of one half. That student needs a differential-matching repair, not a new explanation of what a logarithm is. Name the first wrong step precisely. That is how a short review session becomes useful instead of repetitive.",
+  "checks": [
+    {
+      "question": "What counts as an independent checkpoint pass?",
+      "answer": "A correct result and a defensible method without consulting the worked solution."
+    },
+    {
+      "question": "Why identify the first wrong step?",
+      "answer": "It distinguishes a rule-choice error from algebra or arithmetic, so the repair targets the actual gap."
+    },
+    {
+      "question": "What is the minimum foundation gate for this packet?",
+      "answer": "Three of four checkpoint questions correct, including the exponential derivative and the substitution integral."
+    },
+    {
+      "question": "What should happen if the gate is missed?",
+      "answer": "Use a repair block within the same time budget. Do not race into advanced material or double the next session."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Differentiate $e^{-3x}$.",
+      "answer": "$-3e^{-3x}$.",
+      "steps": [
+        "The exponent derivative is $-3$.",
+        "Multiply the unchanged exponential by $-3$."
+      ],
+      "hint": "Use the exponential chain rule.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 2,
+      "id": "D07-P01"
+    },
+    {
+      "prompt": "Evaluate $\\int 2x/(x^2+4)\\,dx$.",
+      "answer": "$\\ln(x^2+4)+C$.",
+      "steps": [
+        "Set $u=x^2+4$, $du=2x\\,dx$.",
+        "Integrate $du/u$ and substitute back."
+      ],
+      "hint": "Match the denominator and its derivative.",
+      "skill_id": "u-log",
+      "estimated_minutes": 3,
+      "id": "D07-P02"
+    },
+    {
+      "prompt": "Does $y=4e^{2x}$ solve $y'=2y$, $y(0)=4$?",
+      "answer": "Yes.",
+      "steps": [
+        "$y'=8e^{2x}=2y$.",
+        "$y(0)=4$."
+      ],
+      "hint": "Check the rate and the starting value.",
+      "skill_id": "verify",
+      "estimated_minutes": 3,
+      "id": "D07-P03"
+    },
+    {
+      "prompt": "Solve $y'=3x^2$, $y(0)=2$.",
+      "answer": "$y=x^3+2$.",
+      "steps": [
+        "Integrate to get $y=x^3+C$.",
+        "Apply $y(0)=2$, so $C=2$."
+      ],
+      "hint": "Use your already-established power-rule integration skill.",
+      "skill_id": "initial-value",
+      "estimated_minutes": 3,
+      "id": "D07-P04"
+    }
+  ],
+  "common_error": "Do not count a copied solution as an independent correct answer.",
+  "repair": {
+    "prompt": "Differentiate $e^{5x}$, then integrate $2x/(x^2+7)$.",
+    "answer": "$5e^{5x}$ and $\\ln(x^2+7)+C$.",
+    "action": "Use Day 08 as a foundation repair day if the gate is missed; return to the shifted enrichment topic on a later preview day."
+  },
+  "retrieval_from_days": [
+    6,
+    4
+  ],
+  "spaced_checks": [
+    {
+      "question": "Does a coefficient involving x automatically make an equation nonlinear?",
+      "answer": "No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear.",
+      "source_day": 6
+    },
+    {
+      "question": "What does du replace?",
+      "answer": "The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.",
+      "source_day": 4
+    }
+  ],
+  "teachback_prompts": [
+    "Explain the main idea of checkpoint 1: chain rule, substitution, verification without looking at a formula.",
+    "Explain why this common error is wrong: Do not count a copied solution as an independent correct answer.",
+    "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+  ],
+  "prerequisite_day_ids": [
+    "day-01",
+    "day-02",
+    "day-04",
+    "day-05",
+    "day-06"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 12,
+      "task": "Attempt the checkpoint without notes; stop at twelve minutes."
+    },
+    {
+      "minutes": 3,
+      "task": "Check the worked solutions, record independent items, and choose one repair."
+    }
+  ],
+  "gate": {
+    "type": "checkpoint",
+    "independent_required": 3,
+    "required_problem_ids": [
+      "D07-P01",
+      "D07-P02"
+    ],
+    "message": "Pass: at least 3 of 4 independently correct, including P01 and P02. Otherwise repair chain rule/substitution during the next desk block before new integration techniques."
+  },
+  "source_ids": [
+    "zill12",
+    "paul-calculus"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 30,
+  "desk_minutes": 15,
+  "commute_plan": [
+    {
+      "start_minute": 0,
+      "end_minute": 12,
+      "task": "The full recording guides the explanation, worked-example review, and reflection. No manual replay is needed."
+    },
+    {
+      "start_minute": 12,
+      "end_minute": 22,
+      "task": "The full recording asks retrieval questions, gives thinking time and feedback, and revisits earlier skills."
+    },
+    {
+      "start_minute": 22,
+      "end_minute": 30,
+      "task": "Follow the spoken teach-back prompts and mentally prepare the first desk step. Skip demanding prompts whenever traffic needs attention."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx",
+  "audio": {
+    "full_session": {
+      "path": "days/Day_07/audio/00_commute_30min.mp3",
+      "duration_seconds": 1800.0,
+      "title": "30-minute guided session",
+      "includes_reflection_pauses": true
+    },
+    "teaching": {
+      "path": "days/Day_07/audio/01_teaching.mp3",
+      "duration_seconds": 191.817,
+      "title": "Short teaching track",
+      "includes_reflection_pauses": false
+    },
+    "recall": {
+      "path": "days/Day_07/audio/02_recall.mp3",
+      "duration_seconds": 211.95,
+      "title": "Short recall track",
+      "includes_reflection_pauses": true
+    },
+    "voice": "eSpeak en-us+m3, synthetic",
+    "spoken_seconds_full": 667.56,
+    "reflection_seconds_full": 1127.44
+  },
+  "folder": "days/Day_07",
+  "assets": {
+    "lesson": "days/Day_07/lesson.md",
+    "practice": "days/Day_07/practice.md",
+    "solutions": "days/Day_07/solutions.md",
+    "repair": "days/Day_07/repair.md",
+    "calendar": "days/Day_07/calendar.ics",
+    "calendar_text": "days/Day_07/calendar.txt",
+    "transcript": "days/Day_07/commute_transcript.txt",
+    "audio_segments": "days/Day_07/audio_segments.json"
+  }
+}

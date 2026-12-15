@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 22.456,
+      "text": "Day 23. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 22.456,
+      "duration_seconds": 23.527,
+      "text": "A power series represents a function through powers of the distance from a chosen center. A Taylor series chooses its coefficients from the derivatives of the function at that center, divided by factorials. At center zero it is often called a Maclaurin series. A finite truncation is a polynomial approximation, not automatically an exact equality."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 45.983,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 46.983,
+      "duration_seconds": 28.088,
+      "text": "A factorial multiplies the positive integers up to its argument, with zero factorial defined as one. The factorial denominator compensates for the repeated differentiation of a power. That is why a coefficient is not simply the corresponding derivative value. For the exponential, every derivative equals the exponential, so the derivatives at zero are all one and the factorial pattern is especially transparent."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 75.071,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 76.071,
+      "duration_seconds": 21.772,
+      "text": "For e to the x, the opening terms are one, x, x squared over two, and x cubed over six. Replacing x by two x introduces powers of two into each nonconstant term. Keep the entire substituted expression raised to the relevant power before simplifying; otherwise it is easy to lose a coefficient."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 97.843,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 98.843,
+      "duration_seconds": 24.345,
+      "text": "A power series can converge only on part of the real line, depending on the function. The exponential series converges for every real input, but the geometric series represents one divided by one minus x only when the absolute value of x is less than one. Formal algebra with an infinite sum must be paired with a convergence domain when claiming a function identity."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 123.188,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 124.188,
+      "duration_seconds": 16.044,
+      "text": "This lesson prepares the series-solution method: instead of guessing one familiar function, write an unknown coefficient series and let the differential equation determine the coefficients. Tomorrow you will see that process on a short example."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 140.232,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 141.232,
+      "duration_seconds": 40.168,
+      "text": "Worked example. Take the first four terms of the exponential series and substitute two x for the input. The square term contains the whole quantity two x squared, so it becomes four x squared divided by two. The cubic term contains eight x cubed divided by six. Simplifying gives coefficients two for the square term and four thirds for the cubic term. The polynomial approximates e to the two x near zero, while the infinite series equals the exponential for every real x. Those are different claims. Keep the approximation sign for a truncated numerical estimate."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 181.4,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 186.237,
+      "duration_seconds": 63.068,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 249.305,
+      "duration_seconds": 53.154,
+      "text": "Compare your explanation with this second pass. A factorial multiplies the positive integers up to its argument, with zero factorial defined as one. The factorial denominator compensates for the repeated differentiation of a power. That is why a coefficient is not simply the corresponding derivative value. For the exponential, every derivative equals the exponential, so the derivatives at zero are all one and the factorial pattern is especially transparent. For e to the x, the opening terms are one, x, x squared over two, and x cubed over six. Replacing x by two x introduces powers of two into each nonconstant term. Keep the entire substituted expression raised to the relevant power before simplifying; otherwise it is easy to lose a coefficient."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 302.459,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 306.533,
+      "duration_seconds": 63.068,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 369.601,
+      "duration_seconds": 45.218,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Take the first four terms of the exponential series and substitute two x for the input. The square term contains the whole quantity two x squared, so it becomes four x squared divided by two. The cubic term contains eight x cubed divided by six. Simplifying gives coefficients two for the square term and four thirds for the cubic term. The polynomial approximates e to the two x near zero, while the infinite series equals the exponential for every real x. Those are different claims. Keep the approximation sign for a truncated numerical estimate."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 414.819,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 417.444,
+      "duration_seconds": 63.068,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 480.512,
+      "duration_seconds": 12.397,
+      "text": "The error to avoid is this. A Taylor coefficient is the derivative value divided by n factorial, not the derivative value alone. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 492.91,
+      "duration_seconds": 63.068,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 555.977,
+      "duration_seconds": 4.399,
+      "text": "One more check. Why are factorials in Taylor coefficients?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 560.376,
+      "duration_seconds": 63.068,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 623.444,
+      "duration_seconds": 7.53,
+      "text": "Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 630.974,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 638.208,
+      "duration_seconds": 63.068,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 701.276,
+      "duration_seconds": 18.724,
+      "text": "This lesson prepares the series-solution method: instead of guessing one familiar function, write an unknown coefficient series and let the differential equation determine the coefficients. Tomorrow you will see that process on a short example. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 4.515,
+      "text": "Question 1. Why are factorials in Taylor coefficients?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 734.716,
+      "duration_seconds": 37.278,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 771.993,
+      "duration_seconds": 7.53,
+      "text": "Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 779.524,
+      "duration_seconds": 5.93,
+      "text": "Question 2. Is a finite Taylor polynomial generally equal to the original function?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 785.454,
+      "duration_seconds": 37.278,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 822.732,
+      "duration_seconds": 7.022,
+      "text": "No. It is a truncation used as an approximation, unless the function itself is that polynomial."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 829.754,
+      "duration_seconds": 6.081,
+      "text": "Question 3. When replacing x by two x, what must be raised to each power?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 835.835,
+      "duration_seconds": 37.278,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 873.113,
+      "duration_seconds": 3.186,
+      "text": "The entire expression two x, not only x."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 876.299,
+      "duration_seconds": 5.001,
+      "text": "Question 4. Does every power series converge for all inputs?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 881.3,
+      "duration_seconds": 37.278,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 918.578,
+      "duration_seconds": 7.781,
+      "text": "No. The convergence interval must be considered. The geometric series is a familiar restricted example."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 926.359,
+      "duration_seconds": 4.605,
+      "text": "Question 5. Where do the arbitrary constants belong?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 930.964,
+      "duration_seconds": 37.278,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 968.242,
+      "duration_seconds": 3.103,
+      "text": "In the homogeneous part of the general solution."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 971.345,
+      "duration_seconds": 5.138,
+      "text": "Question 6. What does the real part of a complex root control?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 976.483,
+      "duration_seconds": 37.278,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1013.761,
+      "duration_seconds": 4.447,
+      "text": "The exponential envelope: growth, decay, or neither."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.207,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.309,
+      "duration_seconds": 4.389,
+      "text": "Recall 1. Why are factorials in Taylor coefficients?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1028.698,
+      "duration_seconds": 37.278,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1065.976,
+      "duration_seconds": 5.771,
+      "text": "Recall 2. Is a finite Taylor polynomial generally equal to the original function?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1071.747,
+      "duration_seconds": 37.278,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1109.025,
+      "duration_seconds": 5.922,
+      "text": "Recall 3. When replacing x by two x, what must be raised to each power?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1114.947,
+      "duration_seconds": 37.278,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1152.225,
+      "duration_seconds": 4.842,
+      "text": "Recall 4. Does every power series converge for all inputs?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1157.067,
+      "duration_seconds": 37.278,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1194.344,
+      "duration_seconds": 4.436,
+      "text": "Recall 5. Where do the arbitrary constants belong?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1198.78,
+      "duration_seconds": 37.278,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1236.058,
+      "duration_seconds": 4.979,
+      "text": "Recall 6. What does the real part of a complex root control?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1241.037,
+      "duration_seconds": 37.278,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1278.315,
+      "duration_seconds": 34.644,
+      "text": "Review summary. Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them. No. It is a truncation used as an approximation, unless the function itself is that polynomial. The entire expression two x, not only x. No. The convergence interval must be considered. The geometric series is a familiar restricted example. In the homogeneous part of the general solution. The exponential envelope: growth, decay, or neither."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 5.758,
+      "text": "Explain the main idea of taylor series and factorials without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1339.227,
+      "duration_seconds": 60.683,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1399.91,
+      "duration_seconds": 25.562,
+      "text": "Compare with this reminder. A power series represents a function through powers of the distance from a chosen center. A Taylor series chooses its coefficients from the derivatives of the function at that center, divided by factorials. At center zero it is often called a Maclaurin series. A finite truncation is a polynomial approximation, not automatically an exact equality."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1425.473,
+      "duration_seconds": 9.657,
+      "text": "Explain why this common error is wrong: A Taylor coefficient is the derivative value divided by n factorial, not the derivative value alone."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1435.13,
+      "duration_seconds": 60.683,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1495.814,
+      "duration_seconds": 16.198,
+      "text": "Compare with this reminder. A Taylor coefficient is the derivative value divided by n factorial, not the derivative value alone. No. It is a truncation used as an approximation, unless the function itself is that polynomial."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1512.012,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1518.104,
+      "duration_seconds": 60.683,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1578.787,
+      "duration_seconds": 18.046,
+      "text": "Compare with this reminder. This lesson prepares the series-solution method: instead of guessing one familiar function, write an unknown coefficient series and let the differential equation determine the coefficients. Tomorrow you will see that process on a short example."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1596.833,
+      "duration_seconds": 43.967,
+      "text": "Review the central example one last time, concentrating on the sequence. Take the first four terms of the exponential series and substitute two x for the input. The square term contains the whole quantity two x squared, so it becomes four x squared divided by two. The cubic term contains eight x cubed divided by six. Simplifying gives coefficients two for the square term and four thirds for the cubic term. The polynomial approximates e to the two x near zero, while the infinite series equals the exponential for every real x. Those are different claims. Keep the approximation sign for a truncated numerical estimate."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1640.8,
+      "duration_seconds": 9.111,
+      "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1649.911,
+      "duration_seconds": 60.683,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1710.594,
+      "duration_seconds": 5.411,
+      "text": "Final spaced review. What does the real part of a complex root control?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1716.005,
+      "duration_seconds": 60.683,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1776.688,
+      "duration_seconds": 4.447,
+      "text": "The exponential envelope: growth, decay, or neither."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1781.135,
+      "duration_seconds": 18.865,
+      "text": "Session close. Build a short Taylor polynomial and keep coefficients distinct from derivatives. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

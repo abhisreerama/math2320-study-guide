@@ -1,0 +1,157 @@
+[00:00] Day 6. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
+
+[00:22] A differential equation is an equation involving an unknown function and one or more of its derivatives. The answer is therefore a function, usually on an interval, not just a number. A prime means one derivative; a double prime means two. The order is the highest derivative appearing in the equation.
+
+[00:42] [Short pause]
+
+[00:43] Linearity is a different classification from order. A linear equation contains the unknown function and its derivatives only to the first power, without multiplying them together or placing them inside a nonlinear function. Coefficients may depend on the independent variable. Thus x times y is allowed in a linear equation, but y squared or y times y prime is not.
+
+[01:08] [Short pause]
+
+[01:09] Verification does not require finding a general solution. Given a proposed function, calculate its derivatives and substitute them into the original equation. Check whether the equality holds throughout the proposed interval. Then check each initial condition separately. A function can satisfy the equation but fail the starting condition, or satisfy the starting condition while failing the equation.
+
+[01:36] [Short pause]
+
+[01:37] A slope field gives a qualitative way to read a first-order equation. If y prime equals a function of x and y, that function assigns a slope at each point. A solution curve must follow those slopes. At a point where the right side is zero, the tangent is horizontal. A constant solution requires the slope to remain zero along the entire constant line, not merely at one point.
+
+[02:04] [Short pause]
+
+[02:05] This vocabulary will help you recognize what an instructor is asking before you choose a method. At the desk today, the most important habit is to put the original left side and right side on separate lines. Do not just look at a familiar-looking exponential and declare it a solution.
+
+[02:24] [Short pause]
+
+[02:25] Worked example. Consider two times e to the three x as a proposed solution to a rate law saying y prime equals two y. Differentiating gives six times e to the three x. Doubling the original function gives four times e to the three x. Those are different, so the equation fails. At zero, however, the function equals two. It passes the given starting condition. Passing one test does not rescue the other. Now classify the equation: the highest derivative is the first derivative, so it is first order. The unknown function occurs to its first power and is not multiplied by its derivative, so it is linear.
+
+[03:07] Explain the purpose of the method, without reproducing the calculation.
+
+[03:12] [Intentional thinking pause: 62 seconds]
+
+[04:13] Compare your explanation with this second pass. Linearity is a different classification from order. A linear equation contains the unknown function and its derivatives only to the first power, without multiplying them together or placing them inside a nonlinear function. Coefficients may depend on the independent variable. Thus x times y is allowed in a linear equation, but y squared or y times y prime is not. Verification does not require finding a general solution. Given a proposed function, calculate its derivatives and substitute them into the original equation. Check whether the equality holds throughout the proposed interval. Then check each initial condition separately. A function can satisfy the equation but fail the starting condition, or satisfy the starting condition while failing the equation.
+
+[05:09] Name the feature that tells you which rule or method applies.
+
+[05:13] [Intentional thinking pause: 62 seconds]
+
+[06:15] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Consider two times e to the three x as a proposed solution to a rate law saying y prime equals two y. Differentiating gives six times e to the three x. Doubling the original function gives four times e to the three x. Those are different, so the equation fails. At zero, however, the function equals two. It passes the given starting condition. Passing one test does not rescue the other. Now classify the equation: the highest derivative is the first derivative, so it is first order. The unknown function occurs to its first power and is not multiplied by its derivative, so it is linear.
+
+[07:02] Describe how you would check the result.
+
+[07:04] [Intentional thinking pause: 62 seconds]
+
+[08:06] The error to avoid is this. A correct initial value alone is not enough to verify a differential-equation solution. Explain why that mistake changes the reasoning.
+
+[08:17] [Intentional thinking pause: 62 seconds]
+
+[09:18] One more check. What determines the order of an equation?
+
+[09:22] [Intentional thinking pause: 62 seconds]
+
+[10:24] The highest derivative that appears, not the exponent on the unknown function.
+
+[10:29] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+
+[10:36] [Intentional thinking pause: 62 seconds]
+
+[11:38] This vocabulary will help you recognize what an instructor is asking before you choose a method. At the desk today, the most important habit is to put the original left side and right side on separate lines. Do not just look at a familiar-looking exponential and declare it a solution. We are moving to guided retrieval now.
+
+[12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
+
+[12:10] Question 1. What determines the order of an equation?
+
+[12:14] [Intentional thinking pause: 37 seconds]
+
+[12:50] The highest derivative that appears, not the exponent on the unknown function.
+
+[12:56] Question 2. Does a coefficient involving x automatically make an equation nonlinear?
+
+[13:02] [Intentional thinking pause: 37 seconds]
+
+[13:39] No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear.
+
+[13:46] Question 3. What are the two independent checks for an initial-value solution?
+
+[13:51] [Intentional thinking pause: 37 seconds]
+
+[14:28] Substitute the function and derivatives into the differential equation, then check the given initial values.
+
+[14:35] Question 4. What does a first-order equation prescribe at a point?
+
+[14:40] [Intentional thinking pause: 37 seconds]
+
+[15:17] A slope, when it is written as y prime equals a function of x and y.
+
+[15:22] Question 5. Why divide by k when integrating e to the k x?
+
+[15:27] [Intentional thinking pause: 37 seconds]
+
+[16:03] Differentiation would multiply by k. The antiderivative must compensate with one over k.
+
+[16:09] Question 6. Why are there two terms in the product rule?
+
+[16:13] [Intentional thinking pause: 37 seconds]
+
+[16:50] Either factor can change while the other contributes its current value. Both contributions must be included.
+
+[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+
+[17:04] Recall 1. What determines the order of an equation?
+
+[17:08] [Intentional thinking pause: 37 seconds]
+
+[17:45] Recall 2. Does a coefficient involving x automatically make an equation nonlinear?
+
+[17:51] [Intentional thinking pause: 37 seconds]
+
+[18:27] Recall 3. What are the two independent checks for an initial-value solution?
+
+[18:33] [Intentional thinking pause: 37 seconds]
+
+[19:09] Recall 4. What does a first-order equation prescribe at a point?
+
+[19:14] [Intentional thinking pause: 37 seconds]
+
+[19:51] Recall 5. Why divide by k when integrating e to the k x?
+
+[19:56] [Intentional thinking pause: 37 seconds]
+
+[20:33] Recall 6. Why are there two terms in the product rule?
+
+[20:37] [Intentional thinking pause: 37 seconds]
+
+[21:13] Review summary. The highest derivative that appears, not the exponent on the unknown function. No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear. Substitute the function and derivatives into the differential equation, then check the given initial values. A slope, when it is written as y prime equals a function of x and y. Differentiation would multiply by k. The antiderivative must compensate with one over k. Either factor can change while the other contributes its current value. Both contributions must be included.
+
+[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+
+[22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
+
+[22:13] Explain the main idea of read, classify, and verify a differential equation without looking at a formula.
+
+[22:20] [Intentional thinking pause: 60 seconds]
+
+[23:21] Compare with this reminder. A differential equation is an equation involving an unknown function and one or more of its derivatives. The answer is therefore a function, usually on an interval, not just a number. A prime means one derivative; a double prime means two. The order is the highest derivative appearing in the equation.
+
+[23:43] Explain why this common error is wrong: A correct initial value alone is not enough to verify a differential-equation solution.
+
+[23:51] [Intentional thinking pause: 60 seconds]
+
+[24:51] Compare with this reminder. A correct initial value alone is not enough to verify a differential-equation solution. No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear.
+
+[25:06] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+
+[25:12] [Intentional thinking pause: 60 seconds]
+
+[26:12] Compare with this reminder. This vocabulary will help you recognize what an instructor is asking before you choose a method. At the desk today, the most important habit is to put the original left side and right side on separate lines. Do not just look at a familiar-looking exponential and declare it a solution.
+
+[26:33] Review the central example one last time, concentrating on the sequence. Consider two times e to the three x as a proposed solution to a rate law saying y prime equals two y. Differentiating gives six times e to the three x. Doubling the original function gives four times e to the three x. Those are different, so the equation fails. At zero, however, the function equals two. It passes the given starting condition. Passing one test does not rescue the other. Now classify the equation: the highest derivative is the first derivative, so it is first order. The unknown function occurs to its first power and is not multiplied by its derivative, so it is linear.
+
+[27:19] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+
+[27:28] [Intentional thinking pause: 60 seconds]
+
+[28:28] Final spaced review. Why are there two terms in the product rule?
+
+[28:33] [Intentional thinking pause: 60 seconds]
+
+[29:33] Either factor can change while the other contributes its current value. Both contributions must be included.
+
+[29:41] Session close. Check a proposed solution and distinguish order, linearity, and initial data. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

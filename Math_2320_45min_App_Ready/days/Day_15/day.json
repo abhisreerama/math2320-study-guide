@@ -1,0 +1,189 @@
+{
+  "number": 15,
+  "id": "day-15",
+  "date": "2026-12-28",
+  "title": "Checkpoint 2: first-order methods and cooling",
+  "stage": "Checkpoint",
+  "zill": "Chapters 2-3, first-order methods and models",
+  "objective": "Choose separable or linear methods independently and interpret a cooling solution.",
+  "concept": "You now have two main first-order methods. A separable equation permits a rearrangement into one variable on each side. A linear equation can be written with y prime plus a coefficient times y equal to a known function. An equation can belong to both categories, so method labels are not mutually exclusive. Choose the method that gives a clear short solution.\n\nNewton's cooling model says that the rate of temperature change is proportional to the difference between the object and its surroundings. With a positive cooling constant, the sign is negative times that temperature difference. Above room temperature, the rate is negative. Below room temperature, the same model predicts warming. The model's equilibrium is the surrounding temperature, not absolute zero.\n\nA constant surrounding temperature leads to a solution equal to the surrounding temperature plus the initial temperature difference times a decaying exponential. The initial difference, rather than the object's initial temperature alone, is the amplitude of the transient term. This interpretation can catch a wrong constant before you differentiate anything.\n\nThe checkpoint asks for three short solutions. The first two are the core gate: one separable and one linear initial-value problem. The model question tests interpretation as well as algebra. Use twelve minutes for the work and three minutes to check and record the first failed step.\n\nIf either core solution cannot be completed independently, reserve the January first consolidation block for it. Later preview days may also be exchanged for first-order repair. Your main preparation goal is dependable introductory work, not the appearance of having encountered every chapter.",
+  "rules": [
+    "T'=-k(T-T_s),\\quad k>0",
+    "T(t)=T_s+(T_0-T_s)e^{-kt}"
+  ],
+  "example": {
+    "prompt": "An object starts at $80^\\circ$ in a $20^\\circ$ room, with $T'=-0.2(T-20)$. Find $T(t)$.",
+    "steps": [
+      "The surrounding temperature is $20$ and the initial excess is $80-20=60$.",
+      "The model solution is $T(t)=20+60e^{-0.2t}$.",
+      "At $t=0$ it gives $80$; for large positive $t$ it approaches $20$."
+    ]
+  },
+  "spoken_example": "Suppose an object begins at eighty degrees in a room at twenty degrees. The starting excess is sixty degrees. In the cooling formula, twenty is the equilibrium term and sixty multiplies the decaying exponential. Putting eighty in front of the exponential would make the initial temperature one hundred, which fails the initial condition. The sign is also meaningful. Above room temperature the object cools, so the initial rate must be negative. These qualitative checks do not replace differentiation, but they help you reject an implausible answer quickly.",
+  "checks": [
+    {
+      "question": "Can an equation be both separable and linear?",
+      "answer": "Yes. The categories can overlap; choose a method that is efficient and reliable."
+    },
+    {
+      "question": "What temperature is the equilibrium in the cooling model?",
+      "answer": "The constant surrounding temperature."
+    },
+    {
+      "question": "What is the coefficient of the decaying exponential in that model?",
+      "answer": "The initial temperature minus the surrounding temperature."
+    },
+    {
+      "question": "Which checkpoint items are essential before expanding into previews?",
+      "answer": "The separable and first-order linear initial-value problems. Both should be solved independently."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Solve $y'=2xy$, $y(0)=1$.",
+      "answer": "$y=e^{x^2}$.",
+      "steps": [
+        "$dy/y=2x\\,dx$ gives $\\ln|y|=x^2+C_1$.",
+        "$y=Ce^{x^2}$ and the initial value gives $C=1$."
+      ],
+      "hint": "Separate and use the chain rule to check.",
+      "skill_id": "separable",
+      "estimated_minutes": 4,
+      "id": "D15-P01"
+    },
+    {
+      "prompt": "Solve $y'+y=3$, $y(0)=0$.",
+      "answer": "$y=3-3e^{-x}$.",
+      "steps": [
+        "$\\mu=e^x$ and $(e^xy)'=3e^x$.",
+        "$y=3+Ce^{-x}$; $0=3+C$ gives $C=-3$."
+      ],
+      "hint": "Use a product derivative after multiplying by e to the x.",
+      "skill_id": "linear-first",
+      "estimated_minutes": 4,
+      "id": "D15-P02"
+    },
+    {
+      "prompt": "Find $T(t)$ if $T'=-0.1(T-20)$ and $T(0)=70$.",
+      "answer": "$T(t)=20+50e^{-0.1t}$.",
+      "steps": [
+        "The equilibrium is $20$ and the starting excess is $70-20=50$.",
+        "Use the cooling formula and check $T(0)=70$."
+      ],
+      "hint": "Use the initial excess, not the initial temperature alone.",
+      "skill_id": "cooling",
+      "estimated_minutes": 4,
+      "id": "D15-P03"
+    }
+  ],
+  "common_error": "The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself.",
+  "repair": {
+    "prompt": "Solve $y'+y=2$, $y(0)=0$.",
+    "answer": "$y=2-2e^{-x}$.",
+    "action": "If the separable or linear checkpoint is missed, prioritize that method on Day 19 and replace a later preview if needed."
+  },
+  "retrieval_from_days": [
+    14,
+    12
+  ],
+  "spaced_checks": [
+    {
+      "question": "Must the right side also be divided during normalization?",
+      "answer": "Yes. Every term is divided by the leading coefficient.",
+      "source_day": 14
+    },
+    {
+      "question": "What should you write in an error log?",
+      "answer": "The first incorrect step and the rule or check that corrects it, rather than only the final answer.",
+      "source_day": 12
+    }
+  ],
+  "teachback_prompts": [
+    "Explain the main idea of checkpoint 2: first-order methods and cooling without looking at a formula.",
+    "Explain why this common error is wrong: The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself.",
+    "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+  ],
+  "prerequisite_day_ids": [
+    "day-10",
+    "day-13",
+    "day-14"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 12,
+      "task": "Attempt the checkpoint without notes; stop at twelve minutes."
+    },
+    {
+      "minutes": 3,
+      "task": "Check the worked solutions, record independent items, and choose one repair."
+    }
+  ],
+  "gate": {
+    "type": "checkpoint",
+    "independent_required": 2,
+    "required_problem_ids": [
+      "D15-P01",
+      "D15-P02"
+    ],
+    "message": "Core gate: P01 and P02 independently correct. P03 checks modeling. Missed core work takes priority on Day 19 and over later previews."
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 30,
+  "desk_minutes": 15,
+  "commute_plan": [
+    {
+      "start_minute": 0,
+      "end_minute": 12,
+      "task": "The full recording guides the explanation, worked-example review, and reflection. No manual replay is needed."
+    },
+    {
+      "start_minute": 12,
+      "end_minute": 22,
+      "task": "The full recording asks retrieval questions, gives thinking time and feedback, and revisits earlier skills."
+    },
+    {
+      "start_minute": 22,
+      "end_minute": 30,
+      "task": "Follow the spoken teach-back prompts and mentally prepare the first desk step. Skip demanding prompts whenever traffic needs attention."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "full_session": {
+      "path": "days/Day_15/audio/00_commute_30min.mp3",
+      "duration_seconds": 1800.0,
+      "title": "30-minute guided session",
+      "includes_reflection_pauses": true
+    },
+    "teaching": {
+      "path": "days/Day_15/audio/01_teaching.mp3",
+      "duration_seconds": 196.007,
+      "title": "Short teaching track",
+      "includes_reflection_pauses": false
+    },
+    "recall": {
+      "path": "days/Day_15/audio/02_recall.mp3",
+      "duration_seconds": 205.261,
+      "title": "Short recall track",
+      "includes_reflection_pauses": true
+    },
+    "voice": "eSpeak en-us+m3, synthetic",
+    "spoken_seconds_full": 656.34,
+    "reflection_seconds_full": 1138.65
+  },
+  "folder": "days/Day_15",
+  "assets": {
+    "lesson": "days/Day_15/lesson.md",
+    "practice": "days/Day_15/practice.md",
+    "solutions": "days/Day_15/solutions.md",
+    "repair": "days/Day_15/repair.md",
+    "calendar": "days/Day_15/calendar.ics",
+    "calendar_text": "days/Day_15/calendar.txt",
+    "transcript": "days/Day_15/commute_transcript.txt",
+    "audio_segments": "days/Day_15/audio_segments.json"
+  }
+}

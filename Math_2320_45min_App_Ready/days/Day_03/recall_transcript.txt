@@ -1,0 +1,47 @@
+[00:00] Day 3. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
+
+[00:12] Question 1. Why are there two terms in the product rule?
+
+[00:17] [Intentional thinking pause: 12 seconds]
+
+[00:29] Compare with this answer. Either factor can change while the other contributes its current value. Both contributions must be included.
+
+[00:38] [Short pause]
+
+[00:39] Question 2. What extra factor comes from differentiating sine of a constant times t?
+
+[00:46] [Intentional thinking pause: 12 seconds]
+
+[00:58] Compare with this answer. The constant multiplying t inside the sine. That is the chain rule.
+
+[01:05] [Short pause]
+
+[01:06] Question 3. What does a second derivative require?
+
+[01:10] [Intentional thinking pause: 12 seconds]
+
+[01:22] Compare with this answer. Differentiate the first derivative again, including every coefficient and every inner derivative.
+
+[01:31] [Short pause]
+
+[01:32] Question 4. What does the second derivative represent when the original function is position?
+
+[01:38] [Intentional thinking pause: 12 seconds]
+
+[01:50] Compare with this answer. Acceleration. The first derivative is velocity.
+
+[01:56] [Short pause]
+
+[01:57] Question 5. What is the logarithm chain-rule pattern?
+
+[02:02] [Intentional thinking pause: 12 seconds]
+
+[02:14] Compare with this answer. The derivative of the inside divided by the inside, wherever the input is valid and nonzero.
+
+[02:22] [Short pause]
+
+[02:23] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+
+[02:30] [Intentional thinking pause: 20 seconds]
+
+[02:50] Final reminder. Do not multiply derivatives of factors, and do not apply the inner multiplier only once when differentiating twice. Listening alone is not completion; the written work tests whether the idea is usable.

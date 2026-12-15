@@ -1,0 +1,49 @@
+COMMUTE EVENT
+
+DAY 03 | 2026-12-16 | COMMUTE 30 MINUTES
+Products, trigonometry, and second derivatives
+GOAL: Differentiate a product and take a second derivative without losing chain-rule factors.
+
+Queue while parked: days/Day_03/audio/00_commute_30min.mp3
+Full session includes intentional thinking pauses and automatic review. Short versions are in the same audio folder.
+
+0-12 min: teaching and worked-example review.
+12-22 min: guided retrieval and spaced review.
+22-30 min: teach-back and desk preparation.
+
+RECALL:
+Why are there two terms in the product rule?
+What extra factor comes from differentiating sine of a constant times t?
+What does a second derivative require?
+What does the second derivative represent when the original function is position?
+
+No reading, writing, device interaction, or demanding calculation while driving.
+Transcript: days/Day_03/commute_transcript.txt
+Lesson: days/Day_03/lesson.md
+Local viewer: START_HERE.html#day-03
+Optional reference: https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+DESK EVENT
+
+DAY 03 | 2026-12-16 | DESK 15 MINUTES
+Products, trigonometry, and second derivatives
+GOAL: Differentiate a product and take a second derivative without losing chain-rule factors.
+
+2 min: From memory, write the rule or first step needed today; consult the lesson only after trying.
+10 min: Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work.
+3 min: Check the solutions, correct the first wrong step, and record one error-log entry.
+
+PRACTICE:
+D03-P01: Differentiate y=xe^{3x}.
+D03-P02: Find y'' for y=cos(2t).
+
+Watch for: Do not multiply derivatives of factors, and do not apply the inner multiplier only once when differentiating twice.
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors.
+Repair: Restore the base trig rules, then add a changing inner argument.
+
+Questions: days/Day_03/practice.md
+Answers: days/Day_03/solutions.md
+Local viewer: START_HERE.html#day-03
+Optional reference: https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx
+Repair replaces the default assignment; it is not extra time.

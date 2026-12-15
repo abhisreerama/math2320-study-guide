@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 22.191,
+      "text": "Day 14. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 22.191,
+      "duration_seconds": 21.187,
+      "text": "A common error occurs before the integrating-factor formula is even used: reading the coefficient of y from an equation whose y-prime coefficient is not one. Normalize first by dividing the entire equation by the leading coefficient, on an interval where that coefficient is nonzero. Only then identify p and q."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 43.378,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 44.378,
+      "duration_seconds": 15.808,
+      "text": "For two y prime plus four y equal to eight, the standard form is y prime plus two y equal to four. The integrating factor is therefore e to the two x, not e to the four x. Division changes the right side as well as the coefficient of y."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 60.187,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 61.187,
+      "duration_seconds": 22.357,
+      "text": "Variable coefficients can still be linear. In x times y prime plus y equal to x squared, working for positive x allows division by x. The coefficient p is one over x. An integrating factor is x on that positive interval because the exponential of log x is x. The transformed left side is the derivative of x times y."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 83.544,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 84.544,
+      "duration_seconds": 25.841,
+      "text": "You can sometimes recognize the product derivative immediately. That recognition is a shortcut, not a replacement for understanding the normalization and domain restrictions. For positive x, integrating the transformed equation and dividing by x produces an explicit formula with a constant divided by x. Apply an initial condition at a nonzero input inside the chosen interval."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 110.385,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 111.385,
+      "duration_seconds": 21.244,
+      "text": "Today's two tasks are short enough for the fifteen-minute desk limit if you keep the sequence organized: normalize, identify p, integrate p, multiply, integrate the equation, divide, and apply the initial value. If you stall, use the hint rather than spending the whole block on the first algebra line."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 132.629,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 133.629,
+      "duration_seconds": 40.183,
+      "text": "Worked example. For x times y prime plus y equal to x squared, first restrict attention to positive x and divide by x. The coefficient of y becomes one over x. Integrating it gives log x, and exponentiating gives the integrating factor x. Multiply through by x, returning to the original-looking left side, but now recognize it as the derivative of x times y. Integrate x squared to obtain x cubed over three plus C. Divide by x. The condition at x equal to one determines C. The lesson is that the independent variable can appear in coefficients without destroying linearity."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 173.812,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 178.649,
+      "duration_seconds": 65.422,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 244.071,
+      "duration_seconds": 41.471,
+      "text": "Compare your explanation with this second pass. For two y prime plus four y equal to eight, the standard form is y prime plus two y equal to four. The integrating factor is therefore e to the two x, not e to the four x. Division changes the right side as well as the coefficient of y. Variable coefficients can still be linear. In x times y prime plus y equal to x squared, working for positive x allows division by x. The coefficient p is one over x. An integrating factor is x on that positive interval because the exponential of log x is x. The transformed left side is the derivative of x times y."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 285.543,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 289.617,
+      "duration_seconds": 65.422,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 355.039,
+      "duration_seconds": 45.331,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. For x times y prime plus y equal to x squared, first restrict attention to positive x and divide by x. The coefficient of y becomes one over x. Integrating it gives log x, and exponentiating gives the integrating factor x. Multiply through by x, returning to the original-looking left side, but now recognize it as the derivative of x times y. Integrate x squared to obtain x cubed over three plus C. Divide by x. The condition at x equal to one determines C. The lesson is that the independent variable can appear in coefficients without destroying linearity."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 400.37,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 402.995,
+      "duration_seconds": 65.422,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 468.418,
+      "duration_seconds": 11.131,
+      "text": "The error to avoid is this. Dividing only the y-prime term does not normalize an equation; divide every term. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 479.549,
+      "duration_seconds": 65.422,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 544.971,
+      "duration_seconds": 4.883,
+      "text": "One more check. What goes wrong if you choose p before normalization?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 549.855,
+      "duration_seconds": 65.422,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 615.277,
+      "duration_seconds": 8.098,
+      "text": "You may use the wrong coefficient and construct an integrating factor that does not create the required product derivative."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 623.375,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 630.608,
+      "duration_seconds": 65.422,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 696.03,
+      "duration_seconds": 23.97,
+      "text": "Today's two tasks are short enough for the fifteen-minute desk limit if you keep the sequence organized: normalize, identify p, integrate p, multiply, integrate the equation, divide, and apply the initial value. If you stall, use the hint rather than spending the whole block on the first algebra line. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 4.991,
+      "text": "Question 1. What goes wrong if you choose p before normalization?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 735.191,
+      "duration_seconds": 36.884,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 772.075,
+      "duration_seconds": 8.098,
+      "text": "You may use the wrong coefficient and construct an integrating factor that does not create the required product derivative."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 780.173,
+      "duration_seconds": 5.396,
+      "text": "Question 2. Must the right side also be divided during normalization?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 785.569,
+      "duration_seconds": 36.884,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 822.454,
+      "duration_seconds": 4.254,
+      "text": "Yes. Every term is divided by the leading coefficient."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 826.707,
+      "duration_seconds": 4.909,
+      "text": "Question 3. Can a linear equation have variable coefficients?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 831.616,
+      "duration_seconds": 36.884,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 868.5,
+      "duration_seconds": 6.993,
+      "text": "Yes. Linearity concerns y and its derivatives, not whether the coefficients are constant."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 875.493,
+      "duration_seconds": 5.161,
+      "text": "Question 4. Why specify an interval such as positive x?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 880.654,
+      "duration_seconds": 36.884,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 917.538,
+      "duration_seconds": 8.677,
+      "text": "Division by x and logarithms require domain control, and the solution must remain on an interval containing its initial point."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 926.215,
+      "duration_seconds": 4.624,
+      "text": "Question 5. What must be done before identifying p?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 930.839,
+      "duration_seconds": 36.884,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 967.723,
+      "duration_seconds": 4.853,
+      "text": "Divide by the coefficient of y prime so that its coefficient is one."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 972.576,
+      "duration_seconds": 3.857,
+      "text": "Question 6. What is an equilibrium solution?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 976.433,
+      "duration_seconds": 36.884,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1013.317,
+      "duration_seconds": 4.961,
+      "text": "A constant function whose rate is zero everywhere along that solution."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.278,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.38,
+      "duration_seconds": 4.864,
+      "text": "Recall 1. What goes wrong if you choose p before normalization?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1029.244,
+      "duration_seconds": 36.884,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1066.128,
+      "duration_seconds": 5.237,
+      "text": "Recall 2. Must the right side also be divided during normalization?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1071.365,
+      "duration_seconds": 36.884,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1108.25,
+      "duration_seconds": 4.749,
+      "text": "Recall 3. Can a linear equation have variable coefficients?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1112.999,
+      "duration_seconds": 36.884,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1149.883,
+      "duration_seconds": 5.002,
+      "text": "Recall 4. Why specify an interval such as positive x?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1154.885,
+      "duration_seconds": 36.884,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1191.769,
+      "duration_seconds": 4.464,
+      "text": "Recall 5. What must be done before identifying p?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1196.234,
+      "duration_seconds": 36.884,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1233.118,
+      "duration_seconds": 3.698,
+      "text": "Recall 6. What is an equilibrium solution?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1236.816,
+      "duration_seconds": 36.884,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1273.7,
+      "duration_seconds": 39.258,
+      "text": "Review summary. You may use the wrong coefficient and construct an integrating factor that does not create the required product derivative. Yes. Every term is divided by the leading coefficient. Yes. Linearity concerns y and its derivatives, not whether the coefficients are constant. Division by x and logarithms require domain control, and the solution must remain on an interval containing its initial point. Divide by the coefficient of y prime so that its coefficient is one. A constant function whose rate is zero everywhere along that solution."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 7.059,
+      "text": "Explain the main idea of linear equations: normalize first, then solve without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1340.528,
+      "duration_seconds": 61.089,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1401.617,
+      "duration_seconds": 23.21,
+      "text": "Compare with this reminder. A common error occurs before the integrating-factor formula is even used: reading the coefficient of y from an equation whose y-prime coefficient is not one. Normalize first by dividing the entire equation by the leading coefficient, on an interval where that coefficient is nonzero. Only then identify p and q."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1424.827,
+      "duration_seconds": 8.407,
+      "text": "Explain why this common error is wrong: Dividing only the y-prime term does not normalize an equation; divide every term."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1433.233,
+      "duration_seconds": 61.089,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1494.322,
+      "duration_seconds": 12.105,
+      "text": "Compare with this reminder. Dividing only the y-prime term does not normalize an equation; divide every term. Yes. Every term is divided by the leading coefficient."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1506.428,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1512.52,
+      "duration_seconds": 61.089,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1573.609,
+      "duration_seconds": 23.269,
+      "text": "Compare with this reminder. Today's two tasks are short enough for the fifteen-minute desk limit if you keep the sequence organized: normalize, identify p, integrate p, multiply, integrate the equation, divide, and apply the initial value. If you stall, use the hint rather than spending the whole block on the first algebra line."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1596.877,
+      "duration_seconds": 44.023,
+      "text": "Review the central example one last time, concentrating on the sequence. For x times y prime plus y equal to x squared, first restrict attention to positive x and divide by x. The coefficient of y becomes one over x. Integrating it gives log x, and exponentiating gives the integrating factor x. Multiply through by x, returning to the original-looking left side, but now recognize it as the derivative of x times y. Integrate x squared to obtain x cubed over three plus C. Divide by x. The condition at x equal to one determines C. The lesson is that the independent variable can appear in coefficients without destroying linearity."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1640.9,
+      "duration_seconds": 9.111,
+      "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1650.011,
+      "duration_seconds": 61.089,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1711.1,
+      "duration_seconds": 4.129,
+      "text": "Final spaced review. What is an equilibrium solution?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1715.229,
+      "duration_seconds": 61.089,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1776.318,
+      "duration_seconds": 4.961,
+      "text": "A constant function whose rate is zero everywhere along that solution."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1781.279,
+      "duration_seconds": 18.721,
+      "text": "Session close. Handle a non-unit leading coefficient and a simple variable integrating factor. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+[00:00] Day 4. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
+
+[00:22] Integration by substitution reverses the chain rule. Instead of asking how an outside operation changes, you identify an inner expression and use it as a new variable. The goal is not to make the problem look different; it is to replace a complicated expression and its matching differential with a simpler integral.
+
+[00:42] [Short pause]
+
+[00:43] Your diagnostic gap was an integral with two x in the numerator and x squared plus one in the denominator. The numerator is exactly the derivative of the denominator. Naming the denominator u makes its differential two x times dx. Both the numerator and dx are replaced together. The remaining integral is one over u with respect to u, which gives the logarithm of the absolute value of u plus a constant.
+
+[01:11] [Short pause]
+
+[01:12] A constant mismatch can be repaired. With x rather than two x in the numerator, factor out one half to build the needed differential. A variable mismatch is different: you cannot declare an arbitrary extra x to be a constant. A proposed substitution must account for every remaining factor and differential.
+
+[01:33] [Short pause]
+
+[01:34] The general derivative-over-function pattern produces log absolute value of the denominator, on an interval where it is nonzero. When the denominator is always positive, as x squared plus nine is, the absolute-value bars are unnecessary. Do not omit the integration constant for an indefinite integral.
+
+[01:55] [Short pause]
+
+[01:56] The final check is especially valuable: differentiate your proposed antiderivative. If it returns the original integrand, the method and multiplier are consistent. This gives you a way to catch a missing factor without looking at an answer key.
+
+[02:12] [Short pause]
+
+[02:13] Worked example. Use the integral of x divided by x squared plus one. The natural inside is the denominator. Its derivative is two x, but the numerator contains only x. So x times dx is one half of du. That one half must remain in front of the new integral. Integrating one over u gives log absolute u. Restore x squared plus one, which is positive, and keep the factor of one half. To check, differentiate one half of log of x squared plus one. The chain rule produces one half times two x over x squared plus one, exactly the original integrand. The derivative check explains both the logarithm and the factor.
+
+[02:58] Explain the purpose of the method, without reproducing the calculation.
+
+[03:03] [Intentional thinking pause: 63 seconds]
+
+[04:06] Compare your explanation with this second pass. Your diagnostic gap was an integral with two x in the numerator and x squared plus one in the denominator. The numerator is exactly the derivative of the denominator. Naming the denominator u makes its differential two x times dx. Both the numerator and dx are replaced together. The remaining integral is one over u with respect to u, which gives the logarithm of the absolute value of u plus a constant. A constant mismatch can be repaired. With x rather than two x in the numerator, factor out one half to build the needed differential. A variable mismatch is different: you cannot declare an arbitrary extra x to be a constant. A proposed substitution must account for every remaining factor and differential.
+
+[04:58] Name the feature that tells you which rule or method applies.
+
+[05:02] [Intentional thinking pause: 63 seconds]
+
+[06:05] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Use the integral of x divided by x squared plus one. The natural inside is the denominator. Its derivative is two x, but the numerator contains only x. So x times dx is one half of du. That one half must remain in front of the new integral. Integrating one over u gives log absolute u. Restore x squared plus one, which is positive, and keep the factor of one half. To check, differentiate one half of log of x squared plus one. The chain rule produces one half times two x over x squared plus one, exactly the original integrand. The derivative check explains both the logarithm and the factor.
+
+[06:55] Describe how you would check the result.
+
+[06:58] [Intentional thinking pause: 63 seconds]
+
+[08:01] The error to avoid is this. If du requires 2x dx but the integral has x dx, the missing factor must be compensated. Explain why that mistake changes the reasoning.
+
+[08:13] [Intentional thinking pause: 63 seconds]
+
+[09:16] One more check. What relationship makes a logarithmic substitution promising?
+
+[09:22] [Intentional thinking pause: 63 seconds]
+
+[10:25] The numerator matches, or is a constant multiple of, the derivative of the denominator.
+
+[10:30] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+
+[10:38] [Intentional thinking pause: 63 seconds]
+
+[11:41] The final check is especially valuable: differentiate your proposed antiderivative. If it returns the original integrand, the method and multiplier are consistent. This gives you a way to catch a missing factor without looking at an answer key. We are moving to guided retrieval now.
+
+[12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
+
+[12:10] Question 1. What relationship makes a logarithmic substitution promising?
+
+[12:15] [Intentional thinking pause: 36 seconds]
+
+[12:52] The numerator matches, or is a constant multiple of, the derivative of the denominator.
+
+[12:58] Question 2. What does du replace?
+
+[13:01] [Intentional thinking pause: 36 seconds]
+
+[13:37] The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
+
+[13:45] Question 3. Can a missing constant factor be repaired?
+
+[13:50] [Intentional thinking pause: 36 seconds]
+
+[14:26] Yes. Introduce and compensate for the constant. Do not invent a missing variable factor.
+
+[14:33] Question 4. How do you check an indefinite integral?
+
+[14:37] [Intentional thinking pause: 36 seconds]
+
+[15:14] Differentiate the proposed antiderivative and compare it with the original integrand.
+
+[15:19] Question 5. Why are there two terms in the product rule?
+
+[15:24] [Intentional thinking pause: 36 seconds]
+
+[16:00] Either factor can change while the other contributes its current value. Both contributions must be included.
+
+[16:08] Question 6. When the variable is in the exponent, do you use the ordinary power rule?
+
+[16:14] [Intentional thinking pause: 36 seconds]
+
+[16:50] No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent.
+
+[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+
+[17:04] Recall 1. What relationship makes a logarithmic substitution promising?
+
+[17:10] [Intentional thinking pause: 36 seconds]
+
+[17:46] Recall 2. What does du replace?
+
+[17:49] [Intentional thinking pause: 36 seconds]
+
+[18:25] Recall 3. Can a missing constant factor be repaired?
+
+[18:29] [Intentional thinking pause: 36 seconds]
+
+[19:06] Recall 4. How do you check an indefinite integral?
+
+[19:10] [Intentional thinking pause: 36 seconds]
+
+[19:46] Recall 5. Why are there two terms in the product rule?
+
+[19:50] [Intentional thinking pause: 36 seconds]
+
+[20:26] Recall 6. When the variable is in the exponent, do you use the ordinary power rule?
+
+[20:33] [Intentional thinking pause: 36 seconds]
+
+[21:09] Review summary. The numerator matches, or is a constant multiple of, the derivative of the denominator. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter. Yes. Introduce and compensate for the constant. Do not invent a missing variable factor. Differentiate the proposed antiderivative and compare it with the original integrand. Either factor can change while the other contributes its current value. Both contributions must be included. No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent.
+
+[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+
+[22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
+
+[22:13] Explain the main idea of substitution and logarithmic integrals without looking at a formula.
+
+[22:19] [Intentional thinking pause: 59 seconds]
+
+[23:18] Compare with this reminder. Integration by substitution reverses the chain rule. Instead of asking how an outside operation changes, you identify an inner expression and use it as a new variable. The goal is not to make the problem look different; it is to replace a complicated expression and its matching differential with a simpler integral.
+
+[23:41] Explain why this common error is wrong: If du requires 2x dx but the integral has x dx, the missing factor must be compensated.
+
+[23:51] [Intentional thinking pause: 59 seconds]
+
+[24:50] Compare with this reminder. If du requires 2x dx but the integral has x dx, the missing factor must be compensated. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
+
+[25:08] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+
+[25:14] [Intentional thinking pause: 59 seconds]
+
+[26:13] Compare with this reminder. The final check is especially valuable: differentiate your proposed antiderivative. If it returns the original integrand, the method and multiplier are consistent. This gives you a way to catch a missing factor without looking at an answer key.
+
+[26:31] Review the central example one last time, concentrating on the sequence. Use the integral of x divided by x squared plus one. The natural inside is the denominator. Its derivative is two x, but the numerator contains only x. So x times dx is one half of du. That one half must remain in front of the new integral. Integrating one over u gives log absolute u. Restore x squared plus one, which is positive, and keep the factor of one half. To check, differentiate one half of log of x squared plus one. The chain rule produces one half times two x over x squared plus one, exactly the original integrand. The derivative check explains both the logarithm and the factor.
+
+[27:20] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+
+[27:29] [Intentional thinking pause: 59 seconds]
+
+[28:28] Final spaced review. When the variable is in the exponent, do you use the ordinary power rule?
+
+[28:34] [Intentional thinking pause: 59 seconds]
+
+[29:33] No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent.
+
+[29:41] Session close. Recognize the derivative-over-function pattern and carry out a substitution. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

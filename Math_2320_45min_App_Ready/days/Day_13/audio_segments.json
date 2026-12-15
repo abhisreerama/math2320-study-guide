@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 22.179,
+      "text": "Day 13. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 22.179,
+      "duration_seconds": 19.627,
+      "text": "Some first-order equations are not immediately separable but are linear. Put the equation in standard form with the coefficient of y prime equal to one. The remaining coefficient of y is p of x, and the right side is q of x. That normalization must happen before you choose the integrating factor."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 41.806,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 42.806,
+      "duration_seconds": 20.875,
+      "text": "The integrating factor is an exponential of an integral of p. Its purpose is structural: after multiplying every term by this factor, the two terms on the left become the derivative of the product of the integrating factor and y. This works because the derivative of the integrating factor equals p times the factor itself."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 63.68,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 64.68,
+      "duration_seconds": 22.841,
+      "text": "You can now integrate both sides once, solve for y, and apply the initial condition. The arbitrary constant is required when integrating the transformed equation. An arbitrary multiplicative constant in the integrating factor itself is unnecessary; any convenient nonzero constant multiple would lead to the same solution family."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 87.521,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 88.521,
+      "duration_seconds": 20.849,
+      "text": "For y prime plus two y equal to six, the integrating factor is e to the two x. Multiplication produces the derivative of e to the two x times y. Integrating the right side gives three e to the two x plus a constant. Dividing by the integrating factor gives a constant steady value plus a decaying exponential."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 109.37,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 110.37,
+      "duration_seconds": 18.371,
+      "text": "This method brings together the product rule, exponential chain rule, integration, and initial values. That is why those foundation skills received extra attention. Memorizing the formula alone is less useful than understanding the product derivative it is designed to create."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 128.74,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 129.74,
+      "duration_seconds": 41.795,
+      "text": "Worked example. Take y prime plus two y equal to six, starting at one. After multiplying by e to the two x, the left side is exactly the derivative of e to the two x times y. The product rule explains why: one term contains y prime and the other contains twice y. Integrate the right side to get three e to the two x plus a constant. Divide by e to the two x. The answer is three plus C times e to the negative two x. At zero the starting value one means C is negative two. The solution approaches three in forward time, which makes sense because a constant value of three makes the original rate zero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 171.535,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 176.372,
+      "duration_seconds": 65.75,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 242.123,
+      "duration_seconds": 46.984,
+      "text": "Compare your explanation with this second pass. The integrating factor is an exponential of an integral of p. Its purpose is structural: after multiplying every term by this factor, the two terms on the left become the derivative of the product of the integrating factor and y. This works because the derivative of the integrating factor equals p times the factor itself. You can now integrate both sides once, solve for y, and apply the initial condition. The arbitrary constant is required when integrating the transformed equation. An arbitrary multiplicative constant in the integrating factor itself is unnecessary; any convenient nonzero constant multiple would lead to the same solution family."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 289.106,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 293.181,
+      "duration_seconds": 65.75,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 358.931,
+      "duration_seconds": 46.874,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Take y prime plus two y equal to six, starting at one. After multiplying by e to the two x, the left side is exactly the derivative of e to the two x times y. The product rule explains why: one term contains y prime and the other contains twice y. Integrate the right side to get three e to the two x plus a constant. Divide by e to the two x. The answer is three plus C times e to the negative two x. At zero the starting value one means C is negative two. The solution approaches three in forward time, which makes sense because a constant value of three makes the original rate zero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 405.805,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 408.431,
+      "duration_seconds": 65.75,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 474.181,
+      "duration_seconds": 10.986,
+      "text": "The error to avoid is this. You must multiply every term by the integrating factor, including the right side. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 485.167,
+      "duration_seconds": 65.75,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 550.917,
+      "duration_seconds": 4.415,
+      "text": "One more check. What must be done before identifying p?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 555.331,
+      "duration_seconds": 65.75,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 621.081,
+      "duration_seconds": 4.853,
+      "text": "Divide by the coefficient of y prime so that its coefficient is one."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 625.934,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 633.168,
+      "duration_seconds": 65.75,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 698.918,
+      "duration_seconds": 21.082,
+      "text": "This method brings together the product rule, exponential chain rule, integration, and initial values. That is why those foundation skills received extra attention. Memorizing the formula alone is less useful than understanding the product derivative it is designed to create. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 4.532,
+      "text": "Question 1. What must be done before identifying p?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 734.732,
+      "duration_seconds": 37.585,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 772.317,
+      "duration_seconds": 4.853,
+      "text": "Divide by the coefficient of y prime so that its coefficient is one."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 777.17,
+      "duration_seconds": 4.821,
+      "text": "Question 2. What is the integrating factor designed to create?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 781.991,
+      "duration_seconds": 37.585,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 819.575,
+      "duration_seconds": 5.058,
+      "text": "A derivative of a product, allowing the equation to be integrated directly."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 824.633,
+      "duration_seconds": 6.573,
+      "text": "Question 3. Why is there no need for an arbitrary constant in the chosen integrating factor?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 831.206,
+      "duration_seconds": 37.585,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 868.79,
+      "duration_seconds": 6.288,
+      "text": "A nonzero constant multiple works equally well, so choose the simplest representative."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 875.078,
+      "duration_seconds": 4.906,
+      "text": "Question 4. Where must the integration constant still appear?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 879.984,
+      "duration_seconds": 37.585,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 917.569,
+      "duration_seconds": 4.784,
+      "text": "When integrating the transformed equation to obtain the solution family."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 922.353,
+      "duration_seconds": 3.818,
+      "text": "Question 5. What should you write in an error log?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 926.171,
+      "duration_seconds": 37.585,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 963.756,
+      "duration_seconds": 6.685,
+      "text": "The first incorrect step and the rule or check that corrects it, rather than only the final answer."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 970.441,
+      "duration_seconds": 5.454,
+      "text": "Question 6. What should be checked before dividing by a function of y?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 975.895,
+      "duration_seconds": 37.585,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1013.479,
+      "duration_seconds": 4.846,
+      "text": "Its zeros, because they may give constant equilibrium solutions."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.325,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.427,
+      "duration_seconds": 4.406,
+      "text": "Recall 1. What must be done before identifying p?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1028.833,
+      "duration_seconds": 37.585,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1066.417,
+      "duration_seconds": 4.662,
+      "text": "Recall 2. What is the integrating factor designed to create?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1071.079,
+      "duration_seconds": 37.585,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1108.664,
+      "duration_seconds": 6.413,
+      "text": "Recall 3. Why is there no need for an arbitrary constant in the chosen integrating factor?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1115.077,
+      "duration_seconds": 37.585,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1152.662,
+      "duration_seconds": 4.747,
+      "text": "Recall 4. Where must the integration constant still appear?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1157.409,
+      "duration_seconds": 37.585,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1194.993,
+      "duration_seconds": 3.659,
+      "text": "Recall 5. What should you write in an error log?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1198.652,
+      "duration_seconds": 37.584,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1236.237,
+      "duration_seconds": 5.294,
+      "text": "Recall 6. What should be checked before dividing by a function of y?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1241.531,
+      "duration_seconds": 37.584,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1279.116,
+      "duration_seconds": 33.843,
+      "text": "Review summary. Divide by the coefficient of y prime so that its coefficient is one. A derivative of a product, allowing the equation to be integrated directly. A nonzero constant multiple works equally well, so choose the simplest representative. When integrating the transformed equation to obtain the solution family. The first incorrect step and the rule or check that corrects it, rather than only the final answer. Its zeros, because they may give constant equilibrium solutions."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 7.239,
+      "text": "Explain the main idea of first-order linear equations and the integrating factor without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1340.708,
+      "duration_seconds": 60.864,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1401.573,
+      "duration_seconds": 21.649,
+      "text": "Compare with this reminder. Some first-order equations are not immediately separable but are linear. Put the equation in standard form with the coefficient of y prime equal to one. The remaining coefficient of y is p of x, and the right side is q of x. That normalization must happen before you choose the integrating factor."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1423.222,
+      "duration_seconds": 8.236,
+      "text": "Explain why this common error is wrong: You must multiply every term by the integrating factor, including the right side."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1431.458,
+      "duration_seconds": 60.864,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1492.322,
+      "duration_seconds": 12.894,
+      "text": "Compare with this reminder. You must multiply every term by the integrating factor, including the right side. A derivative of a product, allowing the equation to be integrated directly."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1505.216,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1511.307,
+      "duration_seconds": 60.864,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1572.172,
+      "duration_seconds": 20.384,
+      "text": "Compare with this reminder. This method brings together the product rule, exponential chain rule, integration, and initial values. That is why those foundation skills received extra attention. Memorizing the formula alone is less useful than understanding the product derivative it is designed to create."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1592.555,
+      "duration_seconds": 45.728,
+      "text": "Review the central example one last time, concentrating on the sequence. Take y prime plus two y equal to six, starting at one. After multiplying by e to the two x, the left side is exactly the derivative of e to the two x times y. The product rule explains why: one term contains y prime and the other contains twice y. Integrate the right side to get three e to the two x plus a constant. Divide by e to the two x. The answer is three plus C times e to the negative two x. At zero the starting value one means C is negative two. The solution approaches three in forward time, which makes sense because a constant value of three makes the original rate zero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1638.284,
+      "duration_seconds": 9.111,
+      "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1647.394,
+      "duration_seconds": 60.864,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1708.258,
+      "duration_seconds": 5.737,
+      "text": "Final spaced review. What should be checked before dividing by a function of y?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1713.995,
+      "duration_seconds": 60.864,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1774.859,
+      "duration_seconds": 4.846,
+      "text": "Its zeros, because they may give constant equilibrium solutions."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1779.705,
+      "duration_seconds": 20.295,
+      "text": "Session close. Understand why an integrating factor creates a product derivative, then solve a basic linear IVP. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+COMMUTE EVENT
+
+DAY 22 | 2027-01-04 | COMMUTE 30 MINUTES
+Preview: forcing and a particular solution
+GOAL: Distinguish the homogeneous solution from a particular solution and recognize a repeated trial.
+
+Queue while parked: days/Day_22/audio/00_commute_30min.mp3
+Full session includes intentional thinking pauses and automatic review. Short versions are in the same audio folder.
+
+0-12 min: teaching and worked-example review.
+12-22 min: guided retrieval and spaced review.
+22-30 min: teach-back and desk preparation.
+
+RECALL:
+What are the two pieces of a nonhomogeneous linear solution?
+Where do the arbitrary constants belong?
+What is a reasonable first trial for constant forcing here?
+What happens when a trial overlaps a homogeneous solution?
+
+No reading, writing, device interaction, or demanding calculation while driving.
+Transcript: days/Day_22/commute_transcript.txt
+Lesson: days/Day_22/lesson.md
+Local viewer: START_HERE.html#day-22
+Optional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+DESK EVENT
+
+DAY 22 | 2027-01-04 | DESK 15 MINUTES
+Preview: forcing and a particular solution
+GOAL: Distinguish the homogeneous solution from a particular solution and recognize a repeated trial.
+
+2 min: From memory, write the rule or first step needed today; consult the lesson only after trying.
+10 min: Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work.
+3 min: Check the solutions, correct the first wrong step, and record one error-log entry.
+
+PRACTICE:
+D22-P01: Find the general solution of y''+y=2.
+D22-P02: Give a suitable trial form for a particular solution of y''+y=sin x; do not solve for coefficients.
+
+Watch for: A particular solution alone is not the full general solution.
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors.
+Repair: If a core checkpoint remains unresolved, replace this preview desk task with that checkpoint repair.
+
+Questions: days/Day_22/practice.md
+Answers: days/Day_22/solutions.md
+Local viewer: START_HERE.html#day-22
+Optional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+Repair replaces the default assignment; it is not extra time.

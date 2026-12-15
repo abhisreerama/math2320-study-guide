@@ -1,0 +1,177 @@
+{
+  "number": 6,
+  "id": "day-06",
+  "date": "2026-12-19",
+  "title": "Read, classify, and verify a differential equation",
+  "stage": "Head start",
+  "zill": "Chapter 1; Chapter 2 qualitative introduction",
+  "objective": "Check a proposed solution and distinguish order, linearity, and initial data.",
+  "concept": "A differential equation is an equation involving an unknown function and one or more of its derivatives. The answer is therefore a function, usually on an interval, not just a number. A prime means one derivative; a double prime means two. The order is the highest derivative appearing in the equation.\n\nLinearity is a different classification from order. A linear equation contains the unknown function and its derivatives only to the first power, without multiplying them together or placing them inside a nonlinear function. Coefficients may depend on the independent variable. Thus x times y is allowed in a linear equation, but y squared or y times y prime is not.\n\nVerification does not require finding a general solution. Given a proposed function, calculate its derivatives and substitute them into the original equation. Check whether the equality holds throughout the proposed interval. Then check each initial condition separately. A function can satisfy the equation but fail the starting condition, or satisfy the starting condition while failing the equation.\n\nA slope field gives a qualitative way to read a first-order equation. If y prime equals a function of x and y, that function assigns a slope at each point. A solution curve must follow those slopes. At a point where the right side is zero, the tangent is horizontal. A constant solution requires the slope to remain zero along the entire constant line, not merely at one point.\n\nThis vocabulary will help you recognize what an instructor is asking before you choose a method. At the desk today, the most important habit is to put the original left side and right side on separate lines. Do not just look at a familiar-looking exponential and declare it a solution.",
+  "rules": [
+    "y'=f(x,y),\\qquad y(x_0)=y_0",
+    "y'+p(x)y=q(x)\\quad\\text{(first-order linear form)}"
+  ],
+  "example": {
+    "prompt": "Does $y=2e^{3x}$ satisfy $y'=2y$ and $y(0)=2$?",
+    "steps": [
+      "$y'=6e^{3x}$, whereas $2y=4e^{3x}$. The equation fails.",
+      "$y(0)=2e^0=2$, so the initial condition passes.",
+      "The function is not a solution of the initial-value problem. Both checks are required."
+    ]
+  },
+  "spoken_example": "Consider two times e to the three x as a proposed solution to a rate law saying y prime equals two y. Differentiating gives six times e to the three x. Doubling the original function gives four times e to the three x. Those are different, so the equation fails. At zero, however, the function equals two. It passes the given starting condition. Passing one test does not rescue the other. Now classify the equation: the highest derivative is the first derivative, so it is first order. The unknown function occurs to its first power and is not multiplied by its derivative, so it is linear.",
+  "checks": [
+    {
+      "question": "What determines the order of an equation?",
+      "answer": "The highest derivative that appears, not the exponent on the unknown function."
+    },
+    {
+      "question": "Does a coefficient involving x automatically make an equation nonlinear?",
+      "answer": "No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear."
+    },
+    {
+      "question": "What are the two independent checks for an initial-value solution?",
+      "answer": "Substitute the function and derivatives into the differential equation, then check the given initial values."
+    },
+    {
+      "question": "What does a first-order equation prescribe at a point?",
+      "answer": "A slope, when it is written as y prime equals a function of x and y."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Does $y=3e^{2x}$ solve $y'=2y$, $y(0)=3$?",
+      "answer": "Yes, both checks pass.",
+      "steps": [
+        "$y'=6e^{2x}=2(3e^{2x})=2y$.",
+        "$y(0)=3e^0=3$."
+      ],
+      "hint": "Compute each side of the equation independently.",
+      "skill_id": "verify",
+      "estimated_minutes": 5,
+      "id": "D06-P01"
+    },
+    {
+      "prompt": "Classify $y''+xy'+y^2=0$ by order and linearity.",
+      "answer": "Second order and nonlinear.",
+      "steps": [
+        "The highest derivative is $y''$.",
+        "The term $y^2$ makes the equation nonlinear; the coefficient $x$ does not."
+      ],
+      "hint": "Order and linearity are separate labels.",
+      "skill_id": "classify",
+      "estimated_minutes": 5,
+      "id": "D06-P02"
+    }
+  ],
+  "common_error": "A correct initial value alone is not enough to verify a differential-equation solution.",
+  "repair": {
+    "prompt": "Does $y=e^x$ satisfy $y'=2y$?",
+    "answer": "No: $y'=e^x$ but $2y=2e^x$.",
+    "action": "Write the two sides separately instead of relying on pattern recognition."
+  },
+  "retrieval_from_days": [
+    5,
+    3
+  ],
+  "spaced_checks": [
+    {
+      "question": "Why divide by k when integrating e to the k x?",
+      "answer": "Differentiation would multiply by k. The antiderivative must compensate with one over k.",
+      "source_day": 5
+    },
+    {
+      "question": "Why are there two terms in the product rule?",
+      "answer": "Either factor can change while the other contributes its current value. Both contributions must be included.",
+      "source_day": 3
+    }
+  ],
+  "teachback_prompts": [
+    "Explain the main idea of read, classify, and verify a differential equation without looking at a formula.",
+    "Explain why this common error is wrong: A correct initial value alone is not enough to verify a differential-equation solution.",
+    "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+  ],
+  "prerequisite_day_ids": [
+    "day-01",
+    "day-05"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 2,
+      "task": "From memory, write the rule or first step needed today; consult the lesson only after trying."
+    },
+    {
+      "minutes": 10,
+      "task": "Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work."
+    },
+    {
+      "minutes": 3,
+      "task": "Check the solutions, correct the first wrong step, and record one error-log entry."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors."
+  },
+  "source_ids": [
+    "zill12",
+    "paul-calculus"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 30,
+  "desk_minutes": 15,
+  "commute_plan": [
+    {
+      "start_minute": 0,
+      "end_minute": 12,
+      "task": "The full recording guides the explanation, worked-example review, and reflection. No manual replay is needed."
+    },
+    {
+      "start_minute": 12,
+      "end_minute": 22,
+      "task": "The full recording asks retrieval questions, gives thinking time and feedback, and revisits earlier skills."
+    },
+    {
+      "start_minute": 22,
+      "end_minute": 30,
+      "task": "Follow the spoken teach-back prompts and mentally prepare the first desk step. Skip demanding prompts whenever traffic needs attention."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx",
+  "audio": {
+    "full_session": {
+      "path": "days/Day_06/audio/00_commute_30min.mp3",
+      "duration_seconds": 1800.0,
+      "title": "30-minute guided session",
+      "includes_reflection_pauses": true
+    },
+    "teaching": {
+      "path": "days/Day_06/audio/01_teaching.mp3",
+      "duration_seconds": 203.431,
+      "title": "Short teaching track",
+      "includes_reflection_pauses": false
+    },
+    "recall": {
+      "path": "days/Day_06/audio/02_recall.mp3",
+      "duration_seconds": 210.769,
+      "title": "Short recall track",
+      "includes_reflection_pauses": true
+    },
+    "voice": "eSpeak en-us+m3, synthetic",
+    "spoken_seconds_full": 684.85,
+    "reflection_seconds_full": 1110.15
+  },
+  "folder": "days/Day_06",
+  "assets": {
+    "lesson": "days/Day_06/lesson.md",
+    "practice": "days/Day_06/practice.md",
+    "solutions": "days/Day_06/solutions.md",
+    "repair": "days/Day_06/repair.md",
+    "calendar": "days/Day_06/calendar.ics",
+    "calendar_text": "days/Day_06/calendar.txt",
+    "transcript": "days/Day_06/commute_transcript.txt",
+    "audio_segments": "days/Day_06/audio_segments.json"
+  }
+}

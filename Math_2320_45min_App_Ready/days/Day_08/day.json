@@ -1,0 +1,177 @@
+{
+  "number": 8,
+  "id": "day-08",
+  "date": "2026-12-21",
+  "title": "Integration by parts: reverse the product rule",
+  "stage": "Foundation",
+  "zill": "Calculus bridge; supports Chapters 2 and 7",
+  "objective": "Use integration by parts on a polynomial times an exponential.",
+  "concept": "Substitution reverses the chain rule. Integration by parts reverses the product rule. Starting with the derivative of a product and integrating both sides gives a way to move the derivative from one factor to another. The method is useful when differentiating one factor makes it simpler and integrating the other is manageable.\n\nThe notation divides the integrand into u and dv. Differentiate u to obtain du. Integrate dv to obtain v. Then use u times v minus the integral of v times du. The minus sign is essential. The new integral should be easier than the original; if it becomes harder, reconsider your choice of u.\n\nFor x times e to the x, choose x as u because its derivative is one. Choose the exponential times dx as dv because it integrates easily. The remaining integral contains only the exponential. A polynomial times an exponential often simplifies after one or a few applications because differentiating the polynomial lowers its degree.\n\nThis is not a universal method for every product. An expression like two x times e to the x squared is better handled by substitution because the derivative of the exponent is already present. First look for a chain-rule match; use parts when transferring a derivative simplifies a product.\n\nThe method will reappear in Laplace-transform calculations and in solving some first-order linear equations. Today one dependable example is enough. If the foundation checkpoint was missed, use the repair instructions instead of treating this as compulsory new desk work. Listening to the explanation is still useful, but independent prerequisite practice takes priority.",
+  "rules": [
+    "\\int u\\,dv=uv-\\int v\\,du"
+  ],
+  "example": {
+    "prompt": "Evaluate $\\int xe^x\\,dx$.",
+    "steps": [
+      "Choose $u=x$, $dv=e^x dx$, so $du=dx$, $v=e^x$.",
+      "Apply parts: $xe^x-\\int e^x dx$.",
+      "The result is $e^x(x-1)+C$."
+    ]
+  },
+  "spoken_example": "For the integral of x times e to the x, differentiate the polynomial and integrate the exponential. The product term is x times e to the x. The remaining integral is just e to the x, and it is subtracted. So the result is x times e to the x minus e to the x, plus a constant. Check by differentiating. The product term produces two terms, one of which cancels the derivative of the subtracted exponential. Only x times e to the x remains. The cancellation is not a coincidence; it reflects the product rule from which the method was derived.",
+  "checks": [
+    {
+      "question": "Which derivative rule does integration by parts reverse?",
+      "answer": "The product rule."
+    },
+    {
+      "question": "What makes a useful choice of u?",
+      "answer": "Differentiating u simplifies that factor, while the remaining factor can be integrated."
+    },
+    {
+      "question": "What sign separates the product term from the remaining integral?",
+      "answer": "A minus sign."
+    },
+    {
+      "question": "Should every product automatically be integrated by parts?",
+      "answer": "No. First check for a substitution pattern, especially an inner function paired with its derivative."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Evaluate $\\int xe^{2x}\\,dx$.",
+      "answer": "$e^{2x}(x/2-1/4)+C$.",
+      "steps": [
+        "$u=x$, $dv=e^{2x}dx$; then $du=dx$, $v=\\frac12e^{2x}$.",
+        "$\\int xe^{2x}dx=\\frac{x}{2}e^{2x}-\\frac12\\int e^{2x}dx$.",
+        "The second integral contributes $\\frac14e^{2x}$, which is subtracted."
+      ],
+      "hint": "Remember to divide by 2 when integrating the exponential.",
+      "skill_id": "parts",
+      "estimated_minutes": 6,
+      "id": "D08-P01"
+    },
+    {
+      "prompt": "Evaluate $\\int e^{-3x}\\,dx$.",
+      "answer": "$-\\frac13e^{-3x}+C$.",
+      "steps": [
+        "An antiderivative must undo the chain-rule factor $-3$.",
+        "Differentiating $-e^{-3x}/3$ returns $e^{-3x}$."
+      ],
+      "hint": "This is a direct exponential integral, not a parts problem.",
+      "skill_id": "u-exp",
+      "estimated_minutes": 3,
+      "id": "D08-P02"
+    }
+  ],
+  "common_error": "Do not confuse v with dv; v is an antiderivative, and the remaining integral has a minus sign.",
+  "repair": {
+    "prompt": "Evaluate $\\int xe^x\\,dx$.",
+    "answer": "$xe^x-e^x+C$.",
+    "action": "Make a four-entry table for u, dv, du, and v before substituting."
+  },
+  "retrieval_from_days": [
+    7,
+    5
+  ],
+  "spaced_checks": [
+    {
+      "question": "What counts as an independent checkpoint pass?",
+      "answer": "A correct result and a defensible method without consulting the worked solution.",
+      "source_day": 7
+    },
+    {
+      "question": "Why divide by k when integrating e to the k x?",
+      "answer": "Differentiation would multiply by k. The antiderivative must compensate with one over k.",
+      "source_day": 5
+    }
+  ],
+  "teachback_prompts": [
+    "Explain the main idea of integration by parts: reverse the product rule without looking at a formula.",
+    "Explain why this common error is wrong: Do not confuse v with dv; v is an antiderivative, and the remaining integral has a minus sign.",
+    "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+  ],
+  "prerequisite_day_ids": [
+    "day-03",
+    "day-05"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 2,
+      "task": "From memory, write the rule or first step needed today; consult the lesson only after trying."
+    },
+    {
+      "minutes": 10,
+      "task": "Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work."
+    },
+    {
+      "minutes": 3,
+      "task": "Check the solutions, correct the first wrong step, and record one error-log entry."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors."
+  },
+  "source_ids": [
+    "zill12",
+    "paul-calculus"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 30,
+  "desk_minutes": 15,
+  "commute_plan": [
+    {
+      "start_minute": 0,
+      "end_minute": 12,
+      "task": "The full recording guides the explanation, worked-example review, and reflection. No manual replay is needed."
+    },
+    {
+      "start_minute": 12,
+      "end_minute": 22,
+      "task": "The full recording asks retrieval questions, gives thinking time and feedback, and revisits earlier skills."
+    },
+    {
+      "start_minute": 22,
+      "end_minute": 30,
+      "task": "Follow the spoken teach-back prompts and mentally prepare the first desk step. Skip demanding prompts whenever traffic needs attention."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx",
+  "audio": {
+    "full_session": {
+      "path": "days/Day_08/audio/00_commute_30min.mp3",
+      "duration_seconds": 1800.0,
+      "title": "30-minute guided session",
+      "includes_reflection_pauses": true
+    },
+    "teaching": {
+      "path": "days/Day_08/audio/01_teaching.mp3",
+      "duration_seconds": 194.115,
+      "title": "Short teaching track",
+      "includes_reflection_pauses": false
+    },
+    "recall": {
+      "path": "days/Day_08/audio/02_recall.mp3",
+      "duration_seconds": 201.166,
+      "title": "Short recall track",
+      "includes_reflection_pauses": true
+    },
+    "voice": "eSpeak en-us+m3, synthetic",
+    "spoken_seconds_full": 656.66,
+    "reflection_seconds_full": 1138.34
+  },
+  "folder": "days/Day_08",
+  "assets": {
+    "lesson": "days/Day_08/lesson.md",
+    "practice": "days/Day_08/practice.md",
+    "solutions": "days/Day_08/solutions.md",
+    "repair": "days/Day_08/repair.md",
+    "calendar": "days/Day_08/calendar.ics",
+    "calendar_text": "days/Day_08/calendar.txt",
+    "transcript": "days/Day_08/commute_transcript.txt",
+    "audio_segments": "days/Day_08/audio_segments.json"
+  }
+}

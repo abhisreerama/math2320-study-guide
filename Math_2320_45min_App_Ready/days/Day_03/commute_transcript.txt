@@ -1,0 +1,147 @@
+[00:00] Day 3. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
+
+[00:21] When two changing factors are multiplied, both can contribute to the change. The product rule captures both contributions: derivative of the first times the second, plus the first times derivative of the second. Multiplying the two derivatives is not the product rule. A constant factor is simpler because its own derivative is zero.
+
+[00:45] [Short pause]
+
+[00:46] For a quotient, a dependable alternative to memorizing another pattern is to rewrite the denominator as a negative power and use the product and chain rules. The quotient formula is included for reference, but today's written work concentrates on products and trigonometric functions because they return in second-order equations.
+
+[01:08] [Short pause]
+
+[01:09] For angles measured in radians, sine differentiates to cosine and cosine differentiates to negative sine. If the argument is three times t, each differentiation introduces a factor of three. Taking two derivatives means applying the rules twice, not putting a second prime on the first answer. The sign change after two derivatives is why sine and cosine fit many oscillation equations.
+
+[01:36] [Short pause]
+
+[01:37] Connect this to your physics work: position, velocity, and acceleration are successive derivatives. A sinusoidal position has an acceleration pointing toward the equilibrium position. The negative sign is not a bookkeeping detail; it is the mathematical signature of that restoring tendency in the simple oscillator model.
+
+[01:59] [Short pause]
+
+[02:00] At the desk, leave intermediate lines visible. It is easier to find a missing factor in two short derivative steps than in one compressed expression. Exact trig integrals and more elaborate identities are not a separate assignment today; the goal is a small dependable toolkit.
+
+[02:18] [Short pause]
+
+[02:19] Worked example. For x times e to the two x, there are two changing factors. Differentiate x and leave the exponential alone for the first contribution. Then leave x alone and differentiate the exponential for the second contribution. Add the two contributions. The result is e to the two x plus two x times e to the two x. You can factor the exponential, but factoring is optional. Now consider cosine of three t. The first derivative is negative three sine of three t. The second derivative is negative nine cosine of three t. The factor of three appears twice. This will later let you recognize an oscillation equation directly.
+
+[03:03] Explain the purpose of the method, without reproducing the calculation.
+
+[03:08] [Intentional thinking pause: 62 seconds]
+
+[04:09] Compare your explanation with this second pass. For a quotient, a dependable alternative to memorizing another pattern is to rewrite the denominator as a negative power and use the product and chain rules. The quotient formula is included for reference, but today's written work concentrates on products and trigonometric functions because they return in second-order equations. For angles measured in radians, sine differentiates to cosine and cosine differentiates to negative sine. If the argument is three times t, each differentiation introduces a factor of three. Taking two derivatives means applying the rules twice, not putting a second prime on the first answer. The sign change after two derivatives is why sine and cosine fit many oscillation equations.
+
+[05:02] Name the feature that tells you which rule or method applies.
+
+[05:06] [Intentional thinking pause: 62 seconds]
+
+[06:08] Review the worked example again, following the order of the steps rather than doing mental arithmetic. For x times e to the two x, there are two changing factors. Differentiate x and leave the exponential alone for the first contribution. Then leave x alone and differentiate the exponential for the second contribution. Add the two contributions. The result is e to the two x plus two x times e to the two x. You can factor the exponential, but factoring is optional. Now consider cosine of three t. The first derivative is negative three sine of three t. The second derivative is negative nine cosine of three t. The factor of three appears twice. This will later let you recognize an oscillation equation directly.
+
+[06:56] Describe how you would check the result.
+
+[06:59] [Intentional thinking pause: 62 seconds]
+
+[08:01] The error to avoid is this. Do not multiply derivatives of factors, and do not apply the inner multiplier only once when differentiating twice. Explain why that mistake changes the reasoning.
+
+[08:14] [Intentional thinking pause: 62 seconds]
+
+[09:15] One more check. Why are there two terms in the product rule?
+
+[09:20] [Intentional thinking pause: 62 seconds]
+
+[10:21] Either factor can change while the other contributes its current value. Both contributions must be included.
+
+[10:29] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+
+[10:36] [Intentional thinking pause: 62 seconds]
+
+[11:38] At the desk, leave intermediate lines visible. It is easier to find a missing factor in two short derivative steps than in one compressed expression. Exact trig integrals and more elaborate identities are not a separate assignment today; the goal is a small dependable toolkit. We are moving to guided retrieval now.
+
+[12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
+
+[12:10] Question 1. Why are there two terms in the product rule?
+
+[12:14] [Intentional thinking pause: 46 seconds]
+
+[13:00] Either factor can change while the other contributes its current value. Both contributions must be included.
+
+[13:08] Question 2. What extra factor comes from differentiating sine of a constant times t?
+
+[13:15] [Intentional thinking pause: 46 seconds]
+
+[14:01] The constant multiplying t inside the sine. That is the chain rule.
+
+[14:06] Question 3. What does a second derivative require?
+
+[14:11] [Intentional thinking pause: 46 seconds]
+
+[14:57] Differentiate the first derivative again, including every coefficient and every inner derivative.
+
+[15:04] Question 4. What does the second derivative represent when the original function is position?
+
+[15:10] [Intentional thinking pause: 46 seconds]
+
+[15:57] Acceleration. The first derivative is velocity.
+
+[16:01] Question 5. What is the logarithm chain-rule pattern?
+
+[16:05] [Intentional thinking pause: 46 seconds]
+
+[16:51] The derivative of the inside divided by the inside, wherever the input is valid and nonzero.
+
+[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+
+[17:04] Recall 1. Why are there two terms in the product rule?
+
+[17:08] [Intentional thinking pause: 46 seconds]
+
+[17:54] Recall 2. What extra factor comes from differentiating sine of a constant times t?
+
+[18:01] [Intentional thinking pause: 46 seconds]
+
+[18:47] Recall 3. What does a second derivative require?
+
+[18:51] [Intentional thinking pause: 46 seconds]
+
+[19:38] Recall 4. What does the second derivative represent when the original function is position?
+
+[19:44] [Intentional thinking pause: 46 seconds]
+
+[20:31] Recall 5. What is the logarithm chain-rule pattern?
+
+[20:35] [Intentional thinking pause: 46 seconds]
+
+[21:21] Review summary. Either factor can change while the other contributes its current value. Both contributions must be included. The constant multiplying t inside the sine. That is the chain rule. Differentiate the first derivative again, including every coefficient and every inner derivative. Acceleration. The first derivative is velocity. The derivative of the inside divided by the inside, wherever the input is valid and nonzero.
+
+[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+
+[22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
+
+[22:13] Explain the main idea of products, trigonometry, and second derivatives without looking at a formula.
+
+[22:20] [Intentional thinking pause: 59 seconds]
+
+[23:19] Compare with this reminder. When two changing factors are multiplied, both can contribute to the change. The product rule captures both contributions: derivative of the first times the second, plus the first times derivative of the second. Multiplying the two derivatives is not the product rule. A constant factor is simpler because its own derivative is zero.
+
+[23:45] Explain why this common error is wrong: Do not multiply derivatives of factors, and do not apply the inner multiplier only once when differentiating twice.
+
+[23:55] [Intentional thinking pause: 59 seconds]
+
+[24:54] Compare with this reminder. Do not multiply derivatives of factors, and do not apply the inner multiplier only once when differentiating twice. The constant multiplying t inside the sine. That is the chain rule.
+
+[25:09] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+
+[25:15] [Intentional thinking pause: 59 seconds]
+
+[26:14] Compare with this reminder. At the desk, leave intermediate lines visible. It is easier to find a missing factor in two short derivative steps than in one compressed expression. Exact trig integrals and more elaborate identities are not a separate assignment today; the goal is a small dependable toolkit.
+
+[26:35] Review the central example one last time, concentrating on the sequence. For x times e to the two x, there are two changing factors. Differentiate x and leave the exponential alone for the first contribution. Then leave x alone and differentiate the exponential for the second contribution. Add the two contributions. The result is e to the two x plus two x times e to the two x. You can factor the exponential, but factoring is optional. Now consider cosine of three t. The first derivative is negative three sine of three t. The second derivative is negative nine cosine of three t. The factor of three appears twice. This will later let you recognize an oscillation equation directly.
+
+[27:22] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+
+[27:31] [Intentional thinking pause: 59 seconds]
+
+[28:30] Final spaced review. What is the logarithm chain-rule pattern?
+
+[28:35] [Intentional thinking pause: 59 seconds]
+
+[29:34] The derivative of the inside divided by the inside, wherever the input is valid and nonzero.
+
+[29:40] Session close. Differentiate a product and take a second derivative without losing chain-rule factors. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

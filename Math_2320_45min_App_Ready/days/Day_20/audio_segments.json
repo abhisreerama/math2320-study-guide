@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 22.196,
+      "text": "Day 20. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 22.196,
+      "duration_seconds": 16.798,
+      "text": "The characteristic polynomial can produce two distinct real roots, one repeated real root, or a complex-conjugate pair. You already know the distinct-real case. The other two cases require different pairs of independent real solution functions."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 38.995,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 39.995,
+      "duration_seconds": 18.85,
+      "text": "With a repeated root r, writing two copies of the same exponential does not produce two independent solutions. The constants would combine into one. A second independent solution is x times that exponential, so the general form is a linear expression in x multiplied by e to the r x."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 58.845,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 59.845,
+      "duration_seconds": 25.245,
+      "text": "With roots alpha plus or minus beta i, the real solution form is e to the alpha x multiplying a combination of cosine beta x and sine beta x. The real part alpha controls exponential growth or decay. The imaginary frequency beta controls the oscillation. A zero real part produces an undamped sine-cosine combination in the simple constant-coefficient model."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 85.09,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 86.09,
+      "duration_seconds": 26.01,
+      "text": "This connects directly to oscillations from physics. A restoring-force equation can produce sine and cosine because their second derivatives are negative multiples of the original functions. Damping introduces an exponential envelope in the oscillatory case. Do not interpret every negative real root as an oscillation; real roots alone produce exponential terms without the sine-cosine factor."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 112.1,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 113.1,
+      "duration_seconds": 17.339,
+      "text": "At the desk, classify the roots first and choose the matching template. Do not force the distinct-real template onto a repeated-root equation. Today's questions ask only for general solutions so that the limited written block can focus on this structural choice."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 130.439,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 131.439,
+      "duration_seconds": 36.004,
+      "text": "Worked example. Consider roots negative one plus or minus two i. The real part is negative one, so the envelope is e to the negative x. The imaginary magnitude is two, so the sine and cosine arguments are two x. The result is a decaying oscillation, with two constants still available for initial conditions. Now compare a repeated root of positive two. Its solution has the form C one plus C two times x, all multiplied by e to the two x. Repeating the same exponential twice would not supply two independent choices."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 167.443,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 172.28,
+      "duration_seconds": 66.537,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 238.817,
+      "duration_seconds": 47.347,
+      "text": "Compare your explanation with this second pass. With a repeated root r, writing two copies of the same exponential does not produce two independent solutions. The constants would combine into one. A second independent solution is x times that exponential, so the general form is a linear expression in x multiplied by e to the r x. With roots alpha plus or minus beta i, the real solution form is e to the alpha x multiplying a combination of cosine beta x and sine beta x. The real part alpha controls exponential growth or decay. The imaginary frequency beta controls the oscillation. A zero real part produces an undamped sine-cosine combination in the simple constant-coefficient model."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 286.165,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 290.239,
+      "duration_seconds": 66.537,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 356.777,
+      "duration_seconds": 41.129,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Consider roots negative one plus or minus two i. The real part is negative one, so the envelope is e to the negative x. The imaginary magnitude is two, so the sine and cosine arguments are two x. The result is a decaying oscillation, with two constants still available for initial conditions. Now compare a repeated root of positive two. Its solution has the form C one plus C two times x, all multiplied by e to the two x. Repeating the same exponential twice would not supply two independent choices."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 397.905,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 400.531,
+      "duration_seconds": 66.537,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 467.068,
+      "duration_seconds": 12.164,
+      "text": "The error to avoid is this. The oscillation argument is the imaginary magnitude times x, not the coefficient of y itself. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 479.232,
+      "duration_seconds": 66.537,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 545.77,
+      "duration_seconds": 4.529,
+      "text": "One more check. Why does a repeated root need an x multiplier?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 550.298,
+      "duration_seconds": 66.537,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 616.836,
+      "duration_seconds": 9.389,
+      "text": "Two identical exponentials are dependent and their constants merge. Multiplying one by x supplies a second independent solution."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 626.224,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 633.458,
+      "duration_seconds": 66.537,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 699.995,
+      "duration_seconds": 20.005,
+      "text": "At the desk, classify the roots first and choose the matching template. Do not force the distinct-real template onto a repeated-root equation. Today's questions ask only for general solutions so that the limited written block can focus on this structural choice. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 4.656,
+      "text": "Question 1. Why does a repeated root need an x multiplier?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 734.856,
+      "duration_seconds": 37.292,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 772.148,
+      "duration_seconds": 9.389,
+      "text": "Two identical exponentials are dependent and their constants merge. Multiplying one by x supplies a second independent solution."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 781.537,
+      "duration_seconds": 5.045,
+      "text": "Question 2. What does the real part of a complex root control?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 786.582,
+      "duration_seconds": 37.292,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 823.873,
+      "duration_seconds": 4.447,
+      "text": "The exponential envelope: growth, decay, or neither."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 828.32,
+      "duration_seconds": 4.582,
+      "text": "Question 3. What does the imaginary magnitude control?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 832.902,
+      "duration_seconds": 37.292,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 870.194,
+      "duration_seconds": 3.611,
+      "text": "The frequency in the sine and cosine arguments."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 873.805,
+      "duration_seconds": 5.208,
+      "text": "Question 4. Does a negative real root by itself imply oscillation?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 879.012,
+      "duration_seconds": 37.292,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 916.304,
+      "duration_seconds": 5.511,
+      "text": "No. Oscillation in these templates comes from the complex-conjugate pair."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 921.815,
+      "duration_seconds": 5.358,
+      "text": "Question 5. What is today's priority if Checkpoint 2 was weak?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 927.172,
+      "duration_seconds": 37.292,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 964.464,
+      "duration_seconds": 6.038,
+      "text": "Repair the missed separable or linear initial-value problem within the existing desk block."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 970.502,
+      "duration_seconds": 5.363,
+      "text": "Question 6. Which point supplies the slope for a forward Euler step?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 975.865,
+      "duration_seconds": 37.292,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1013.157,
+      "duration_seconds": 5.15,
+      "text": "The current point, using both the current x and the current approximate y."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.307,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.409,
+      "duration_seconds": 4.519,
+      "text": "Recall 1. Why does a repeated root need an x multiplier?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1028.927,
+      "duration_seconds": 37.292,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1066.219,
+      "duration_seconds": 4.875,
+      "text": "Recall 2. What does the real part of a complex root control?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1071.094,
+      "duration_seconds": 37.292,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1108.385,
+      "duration_seconds": 4.423,
+      "text": "Recall 3. What does the imaginary magnitude control?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1112.808,
+      "duration_seconds": 37.292,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1150.1,
+      "duration_seconds": 5.048,
+      "text": "Recall 4. Does a negative real root by itself imply oscillation?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1155.148,
+      "duration_seconds": 37.292,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1192.44,
+      "duration_seconds": 5.199,
+      "text": "Recall 5. What is today's priority if Checkpoint 2 was weak?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1197.639,
+      "duration_seconds": 37.292,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1234.93,
+      "duration_seconds": 5.204,
+      "text": "Recall 6. Which point supplies the slope for a forward Euler step?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1240.134,
+      "duration_seconds": 37.292,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1277.425,
+      "duration_seconds": 35.534,
+      "text": "Review summary. Two identical exponentials are dependent and their constants merge. Multiplying one by x supplies a second independent solution. The exponential envelope: growth, decay, or neither. The frequency in the sine and cosine arguments. No. Oscillation in these templates comes from the complex-conjugate pair. Repair the missed separable or linear initial-value problem within the existing desk block. The current point, using both the current x and the current approximate y."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 5.955,
+      "text": "Explain the main idea of repeated roots and complex roots without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1339.425,
+      "duration_seconds": 63.062,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1402.487,
+      "duration_seconds": 18.811,
+      "text": "Compare with this reminder. The characteristic polynomial can produce two distinct real roots, one repeated real root, or a complex-conjugate pair. You already know the distinct-real case. The other two cases require different pairs of independent real solution functions."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1421.297,
+      "duration_seconds": 9.405,
+      "text": "Explain why this common error is wrong: The oscillation argument is the imaginary magnitude times x, not the coefficient of y itself."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1430.702,
+      "duration_seconds": 63.062,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1493.764,
+      "duration_seconds": 13.32,
+      "text": "Compare with this reminder. The oscillation argument is the imaginary magnitude times x, not the coefficient of y itself. The exponential envelope: growth, decay, or neither."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1507.084,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1513.176,
+      "duration_seconds": 63.062,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1576.238,
+      "duration_seconds": 19.366,
+      "text": "Compare with this reminder. At the desk, classify the roots first and choose the matching template. Do not force the distinct-real template onto a repeated-root equation. Today's questions ask only for general solutions so that the limited written block can focus on this structural choice."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1595.604,
+      "duration_seconds": 39.833,
+      "text": "Review the central example one last time, concentrating on the sequence. Consider roots negative one plus or minus two i. The real part is negative one, so the envelope is e to the negative x. The imaginary magnitude is two, so the sine and cosine arguments are two x. The result is a decaying oscillation, with two constants still available for initial conditions. Now compare a repeated root of positive two. Its solution has the form C one plus C two times x, all multiplied by e to the two x. Repeating the same exponential twice would not supply two independent choices."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1635.437,
+      "duration_seconds": 9.111,
+      "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1644.548,
+      "duration_seconds": 63.062,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1707.61,
+      "duration_seconds": 5.645,
+      "text": "Final spaced review. Which point supplies the slope for a forward Euler step?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1713.254,
+      "duration_seconds": 63.062,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1776.316,
+      "duration_seconds": 5.15,
+      "text": "The current point, using both the current x and the current approximate y."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1781.466,
+      "duration_seconds": 18.534,
+      "text": "Session close. Write the correct two-function solution form for each quadratic root pattern. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

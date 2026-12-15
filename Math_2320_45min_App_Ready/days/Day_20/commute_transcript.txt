@@ -1,0 +1,157 @@
+[00:00] Day 20. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
+
+[00:22] The characteristic polynomial can produce two distinct real roots, one repeated real root, or a complex-conjugate pair. You already know the distinct-real case. The other two cases require different pairs of independent real solution functions.
+
+[00:38] [Short pause]
+
+[00:39] With a repeated root r, writing two copies of the same exponential does not produce two independent solutions. The constants would combine into one. A second independent solution is x times that exponential, so the general form is a linear expression in x multiplied by e to the r x.
+
+[00:58] [Short pause]
+
+[00:59] With roots alpha plus or minus beta i, the real solution form is e to the alpha x multiplying a combination of cosine beta x and sine beta x. The real part alpha controls exponential growth or decay. The imaginary frequency beta controls the oscillation. A zero real part produces an undamped sine-cosine combination in the simple constant-coefficient model.
+
+[01:25] [Short pause]
+
+[01:26] This connects directly to oscillations from physics. A restoring-force equation can produce sine and cosine because their second derivatives are negative multiples of the original functions. Damping introduces an exponential envelope in the oscillatory case. Do not interpret every negative real root as an oscillation; real roots alone produce exponential terms without the sine-cosine factor.
+
+[01:52] [Short pause]
+
+[01:53] At the desk, classify the roots first and choose the matching template. Do not force the distinct-real template onto a repeated-root equation. Today's questions ask only for general solutions so that the limited written block can focus on this structural choice.
+
+[02:10] [Short pause]
+
+[02:11] Worked example. Consider roots negative one plus or minus two i. The real part is negative one, so the envelope is e to the negative x. The imaginary magnitude is two, so the sine and cosine arguments are two x. The result is a decaying oscillation, with two constants still available for initial conditions. Now compare a repeated root of positive two. Its solution has the form C one plus C two times x, all multiplied by e to the two x. Repeating the same exponential twice would not supply two independent choices.
+
+[02:47] Explain the purpose of the method, without reproducing the calculation.
+
+[02:52] [Intentional thinking pause: 67 seconds]
+
+[03:58] Compare your explanation with this second pass. With a repeated root r, writing two copies of the same exponential does not produce two independent solutions. The constants would combine into one. A second independent solution is x times that exponential, so the general form is a linear expression in x multiplied by e to the r x. With roots alpha plus or minus beta i, the real solution form is e to the alpha x multiplying a combination of cosine beta x and sine beta x. The real part alpha controls exponential growth or decay. The imaginary frequency beta controls the oscillation. A zero real part produces an undamped sine-cosine combination in the simple constant-coefficient model.
+
+[04:46] Name the feature that tells you which rule or method applies.
+
+[04:50] [Intentional thinking pause: 67 seconds]
+
+[05:56] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Consider roots negative one plus or minus two i. The real part is negative one, so the envelope is e to the negative x. The imaginary magnitude is two, so the sine and cosine arguments are two x. The result is a decaying oscillation, with two constants still available for initial conditions. Now compare a repeated root of positive two. Its solution has the form C one plus C two times x, all multiplied by e to the two x. Repeating the same exponential twice would not supply two independent choices.
+
+[06:37] Describe how you would check the result.
+
+[06:40] [Intentional thinking pause: 67 seconds]
+
+[07:47] The error to avoid is this. The oscillation argument is the imaginary magnitude times x, not the coefficient of y itself. Explain why that mistake changes the reasoning.
+
+[07:59] [Intentional thinking pause: 67 seconds]
+
+[09:05] One more check. Why does a repeated root need an x multiplier?
+
+[09:10] [Intentional thinking pause: 67 seconds]
+
+[10:16] Two identical exponentials are dependent and their constants merge. Multiplying one by x supplies a second independent solution.
+
+[10:26] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+
+[10:33] [Intentional thinking pause: 67 seconds]
+
+[11:39] At the desk, classify the roots first and choose the matching template. Do not force the distinct-real template onto a repeated-root equation. Today's questions ask only for general solutions so that the limited written block can focus on this structural choice. We are moving to guided retrieval now.
+
+[12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
+
+[12:10] Question 1. Why does a repeated root need an x multiplier?
+
+[12:14] [Intentional thinking pause: 37 seconds]
+
+[12:52] Two identical exponentials are dependent and their constants merge. Multiplying one by x supplies a second independent solution.
+
+[13:01] Question 2. What does the real part of a complex root control?
+
+[13:06] [Intentional thinking pause: 37 seconds]
+
+[13:43] The exponential envelope: growth, decay, or neither.
+
+[13:48] Question 3. What does the imaginary magnitude control?
+
+[13:52] [Intentional thinking pause: 37 seconds]
+
+[14:30] The frequency in the sine and cosine arguments.
+
+[14:33] Question 4. Does a negative real root by itself imply oscillation?
+
+[14:39] [Intentional thinking pause: 37 seconds]
+
+[15:16] No. Oscillation in these templates comes from the complex-conjugate pair.
+
+[15:21] Question 5. What is today's priority if Checkpoint 2 was weak?
+
+[15:27] [Intentional thinking pause: 37 seconds]
+
+[16:04] Repair the missed separable or linear initial-value problem within the existing desk block.
+
+[16:10] Question 6. Which point supplies the slope for a forward Euler step?
+
+[16:15] [Intentional thinking pause: 37 seconds]
+
+[16:53] The current point, using both the current x and the current approximate y.
+
+[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+
+[17:04] Recall 1. Why does a repeated root need an x multiplier?
+
+[17:08] [Intentional thinking pause: 37 seconds]
+
+[17:46] Recall 2. What does the real part of a complex root control?
+
+[17:51] [Intentional thinking pause: 37 seconds]
+
+[18:28] Recall 3. What does the imaginary magnitude control?
+
+[18:32] [Intentional thinking pause: 37 seconds]
+
+[19:10] Recall 4. Does a negative real root by itself imply oscillation?
+
+[19:15] [Intentional thinking pause: 37 seconds]
+
+[19:52] Recall 5. What is today's priority if Checkpoint 2 was weak?
+
+[19:57] [Intentional thinking pause: 37 seconds]
+
+[20:34] Recall 6. Which point supplies the slope for a forward Euler step?
+
+[20:40] [Intentional thinking pause: 37 seconds]
+
+[21:17] Review summary. Two identical exponentials are dependent and their constants merge. Multiplying one by x supplies a second independent solution. The exponential envelope: growth, decay, or neither. The frequency in the sine and cosine arguments. No. Oscillation in these templates comes from the complex-conjugate pair. Repair the missed separable or linear initial-value problem within the existing desk block. The current point, using both the current x and the current approximate y.
+
+[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+
+[22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
+
+[22:13] Explain the main idea of repeated roots and complex roots without looking at a formula.
+
+[22:19] [Intentional thinking pause: 63 seconds]
+
+[23:22] Compare with this reminder. The characteristic polynomial can produce two distinct real roots, one repeated real root, or a complex-conjugate pair. You already know the distinct-real case. The other two cases require different pairs of independent real solution functions.
+
+[23:41] Explain why this common error is wrong: The oscillation argument is the imaginary magnitude times x, not the coefficient of y itself.
+
+[23:50] [Intentional thinking pause: 63 seconds]
+
+[24:53] Compare with this reminder. The oscillation argument is the imaginary magnitude times x, not the coefficient of y itself. The exponential envelope: growth, decay, or neither.
+
+[25:07] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+
+[25:13] [Intentional thinking pause: 63 seconds]
+
+[26:16] Compare with this reminder. At the desk, classify the roots first and choose the matching template. Do not force the distinct-real template onto a repeated-root equation. Today's questions ask only for general solutions so that the limited written block can focus on this structural choice.
+
+[26:35] Review the central example one last time, concentrating on the sequence. Consider roots negative one plus or minus two i. The real part is negative one, so the envelope is e to the negative x. The imaginary magnitude is two, so the sine and cosine arguments are two x. The result is a decaying oscillation, with two constants still available for initial conditions. Now compare a repeated root of positive two. Its solution has the form C one plus C two times x, all multiplied by e to the two x. Repeating the same exponential twice would not supply two independent choices.
+
+[27:15] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+
+[27:24] [Intentional thinking pause: 63 seconds]
+
+[28:27] Final spaced review. Which point supplies the slope for a forward Euler step?
+
+[28:33] [Intentional thinking pause: 63 seconds]
+
+[29:36] The current point, using both the current x and the current approximate y.
+
+[29:41] Session close. Write the correct two-function solution form for each quadratic root pattern. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

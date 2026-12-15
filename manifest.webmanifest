@@ -1,0 +1,19 @@
+{
+  "name": "MATH 2320 Daily Study Guide",
+  "short_name": "MATH 2320",
+  "description": "45-minute daily differential equations preparation bridge: swipe across days, swipe up for practice & resources, swipe down for AI study prompts.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F3EC",
+  "theme_color": "#214E8A",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

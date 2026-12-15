@@ -1,0 +1,29 @@
+[00:00] Day 14. Linear equations: normalize first, then solve. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Handle a non-unit leading coefficient and a simple variable integrating factor.
+
+[00:20] [Short pause]
+
+[00:21] A common error occurs before the integrating-factor formula is even used: reading the coefficient of y from an equation whose y-prime coefficient is not one. Normalize first by dividing the entire equation by the leading coefficient, on an interval where that coefficient is nonzero. Only then identify p and q.
+
+[00:42] [Short pause]
+
+[00:43] For two y prime plus four y equal to eight, the standard form is y prime plus two y equal to four. The integrating factor is therefore e to the two x, not e to the four x. Division changes the right side as well as the coefficient of y.
+
+[00:59] [Short pause]
+
+[01:00] Variable coefficients can still be linear. In x times y prime plus y equal to x squared, working for positive x allows division by x. The coefficient p is one over x. An integrating factor is x on that positive interval because the exponential of log x is x. The transformed left side is the derivative of x times y.
+
+[01:22] [Short pause]
+
+[01:23] You can sometimes recognize the product derivative immediately. That recognition is a shortcut, not a replacement for understanding the normalization and domain restrictions. For positive x, integrating the transformed equation and dividing by x produces an explicit formula with a constant divided by x. Apply an initial condition at a nonzero input inside the chosen interval.
+
+[01:49] [Short pause]
+
+[01:50] Today's two tasks are short enough for the fifteen-minute desk limit if you keep the sequence organized: normalize, identify p, integrate p, multiply, integrate the equation, divide, and apply the initial value. If you stall, use the hint rather than spending the whole block on the first algebra line.
+
+[02:12] [Short pause]
+
+[02:13] Worked example. For x times y prime plus y equal to x squared, first restrict attention to positive x and divide by x. The coefficient of y becomes one over x. Integrating it gives log x, and exponentiating gives the integrating factor x. Multiply through by x, returning to the original-looking left side, but now recognize it as the derivative of x times y. Integrate x squared to obtain x cubed over three plus C. Divide by x. The condition at x equal to one determines C. The lesson is that the independent variable can appear in coefficients without destroying linearity.
+
+[02:53] [Short pause]
+
+[02:54] Main error to avoid. Dividing only the y-prime term does not normalize an equation; divide every term. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

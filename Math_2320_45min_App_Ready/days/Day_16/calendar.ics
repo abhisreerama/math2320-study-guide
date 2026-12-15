@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-16-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261229T073000
+DTEND;TZID=America/Chicago:20261229T080000
+SUMMARY:MATH 2320 | Day 16 | Commute: Picard iteration and local existence
+DESCRIPTION:DAY 16 | 2026-12-29 | COMMUTE 30 MINUTES\nPicard iteration and
+  local existence\nGOAL: Compute the first two Picard approximations and d
+ istinguish a local guarantee from a global claim.\n\nQueue while parked: 
+ days/Day_16/audio/00_commute_30min.mp3\nFull session includes intentional
+  thinking pauses and automatic review. Short versions are in the same aud
+ io folder.\n\n0-12 min: teaching and worked-example review.\n12-22 min: g
+ uided retrieval and spaced review.\n22-30 min: teach-back and desk prepar
+ ation.\n\nRECALL:\nDoes one Picard update produce a single point or a fun
+ ction?\nWhy does the starting value stay correct in each iterate?\nWhat d
+ oes a local existence and uniqueness guarantee mean?\nDoes failure of a s
+ ufficient condition prove failure of uniqueness?\n\nNo reading\, writing\
+ , device interaction\, or demanding calculation while driving.\nTranscrip
+ t: days/Day_16/commute_transcript.txt\nLesson: days/Day_16/lesson.md\nLoc
+ al viewer: START_HERE.html#day-16\nOptional reference: https://mathbooks.
+ unl.edu/DifferentialEquations/firstlook06.html\nTimes are editable placeh
+ olders in America/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-16
+X-STUDY-LOCAL-PATH:days/Day_16
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-16-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261229T080000
+DTEND;TZID=America/Chicago:20261229T081500
+SUMMARY:MATH 2320 | Day 16 | Desk: Picard iteration and local existence
+DESCRIPTION:DAY 16 | 2026-12-29 | DESK 15 MINUTES\nPicard iteration and lo
+ cal existence\nGOAL: Compute the first two Picard approximations and dist
+ inguish a local guarantee from a global claim.\n\n2 min: From memory\, wr
+ ite the rule or first step needed today\; consult the lesson only after t
+ rying.\n10 min: Attempt the assigned practice. A repair replaces these qu
+ estions when directed\; it is not extra work.\n3 min: Check the solutions
+ \, correct the first wrong step\, and record one error-log entry.\n\nPRAC
+ TICE:\nD16-P01: For y'=y\, y(0)=1\, y_0(x)=1\, find y_2(x) by Picard iter
+ ation.\nD16-P02: For y'=x+y\, y(0)=0\, start with y_0(x)=0. Find y_1(x).\
+ n\nWatch for: Do not reuse the new approximation inside its own defining 
+ integral\; each step uses the previous function.\nGate: Mark each item in
+ dependent\, repaired\, or not yet. A repaired item is progress but not an
+  independent pass. Use the next review block for unresolved core errors.\
+ nRepair: Write the integral equation with its initial value and limits be
+ fore substituting the guess.\n\nQuestions: days/Day_16/practice.md\nAnswe
+ rs: days/Day_16/solutions.md\nLocal viewer: START_HERE.html#day-16\nOptio
+ nal reference: https://mathbooks.unl.edu/DifferentialEquations/firstlook0
+ 6.html\nRepair replaces the default assignment\; it is not extra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-16
+X-STUDY-LOCAL-PATH:days/Day_16
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

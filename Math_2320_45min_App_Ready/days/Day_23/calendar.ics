@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-23-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20270105T073000
+DTEND;TZID=America/Chicago:20270105T080000
+SUMMARY:MATH 2320 | Day 23 | Commute: Taylor series and factorials
+DESCRIPTION:DAY 23 | 2027-01-05 | COMMUTE 30 MINUTES\nTaylor series and fa
+ ctorials\nGOAL: Build a short Taylor polynomial and keep coefficients dis
+ tinct from derivatives.\n\nQueue while parked: days/Day_23/audio/00_commu
+ te_30min.mp3\nFull session includes intentional thinking pauses and autom
+ atic review. Short versions are in the same audio folder.\n\n0-12 min: te
+ aching and worked-example review.\n12-22 min: guided retrieval and spaced
+  review.\n22-30 min: teach-back and desk preparation.\n\nRECALL:\nWhy are
+  factorials in Taylor coefficients?\nIs a finite Taylor polynomial genera
+ lly equal to the original function?\nWhen replacing x by two x\, what mus
+ t be raised to each power?\nDoes every power series converge for all inpu
+ ts?\n\nNo reading\, writing\, device interaction\, or demanding calculati
+ on while driving.\nTranscript: days/Day_23/commute_transcript.txt\nLesson
+ : days/Day_23/lesson.md\nLocal viewer: START_HERE.html#day-23\nOptional r
+ eference: https://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx\nTim
+ es are editable placeholders in America/Chicago. Relative paths are local
+ \, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation preview
+X-STUDY-DAY-ID:day-23
+X-STUDY-LOCAL-PATH:days/Day_23
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-23-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20270105T080000
+DTEND;TZID=America/Chicago:20270105T081500
+SUMMARY:MATH 2320 | Day 23 | Desk: Taylor series and factorials
+DESCRIPTION:DAY 23 | 2027-01-05 | DESK 15 MINUTES\nTaylor series and facto
+ rials\nGOAL: Build a short Taylor polynomial and keep coefficients distin
+ ct from derivatives.\n\n2 min: From memory\, write the rule or first step
+  needed today\; consult the lesson only after trying.\n10 min: Attempt th
+ e assigned practice. A repair replaces these questions when directed\; it
+  is not extra work.\n3 min: Check the solutions\, correct the first wrong
+  step\, and record one error-log entry.\n\nPRACTICE:\nD23-P01: Write the 
+ degree-3 Maclaurin polynomial for e^x.\nD23-P02: Write the degree-2 Macla
+ urin polynomial for e^{2x}.\n\nWatch for: A Taylor coefficient is the der
+ ivative value divided by n factorial\, not the derivative value alone.\nG
+ ate: Mark each item independent\, repaired\, or not yet. A repaired item 
+ is progress but not an independent pass. Use the next review block for un
+ resolved core errors.\nRepair: Rebuild the factorial pattern before manip
+ ulating an entire series.\n\nQuestions: days/Day_23/practice.md\nAnswers:
+  days/Day_23/solutions.md\nLocal viewer: START_HERE.html#day-23\nOptional
+  reference: https://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx\nR
+ epair replaces the default assignment\; it is not extra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation preview
+X-STUDY-DAY-ID:day-23
+X-STUDY-LOCAL-PATH:days/Day_23
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,457 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 21.971,
+      "text": "Day 3. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 21.971,
+      "duration_seconds": 23.344,
+      "text": "When two changing factors are multiplied, both can contribute to the change. The product rule captures both contributions: derivative of the first times the second, plus the first times derivative of the second. Multiplying the two derivatives is not the product rule. A constant factor is simpler because its own derivative is zero."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 45.314,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 46.314,
+      "duration_seconds": 22.042,
+      "text": "For a quotient, a dependable alternative to memorizing another pattern is to rewrite the denominator as a negative power and use the product and chain rules. The quotient formula is included for reference, but today's written work concentrates on products and trigonometric functions because they return in second-order equations."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 68.357,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 69.357,
+      "duration_seconds": 26.976,
+      "text": "For angles measured in radians, sine differentiates to cosine and cosine differentiates to negative sine. If the argument is three times t, each differentiation introduces a factor of three. Taking two derivatives means applying the rules twice, not putting a second prime on the first answer. The sign change after two derivatives is why sine and cosine fit many oscillation equations."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 96.333,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 97.333,
+      "duration_seconds": 21.748,
+      "text": "Connect this to your physics work: position, velocity, and acceleration are successive derivatives. A sinusoidal position has an acceleration pointing toward the equilibrium position. The negative sign is not a bookkeeping detail; it is the mathematical signature of that restoring tendency in the simple oscillator model."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 119.08,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 120.08,
+      "duration_seconds": 18.697,
+      "text": "At the desk, leave intermediate lines visible. It is easier to find a missing factor in two short derivative steps than in one compressed expression. Exact trig integrals and more elaborate identities are not a separate assignment today; the goal is a small dependable toolkit."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 138.778,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 139.778,
+      "duration_seconds": 43.483,
+      "text": "Worked example. For x times e to the two x, there are two changing factors. Differentiate x and leave the exponential alone for the first contribution. Then leave x alone and differentiate the exponential for the second contribution. Add the two contributions. The result is e to the two x plus two x times e to the two x. You can factor the exponential, but factoring is optional. Now consider cosine of three t. The first derivative is negative three sine of three t. The second derivative is negative nine cosine of three t. The factor of three appears twice. This will later let you recognize an oscillation equation directly."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 183.26,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 188.097,
+      "duration_seconds": 61.744,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 249.841,
+      "duration_seconds": 52.359,
+      "text": "Compare your explanation with this second pass. For a quotient, a dependable alternative to memorizing another pattern is to rewrite the denominator as a negative power and use the product and chain rules. The quotient formula is included for reference, but today's written work concentrates on products and trigonometric functions because they return in second-order equations. For angles measured in radians, sine differentiates to cosine and cosine differentiates to negative sine. If the argument is three times t, each differentiation introduces a factor of three. Taking two derivatives means applying the rules twice, not putting a second prime on the first answer. The sign change after two derivatives is why sine and cosine fit many oscillation equations."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 302.2,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 306.275,
+      "duration_seconds": 61.744,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 368.018,
+      "duration_seconds": 48.624,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. For x times e to the two x, there are two changing factors. Differentiate x and leave the exponential alone for the first contribution. Then leave x alone and differentiate the exponential for the second contribution. Add the two contributions. The result is e to the two x plus two x times e to the two x. You can factor the exponential, but factoring is optional. Now consider cosine of three t. The first derivative is negative three sine of three t. The second derivative is negative nine cosine of three t. The factor of three appears twice. This will later let you recognize an oscillation equation directly."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 416.642,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 419.267,
+      "duration_seconds": 61.744,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 481.011,
+      "duration_seconds": 13.204,
+      "text": "The error to avoid is this. Do not multiply derivatives of factors, and do not apply the inner multiplier only once when differentiating twice. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 494.215,
+      "duration_seconds": 61.744,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 555.959,
+      "duration_seconds": 4.126,
+      "text": "One more check. Why are there two terms in the product rule?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 560.085,
+      "duration_seconds": 61.744,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 621.829,
+      "duration_seconds": 7.756,
+      "text": "Either factor can change while the other contributes its current value. Both contributions must be included."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 629.584,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 636.818,
+      "duration_seconds": 61.744,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 698.561,
+      "duration_seconds": 21.439,
+      "text": "At the desk, leave intermediate lines visible. It is easier to find a missing factor in two short derivative steps than in one compressed expression. Exact trig integrals and more elaborate identities are not a separate assignment today; the goal is a small dependable toolkit. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 4.243,
+      "text": "Question 1. Why are there two terms in the product rule?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 734.444,
+      "duration_seconds": 46.387,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 780.83,
+      "duration_seconds": 7.756,
+      "text": "Either factor can change while the other contributes its current value. Both contributions must be included."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 788.586,
+      "duration_seconds": 6.8,
+      "text": "Question 2. What extra factor comes from differentiating sine of a constant times t?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 795.386,
+      "duration_seconds": 46.387,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 841.773,
+      "duration_seconds": 5.075,
+      "text": "The constant multiplying t inside the sine. That is the chain rule."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 846.848,
+      "duration_seconds": 4.233,
+      "text": "Question 3. What does a second derivative require?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 851.081,
+      "duration_seconds": 46.387,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 897.468,
+      "duration_seconds": 6.722,
+      "text": "Differentiate the first derivative again, including every coefficient and every inner derivative."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 904.19,
+      "duration_seconds": 6.618,
+      "text": "Question 4. What does the second derivative represent when the original function is position?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 910.808,
+      "duration_seconds": 46.387,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 957.195,
+      "duration_seconds": 3.879,
+      "text": "Acceleration. The first derivative is velocity."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 961.074,
+      "duration_seconds": 4.333,
+      "text": "Question 5. What is the logarithm chain-rule pattern?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 965.407,
+      "duration_seconds": 46.387,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1011.793,
+      "duration_seconds": 6.405,
+      "text": "The derivative of the inside divided by the inside, wherever the input is valid and nonzero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.198,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.3,
+      "duration_seconds": 4.117,
+      "text": "Recall 1. Why are there two terms in the product rule?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1028.417,
+      "duration_seconds": 46.387,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1074.804,
+      "duration_seconds": 6.641,
+      "text": "Recall 2. What extra factor comes from differentiating sine of a constant times t?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1081.445,
+      "duration_seconds": 46.387,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1127.831,
+      "duration_seconds": 4.074,
+      "text": "Recall 3. What does a second derivative require?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1131.905,
+      "duration_seconds": 46.387,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1178.292,
+      "duration_seconds": 6.459,
+      "text": "Recall 4. What does the second derivative represent when the original function is position?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1184.751,
+      "duration_seconds": 46.387,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1231.137,
+      "duration_seconds": 4.173,
+      "text": "Recall 5. What is the logarithm chain-rule pattern?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1235.311,
+      "duration_seconds": 46.387,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1281.697,
+      "duration_seconds": 31.261,
+      "text": "Review summary. Either factor can change while the other contributes its current value. Both contributions must be included. The constant multiplying t inside the sine. That is the chain rule. Differentiate the first derivative again, including every coefficient and every inner derivative. Acceleration. The first derivative is velocity. The derivative of the inside divided by the inside, wherever the input is valid and nonzero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 7.309,
+      "text": "Explain the main idea of products, trigonometry, and second derivatives without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1340.778,
+      "duration_seconds": 58.992,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1399.77,
+      "duration_seconds": 25.359,
+      "text": "Compare with this reminder. When two changing factors are multiplied, both can contribute to the change. The product rule captures both contributions: derivative of the first times the second, plus the first times derivative of the second. Multiplying the two derivatives is not the product rule. A constant factor is simpler because its own derivative is zero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1425.128,
+      "duration_seconds": 10.465,
+      "text": "Explain why this common error is wrong: Do not multiply derivatives of factors, and do not apply the inner multiplier only once when differentiating twice."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1435.593,
+      "duration_seconds": 58.991,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1494.585,
+      "duration_seconds": 14.999,
+      "text": "Compare with this reminder. Do not multiply derivatives of factors, and do not apply the inner multiplier only once when differentiating twice. The constant multiplying t inside the sine. That is the chain rule."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1509.584,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1515.676,
+      "duration_seconds": 58.991,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1574.667,
+      "duration_seconds": 20.735,
+      "text": "Compare with this reminder. At the desk, leave intermediate lines visible. It is easier to find a missing factor in two short derivative steps than in one compressed expression. Exact trig integrals and more elaborate identities are not a separate assignment today; the goal is a small dependable toolkit."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1595.402,
+      "duration_seconds": 47.273,
+      "text": "Review the central example one last time, concentrating on the sequence. For x times e to the two x, there are two changing factors. Differentiate x and leave the exponential alone for the first contribution. Then leave x alone and differentiate the exponential for the second contribution. Add the two contributions. The result is e to the two x plus two x times e to the two x. You can factor the exponential, but factoring is optional. Now consider cosine of three t. The first derivative is negative three sine of three t. The second derivative is negative nine cosine of three t. The factor of three appears twice. This will later let you recognize an oscillation equation directly."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1642.675,
+      "duration_seconds": 9.111,
+      "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1651.785,
+      "duration_seconds": 58.991,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1710.777,
+      "duration_seconds": 4.584,
+      "text": "Final spaced review. What is the logarithm chain-rule pattern?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1715.36,
+      "duration_seconds": 58.991,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1774.352,
+      "duration_seconds": 6.405,
+      "text": "The derivative of the inside divided by the inside, wherever the input is valid and nonzero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1780.757,
+      "duration_seconds": 19.243,
+      "text": "Session close. Differentiate a product and take a second derivative without losing chain-rule factors. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

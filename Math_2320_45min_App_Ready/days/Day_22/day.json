@@ -1,0 +1,178 @@
+{
+  "number": 22,
+  "id": "day-22",
+  "date": "2027-01-04",
+  "title": "Preview: forcing and a particular solution",
+  "stage": "Preview",
+  "zill": "Chapter 4, nonhomogeneous equations",
+  "objective": "Distinguish the homogeneous solution from a particular solution and recognize a repeated trial.",
+  "concept": "A homogeneous linear equation has zero on its right side. A nonhomogeneous equation has a specified forcing term. Its general solution is the sum of a homogeneous solution and one particular solution that accounts for the forcing. The arbitrary constants belong to the homogeneous part.\n\nFor a constant forcing in a simple equation, try a constant particular solution. Its derivatives vanish, so substituting it often turns the problem into one algebraic equation. For polynomial, exponential, or sinusoidal forcing with constant coefficients, the method of undetermined coefficients chooses a trial of the same general type and determines its coefficients by substitution.\n\nA trial that already belongs to the homogeneous solution cannot produce the required nonzero forcing. In that case multiply the trial by enough powers of the independent variable to remove the overlap. This is the algebraic signal behind resonant trial adjustments. The full catalog of cases is not required for this preview.\n\nFor y double prime plus y equal to two, the homogeneous solution combines cosine and sine, and a constant particular solution of two works. The general solution is the sine-cosine combination plus two. For forcing proportional to sine in that same equation, an unmodified sine-cosine trial overlaps the homogeneous solution and must be adjusted.\n\nDo not memorize a particular solution without checking it. Substitute only the candidate particular solution into the nonhomogeneous equation to see whether it produces the forcing. If a first-order skill is still unresolved, this is the first preview slot to exchange for repair.",
+  "rules": [
+    "y=y_h+y_p",
+    "y''+y=2:\\quad y_p=2"
+  ],
+  "example": {
+    "prompt": "Find the general solution of $y''+y=2$.",
+    "steps": [
+      "The homogeneous equation gives $y_h=C_1\\cos x+C_2\\sin x$.",
+      "Try $y_p=A$. Substitution gives $A=2$.",
+      "$y=C_1\\cos x+C_2\\sin x+2$."
+    ]
+  },
+  "spoken_example": "For a constant forcing of two, try a constant particular response. Its first and second derivatives are zero. The equation then asks the constant itself to equal two, so the trial works. Add this particular response to the homogeneous cosine-sine family. Do not remove that family; it carries the freedom needed to satisfy initial conditions. Now imagine trying a cosine response to an equation whose homogeneous solutions already include cosine and sine at that frequency. Substitution cancels the trial instead of reproducing the forcing. That is why a factor of the independent variable is needed in the adjusted trial.",
+  "checks": [
+    {
+      "question": "What are the two pieces of a nonhomogeneous linear solution?",
+      "answer": "A homogeneous solution and one particular solution for the forcing."
+    },
+    {
+      "question": "Where do the arbitrary constants belong?",
+      "answer": "In the homogeneous part of the general solution."
+    },
+    {
+      "question": "What is a reasonable first trial for constant forcing here?",
+      "answer": "A constant particular solution, provided it does not overlap the homogeneous solution in a way that prevents it from working."
+    },
+    {
+      "question": "What happens when a trial overlaps a homogeneous solution?",
+      "answer": "It is annihilated by the homogeneous operator. Multiply by an appropriate power of x before solving for coefficients."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Find the general solution of $y''+y=2$.",
+      "answer": "$y=C_1\\cos x+C_2\\sin x+2$.",
+      "steps": [
+        "$y_h=C_1\\cos x+C_2\\sin x$.",
+        "A constant $y_p=A$ requires $A=2$.",
+        "Add $y_h+y_p$."
+      ],
+      "hint": "Try a constant for the forcing.",
+      "skill_id": "forcing",
+      "estimated_minutes": 5,
+      "id": "D22-P01"
+    },
+    {
+      "prompt": "Give a suitable trial form for a particular solution of $y''+y=\\sin x$; do not solve for coefficients.",
+      "answer": "$y_p=x(A\\cos x+B\\sin x)$.",
+      "steps": [
+        "The ordinary sine-cosine trial overlaps both homogeneous solutions.",
+        "Multiply the full trial by x once to obtain independent trial terms."
+      ],
+      "hint": "The unmodified trig trial is already in the homogeneous family.",
+      "skill_id": "resonance-trial",
+      "estimated_minutes": 4,
+      "id": "D22-P02"
+    }
+  ],
+  "common_error": "A particular solution alone is not the full general solution.",
+  "repair": {
+    "prompt": "Find a constant particular solution of $y''+4y=8$.",
+    "answer": "$y_p=2$.",
+    "action": "If a core checkpoint remains unresolved, replace this preview desk task with that checkpoint repair."
+  },
+  "retrieval_from_days": [
+    21,
+    19
+  ],
+  "spaced_checks": [
+    {
+      "question": "Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?",
+      "answer": "The cosine coefficient, because cosine of zero is one and sine of zero is zero.",
+      "source_day": 21
+    },
+    {
+      "question": "What is today's priority if Checkpoint 2 was weak?",
+      "answer": "Repair the missed separable or linear initial-value problem within the existing desk block.",
+      "source_day": 19
+    }
+  ],
+  "teachback_prompts": [
+    "Explain the main idea of preview: forcing and a particular solution without looking at a formula.",
+    "Explain why this common error is wrong: A particular solution alone is not the full general solution.",
+    "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+  ],
+  "prerequisite_day_ids": [
+    "day-20",
+    "day-21"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 2,
+      "task": "From memory, write the rule or first step needed today; consult the lesson only after trying."
+    },
+    {
+      "minutes": 10,
+      "task": "Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work."
+    },
+    {
+      "minutes": 3,
+      "task": "Check the solutions, correct the first wrong step, and record one error-log entry."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors."
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 30,
+  "desk_minutes": 15,
+  "commute_plan": [
+    {
+      "start_minute": 0,
+      "end_minute": 12,
+      "task": "The full recording guides the explanation, worked-example review, and reflection. No manual replay is needed."
+    },
+    {
+      "start_minute": 12,
+      "end_minute": 22,
+      "task": "The full recording asks retrieval questions, gives thinking time and feedback, and revisits earlier skills."
+    },
+    {
+      "start_minute": 22,
+      "end_minute": 30,
+      "task": "Follow the spoken teach-back prompts and mentally prepare the first desk step. Skip demanding prompts whenever traffic needs attention."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "full_session": {
+      "path": "days/Day_22/audio/00_commute_30min.mp3",
+      "duration_seconds": 1800.0,
+      "title": "30-minute guided session",
+      "includes_reflection_pauses": true
+    },
+    "teaching": {
+      "path": "days/Day_22/audio/01_teaching.mp3",
+      "duration_seconds": 197.205,
+      "title": "Short teaching track",
+      "includes_reflection_pauses": false
+    },
+    "recall": {
+      "path": "days/Day_22/audio/02_recall.mp3",
+      "duration_seconds": 211.463,
+      "title": "Short recall track",
+      "includes_reflection_pauses": true
+    },
+    "voice": "eSpeak en-us+m3, synthetic",
+    "spoken_seconds_full": 676.28,
+    "reflection_seconds_full": 1118.72
+  },
+  "folder": "days/Day_22",
+  "assets": {
+    "lesson": "days/Day_22/lesson.md",
+    "practice": "days/Day_22/practice.md",
+    "solutions": "days/Day_22/solutions.md",
+    "repair": "days/Day_22/repair.md",
+    "calendar": "days/Day_22/calendar.ics",
+    "calendar_text": "days/Day_22/calendar.txt",
+    "transcript": "days/Day_22/commute_transcript.txt",
+    "audio_segments": "days/Day_22/audio_segments.json"
+  }
+}

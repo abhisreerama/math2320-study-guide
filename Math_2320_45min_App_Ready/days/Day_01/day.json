@@ -1,0 +1,166 @@
+{
+  "number": 1,
+  "id": "day-01",
+  "date": "2026-12-14",
+  "title": "Exponential derivatives: repair the first gap",
+  "stage": "Foundation",
+  "zill": "Calculus bridge; prepares Chapters 1-2",
+  "objective": "Differentiate exponentials with a linear exponent, and explain the extra multiplier.",
+  "concept": "You already differentiated powers correctly. The new distinction is where the variable sits. In x cubed, the variable is the base and the power rule applies. In an exponential with base e, the variable sits in the exponent. The derivative of e to the x is the same exponential. These are different rules, not two versions of the power rule.\n\nThe chain rule accounts for an inner expression that changes as x changes. With e to the two x, the outer exponential stays in place and the derivative of the inner expression supplies a factor of two. Think of two connected rates: how the outside changes with the inside, then how the inside changes with x. Multiply those rates. Do not bring the exponent down as if this were a power of x.\n\nA constant multiplying the entire function stays outside the derivative. Thus three times an exponential still has a factor of three after differentiation. A negative coefficient in the exponent contributes a negative derivative, which corresponds to decay for a positive exponential. The function remains positive even though its rate of change can be negative.\n\nThis is the first link to differential equations. A function of the form C times e to the k x has derivative k times the function. That makes it a natural candidate for a rate law saying the rate is proportional to the current amount. You do not have to solve that equation today. Focus on recognizing why an exponential fits it.\n\nAt the desk, write the exponent on a separate line and differentiate it before differentiating the whole function. Your diagnostic is complete; do not spend this session retaking it.",
+  "rules": [
+    "\\frac{d}{dx}e^{g(x)}=g'(x)e^{g(x)}",
+    "\\frac{d}{dx}\\left(Ce^{kx}\\right)=Ck e^{kx}"
+  ],
+  "example": {
+    "prompt": "Differentiate $y=3e^{-2x}$.",
+    "steps": [
+      "The inner function is $g(x)=-2x$, so $g'(x)=-2$.",
+      "Keep the outer factor $3$ and the exponential: $y'=3(-2)e^{-2x}$.",
+      "Therefore $y'=-6e^{-2x}$."
+    ]
+  },
+  "spoken_example": "Take three times e to the negative two x. First name the inside: negative two x. Its derivative is negative two. The derivative of the exponential is that same exponential times negative two. Finally keep the original factor of three. The derivative is negative six times e to the negative two x. The original function is positive but decreasing. Now compare three times x squared. That is a power of x, so its derivative is six x. The two expressions look similar only because they contain an exponent. Their structures are different. Before calculating, identify the structure. The question is not which rule you remember most quickly, but which rule matches the function.",
+  "checks": [
+    {
+      "question": "When the variable is in the exponent, do you use the ordinary power rule?",
+      "answer": "No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent."
+    },
+    {
+      "question": "What stays unchanged when you differentiate e to a changing exponent?",
+      "answer": "The exponential expression itself stays in place. The derivative of the exponent becomes an additional factor."
+    },
+    {
+      "question": "Can a positive function have a negative derivative?",
+      "answer": "Yes. Its value is positive while it is decreasing. A positive decaying exponential is an example."
+    },
+    {
+      "question": "What rate law does C times e to the k x naturally satisfy?",
+      "answer": "Its derivative is k times itself. The constant C sets the starting scale; k controls the proportional rate."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Differentiate $y=e^{4x}$.",
+      "answer": "$y'=4e^{4x}$.",
+      "steps": [
+        "$g(x)=4x$, so $g'(x)=4$.",
+        "$y'=g'(x)e^{g(x)}=4e^{4x}$."
+      ],
+      "hint": "Name and differentiate the exponent first.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 5,
+      "id": "D01-P01"
+    },
+    {
+      "prompt": "Differentiate $y=5e^{-2x}$.",
+      "answer": "$y'=-10e^{-2x}$.",
+      "steps": [
+        "The original multiplier $5$ stays.",
+        "The exponent has derivative $-2$, so $y'=5(-2)e^{-2x}$."
+      ],
+      "hint": "Keep the outside 5; multiply by the derivative of the exponent.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 5,
+      "id": "D01-P02"
+    }
+  ],
+  "common_error": "Do not lower an exponential exponent by one. That is the power rule, not the exponential rule.",
+  "repair": {
+    "prompt": "Differentiate $e^{3x}$.",
+    "answer": "$3e^{3x}$.",
+    "action": "Write inner function, inner derivative, and final derivative on three separate lines."
+  },
+  "retrieval_from_days": [],
+  "spaced_checks": [
+    {
+      "source_day": 0,
+      "question": "What did your diagnostic already establish?",
+      "answer": "You correctly factored the quadratic, simplified the logarithm, differentiated a power, integrated a polynomial, and applied an initial condition. Those are maintained rather than retaught from scratch."
+    }
+  ],
+  "teachback_prompts": [
+    "Explain the main idea of exponential derivatives: repair the first gap without looking at a formula.",
+    "Explain why this common error is wrong: Do not lower an exponential exponent by one. That is the power rule, not the exponential rule.",
+    "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+  ],
+  "prerequisite_day_ids": [],
+  "desk_plan": [
+    {
+      "minutes": 2,
+      "task": "From memory, write the rule or first step needed today; consult the lesson only after trying."
+    },
+    {
+      "minutes": 10,
+      "task": "Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work."
+    },
+    {
+      "minutes": 3,
+      "task": "Check the solutions, correct the first wrong step, and record one error-log entry."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors."
+  },
+  "source_ids": [
+    "zill12",
+    "paul-calculus"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 30,
+  "desk_minutes": 15,
+  "commute_plan": [
+    {
+      "start_minute": 0,
+      "end_minute": 12,
+      "task": "The full recording guides the explanation, worked-example review, and reflection. No manual replay is needed."
+    },
+    {
+      "start_minute": 12,
+      "end_minute": 22,
+      "task": "The full recording asks retrieval questions, gives thinking time and feedback, and revisits earlier skills."
+    },
+    {
+      "start_minute": 22,
+      "end_minute": 30,
+      "task": "Follow the spoken teach-back prompts and mentally prepare the first desk step. Skip demanding prompts whenever traffic needs attention."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx",
+  "audio": {
+    "full_session": {
+      "path": "days/Day_01/audio/00_commute_30min.mp3",
+      "duration_seconds": 1800.0,
+      "title": "30-minute guided session",
+      "includes_reflection_pauses": true
+    },
+    "teaching": {
+      "path": "days/Day_01/audio/01_teaching.mp3",
+      "duration_seconds": 199.786,
+      "title": "Short teaching track",
+      "includes_reflection_pauses": false
+    },
+    "recall": {
+      "path": "days/Day_01/audio/02_recall.mp3",
+      "duration_seconds": 200.808,
+      "title": "Short recall track",
+      "includes_reflection_pauses": true
+    },
+    "voice": "eSpeak en-us+m3, synthetic",
+    "spoken_seconds_full": 703.04,
+    "reflection_seconds_full": 1091.96
+  },
+  "folder": "days/Day_01",
+  "assets": {
+    "lesson": "days/Day_01/lesson.md",
+    "practice": "days/Day_01/practice.md",
+    "solutions": "days/Day_01/solutions.md",
+    "repair": "days/Day_01/repair.md",
+    "calendar": "days/Day_01/calendar.ics",
+    "calendar_text": "days/Day_01/calendar.txt",
+    "transcript": "days/Day_01/commute_transcript.txt",
+    "audio_segments": "days/Day_01/audio_segments.json"
+  }
+}

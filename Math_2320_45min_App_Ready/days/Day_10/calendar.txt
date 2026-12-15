@@ -1,0 +1,49 @@
+COMMUTE EVENT
+
+DAY 10 | 2026-12-23 | COMMUTE 30 MINUTES
+Separable equations: your first full solving method
+GOAL: Solve a separable first-order initial-value problem and verify it.
+
+Queue while parked: days/Day_10/audio/00_commute_30min.mp3
+Full session includes intentional thinking pauses and automatic review. Short versions are in the same audio folder.
+
+0-12 min: teaching and worked-example review.
+12-22 min: guided retrieval and spaced review.
+22-30 min: teach-back and desk preparation.
+
+RECALL:
+What makes an equation separable?
+What should be checked before dividing by a function of y?
+Why does dividing by y often lead to exponentials?
+How many arbitrary constants are needed after integrating both sides of a first-order separable equation?
+
+No reading, writing, device interaction, or demanding calculation while driving.
+Transcript: days/Day_10/commute_transcript.txt
+Lesson: days/Day_10/lesson.md
+Local viewer: START_HERE.html#day-10
+Optional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+DESK EVENT
+
+DAY 10 | 2026-12-23 | DESK 15 MINUTES
+Separable equations: your first full solving method
+GOAL: Solve a separable first-order initial-value problem and verify it.
+
+2 min: From memory, write the rule or first step needed today; consult the lesson only after trying.
+10 min: Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work.
+3 min: Check the solutions, correct the first wrong step, and record one error-log entry.
+
+PRACTICE:
+D10-P01: Solve y'=2y, y(0)=3.
+D10-P02: Solve y'=-y, y(0)=4.
+
+Watch for: Dividing by y without checking y=0 can discard a valid equilibrium solution.
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors.
+Repair: Write the separate, integrate, apply-initial-value, verify steps even when the answer is familiar.
+
+Questions: days/Day_10/practice.md
+Answers: days/Day_10/solutions.md
+Local viewer: START_HERE.html#day-10
+Optional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+Repair replaces the default assignment; it is not extra time.

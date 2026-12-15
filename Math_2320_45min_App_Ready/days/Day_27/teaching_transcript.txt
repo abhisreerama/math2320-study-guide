@@ -1,0 +1,29 @@
+[00:00] Day 27. Preview: boundary values versus initial values. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Apply conditions at different inputs and recognize that a BVP may have zero, one, or many solutions.
+
+[00:23] [Short pause]
+
+[00:24] An initial-value problem usually specifies a function and, for higher order, its derivatives at the same input. A boundary-value problem places conditions at different inputs, such as the values at two ends of an interval. The differential equation may be identical, but the placement of the conditions changes the problem.
+
+[00:45] [Short pause]
+
+[00:46] For y double prime equal to zero, the solution is a straight line. Specifying its values at zero and one selects one line. This simple example demonstrates the basic process: solve the differential equation first, then apply each condition at its own location.
+
+[01:05] [Short pause]
+
+[01:06] Unlike the standard regular linear initial-value setting, a boundary-value problem can have no solution or multiple solutions even when its equation has smooth coefficients. For y double prime plus y equal to zero, requiring zero at both zero and pi leaves any multiple of sine x as a solution. The second boundary condition adds no new restriction on that sine coefficient.
+
+[01:32] [Short pause]
+
+[01:33] Changing the right endpoint condition in that example to one gives no solution: after the left condition removes the cosine term, every remaining multiple of sine is zero at pi. A nonzero endpoint requirement is impossible. This is a concrete reason not to assume that two boundary conditions always determine two constants uniquely.
+
+[01:55] [Short pause]
+
+[01:56] The advanced connection is to eigenvalue problems, where certain parameter values permit nontrivial solutions under homogeneous boundary conditions. That is only orientation here. The practical goal is to distinguish where the data are applied and to check whether the resulting equations for constants are consistent and independent.
+
+[02:18] [Short pause]
+
+[02:19] Worked example. The equation y double prime equals zero means the first derivative is constant, so the function is a line. The left endpoint sets the intercept and the right endpoint sets the slope. Now compare an oscillation equation with zero conditions at zero and pi. A sine function vanishes at both endpoints no matter what its amplitude is. Those two conditions do not pin down one amplitude. If the second endpoint were required to be one instead, none of those sine functions would work. The count of written conditions alone does not guarantee a unique boundary-value solution.
+
+[02:59] [Short pause]
+
+[03:00] Main error to avoid. Two conditions at different locations do not automatically imply a unique solution. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

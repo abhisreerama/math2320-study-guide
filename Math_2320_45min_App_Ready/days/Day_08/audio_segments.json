@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 21.911,
+      "text": "Day 8. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 21.911,
+      "duration_seconds": 21.654,
+      "text": "Substitution reverses the chain rule. Integration by parts reverses the product rule. Starting with the derivative of a product and integrating both sides gives a way to move the derivative from one factor to another. The method is useful when differentiating one factor makes it simpler and integrating the other is manageable."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 43.566,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 44.566,
+      "duration_seconds": 20.827,
+      "text": "The notation divides the integrand into u and dv. Differentiate u to obtain du. Integrate dv to obtain v. Then use u times v minus the integral of v times du. The minus sign is essential. The new integral should be easier than the original; if it becomes harder, reconsider your choice of u."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 65.393,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 66.393,
+      "duration_seconds": 23.683,
+      "text": "For x times e to the x, choose x as u because its derivative is one. Choose the exponential times dx as dv because it integrates easily. The remaining integral contains only the exponential. A polynomial times an exponential often simplifies after one or a few applications because differentiating the polynomial lowers its degree."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 90.076,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 91.076,
+      "duration_seconds": 19.39,
+      "text": "This is not a universal method for every product. An expression like two x times e to the x squared is better handled by substitution because the derivative of the exponent is already present. First look for a chain-rule match; use parts when transferring a derivative simplifies a product."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 110.466,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 111.466,
+      "duration_seconds": 25.403,
+      "text": "The method will reappear in Laplace-transform calculations and in solving some first-order linear equations. Today one dependable example is enough. If the foundation checkpoint was missed, use the repair instructions instead of treating this as compulsory new desk work. Listening to the explanation is still useful, but independent prerequisite practice takes priority."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 136.869,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 137.869,
+      "duration_seconds": 40.837,
+      "text": "Worked example. For the integral of x times e to the x, differentiate the polynomial and integrate the exponential. The product term is x times e to the x. The remaining integral is just e to the x, and it is subtracted. So the result is x times e to the x minus e to the x, plus a constant. Check by differentiating. The product term produces two terms, one of which cancels the derivative of the subtracted exponential. Only x times e to the x remains. The cancellation is not a coincidence; it reflects the product rule from which the method was derived."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 178.706,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 183.543,
+      "duration_seconds": 63.644,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 247.187,
+      "duration_seconds": 47.798,
+      "text": "Compare your explanation with this second pass. The notation divides the integrand into u and dv. Differentiate u to obtain du. Integrate dv to obtain v. Then use u times v minus the integral of v times du. The minus sign is essential. The new integral should be easier than the original; if it becomes harder, reconsider your choice of u. For x times e to the x, choose x as u because its derivative is one. Choose the exponential times dx as dv because it integrates easily. The remaining integral contains only the exponential. A polynomial times an exponential often simplifies after one or a few applications because differentiating the polynomial lowers its degree."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 294.985,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 299.059,
+      "duration_seconds": 63.644,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 362.703,
+      "duration_seconds": 45.865,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. For the integral of x times e to the x, differentiate the polynomial and integrate the exponential. The product term is x times e to the x. The remaining integral is just e to the x, and it is subtracted. So the result is x times e to the x minus e to the x, plus a constant. Check by differentiating. The product term produces two terms, one of which cancels the derivative of the subtracted exponential. Only x times e to the x remains. The cancellation is not a coincidence; it reflects the product rule from which the method was derived."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 408.568,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 411.194,
+      "duration_seconds": 63.644,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 474.838,
+      "duration_seconds": 12.146,
+      "text": "The error to avoid is this. Do not confuse v with dv; v is an antiderivative, and the remaining integral has a minus sign. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 486.983,
+      "duration_seconds": 63.644,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 550.627,
+      "duration_seconds": 5.149,
+      "text": "One more check. Which derivative rule does integration by parts reverse?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 555.776,
+      "duration_seconds": 63.644,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 619.42,
+      "duration_seconds": 1.548,
+      "text": "The product rule."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 620.967,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 628.2,
+      "duration_seconds": 63.644,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 691.844,
+      "duration_seconds": 28.156,
+      "text": "The method will reappear in Laplace-transform calculations and in solving some first-order linear equations. Today one dependable example is enough. If the foundation checkpoint was missed, use the repair instructions instead of treating this as compulsory new desk work. Listening to the explanation is still useful, but independent prerequisite practice takes priority. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 5.266,
+      "text": "Question 1. Which derivative rule does integration by parts reverse?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 735.466,
+      "duration_seconds": 38.406,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 773.872,
+      "duration_seconds": 1.548,
+      "text": "The product rule."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 775.42,
+      "duration_seconds": 3.838,
+      "text": "Question 2. What makes a useful choice of u?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 779.258,
+      "duration_seconds": 38.406,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 817.663,
+      "duration_seconds": 6.159,
+      "text": "Differentiating u simplifies that factor, while the remaining factor can be integrated."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 823.822,
+      "duration_seconds": 5.713,
+      "text": "Question 3. What sign separates the product term from the remaining integral?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 829.535,
+      "duration_seconds": 38.406,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 867.941,
+      "duration_seconds": 1.389,
+      "text": "A minus sign."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 869.33,
+      "duration_seconds": 5.491,
+      "text": "Question 4. Should every product automatically be integrated by parts?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 874.821,
+      "duration_seconds": 38.406,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 913.227,
+      "duration_seconds": 7.107,
+      "text": "No. First check for a substitution pattern, especially an inner function paired with its derivative."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 920.334,
+      "duration_seconds": 4.969,
+      "text": "Question 5. What counts as an independent checkpoint pass?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 925.303,
+      "duration_seconds": 38.406,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 963.709,
+      "duration_seconds": 5.478,
+      "text": "A correct result and a defensible method without consulting the worked solution."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 969.187,
+      "duration_seconds": 5.069,
+      "text": "Question 6. Why divide by k when integrating e to the k x?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 974.256,
+      "duration_seconds": 38.406,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1012.662,
+      "duration_seconds": 5.719,
+      "text": "Differentiation would multiply by k. The antiderivative must compensate with one over k."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.381,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.483,
+      "duration_seconds": 5.139,
+      "text": "Recall 1. Which derivative rule does integration by parts reverse?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1029.622,
+      "duration_seconds": 38.406,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1068.028,
+      "duration_seconds": 3.679,
+      "text": "Recall 2. What makes a useful choice of u?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1071.707,
+      "duration_seconds": 38.406,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1110.113,
+      "duration_seconds": 5.554,
+      "text": "Recall 3. What sign separates the product term from the remaining integral?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1115.667,
+      "duration_seconds": 38.406,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1154.072,
+      "duration_seconds": 5.332,
+      "text": "Recall 4. Should every product automatically be integrated by parts?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1159.404,
+      "duration_seconds": 38.406,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1197.81,
+      "duration_seconds": 4.81,
+      "text": "Recall 5. What counts as an independent checkpoint pass?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1202.62,
+      "duration_seconds": 38.406,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1241.026,
+      "duration_seconds": 4.91,
+      "text": "Recall 6. Why divide by k when integrating e to the k x?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1245.935,
+      "duration_seconds": 38.406,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1284.341,
+      "duration_seconds": 28.618,
+      "text": "Review summary. The product rule. Differentiating u simplifies that factor, while the remaining factor can be integrated. A minus sign. No. First check for a substitution pattern, especially an inner function paired with its derivative. A correct result and a defensible method without consulting the worked solution. Differentiation would multiply by k. The antiderivative must compensate with one over k."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 6.931,
+      "text": "Explain the main idea of integration by parts: reverse the product rule without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1340.4,
+      "duration_seconds": 59.121,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1399.521,
+      "duration_seconds": 23.667,
+      "text": "Compare with this reminder. Substitution reverses the chain rule. Integration by parts reverses the product rule. Starting with the derivative of a product and integrating both sides gives a way to move the derivative from one factor to another. The method is useful when differentiating one factor makes it simpler and integrating the other is manageable."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1423.188,
+      "duration_seconds": 9.406,
+      "text": "Explain why this common error is wrong: Do not confuse v with dv; v is an antiderivative, and the remaining integral has a minus sign."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1432.594,
+      "duration_seconds": 59.121,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1491.715,
+      "duration_seconds": 15.033,
+      "text": "Compare with this reminder. Do not confuse v with dv; v is an antiderivative, and the remaining integral has a minus sign. Differentiating u simplifies that factor, while the remaining factor can be integrated."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1506.748,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1512.84,
+      "duration_seconds": 59.121,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1571.961,
+      "duration_seconds": 27.406,
+      "text": "Compare with this reminder. The method will reappear in Laplace-transform calculations and in solving some first-order linear equations. Today one dependable example is enough. If the foundation checkpoint was missed, use the repair instructions instead of treating this as compulsory new desk work. Listening to the explanation is still useful, but independent prerequisite practice takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1599.367,
+      "duration_seconds": 44.614,
+      "text": "Review the central example one last time, concentrating on the sequence. For the integral of x times e to the x, differentiate the polynomial and integrate the exponential. The product term is x times e to the x. The remaining integral is just e to the x, and it is subtracted. So the result is x times e to the x minus e to the x, plus a constant. Check by differentiating. The product term produces two terms, one of which cancels the derivative of the subtracted exponential. Only x times e to the x remains. The cancellation is not a coincidence; it reflects the product rule from which the method was derived."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1643.98,
+      "duration_seconds": 9.111,
+      "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1653.091,
+      "duration_seconds": 59.121,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1712.212,
+      "duration_seconds": 5.341,
+      "text": "Final spaced review. Why divide by k when integrating e to the k x?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1717.554,
+      "duration_seconds": 59.121,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1776.675,
+      "duration_seconds": 5.719,
+      "text": "Differentiation would multiply by k. The antiderivative must compensate with one over k."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1782.394,
+      "duration_seconds": 17.606,
+      "text": "Session close. Use integration by parts on a polynomial times an exponential. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

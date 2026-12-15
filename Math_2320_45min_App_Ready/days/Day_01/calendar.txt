@@ -1,0 +1,49 @@
+COMMUTE EVENT
+
+DAY 01 | 2026-12-14 | COMMUTE 30 MINUTES
+Exponential derivatives: repair the first gap
+GOAL: Differentiate exponentials with a linear exponent, and explain the extra multiplier.
+
+Queue while parked: days/Day_01/audio/00_commute_30min.mp3
+Full session includes intentional thinking pauses and automatic review. Short versions are in the same audio folder.
+
+0-12 min: teaching and worked-example review.
+12-22 min: guided retrieval and spaced review.
+22-30 min: teach-back and desk preparation.
+
+RECALL:
+When the variable is in the exponent, do you use the ordinary power rule?
+What stays unchanged when you differentiate e to a changing exponent?
+Can a positive function have a negative derivative?
+What rate law does C times e to the k x naturally satisfy?
+
+No reading, writing, device interaction, or demanding calculation while driving.
+Transcript: days/Day_01/commute_transcript.txt
+Lesson: days/Day_01/lesson.md
+Local viewer: START_HERE.html#day-01
+Optional reference: https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+DESK EVENT
+
+DAY 01 | 2026-12-14 | DESK 15 MINUTES
+Exponential derivatives: repair the first gap
+GOAL: Differentiate exponentials with a linear exponent, and explain the extra multiplier.
+
+2 min: From memory, write the rule or first step needed today; consult the lesson only after trying.
+10 min: Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work.
+3 min: Check the solutions, correct the first wrong step, and record one error-log entry.
+
+PRACTICE:
+D01-P01: Differentiate y=e^{4x}.
+D01-P02: Differentiate y=5e^{-2x}.
+
+Watch for: Do not lower an exponential exponent by one. That is the power rule, not the exponential rule.
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors.
+Repair: Write inner function, inner derivative, and final derivative on three separate lines.
+
+Questions: days/Day_01/practice.md
+Answers: days/Day_01/solutions.md
+Local viewer: START_HERE.html#day-01
+Optional reference: https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx
+Repair replaces the default assignment; it is not extra time.

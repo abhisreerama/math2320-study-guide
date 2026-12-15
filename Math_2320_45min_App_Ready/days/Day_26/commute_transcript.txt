@@ -1,0 +1,157 @@
+[00:00] Day 26. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
+
+[00:22] The Laplace workflow has four steps: transform the differential equation, insert the initial values through the derivative formulas, solve algebraically for the transformed unknown, and invert using familiar transform pairs. The final object is a function of time again, not an expression in s.
+
+[00:42] [Short pause]
+
+[00:43] For a first-order equation, the derivative transform introduces one initial value. A second derivative would introduce both the initial function value and initial derivative value. This is one reason transforms are convenient for initial-value problems, especially when inputs later become discontinuous or piecewise specified.
+
+[01:05] [Short pause]
+
+[01:06] After solving for Y, the algebraic expression may need partial fractions before its inverse is recognizable. This is the same decomposition skill you practiced earlier. A term with denominator s corresponds to a constant. A term with denominator s plus a positive constant corresponds to a decaying exponential.
+
+[01:27] [Short pause]
+
+[01:28] For y prime plus y equal to two with zero initial value, the transformed equation is s Y plus Y equals two over s. Solving gives two divided by s times s plus one. Decompose it into two over s minus two over s plus one. The inverse is two minus two e to the negative t, matching the first-order linear method.
+
+[01:50] [Short pause]
+
+[01:51] The agreement between methods is a useful check, not a reason one method is pointless. Different forms of forcing make different tools convenient. Today the example is deliberately simple so that the transform steps remain visible rather than hidden in long algebra. Repairing first-order basics still takes priority over this preview if needed.
+
+[02:14] [Short pause]
+
+[02:15] Worked example. Transform y prime into s times Y minus the starting value. Here the starting value is zero, so that term disappears, but write it first so the rule is not forgotten. The other y term becomes Y, and the constant forcing becomes two over s. Factor Y, solve, and decompose the resulting rational expression. Finally convert each fraction back to time. The constant two is the long-term equilibrium, and the exponential term enforces the zero initial value. Checking the result in the original differential equation confirms that no initial-value sign was lost in the transform step.
+
+[02:57] Explain the purpose of the method, without reproducing the calculation.
+
+[03:02] [Intentional thinking pause: 64 seconds]
+
+[04:06] Compare your explanation with this second pass. For a first-order equation, the derivative transform introduces one initial value. A second derivative would introduce both the initial function value and initial derivative value. This is one reason transforms are convenient for initial-value problems, especially when inputs later become discontinuous or piecewise specified. After solving for Y, the algebraic expression may need partial fractions before its inverse is recognizable. This is the same decomposition skill you practiced earlier. A term with denominator s corresponds to a constant. A term with denominator s plus a positive constant corresponds to a decaying exponential.
+
+[04:53] Name the feature that tells you which rule or method applies.
+
+[04:57] [Intentional thinking pause: 64 seconds]
+
+[06:01] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Transform y prime into s times Y minus the starting value. Here the starting value is zero, so that term disappears, but write it first so the rule is not forgotten. The other y term becomes Y, and the constant forcing becomes two over s. Factor Y, solve, and decompose the resulting rational expression. Finally convert each fraction back to time. The constant two is the long-term equilibrium, and the exponential term enforces the zero initial value. Checking the result in the original differential equation confirms that no initial-value sign was lost in the transform step.
+
+[06:48] Describe how you would check the result.
+
+[06:51] [Intentional thinking pause: 64 seconds]
+
+[07:55] The error to avoid is this. Do not stop at Y(s); the solution requested is usually y(t). Explain why that mistake changes the reasoning.
+
+[08:05] [Intentional thinking pause: 64 seconds]
+
+[09:09] One more check. What should you solve for before taking an inverse transform?
+
+[09:15] [Intentional thinking pause: 64 seconds]
+
+[10:18] The transformed unknown Y as an explicit algebraic expression.
+
+[10:23] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+
+[10:30] [Intentional thinking pause: 64 seconds]
+
+[11:34] The agreement between methods is a useful check, not a reason one method is pointless. Different forms of forcing make different tools convenient. Today the example is deliberately simple so that the transform steps remain visible rather than hidden in long algebra. Repairing first-order basics still takes priority over this preview if needed. We are moving to guided retrieval now.
+
+[12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
+
+[12:10] Question 1. What should you solve for before taking an inverse transform?
+
+[12:15] [Intentional thinking pause: 37 seconds]
+
+[12:52] The transformed unknown Y as an explicit algebraic expression.
+
+[12:57] Question 2. Why might partial fractions be needed?
+
+[13:01] [Intentional thinking pause: 37 seconds]
+
+[13:38] To turn a rational expression into simple pieces with known inverse transform pairs.
+
+[13:44] Question 3. What does a denominator of s plus two suggest?
+
+[13:48] [Intentional thinking pause: 37 seconds]
+
+[14:26] A time-domain exponential with exponent negative two t, up to its numerator constant.
+
+[14:32] Question 4. Where should the final answer live?
+
+[14:36] [Intentional thinking pause: 37 seconds]
+
+[15:13] In the original time variable, with the initial conditions and differential equation satisfied.
+
+[15:20] Question 5. What makes the Laplace definition an improper integral?
+
+[15:25] [Intentional thinking pause: 37 seconds]
+
+[16:02] Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.
+
+[16:08] Question 6. Why are factorials in Taylor coefficients?
+
+[16:13] [Intentional thinking pause: 37 seconds]
+
+[16:50] Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them.
+
+[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+
+[17:04] Recall 1. What should you solve for before taking an inverse transform?
+
+[17:09] [Intentional thinking pause: 37 seconds]
+
+[17:47] Recall 2. Why might partial fractions be needed?
+
+[17:51] [Intentional thinking pause: 37 seconds]
+
+[18:28] Recall 3. What does a denominator of s plus two suggest?
+
+[18:32] [Intentional thinking pause: 37 seconds]
+
+[19:10] Recall 4. Where should the final answer live?
+
+[19:13] [Intentional thinking pause: 37 seconds]
+
+[19:51] Recall 5. What makes the Laplace definition an improper integral?
+
+[19:56] [Intentional thinking pause: 37 seconds]
+
+[20:33] Recall 6. Why are factorials in Taylor coefficients?
+
+[20:37] [Intentional thinking pause: 37 seconds]
+
+[21:15] Review summary. The transformed unknown Y as an explicit algebraic expression. To turn a rational expression into simple pieces with known inverse transform pairs. A time-domain exponential with exponent negative two t, up to its numerator constant. In the original time variable, with the initial conditions and differential equation satisfied. Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals. Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them.
+
+[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+
+[22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
+
+[22:13] Explain the main idea of preview: solve an ivp with laplace transforms without looking at a formula.
+
+[22:20] [Intentional thinking pause: 60 seconds]
+
+[23:20] Compare with this reminder. The Laplace workflow has four steps: transform the differential equation, insert the initial values through the derivative formulas, solve algebraically for the transformed unknown, and invert using familiar transform pairs. The final object is a function of time again, not an expression in s.
+
+[23:42] Explain why this common error is wrong: Do not stop at Y(s); the solution requested is usually y(t).
+
+[23:49] [Intentional thinking pause: 60 seconds]
+
+[24:49] Compare with this reminder. Do not stop at Y(s); the solution requested is usually y(t). To turn a rational expression into simple pieces with known inverse transform pairs.
+
+[25:02] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+
+[25:08] [Intentional thinking pause: 60 seconds]
+
+[26:08] Compare with this reminder. The agreement between methods is a useful check, not a reason one method is pointless. Different forms of forcing make different tools convenient. Today the example is deliberately simple so that the transform steps remain visible rather than hidden in long algebra. Repairing first-order basics still takes priority over this preview if needed.
+
+[26:33] Review the central example one last time, concentrating on the sequence. Transform y prime into s times Y minus the starting value. Here the starting value is zero, so that term disappears, but write it first so the rule is not forgotten. The other y term becomes Y, and the constant forcing becomes two over s. Factor Y, solve, and decompose the resulting rational expression. Finally convert each fraction back to time. The constant two is the long-term equilibrium, and the exponential term enforces the zero initial value. Checking the result in the original differential equation confirms that no initial-value sign was lost in the transform step.
+
+[27:19] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+
+[27:28] [Intentional thinking pause: 60 seconds]
+
+[28:28] Final spaced review. Why are factorials in Taylor coefficients?
+
+[28:32] [Intentional thinking pause: 60 seconds]
+
+[29:32] Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them.
+
+[29:40] Session close. Transform a short initial-value problem, solve for Y, and invert simple fractions. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

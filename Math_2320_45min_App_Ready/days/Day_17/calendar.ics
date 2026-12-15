@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-17-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261230T073000
+DTEND;TZID=America/Chicago:20261230T080000
+SUMMARY:MATH 2320 | Day 17 | Commute: Euler steps and numerical approximat
+ ion
+DESCRIPTION:DAY 17 | 2026-12-30 | COMMUTE 30 MINUTES\nEuler steps and nume
+ rical approximation\nGOAL: Compute two Euler steps and explain why a step
+ -size check matters.\n\nQueue while parked: days/Day_17/audio/00_commute_
+ 30min.mp3\nFull session includes intentional thinking pauses and automati
+ c review. Short versions are in the same audio folder.\n\n0-12 min: teach
+ ing and worked-example review.\n12-22 min: guided retrieval and spaced re
+ view.\n22-30 min: teach-back and desk preparation.\n\nRECALL:\nWhich poin
+ t supplies the slope for a forward Euler step?\nWhat quantity is added to
+  the current y?\nHow is Euler different from Picard iteration?\nWhy compa
+ re two step sizes?\n\nNo reading\, writing\, device interaction\, or dema
+ nding calculation while driving.\nTranscript: days/Day_17/commute_transcr
+ ipt.txt\nLesson: days/Day_17/lesson.md\nLocal viewer: START_HERE.html#day
+ -17\nOptional reference: https://tutorial.math.lamar.edu/Classes/DE/Euler
+ sMethod.aspx\nTimes are editable placeholders in America/Chicago. Relativ
+ e paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-17
+X-STUDY-LOCAL-PATH:days/Day_17
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-17-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261230T080000
+DTEND;TZID=America/Chicago:20261230T081500
+SUMMARY:MATH 2320 | Day 17 | Desk: Euler steps and numerical approximation
+DESCRIPTION:DAY 17 | 2026-12-30 | DESK 15 MINUTES\nEuler steps and numeric
+ al approximation\nGOAL: Compute two Euler steps and explain why a step-si
+ ze check matters.\n\n2 min: From memory\, write the rule or first step ne
+ eded today\; consult the lesson only after trying.\n10 min: Attempt the a
+ ssigned practice. A repair replaces these questions when directed\; it is
+  not extra work.\n3 min: Check the solutions\, correct the first wrong st
+ ep\, and record one error-log entry.\n\nPRACTICE:\nD17-P01: Use Euler wit
+ h h=0.1 for y'=x+y\, y(0)=1\, to estimate y(0.2).\nD17-P02: Use one Euler
+  step with h=0.2 for y'=-2y\, y(0)=3.\n\nWatch for: Do not reuse the orig
+ inal slope or original y after advancing to a new point.\nGate: Mark each
+  item independent\, repaired\, or not yet. A repaired item is progress bu
+ t not an independent pass. Use the next review block for unresolved core 
+ errors.\nRepair: Write current value plus step size times current slope b
+ efore substituting numbers.\n\nQuestions: days/Day_17/practice.md\nAnswer
+ s: days/Day_17/solutions.md\nLocal viewer: START_HERE.html#day-17\nOption
+ al reference: https://tutorial.math.lamar.edu/Classes/DE/EulersMethod.asp
+ x\nRepair replaces the default assignment\; it is not extra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-17
+X-STUDY-LOCAL-PATH:days/Day_17
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

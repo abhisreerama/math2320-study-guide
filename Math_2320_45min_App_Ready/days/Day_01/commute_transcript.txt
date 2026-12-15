@@ -1,0 +1,147 @@
+[00:00] Day 1. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
+
+[00:22] You already differentiated powers correctly. The new distinction is where the variable sits. In x cubed, the variable is the base and the power rule applies. In an exponential with base e, the variable sits in the exponent. The derivative of e to the x is the same exponential. These are different rules, not two versions of the power rule.
+
+[00:45] [Short pause]
+
+[00:46] The chain rule accounts for an inner expression that changes as x changes. With e to the two x, the outer exponential stays in place and the derivative of the inner expression supplies a factor of two. Think of two connected rates: how the outside changes with the inside, then how the inside changes with x. Multiply those rates. Do not bring the exponent down as if this were a power of x.
+
+[01:11] [Short pause]
+
+[01:12] A constant multiplying the entire function stays outside the derivative. Thus three times an exponential still has a factor of three after differentiation. A negative coefficient in the exponent contributes a negative derivative, which corresponds to decay for a positive exponential. The function remains positive even though its rate of change can be negative.
+
+[01:37] [Short pause]
+
+[01:38] This is the first link to differential equations. A function of the form C times e to the k x has derivative k times the function. That makes it a natural candidate for a rate law saying the rate is proportional to the current amount. You do not have to solve that equation today. Focus on recognizing why an exponential fits it.
+
+[02:00] [Short pause]
+
+[02:01] At the desk, write the exponent on a separate line and differentiate it before differentiating the whole function. Your diagnostic is complete; do not spend this session retaking it.
+
+[02:13] [Short pause]
+
+[02:14] Worked example. Take three times e to the negative two x. First name the inside: negative two x. Its derivative is negative two. The derivative of the exponential is that same exponential times negative two. Finally keep the original factor of three. The derivative is negative six times e to the negative two x. The original function is positive but decreasing. Now compare three times x squared. That is a power of x, so its derivative is six x. The two expressions look similar only because they contain an exponent. Their structures are different. Before calculating, identify the structure. The question is not which rule you remember most quickly, but which rule matches the function.
+
+[03:03] Explain the purpose of the method, without reproducing the calculation.
+
+[03:08] [Intentional thinking pause: 62 seconds]
+
+[04:09] Compare your explanation with this second pass. The chain rule accounts for an inner expression that changes as x changes. With e to the two x, the outer exponential stays in place and the derivative of the inner expression supplies a factor of two. Think of two connected rates: how the outside changes with the inside, then how the inside changes with x. Multiply those rates. Do not bring the exponent down as if this were a power of x. A constant multiplying the entire function stays outside the derivative. Thus three times an exponential still has a factor of three after differentiation. A negative coefficient in the exponent contributes a negative derivative, which corresponds to decay for a positive exponential. The function remains positive even though its rate of change can be negative.
+
+[05:02] Name the feature that tells you which rule or method applies.
+
+[05:07] [Intentional thinking pause: 62 seconds]
+
+[06:08] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Take three times e to the negative two x. First name the inside: negative two x. Its derivative is negative two. The derivative of the exponential is that same exponential times negative two. Finally keep the original factor of three. The derivative is negative six times e to the negative two x. The original function is positive but decreasing. Now compare three times x squared. That is a power of x, so its derivative is six x. The two expressions look similar only because they contain an exponent. Their structures are different. Before calculating, identify the structure. The question is not which rule you remember most quickly, but which rule matches the function.
+
+[07:02] Describe how you would check the result.
+
+[07:04] [Intentional thinking pause: 62 seconds]
+
+[08:06] The error to avoid is this. Do not lower an exponential exponent by one. That is the power rule, not the exponential rule. Explain why that mistake changes the reasoning.
+
+[08:18] [Intentional thinking pause: 62 seconds]
+
+[09:20] One more check. When the variable is in the exponent, do you use the ordinary power rule?
+
+[09:26] [Intentional thinking pause: 62 seconds]
+
+[10:28] No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent.
+
+[10:35] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+
+[10:42] [Intentional thinking pause: 62 seconds]
+
+[11:44] At the desk, write the exponent on a separate line and differentiate it before differentiating the whole function. Your diagnostic is complete; do not spend this session retaking it. We are moving to guided retrieval now.
+
+[12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
+
+[12:10] Question 1. When the variable is in the exponent, do you use the ordinary power rule?
+
+[12:16] [Intentional thinking pause: 43 seconds]
+
+[12:59] No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent.
+
+[13:07] Question 2. What stays unchanged when you differentiate e to a changing exponent?
+
+[13:13] [Intentional thinking pause: 43 seconds]
+
+[13:56] The exponential expression itself stays in place. The derivative of the exponent becomes an additional factor.
+
+[14:03] Question 3. Can a positive function have a negative derivative?
+
+[14:08] [Intentional thinking pause: 43 seconds]
+
+[14:52] Yes. Its value is positive while it is decreasing. A positive decaying exponential is an example.
+
+[14:59] Question 4. What rate law does C times e to the k x naturally satisfy?
+
+[15:05] [Intentional thinking pause: 43 seconds]
+
+[15:48] Its derivative is k times itself. The constant C sets the starting scale; k controls the proportional rate.
+
+[15:57] Question 5. What did your diagnostic already establish?
+
+[16:01] [Intentional thinking pause: 43 seconds]
+
+[16:44] You correctly factored the quadratic, simplified the logarithm, differentiated a power, integrated a polynomial, and applied an initial condition. Those are maintained rather than retaught from scratch.
+
+[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+
+[17:04] Recall 1. When the variable is in the exponent, do you use the ordinary power rule?
+
+[17:10] [Intentional thinking pause: 43 seconds]
+
+[17:53] Recall 2. What stays unchanged when you differentiate e to a changing exponent?
+
+[17:59] [Intentional thinking pause: 43 seconds]
+
+[18:42] Recall 3. Can a positive function have a negative derivative?
+
+[18:47] [Intentional thinking pause: 43 seconds]
+
+[19:30] Recall 4. What rate law does C times e to the k x naturally satisfy?
+
+[19:36] [Intentional thinking pause: 43 seconds]
+
+[20:19] Recall 5. What did your diagnostic already establish?
+
+[20:24] [Intentional thinking pause: 43 seconds]
+
+[21:07] Review summary. No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent. The exponential expression itself stays in place. The derivative of the exponent becomes an additional factor. Yes. Its value is positive while it is decreasing. A positive decaying exponential is an example. Its derivative is k times itself. The constant C sets the starting scale; k controls the proportional rate. You correctly factored the quadratic, simplified the logarithm, differentiated a power, integrated a polynomial, and applied an initial condition. Those are maintained rather than retaught from scratch.
+
+[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+
+[22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
+
+[22:13] Explain the main idea of exponential derivatives: repair the first gap without looking at a formula.
+
+[22:20] [Intentional thinking pause: 58 seconds]
+
+[23:18] Compare with this reminder. You already differentiated powers correctly. The new distinction is where the variable sits. In x cubed, the variable is the base and the power rule applies. In an exponential with base e, the variable sits in the exponent. The derivative of e to the x is the same exponential. These are different rules, not two versions of the power rule.
+
+[23:43] Explain why this common error is wrong: Do not lower an exponential exponent by one. That is the power rule, not the exponential rule.
+
+[23:52] [Intentional thinking pause: 58 seconds]
+
+[24:50] Compare with this reminder. Do not lower an exponential exponent by one. That is the power rule, not the exponential rule. The exponential expression itself stays in place. The derivative of the exponent becomes an additional factor.
+
+[25:06] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+
+[25:12] [Intentional thinking pause: 58 seconds]
+
+[26:10] Compare with this reminder. At the desk, write the exponent on a separate line and differentiate it before differentiating the whole function. Your diagnostic is complete; do not spend this session retaking it.
+
+[26:25] Review the central example one last time, concentrating on the sequence. Take three times e to the negative two x. First name the inside: negative two x. Its derivative is negative two. The derivative of the exponential is that same exponential times negative two. Finally keep the original factor of three. The derivative is negative six times e to the negative two x. The original function is positive but decreasing. Now compare three times x squared. That is a power of x, so its derivative is six x. The two expressions look similar only because they contain an exponent. Their structures are different. Before calculating, identify the structure. The question is not which rule you remember most quickly, but which rule matches the function.
+
+[27:17] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+
+[27:26] [Intentional thinking pause: 58 seconds]
+
+[28:24] Final spaced review. What did your diagnostic already establish?
+
+[28:29] [Intentional thinking pause: 58 seconds]
+
+[29:27] You correctly factored the quadratic, simplified the logarithm, differentiated a power, integrated a polynomial, and applied an initial condition. Those are maintained rather than retaught from scratch.
+
+[29:40] Session close. Differentiate exponentials with a linear exponent, and explain the extra multiplier. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

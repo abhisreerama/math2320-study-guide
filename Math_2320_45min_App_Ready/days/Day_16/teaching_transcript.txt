@@ -1,0 +1,29 @@
+[00:00] Day 16. Picard iteration and local existence. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Compute the first two Picard approximations and distinguish a local guarantee from a global claim.
+
+[00:21] [Short pause]
+
+[00:22] An initial-value problem can be rewritten as an integral equation: the current value equals the starting value plus the accumulated rate since the starting input. This is the same fundamental-theorem idea you used when integrating a known rate. The difference is that the rate now depends on the unknown function itself.
+
+[00:41] [Short pause]
+
+[00:42] Picard iteration begins with a simple guess, often the constant initial value. Insert that guessed function into the right side of the integral equation, perform the integral, and obtain an improved function. Insert the new function into the same right side for the next approximation. Each iteration produces a whole function, not merely one numerical point.
+
+[01:06] [Short pause]
+
+[01:07] For y prime equal to y with starting value one at zero, the initial guess is one. The first approximation is one plus x. The second is one plus x plus x squared over two. Continuing gives more terms of the exponential series. Today two iterations are enough to understand the mechanism; the series interpretation returns later.
+
+[01:30] [Short pause]
+
+[01:31] A standard sufficient condition for local existence and uniqueness is that the right side f and its partial derivative with respect to y are continuous in a rectangle around the initial point. The conclusion concerns a sufficiently small interval near that point. It does not say every solution exists for all time. A failed sufficient condition also does not, by itself, prove that no solution or no unique solution exists.
+
+[02:00] [Short pause]
+
+[02:01] Keep two roles separate: Picard is an iterative construction with theoretical importance, while Euler's method tomorrow advances numerical point values. Their shared theme is approximation, but the objects being approximated and the steps are different.
+
+[02:19] [Short pause]
+
+[02:20] Worked example. Start with the constant function one. The integral equation says the next function is one plus the integral of the previous function from zero to x. Integrating the constant one gives x, so the first update is one plus x. For the next update, integrate one plus t over the same interval. That gives x plus x squared over two, and the leading one remains. Notice that the integration variable is t while the upper limit is x. Using different letters prevents you from confusing a variable of integration with the final input. Each update respects the starting value because an integral over a zero-length interval contributes zero.
+
+[03:03] [Short pause]
+
+[03:04] Main error to avoid. Do not reuse the new approximation inside its own defining integral; each step uses the previous function. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

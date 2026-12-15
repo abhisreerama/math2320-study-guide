@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-11-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261224T073000
+DTEND;TZID=America/Chicago:20261224T080000
+SUMMARY:MATH 2320 | Day 11 | Commute: Separable equations: domains and equ
+ ilibrium solutions
+DESCRIPTION:DAY 11 | 2026-12-24 | COMMUTE 30 MINUTES\nSeparable equations:
+  domains and equilibrium solutions\nGOAL: Keep lost equilibria and identi
+ fy the solution interval containing the initial point.\n\nQueue while par
+ ked: days/Day_11/audio/00_commute_30min.mp3\nFull session includes intent
+ ional thinking pauses and automatic review. Short versions are in the sam
+ e audio folder.\n\n0-12 min: teaching and worked-example review.\n12-22 m
+ in: guided retrieval and spaced review.\n22-30 min: teach-back and desk p
+ reparation.\n\nRECALL:\nWhat is an equilibrium solution?\nWhy is the init
+ ial point important when selecting a solution interval?\nDoes an algebrai
+ c formula valid on both sides of a singularity define one continuous init
+ ial-value solution across it?\nWhat does the chain rule contribute when a
+ n exponential has a quadratic exponent?\n\nNo reading\, writing\, device 
+ interaction\, or demanding calculation while driving.\nTranscript: days/D
+ ay_11/commute_transcript.txt\nLesson: days/Day_11/lesson.md\nLocal viewer
+ : START_HERE.html#day-11\nOptional reference: https://tutorial.math.lamar
+ .edu/Classes/DE/DE.aspx\nTimes are editable placeholders in America/Chica
+ go. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-11
+X-STUDY-LOCAL-PATH:days/Day_11
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-11-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261224T080000
+DTEND;TZID=America/Chicago:20261224T081500
+SUMMARY:MATH 2320 | Day 11 | Desk: Separable equations: domains and equili
+ brium solutions
+DESCRIPTION:DAY 11 | 2026-12-24 | DESK 15 MINUTES\nSeparable equations: do
+ mains and equilibrium solutions\nGOAL: Keep lost equilibria and identify 
+ the solution interval containing the initial point.\n\n2 min: From memory
+ \, write the rule or first step needed today\; consult the lesson only af
+ ter trying.\n10 min: Attempt the assigned practice. A repair replaces the
+ se questions when directed\; it is not extra work.\n3 min: Check the solu
+ tions\, correct the first wrong step\, and record one error-log entry.\n\
+ nPRACTICE:\nD11-P01: Solve y'=xy\, y(0)=2.\nD11-P02: Find all constant so
+ lutions of y'=y(1-y).\n\nWatch for: Checking only the formula but not its
+  domain can turn a correct expression into an incorrect initial-value ans
+ wer.\nGate: Mark each item independent\, repaired\, or not yet. A repaire
+ d item is progress but not an independent pass. Use the next review block
+  for unresolved core errors.\nRepair: Set the entire right side equal to 
+ zero before doing any division.\n\nQuestions: days/Day_11/practice.md\nAn
+ swers: days/Day_11/solutions.md\nLocal viewer: START_HERE.html#day-11\nOp
+ tional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx\nRep
+ air replaces the default assignment\; it is not extra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-11
+X-STUDY-LOCAL-PATH:days/Day_11
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

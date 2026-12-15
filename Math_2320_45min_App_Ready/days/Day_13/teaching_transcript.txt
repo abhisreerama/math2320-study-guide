@@ -1,0 +1,29 @@
+[00:00] Day 13. First-order linear equations and the integrating factor. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Understand why an integrating factor creates a product derivative, then solve a basic linear IVP.
+
+[00:22] [Short pause]
+
+[00:23] Some first-order equations are not immediately separable but are linear. Put the equation in standard form with the coefficient of y prime equal to one. The remaining coefficient of y is p of x, and the right side is q of x. That normalization must happen before you choose the integrating factor.
+
+[00:42] [Short pause]
+
+[00:43] The integrating factor is an exponential of an integral of p. Its purpose is structural: after multiplying every term by this factor, the two terms on the left become the derivative of the product of the integrating factor and y. This works because the derivative of the integrating factor equals p times the factor itself.
+
+[01:04] [Short pause]
+
+[01:05] You can now integrate both sides once, solve for y, and apply the initial condition. The arbitrary constant is required when integrating the transformed equation. An arbitrary multiplicative constant in the integrating factor itself is unnecessary; any convenient nonzero constant multiple would lead to the same solution family.
+
+[01:28] [Short pause]
+
+[01:29] For y prime plus two y equal to six, the integrating factor is e to the two x. Multiplication produces the derivative of e to the two x times y. Integrating the right side gives three e to the two x plus a constant. Dividing by the integrating factor gives a constant steady value plus a decaying exponential.
+
+[01:50] [Short pause]
+
+[01:51] This method brings together the product rule, exponential chain rule, integration, and initial values. That is why those foundation skills received extra attention. Memorizing the formula alone is less useful than understanding the product derivative it is designed to create.
+
+[02:09] [Short pause]
+
+[02:10] Worked example. Take y prime plus two y equal to six, starting at one. After multiplying by e to the two x, the left side is exactly the derivative of e to the two x times y. The product rule explains why: one term contains y prime and the other contains twice y. Integrate the right side to get three e to the two x plus a constant. Divide by e to the two x. The answer is three plus C times e to the negative two x. At zero the starting value one means C is negative two. The solution approaches three in forward time, which makes sense because a constant value of three makes the original rate zero.
+
+[02:52] [Short pause]
+
+[02:53] Main error to avoid. You must multiply every term by the integrating factor, including the right side. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

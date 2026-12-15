@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 22.082,
+      "text": "Day 9. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 22.082,
+      "duration_seconds": 17.916,
+      "text": "Partial fractions breaks a rational function into simpler fractions. The point is to replace a complicated denominator with pieces whose integrals you already know. Later, the same algebra will help convert a Laplace-transform expression back into a function of time."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 39.998,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 40.998,
+      "duration_seconds": 29.462,
+      "text": "Start by factoring the denominator. For distinct linear factors, assign an unknown constant over each factor. Multiply the proposed decomposition by the entire denominator to clear fractions, then determine the constants. Substituting roots of the denominator into this polynomial identity is legal after denominators have been cleared; you are solving an algebraic identity, not evaluating the original undefined rational function there."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 70.46,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 71.46,
+      "duration_seconds": 19.968,
+      "text": "Once the coefficients are known, integrate each simple reciprocal with a logarithm. Keep absolute-value bars when the linear factor can be negative. The result is valid on intervals that do not cross a zero of the original denominator. An initial value selects an interval containing its starting input."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 91.428,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 92.428,
+      "duration_seconds": 20.752,
+      "text": "If the numerator's degree is at least as large as the denominator's, polynomial division usually comes first. Repeated factors and irreducible quadratic factors require additional types of terms; they are outside today's limited practice. You do not need every partial-fractions case to obtain a useful head start."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 113.18,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 114.18,
+      "duration_seconds": 18.267,
+      "text": "Be careful with signs. A negative coefficient in a decomposition may look odd even when the original expression is positive on some interval. Verify the decomposition by recombining the fractions. This algebraic check is usually faster than redoing the entire integration."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 132.447,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 133.447,
+      "duration_seconds": 40.114,
+      "text": "Worked example. Take one divided by x times x plus one. Propose A over x plus B over x plus one. After clearing denominators, the identity becomes one equals A times x plus one, plus B times x. Set x to zero in this polynomial identity and A is one. Set x to negative one and B is negative one. So the expression is one over x minus one over x plus one. Each piece integrates to a logarithm. The original rational function is still undefined at zero and negative one; clearing denominators did not make those points part of its domain."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 173.561,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 178.398,
+      "duration_seconds": 64.861,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 243.259,
+      "duration_seconds": 52.844,
+      "text": "Compare your explanation with this second pass. Start by factoring the denominator. For distinct linear factors, assign an unknown constant over each factor. Multiply the proposed decomposition by the entire denominator to clear fractions, then determine the constants. Substituting roots of the denominator into this polynomial identity is legal after denominators have been cleared; you are solving an algebraic identity, not evaluating the original undefined rational function there. Once the coefficients are known, integrate each simple reciprocal with a logarithm. Keep absolute-value bars when the linear factor can be negative. The result is valid on intervals that do not cross a zero of the original denominator. An initial value selects an interval containing its starting input."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 296.103,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 300.178,
+      "duration_seconds": 64.861,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 365.039,
+      "duration_seconds": 45.262,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Take one divided by x times x plus one. Propose A over x plus B over x plus one. After clearing denominators, the identity becomes one equals A times x plus one, plus B times x. Set x to zero in this polynomial identity and A is one. Set x to negative one and B is negative one. So the expression is one over x minus one over x plus one. Each piece integrates to a logarithm. The original rational function is still undefined at zero and negative one; clearing denominators did not make those points part of its domain."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 410.301,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 412.927,
+      "duration_seconds": 64.861,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 477.788,
+      "duration_seconds": 11.733,
+      "text": "The error to avoid is this. Denominator zeros remain excluded even when you use them to solve the cleared polynomial identity. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 489.521,
+      "duration_seconds": 64.861,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 554.382,
+      "duration_seconds": 3.766,
+      "text": "One more check. Why factor the denominator first?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 558.148,
+      "duration_seconds": 64.861,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 623.009,
+      "duration_seconds": 3.91,
+      "text": "Its factors determine the form of the simpler fractions."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 626.919,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 634.152,
+      "duration_seconds": 64.861,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 699.013,
+      "duration_seconds": 20.987,
+      "text": "Be careful with signs. A negative coefficient in a decomposition may look odd even when the original expression is positive on some interval. Verify the decomposition by recombining the fractions. This algebraic check is usually faster than redoing the entire integration. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 3.882,
+      "text": "Question 1. Why factor the denominator first?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 734.083,
+      "duration_seconds": 37.059,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 771.141,
+      "duration_seconds": 3.91,
+      "text": "Its factors determine the form of the simpler fractions."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 775.051,
+      "duration_seconds": 5.456,
+      "text": "Question 2. What should you check before using ordinary partial fractions?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 780.507,
+      "duration_seconds": 37.059,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 817.566,
+      "duration_seconds": 7.515,
+      "text": "Whether the rational expression is proper. If the numerator degree is at least the denominator degree, divide first."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 825.081,
+      "duration_seconds": 5.139,
+      "text": "Question 3. Why are excluded denominator zeros still important?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 830.22,
+      "duration_seconds": 37.059,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 867.279,
+      "duration_seconds": 6.301,
+      "text": "They divide the domain into intervals and cannot be crossed by a formula that is undefined there."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 873.58,
+      "duration_seconds": 4.403,
+      "text": "Question 4. What is a quick check on the decomposition?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 877.983,
+      "duration_seconds": 37.059,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 915.041,
+      "duration_seconds": 5.658,
+      "text": "Put the pieces back over a common denominator and compare with the original expression."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 920.699,
+      "duration_seconds": 3.975,
+      "text": "Question 5. What makes a useful choice of u?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 924.674,
+      "duration_seconds": 37.059,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 961.733,
+      "duration_seconds": 6.159,
+      "text": "Differentiating u simplifies that factor, while the remaining factor can be integrated."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 967.892,
+      "duration_seconds": 6.416,
+      "text": "Question 6. Does a coefficient involving x automatically make an equation nonlinear?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 974.308,
+      "duration_seconds": 37.059,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1011.367,
+      "duration_seconds": 7.004,
+      "text": "No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.371,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.473,
+      "duration_seconds": 3.756,
+      "text": "Recall 1. Why factor the denominator first?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1028.229,
+      "duration_seconds": 37.059,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1065.288,
+      "duration_seconds": 5.297,
+      "text": "Recall 2. What should you check before using ordinary partial fractions?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1070.584,
+      "duration_seconds": 37.059,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1107.643,
+      "duration_seconds": 4.979,
+      "text": "Recall 3. Why are excluded denominator zeros still important?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1112.622,
+      "duration_seconds": 37.059,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1149.681,
+      "duration_seconds": 4.244,
+      "text": "Recall 4. What is a quick check on the decomposition?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1153.925,
+      "duration_seconds": 37.059,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1190.984,
+      "duration_seconds": 3.816,
+      "text": "Recall 5. What makes a useful choice of u?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1194.8,
+      "duration_seconds": 37.059,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1231.859,
+      "duration_seconds": 6.257,
+      "text": "Recall 6. Does a coefficient involving x automatically make an equation nonlinear?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1238.116,
+      "duration_seconds": 37.059,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1275.174,
+      "duration_seconds": 37.784,
+      "text": "Review summary. Its factors determine the form of the simpler fractions. Whether the rational expression is proper. If the numerator degree is at least the denominator degree, divide first. They divide the domain into intervals and cannot be crossed by a formula that is undefined there. Put the pieces back over a common denominator and compare with the original expression. Differentiating u simplifies that factor, while the remaining factor can be integrated. No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 6.804,
+      "text": "Explain the main idea of partial fractions and algebraic restrictions without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1340.274,
+      "duration_seconds": 60.642,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1400.916,
+      "duration_seconds": 19.928,
+      "text": "Compare with this reminder. Partial fractions breaks a rational function into simpler fractions. The point is to replace a complicated denominator with pieces whose integrals you already know. Later, the same algebra will help convert a Laplace-transform expression back into a function of time."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1420.844,
+      "duration_seconds": 9.008,
+      "text": "Explain why this common error is wrong: Denominator zeros remain excluded even when you use them to solve the cleared polynomial identity."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1429.852,
+      "duration_seconds": 60.642,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1490.494,
+      "duration_seconds": 16.023,
+      "text": "Compare with this reminder. Denominator zeros remain excluded even when you use them to solve the cleared polynomial identity. Whether the rational expression is proper. If the numerator degree is at least the denominator degree, divide first."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1506.517,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1512.609,
+      "duration_seconds": 60.642,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1573.251,
+      "duration_seconds": 20.279,
+      "text": "Compare with this reminder. Be careful with signs. A negative coefficient in a decomposition may look odd even when the original expression is positive on some interval. Verify the decomposition by recombining the fractions. This algebraic check is usually faster than redoing the entire integration."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1593.53,
+      "duration_seconds": 43.947,
+      "text": "Review the central example one last time, concentrating on the sequence. Take one divided by x times x plus one. Propose A over x plus B over x plus one. After clearing denominators, the identity becomes one equals A times x plus one, plus B times x. Set x to zero in this polynomial identity and A is one. Set x to negative one and B is negative one. So the expression is one over x minus one over x plus one. Each piece integrates to a logarithm. The original rational function is still undefined at zero and negative one; clearing denominators did not make those points part of its domain."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1637.477,
+      "duration_seconds": 9.111,
+      "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1646.588,
+      "duration_seconds": 60.642,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1707.23,
+      "duration_seconds": 6.688,
+      "text": "Final spaced review. Does a coefficient involving x automatically make an equation nonlinear?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1713.918,
+      "duration_seconds": 60.642,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1774.56,
+      "duration_seconds": 7.004,
+      "text": "No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1781.564,
+      "duration_seconds": 18.436,
+      "text": "Session close. Break a simple rational expression into terms that integrate or invert easily. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

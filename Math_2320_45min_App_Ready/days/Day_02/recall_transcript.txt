@@ -1,0 +1,47 @@
+[00:00] Day 2. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
+
+[00:12] Question 1. How can you identify the outside operation?
+
+[00:17] [Intentional thinking pause: 12 seconds]
+
+[00:29] Compare with this answer. Ask what operation is performed last. The logarithm of an expression has logarithm as its outside operation.
+
+[00:38] [Short pause]
+
+[00:39] Question 2. What is the logarithm chain-rule pattern?
+
+[00:44] [Intentional thinking pause: 12 seconds]
+
+[00:56] Compare with this answer. The derivative of the inside divided by the inside, wherever the input is valid and nonzero.
+
+[01:04] [Short pause]
+
+[01:05] Question 3. Why does e to the x squared need a factor of two x?
+
+[01:10] [Intentional thinking pause: 12 seconds]
+
+[01:22] Compare with this answer. Because the exponent changes at rate two x. The chain rule must include that rate.
+
+[01:30] [Short pause]
+
+[01:31] Question 4. Is x times e to the x a composition or a product at the outermost level?
+
+[01:37] [Intentional thinking pause: 12 seconds]
+
+[01:49] Compare with this answer. It is a product. Each factor depends on x, so the next lesson adds the product rule.
+
+[01:58] [Short pause]
+
+[01:59] Question 5. When the variable is in the exponent, do you use the ordinary power rule?
+
+[02:05] [Intentional thinking pause: 12 seconds]
+
+[02:17] Compare with this answer. No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent.
+
+[02:27] [Short pause]
+
+[02:28] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+
+[02:35] [Intentional thinking pause: 20 seconds]
+
+[02:55] Final reminder. Keeping the outside derivative but forgetting the inside derivative changes the answer. Listening alone is not completion; the written work tests whether the idea is usable.

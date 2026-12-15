@@ -1,0 +1,29 @@
+[00:00] Day 1. Exponential derivatives: repair the first gap. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Differentiate exponentials with a linear exponent, and explain the extra multiplier.
+
+[00:20] [Short pause]
+
+[00:21] You already differentiated powers correctly. The new distinction is where the variable sits. In x cubed, the variable is the base and the power rule applies. In an exponential with base e, the variable sits in the exponent. The derivative of e to the x is the same exponential. These are different rules, not two versions of the power rule.
+
+[00:44] [Short pause]
+
+[00:45] The chain rule accounts for an inner expression that changes as x changes. With e to the two x, the outer exponential stays in place and the derivative of the inner expression supplies a factor of two. Think of two connected rates: how the outside changes with the inside, then how the inside changes with x. Multiply those rates. Do not bring the exponent down as if this were a power of x.
+
+[01:11] [Short pause]
+
+[01:12] A constant multiplying the entire function stays outside the derivative. Thus three times an exponential still has a factor of three after differentiation. A negative coefficient in the exponent contributes a negative derivative, which corresponds to decay for a positive exponential. The function remains positive even though its rate of change can be negative.
+
+[01:36] [Short pause]
+
+[01:37] This is the first link to differential equations. A function of the form C times e to the k x has derivative k times the function. That makes it a natural candidate for a rate law saying the rate is proportional to the current amount. You do not have to solve that equation today. Focus on recognizing why an exponential fits it.
+
+[01:59] [Short pause]
+
+[02:00] At the desk, write the exponent on a separate line and differentiate it before differentiating the whole function. Your diagnostic is complete; do not spend this session retaking it.
+
+[02:13] [Short pause]
+
+[02:14] Worked example. Take three times e to the negative two x. First name the inside: negative two x. Its derivative is negative two. The derivative of the exponential is that same exponential times negative two. Finally keep the original factor of three. The derivative is negative six times e to the negative two x. The original function is positive but decreasing. Now compare three times x squared. That is a power of x, so its derivative is six x. The two expressions look similar only because they contain an exponent. Their structures are different. Before calculating, identify the structure. The question is not which rule you remember most quickly, but which rule matches the function.
+
+[03:02] [Short pause]
+
+[03:03] Main error to avoid. Do not lower an exponential exponent by one. That is the power rule, not the exponential rule. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

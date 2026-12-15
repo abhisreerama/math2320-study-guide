@@ -1,0 +1,178 @@
+{
+  "number": 18,
+  "id": "day-18",
+  "date": "2026-12-31",
+  "title": "Second-order equations and characteristic roots",
+  "stage": "Head start",
+  "zill": "Chapter 4, constant-coefficient homogeneous equations",
+  "objective": "Turn a constant-coefficient second-order equation into a quadratic and use two initial conditions.",
+  "concept": "A second-order linear homogeneous equation with constant coefficients can often be solved by trying an exponential. Differentiating e to the r x multiplies it by r; differentiating again multiplies it by r squared. Substituting the trial function lets the nonzero exponential factor out, leaving a polynomial equation in r called the characteristic equation.\n\nFor two distinct real roots, each root gives an exponential solution. A linear combination of those two independent solutions forms the general solution on the interval of interest. A second-order equation normally requires two independent conditions to determine the two constants. Initial position and initial velocity are a familiar physical example.\n\nYour diagnostic factoring skill is directly useful here. The quadratic with roots two and three corresponds to exponentials e to the two x and e to the three x. The new work is not factoring; it is translating roots into functions and using conditions on both y and y prime.\n\nWhen a quadratic has a negative discriminant, its roots are complex. The symbol i satisfies i squared equals negative one. For example, r squared plus four equals zero gives roots plus and minus two i. These will lead to real sine and cosine solutions in the next dedicated second-order lesson; no complex arithmetic beyond this recognition is required today.\n\nKeep the method's assumptions clear. This characteristic-polynomial shortcut is for the constant-coefficient homogeneous equations covered here. It does not apply unchanged to an arbitrary variable-coefficient equation. Before constructing the quadratic, inspect the form of the original equation.",
+  "rules": [
+    "ay''+by'+cy=0\\ \\Longrightarrow\\ ar^2+br+c=0",
+    "r_1\\ne r_2\\in\\mathbb R:\\quad y=C_1e^{r_1x}+C_2e^{r_2x}"
+  ],
+  "example": {
+    "prompt": "Solve $y''-3y'+2y=0$, $y(0)=3$, $y'(0)=4$.",
+    "steps": [
+      "$r^2-3r+2=(r-1)(r-2)=0$, so $y=C_1e^x+C_2e^{2x}$.",
+      "$C_1+C_2=3$ and $C_1+2C_2=4$.",
+      "$C_2=1$, $C_1=2$, hence $y=2e^x+e^{2x}$."
+    ]
+  },
+  "spoken_example": "For the equation with coefficients one, negative three, and two, the characteristic roots are one and two. The general solution combines e to the x and e to the two x. At zero, both exponentials are one, so the position condition gives the sum of the constants. Differentiate before applying the second condition; the second exponential acquires a factor of two. That produces a different linear equation for the constants. Subtracting the two equations isolates one constant. The two conditions determine two constants because the two solution functions are independent.",
+  "checks": [
+    {
+      "question": "Why try an exponential in a constant-coefficient equation?",
+      "answer": "Its derivatives remain multiples of the same exponential, so substitution reduces the problem to algebra."
+    },
+    {
+      "question": "What does each distinct real characteristic root produce?",
+      "answer": "An exponential solution with that root in the exponent."
+    },
+    {
+      "question": "Why are two conditions needed in the second-order case?",
+      "answer": "The general solution contains two independent constants."
+    },
+    {
+      "question": "What does i squared equal?",
+      "answer": "Negative one. Complex roots with conjugate imaginary parts will produce a real sine-cosine basis."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Solve $y''-3y'+2y=0$, $y(0)=1$, $y'(0)=0$.",
+      "answer": "$y=2e^x-e^{2x}$.",
+      "steps": [
+        "Roots $1,2$ give $y=C_1e^x+C_2e^{2x}$.",
+        "$C_1+C_2=1$, $C_1+2C_2=0$.",
+        "$C_2=-1$, $C_1=2$."
+      ],
+      "hint": "Differentiate the general solution before applying the derivative initial value.",
+      "skill_id": "second-order",
+      "estimated_minutes": 7,
+      "id": "D18-P01"
+    },
+    {
+      "prompt": "Find the roots of $r^2+4=0$.",
+      "answer": "$r=\\pm2i$.",
+      "steps": [
+        "$r^2=-4$.",
+        "Use $i^2=-1$ to write the roots as $2i$ and $-2i$."
+      ],
+      "hint": "This is a complex-root recognition problem, not a new differential equation.",
+      "skill_id": "complex-roots",
+      "estimated_minutes": 2,
+      "id": "D18-P02"
+    }
+  ],
+  "common_error": "Do not use the condition on y prime directly in the formula for y; differentiate first.",
+  "repair": {
+    "prompt": "Write the general solution of $y''-3y'+2y=0$.",
+    "answer": "$y=C_1e^x+C_2e^{2x}$.",
+    "action": "Match each root of the characteristic polynomial to one exponential."
+  },
+  "retrieval_from_days": [
+    17,
+    15
+  ],
+  "spaced_checks": [
+    {
+      "question": "Which point supplies the slope for a forward Euler step?",
+      "answer": "The current point, using both the current x and the current approximate y.",
+      "source_day": 17
+    },
+    {
+      "question": "Can an equation be both separable and linear?",
+      "answer": "Yes. The categories can overlap; choose a method that is efficient and reliable.",
+      "source_day": 15
+    }
+  ],
+  "teachback_prompts": [
+    "Explain the main idea of second-order equations and characteristic roots without looking at a formula.",
+    "Explain why this common error is wrong: Do not use the condition on y prime directly in the formula for y; differentiate first.",
+    "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+  ],
+  "prerequisite_day_ids": [
+    "day-01",
+    "day-03"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 2,
+      "task": "From memory, write the rule or first step needed today; consult the lesson only after trying."
+    },
+    {
+      "minutes": 10,
+      "task": "Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work."
+    },
+    {
+      "minutes": 3,
+      "task": "Check the solutions, correct the first wrong step, and record one error-log entry."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors."
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 30,
+  "desk_minutes": 15,
+  "commute_plan": [
+    {
+      "start_minute": 0,
+      "end_minute": 12,
+      "task": "The full recording guides the explanation, worked-example review, and reflection. No manual replay is needed."
+    },
+    {
+      "start_minute": 12,
+      "end_minute": 22,
+      "task": "The full recording asks retrieval questions, gives thinking time and feedback, and revisits earlier skills."
+    },
+    {
+      "start_minute": 22,
+      "end_minute": 30,
+      "task": "Follow the spoken teach-back prompts and mentally prepare the first desk step. Skip demanding prompts whenever traffic needs attention."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "full_session": {
+      "path": "days/Day_18/audio/00_commute_30min.mp3",
+      "duration_seconds": 1800.0,
+      "title": "30-minute guided session",
+      "includes_reflection_pauses": true
+    },
+    "teaching": {
+      "path": "days/Day_18/audio/01_teaching.mp3",
+      "duration_seconds": 199.348,
+      "title": "Short teaching track",
+      "includes_reflection_pauses": false
+    },
+    "recall": {
+      "path": "days/Day_18/audio/02_recall.mp3",
+      "duration_seconds": 206.649,
+      "title": "Short recall track",
+      "includes_reflection_pauses": true
+    },
+    "voice": "eSpeak en-us+m3, synthetic",
+    "spoken_seconds_full": 668.7,
+    "reflection_seconds_full": 1126.3
+  },
+  "folder": "days/Day_18",
+  "assets": {
+    "lesson": "days/Day_18/lesson.md",
+    "practice": "days/Day_18/practice.md",
+    "solutions": "days/Day_18/solutions.md",
+    "repair": "days/Day_18/repair.md",
+    "calendar": "days/Day_18/calendar.ics",
+    "calendar_text": "days/Day_18/calendar.txt",
+    "transcript": "days/Day_18/commute_transcript.txt",
+    "audio_segments": "days/Day_18/audio_segments.json"
+  }
+}

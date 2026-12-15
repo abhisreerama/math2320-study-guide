@@ -1,0 +1,49 @@
+COMMUTE EVENT
+
+DAY 05 | 2026-12-18 | COMMUTE 30 MINUTES
+Substitution with exponentials and initial values
+GOAL: Reverse the exponential chain rule and determine an integration constant.
+
+Queue while parked: days/Day_05/audio/00_commute_30min.mp3
+Full session includes intentional thinking pauses and automatic review. Short versions are in the same audio folder.
+
+0-12 min: teaching and worked-example review.
+12-22 min: guided retrieval and spaced review.
+22-30 min: teach-back and desk preparation.
+
+RECALL:
+Why divide by k when integrating e to the k x?
+Is the integration constant always the initial value?
+What does a definite integral of a rate represent?
+Why can choosing an exponent as u help?
+
+No reading, writing, device interaction, or demanding calculation while driving.
+Transcript: days/Day_05/commute_transcript.txt
+Lesson: days/Day_05/lesson.md
+Local viewer: START_HERE.html#day-05
+Optional reference: https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+DESK EVENT
+
+DAY 05 | 2026-12-18 | DESK 15 MINUTES
+Substitution with exponentials and initial values
+GOAL: Reverse the exponential chain rule and determine an integration constant.
+
+2 min: From memory, write the rule or first step needed today; consult the lesson only after trying.
+10 min: Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work.
+3 min: Check the solutions, correct the first wrong step, and record one error-log entry.
+
+PRACTICE:
+D05-P01: Evaluate integral  2xe^{x^2} dx.
+D05-P02: Solve y'=4e^{2x} with y(0)=3.
+
+Watch for: For an exponential, e to the zero is one. Do not treat it as zero when finding C.
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors.
+Repair: Differentiate the answer and confirm that its factor of one half cancels the chain-rule two.
+
+Questions: days/Day_05/practice.md
+Answers: days/Day_05/solutions.md
+Local viewer: START_HERE.html#day-05
+Optional reference: https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx
+Repair replaces the default assignment; it is not extra time.

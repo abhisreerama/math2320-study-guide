@@ -1,0 +1,49 @@
+COMMUTE EVENT
+
+DAY 08 | 2026-12-21 | COMMUTE 30 MINUTES
+Integration by parts: reverse the product rule
+GOAL: Use integration by parts on a polynomial times an exponential.
+
+Queue while parked: days/Day_08/audio/00_commute_30min.mp3
+Full session includes intentional thinking pauses and automatic review. Short versions are in the same audio folder.
+
+0-12 min: teaching and worked-example review.
+12-22 min: guided retrieval and spaced review.
+22-30 min: teach-back and desk preparation.
+
+RECALL:
+Which derivative rule does integration by parts reverse?
+What makes a useful choice of u?
+What sign separates the product term from the remaining integral?
+Should every product automatically be integrated by parts?
+
+No reading, writing, device interaction, or demanding calculation while driving.
+Transcript: days/Day_08/commute_transcript.txt
+Lesson: days/Day_08/lesson.md
+Local viewer: START_HERE.html#day-08
+Optional reference: https://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+DESK EVENT
+
+DAY 08 | 2026-12-21 | DESK 15 MINUTES
+Integration by parts: reverse the product rule
+GOAL: Use integration by parts on a polynomial times an exponential.
+
+2 min: From memory, write the rule or first step needed today; consult the lesson only after trying.
+10 min: Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work.
+3 min: Check the solutions, correct the first wrong step, and record one error-log entry.
+
+PRACTICE:
+D08-P01: Evaluate integral  xe^{2x} dx.
+D08-P02: Evaluate integral  e^{-3x} dx.
+
+Watch for: Do not confuse v with dv; v is an antiderivative, and the remaining integral has a minus sign.
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors.
+Repair: Make a four-entry table for u, dv, du, and v before substituting.
+
+Questions: days/Day_08/practice.md
+Answers: days/Day_08/solutions.md
+Local viewer: START_HERE.html#day-08
+Optional reference: https://tutorial.math.lamar.edu/Classes/CalcII/CalcII.aspx
+Repair replaces the default assignment; it is not extra time.

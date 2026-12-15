@@ -1,0 +1,157 @@
+[00:00] Day 22. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
+
+[00:22] A homogeneous linear equation has zero on its right side. A nonhomogeneous equation has a specified forcing term. Its general solution is the sum of a homogeneous solution and one particular solution that accounts for the forcing. The arbitrary constants belong to the homogeneous part.
+
+[00:41] [Short pause]
+
+[00:42] For a constant forcing in a simple equation, try a constant particular solution. Its derivatives vanish, so substituting it often turns the problem into one algebraic equation. For polynomial, exponential, or sinusoidal forcing with constant coefficients, the method of undetermined coefficients chooses a trial of the same general type and determines its coefficients by substitution.
+
+[01:09] [Short pause]
+
+[01:10] A trial that already belongs to the homogeneous solution cannot produce the required nonzero forcing. In that case multiply the trial by enough powers of the independent variable to remove the overlap. This is the algebraic signal behind resonant trial adjustments. The full catalog of cases is not required for this preview.
+
+[01:32] [Short pause]
+
+[01:33] For y double prime plus y equal to two, the homogeneous solution combines cosine and sine, and a constant particular solution of two works. The general solution is the sine-cosine combination plus two. For forcing proportional to sine in that same equation, an unmodified sine-cosine trial overlaps the homogeneous solution and must be adjusted.
+
+[01:57] [Short pause]
+
+[01:58] Do not memorize a particular solution without checking it. Substitute only the candidate particular solution into the nonhomogeneous equation to see whether it produces the forcing. If a first-order skill is still unresolved, this is the first preview slot to exchange for repair.
+
+[02:17] [Short pause]
+
+[02:18] Worked example. For a constant forcing of two, try a constant particular response. Its first and second derivatives are zero. The equation then asks the constant itself to equal two, so the trial works. Add this particular response to the homogeneous cosine-sine family. Do not remove that family; it carries the freedom needed to satisfy initial conditions. Now imagine trying a cosine response to an equation whose homogeneous solutions already include cosine and sine at that frequency. Substitution cancels the trial instead of reproducing the forcing. That is why a factor of the independent variable is needed in the adjusted trial.
+
+[03:02] Explain the purpose of the method, without reproducing the calculation.
+
+[03:07] [Intentional thinking pause: 63 seconds]
+
+[04:10] Compare your explanation with this second pass. For a constant forcing in a simple equation, try a constant particular solution. Its derivatives vanish, so substituting it often turns the problem into one algebraic equation. For polynomial, exponential, or sinusoidal forcing with constant coefficients, the method of undetermined coefficients chooses a trial of the same general type and determines its coefficients by substitution. A trial that already belongs to the homogeneous solution cannot produce the required nonzero forcing. In that case multiply the trial by enough powers of the independent variable to remove the overlap. This is the algebraic signal behind resonant trial adjustments. The full catalog of cases is not required for this preview.
+
+[05:02] Name the feature that tells you which rule or method applies.
+
+[05:06] [Intentional thinking pause: 63 seconds]
+
+[06:08] Review the worked example again, following the order of the steps rather than doing mental arithmetic. For a constant forcing of two, try a constant particular response. Its first and second derivatives are zero. The equation then asks the constant itself to equal two, so the trial works. Add this particular response to the homogeneous cosine-sine family. Do not remove that family; it carries the freedom needed to satisfy initial conditions. Now imagine trying a cosine response to an equation whose homogeneous solutions already include cosine and sine at that frequency. Substitution cancels the trial instead of reproducing the forcing. That is why a factor of the independent variable is needed in the adjusted trial.
+
+[06:58] Describe how you would check the result.
+
+[07:01] [Intentional thinking pause: 63 seconds]
+
+[08:04] The error to avoid is this. A particular solution alone is not the full general solution. Explain why that mistake changes the reasoning.
+
+[08:13] [Intentional thinking pause: 63 seconds]
+
+[09:16] One more check. What are the two pieces of a nonhomogeneous linear solution?
+
+[09:21] [Intentional thinking pause: 63 seconds]
+
+[10:23] A homogeneous solution and one particular solution for the forcing.
+
+[10:28] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+
+[10:35] [Intentional thinking pause: 63 seconds]
+
+[11:38] Do not memorize a particular solution without checking it. Substitute only the candidate particular solution into the nonhomogeneous equation to see whether it produces the forcing. If a first-order skill is still unresolved, this is the first preview slot to exchange for repair. We are moving to guided retrieval now.
+
+[12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
+
+[12:10] Question 1. What are the two pieces of a nonhomogeneous linear solution?
+
+[12:15] [Intentional thinking pause: 36 seconds]
+
+[12:51] A homogeneous solution and one particular solution for the forcing.
+
+[12:56] Question 2. Where do the arbitrary constants belong?
+
+[13:00] [Intentional thinking pause: 36 seconds]
+
+[13:37] In the homogeneous part of the general solution.
+
+[13:40] Question 3. What is a reasonable first trial for constant forcing here?
+
+[13:45] [Intentional thinking pause: 36 seconds]
+
+[14:22] A constant particular solution, provided it does not overlap the homogeneous solution in a way that prevents it from working.
+
+[14:30] Question 4. What happens when a trial overlaps a homogeneous solution?
+
+[14:36] [Intentional thinking pause: 36 seconds]
+
+[15:12] It is annihilated by the homogeneous operator. Multiply by an appropriate power of x before solving for coefficients.
+
+[15:20] Question 5. Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?
+
+[15:28] [Intentional thinking pause: 36 seconds]
+
+[16:04] The cosine coefficient, because cosine of zero is one and sine of zero is zero.
+
+[16:10] Question 6. What is today's priority if Checkpoint 2 was weak?
+
+[16:15] [Intentional thinking pause: 36 seconds]
+
+[16:52] Repair the missed separable or linear initial-value problem within the existing desk block.
+
+[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+
+[17:04] Recall 1. What are the two pieces of a nonhomogeneous linear solution?
+
+[17:09] [Intentional thinking pause: 36 seconds]
+
+[17:45] Recall 2. Where do the arbitrary constants belong?
+
+[17:50] [Intentional thinking pause: 36 seconds]
+
+[18:26] Recall 3. What is a reasonable first trial for constant forcing here?
+
+[18:31] [Intentional thinking pause: 36 seconds]
+
+[19:08] Recall 4. What happens when a trial overlaps a homogeneous solution?
+
+[19:13] [Intentional thinking pause: 36 seconds]
+
+[19:49] Recall 5. Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?
+
+[19:57] [Intentional thinking pause: 36 seconds]
+
+[20:33] Recall 6. What is today's priority if Checkpoint 2 was weak?
+
+[20:38] [Intentional thinking pause: 36 seconds]
+
+[21:15] Review summary. A homogeneous solution and one particular solution for the forcing. In the homogeneous part of the general solution. A constant particular solution, provided it does not overlap the homogeneous solution in a way that prevents it from working. It is annihilated by the homogeneous operator. Multiply by an appropriate power of x before solving for coefficients. The cosine coefficient, because cosine of zero is one and sine of zero is zero. Repair the missed separable or linear initial-value problem within the existing desk block.
+
+[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+
+[22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
+
+[22:13] Explain the main idea of preview: forcing and a particular solution without looking at a formula.
+
+[22:20] [Intentional thinking pause: 61 seconds]
+
+[23:21] Compare with this reminder. A homogeneous linear equation has zero on its right side. A nonhomogeneous equation has a specified forcing term. Its general solution is the sum of a homogeneous solution and one particular solution that accounts for the forcing. The arbitrary constants belong to the homogeneous part.
+
+[23:43] Explain why this common error is wrong: A particular solution alone is not the full general solution.
+
+[23:49] [Intentional thinking pause: 61 seconds]
+
+[24:51] Compare with this reminder. A particular solution alone is not the full general solution. In the homogeneous part of the general solution.
+
+[25:00] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+
+[25:06] [Intentional thinking pause: 61 seconds]
+
+[26:07] Compare with this reminder. Do not memorize a particular solution without checking it. Substitute only the candidate particular solution into the nonhomogeneous equation to see whether it produces the forcing. If a first-order skill is still unresolved, this is the first preview slot to exchange for repair.
+
+[26:28] Review the central example one last time, concentrating on the sequence. For a constant forcing of two, try a constant particular response. Its first and second derivatives are zero. The equation then asks the constant itself to equal two, so the trial works. Add this particular response to the homogeneous cosine-sine family. Do not remove that family; it carries the freedom needed to satisfy initial conditions. Now imagine trying a cosine response to an equation whose homogeneous solutions already include cosine and sine at that frequency. Substitution cancels the trial instead of reproducing the forcing. That is why a factor of the independent variable is needed in the adjusted trial.
+
+[27:16] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+
+[27:26] [Intentional thinking pause: 61 seconds]
+
+[28:27] Final spaced review. What is today's priority if Checkpoint 2 was weak?
+
+[28:33] [Intentional thinking pause: 61 seconds]
+
+[29:34] Repair the missed separable or linear initial-value problem within the existing desk block.
+
+[29:40] Session close. Distinguish the homogeneous solution from a particular solution and recognize a repeated trial. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

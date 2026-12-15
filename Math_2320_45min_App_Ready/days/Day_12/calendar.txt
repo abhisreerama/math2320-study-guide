@@ -1,0 +1,49 @@
+COMMUTE EVENT
+
+DAY 12 | 2026-12-25 | COMMUTE 30 MINUTES
+Consolidation day: foundations and separable equations
+GOAL: Repair one weak skill and complete a short mixed review without extending the time budget.
+
+Queue while parked: days/Day_12/audio/00_commute_30min.mp3
+Full session includes intentional thinking pauses and automatic review. Short versions are in the same audio folder.
+
+0-12 min: teaching and worked-example review.
+12-22 min: guided retrieval and spaced review.
+22-30 min: teach-back and desk preparation.
+
+RECALL:
+What takes priority on a consolidation day?
+What should you write in an error log?
+Does recognizing a method prove you can execute it?
+How should a missed day be handled?
+
+No reading, writing, device interaction, or demanding calculation while driving.
+Transcript: days/Day_12/commute_transcript.txt
+Lesson: days/Day_12/lesson.md
+Local viewer: START_HERE.html#day-12
+Optional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+DESK EVENT
+
+DAY 12 | 2026-12-25 | DESK 15 MINUTES
+Consolidation day: foundations and separable equations
+GOAL: Repair one weak skill and complete a short mixed review without extending the time budget.
+
+2 min: From memory, write the rule or first step needed today; consult the lesson only after trying.
+10 min: Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work.
+3 min: Check the solutions, correct the first wrong step, and record one error-log entry.
+
+PRACTICE:
+D12-P01: Solve y'=-2y, y(0)=5.
+D12-P02: Evaluate integral  3/(3x+2) dx.
+
+Watch for: Repair replaces the default questions; it is not an additional task beyond the fifteen-minute desk block.
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors.
+Repair: Choose the weaker foundation type, then redo a missed question of that type without the answer visible.
+
+Questions: days/Day_12/practice.md
+Answers: days/Day_12/solutions.md
+Local viewer: START_HERE.html#day-12
+Optional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+Repair replaces the default assignment; it is not extra time.

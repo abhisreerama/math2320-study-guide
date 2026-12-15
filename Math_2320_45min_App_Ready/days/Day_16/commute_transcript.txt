@@ -1,0 +1,157 @@
+[00:00] Day 16. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
+
+[00:22] An initial-value problem can be rewritten as an integral equation: the current value equals the starting value plus the accumulated rate since the starting input. This is the same fundamental-theorem idea you used when integrating a known rate. The difference is that the rate now depends on the unknown function itself.
+
+[00:42] [Short pause]
+
+[00:43] Picard iteration begins with a simple guess, often the constant initial value. Insert that guessed function into the right side of the integral equation, perform the integral, and obtain an improved function. Insert the new function into the same right side for the next approximation. Each iteration produces a whole function, not merely one numerical point.
+
+[01:07] [Short pause]
+
+[01:08] For y prime equal to y with starting value one at zero, the initial guess is one. The first approximation is one plus x. The second is one plus x plus x squared over two. Continuing gives more terms of the exponential series. Today two iterations are enough to understand the mechanism; the series interpretation returns later.
+
+[01:31] [Short pause]
+
+[01:32] A standard sufficient condition for local existence and uniqueness is that the right side f and its partial derivative with respect to y are continuous in a rectangle around the initial point. The conclusion concerns a sufficiently small interval near that point. It does not say every solution exists for all time. A failed sufficient condition also does not, by itself, prove that no solution or no unique solution exists.
+
+[02:01] [Short pause]
+
+[02:02] Keep two roles separate: Picard is an iterative construction with theoretical importance, while Euler's method tomorrow advances numerical point values. Their shared theme is approximation, but the objects being approximated and the steps are different.
+
+[02:19] [Short pause]
+
+[02:20] Worked example. Start with the constant function one. The integral equation says the next function is one plus the integral of the previous function from zero to x. Integrating the constant one gives x, so the first update is one plus x. For the next update, integrate one plus t over the same interval. That gives x plus x squared over two, and the leading one remains. Notice that the integration variable is t while the upper limit is x. Using different letters prevents you from confusing a variable of integration with the final input. Each update respects the starting value because an integral over a zero-length interval contributes zero.
+
+[03:03] Explain the purpose of the method, without reproducing the calculation.
+
+[03:08] [Intentional thinking pause: 62 seconds]
+
+[04:11] Compare your explanation with this second pass. Picard iteration begins with a simple guess, often the constant initial value. Insert that guessed function into the right side of the integral equation, perform the integral, and obtain an improved function. Insert the new function into the same right side for the next approximation. Each iteration produces a whole function, not merely one numerical point. For y prime equal to y with starting value one at zero, the initial guess is one. The first approximation is one plus x. The second is one plus x plus x squared over two. Continuing gives more terms of the exponential series. Today two iterations are enough to understand the mechanism; the series interpretation returns later.
+
+[05:01] Name the feature that tells you which rule or method applies.
+
+[05:05] [Intentional thinking pause: 62 seconds]
+
+[06:07] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Start with the constant function one. The integral equation says the next function is one plus the integral of the previous function from zero to x. Integrating the constant one gives x, so the first update is one plus x. For the next update, integrate one plus t over the same interval. That gives x plus x squared over two, and the leading one remains. Notice that the integration variable is t while the upper limit is x. Using different letters prevents you from confusing a variable of integration with the final input. Each update respects the starting value because an integral over a zero-length interval contributes zero.
+
+[06:56] Describe how you would check the result.
+
+[06:59] [Intentional thinking pause: 62 seconds]
+
+[08:01] The error to avoid is this. Do not reuse the new approximation inside its own defining integral; each step uses the previous function. Explain why that mistake changes the reasoning.
+
+[08:14] [Intentional thinking pause: 62 seconds]
+
+[09:16] One more check. Does one Picard update produce a single point or a function?
+
+[09:22] [Intentional thinking pause: 62 seconds]
+
+[10:24] A function, obtained by inserting the previous approximation into an integral equation.
+
+[10:30] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+
+[10:37] [Intentional thinking pause: 62 seconds]
+
+[11:40] Keep two roles separate: Picard is an iterative construction with theoretical importance, while Euler's method tomorrow advances numerical point values. Their shared theme is approximation, but the objects being approximated and the steps are different. We are moving to guided retrieval now.
+
+[12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
+
+[12:10] Question 1. Does one Picard update produce a single point or a function?
+
+[12:16] [Intentional thinking pause: 37 seconds]
+
+[12:52] A function, obtained by inserting the previous approximation into an integral equation.
+
+[12:58] Question 2. Why does the starting value stay correct in each iterate?
+
+[13:03] [Intentional thinking pause: 37 seconds]
+
+[13:40] At the initial input, the definite integral has identical limits and is zero.
+
+[13:45] Question 3. What does a local existence and uniqueness guarantee mean?
+
+[13:51] [Intentional thinking pause: 37 seconds]
+
+[14:28] There is one solution on some sufficiently small interval around the initial point under the stated sufficient conditions.
+
+[14:35] Question 4. Does failure of a sufficient condition prove failure of uniqueness?
+
+[14:41] [Intentional thinking pause: 37 seconds]
+
+[15:18] No. The theorem may be inconclusive; the actual problem needs further analysis.
+
+[15:24] Question 5. Can an equation be both separable and linear?
+
+[15:29] [Intentional thinking pause: 37 seconds]
+
+[16:05] Yes. The categories can overlap; choose a method that is efficient and reliable.
+
+[16:12] Question 6. What must be done before identifying p?
+
+[16:16] [Intentional thinking pause: 37 seconds]
+
+[16:53] Divide by the coefficient of y prime so that its coefficient is one.
+
+[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+
+[17:04] Recall 1. Does one Picard update produce a single point or a function?
+
+[17:10] [Intentional thinking pause: 37 seconds]
+
+[17:46] Recall 2. Why does the starting value stay correct in each iterate?
+
+[17:51] [Intentional thinking pause: 37 seconds]
+
+[18:28] Recall 3. What does a local existence and uniqueness guarantee mean?
+
+[18:33] [Intentional thinking pause: 37 seconds]
+
+[19:10] Recall 4. Does failure of a sufficient condition prove failure of uniqueness?
+
+[19:16] [Intentional thinking pause: 37 seconds]
+
+[19:52] Recall 5. Can an equation be both separable and linear?
+
+[19:57] [Intentional thinking pause: 37 seconds]
+
+[20:34] Recall 6. What must be done before identifying p?
+
+[20:38] [Intentional thinking pause: 37 seconds]
+
+[21:15] Review summary. A function, obtained by inserting the previous approximation into an integral equation. At the initial input, the definite integral has identical limits and is zero. There is one solution on some sufficiently small interval around the initial point under the stated sufficient conditions. No. The theorem may be inconclusive; the actual problem needs further analysis. Yes. The categories can overlap; choose a method that is efficient and reliable. Divide by the coefficient of y prime so that its coefficient is one.
+
+[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+
+[22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
+
+[22:13] Explain the main idea of picard iteration and local existence without looking at a formula.
+
+[22:19] [Intentional thinking pause: 60 seconds]
+
+[23:20] Compare with this reminder. An initial-value problem can be rewritten as an integral equation: the current value equals the starting value plus the accumulated rate since the starting input. This is the same fundamental-theorem idea you used when integrating a known rate. The difference is that the rate now depends on the unknown function itself.
+
+[23:42] Explain why this common error is wrong: Do not reuse the new approximation inside its own defining integral; each step uses the previous function.
+
+[23:52] [Intentional thinking pause: 60 seconds]
+
+[24:52] Compare with this reminder. Do not reuse the new approximation inside its own defining integral; each step uses the previous function. At the initial input, the definite integral has identical limits and is zero.
+
+[25:07] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+
+[25:13] [Intentional thinking pause: 60 seconds]
+
+[26:13] Compare with this reminder. Keep two roles separate: Picard is an iterative construction with theoretical importance, while Euler's method tomorrow advances numerical point values. Their shared theme is approximation, but the objects being approximated and the steps are different.
+
+[26:33] Review the central example one last time, concentrating on the sequence. Start with the constant function one. The integral equation says the next function is one plus the integral of the previous function from zero to x. Integrating the constant one gives x, so the first update is one plus x. For the next update, integrate one plus t over the same interval. That gives x plus x squared over two, and the leading one remains. Notice that the integration variable is t while the upper limit is x. Using different letters prevents you from confusing a variable of integration with the final input. Each update respects the starting value because an integral over a zero-length interval contributes zero.
+
+[27:20] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+
+[27:29] [Intentional thinking pause: 60 seconds]
+
+[28:30] Final spaced review. What must be done before identifying p?
+
+[28:34] [Intentional thinking pause: 60 seconds]
+
+[29:35] Divide by the coefficient of y prime so that its coefficient is one.
+
+[29:40] Session close. Compute the first two Picard approximations and distinguish a local guarantee from a global claim. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

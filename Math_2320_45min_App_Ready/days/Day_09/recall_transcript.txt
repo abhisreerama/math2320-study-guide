@@ -1,0 +1,55 @@
+[00:00] Day 9. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
+
+[00:13] Question 1. Why factor the denominator first?
+
+[00:16] [Intentional thinking pause: 12 seconds]
+
+[00:28] Compare with this answer. Its factors determine the form of the simpler fractions.
+
+[00:34] [Short pause]
+
+[00:35] Question 2. What should you check before using ordinary partial fractions?
+
+[00:41] [Intentional thinking pause: 12 seconds]
+
+[00:53] Compare with this answer. Whether the rational expression is proper. If the numerator degree is at least the denominator degree, divide first.
+
+[01:02] [Short pause]
+
+[01:03] Question 3. Why are excluded denominator zeros still important?
+
+[01:08] [Intentional thinking pause: 12 seconds]
+
+[01:20] Compare with this answer. They divide the domain into intervals and cannot be crossed by a formula that is undefined there.
+
+[01:28] [Short pause]
+
+[01:29] Question 4. What is a quick check on the decomposition?
+
+[01:34] [Intentional thinking pause: 12 seconds]
+
+[01:46] Compare with this answer. Put the pieces back over a common denominator and compare with the original expression.
+
+[01:53] [Short pause]
+
+[01:54] Question 5. What makes a useful choice of u?
+
+[01:58] [Intentional thinking pause: 12 seconds]
+
+[02:10] Compare with this answer. Differentiating u simplifies that factor, while the remaining factor can be integrated.
+
+[02:18] [Short pause]
+
+[02:19] Question 6. Does a coefficient involving x automatically make an equation nonlinear?
+
+[02:26] [Intentional thinking pause: 12 seconds]
+
+[02:38] Compare with this answer. No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear.
+
+[02:47] [Short pause]
+
+[02:48] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+
+[02:55] [Intentional thinking pause: 20 seconds]
+
+[03:15] Final reminder. Denominator zeros remain excluded even when you use them to solve the cleared polynomial identity. Listening alone is not completion; the written work tests whether the idea is usable.

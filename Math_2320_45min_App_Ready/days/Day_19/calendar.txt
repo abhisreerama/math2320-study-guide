@@ -1,0 +1,49 @@
+COMMUTE EVENT
+
+DAY 19 | 2027-01-01 | COMMUTE 30 MINUTES
+Consolidation day: first-order repair and method selection
+GOAL: Resolve a missed first-order problem, then keep the second-order structure familiar.
+
+Queue while parked: days/Day_19/audio/00_commute_30min.mp3
+Full session includes intentional thinking pauses and automatic review. Short versions are in the same audio folder.
+
+0-12 min: teaching and worked-example review.
+12-22 min: guided retrieval and spaced review.
+22-30 min: teach-back and desk preparation.
+
+RECALL:
+What is today's priority if Checkpoint 2 was weak?
+What is the difference between repaired and independent work?
+What verification step is shared by every method in the plan?
+What can be exchanged for a core repair later?
+
+No reading, writing, device interaction, or demanding calculation while driving.
+Transcript: days/Day_19/commute_transcript.txt
+Lesson: days/Day_19/lesson.md
+Local viewer: START_HERE.html#day-19
+Optional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+DESK EVENT
+
+DAY 19 | 2027-01-01 | DESK 15 MINUTES
+Consolidation day: first-order repair and method selection
+GOAL: Resolve a missed first-order problem, then keep the second-order structure familiar.
+
+2 min: From memory, write the rule or first step needed today; consult the lesson only after trying.
+10 min: Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work.
+3 min: Check the solutions, correct the first wrong step, and record one error-log entry.
+
+PRACTICE:
+D19-P01: Solve y'+y=2, y(0)=1.
+D19-P02: Write the general solution of y''-5y'+6y=0.
+
+Watch for: Do not replace independent written repair with simply replaying an explanation.
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors.
+Repair: Redo the weaker Checkpoint 2 method; use Day 22 or Day 26 for a further repair if still needed.
+
+Questions: days/Day_19/practice.md
+Answers: days/Day_19/solutions.md
+Local viewer: START_HERE.html#day-19
+Optional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+Repair replaces the default assignment; it is not extra time.

@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#214E8A" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#12141A" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="MATH 2320">
+  <title>MATH 2320 — Daily Study Guide</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="apple-touch-icon" href="icons/icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="appShell" class="app-shell">
+    <!-- Top Bar + Swipe-Down Handle -->
+    <header class="top-chrome">
+      <div class="top-chrome-inner">
+        <button id="dayPickerBtn" class="day-pill" type="button" aria-haspopup="dialog" aria-label="Open 28-day course overview">
+          <span class="day-pill-num" id="topDayNum">DAY 01</span>
+          <span class="day-pill-sep">/ 28</span>
+          <span class="day-pill-date" id="topDayDate">Mon, Dec 14</span>
+          <span class="today-dot" id="todayBadge" hidden>Today</span>
+          <svg class="icon-xs" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+
+        <div class="top-actions">
+          <span id="offlineStatusPill" class="offline-pill" hidden title="Device is offline — cached lessons and audio still work">Offline</span>
+          <button id="jumpTodayBtn" class="ghost-pill" type="button" hidden title="Jump back to today's lesson">Today</button>
+          <button id="themeToggleBtn" class="icon-btn" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+            <svg id="themeIconSun" class="icon-sm" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2.5v2M10 15.5v2M2.5 10h2M15.5 10h2M4.7 4.7l1.4 1.4M13.9 13.9l1.4 1.4M15.3 4.7l-1.4 1.4M6.1 13.9l-1.4 1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <svg id="themeIconMoon" class="icon-sm" viewBox="0 0 20 20" aria-hidden="true" hidden><path d="M15.5 12.6A6.5 6.5 0 0 1 7.4 4.5a6.5 6.5 0 1 0 8.1 8.1Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Swipe-Down Gesture Handle for AI Prompt -->
+      <div id="topSwipeHandle" class="edge-handle edge-handle-top" role="button" tabindex="0" aria-label="Swipe down or click to generate an AI study prompt">
+        <span class="edge-handle-label">
+          <svg class="icon-xs" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5l1.2 3.3 3.3 1.2-3.3 1.2L8 11.5 6.8 8.2 3.5 7l3.3-1.2L8 2.5Z" fill="currentColor"/></svg>
+          <span>Swipe down for AI practice prompt</span>
+          <svg class="icon-xs chevron-down" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.25L8 9.75l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Single-Screen Lesson Canvas -->
+    <main id="lessonStage" class="lesson-stage" aria-live="polite">
+      <!-- Live overscroll pull indicators -->
+      <div id="pullDownIndicator" class="pull-indicator pull-indicator-top" aria-hidden="true">
+        <span class="pull-pill">↓ Release for AI Practice Prompt</span>
+      </div>
+      <div id="pullUpIndicator" class="pull-indicator pull-indicator-bottom" aria-hidden="true">
+        <span class="pull-pill">↑ Release for Practice &amp; Resources</span>
+      </div>
+
+      <!-- Horizontal swipe peek badges -->
+      <div id="swipePeekLeft" class="swipe-peek swipe-peek-left" aria-hidden="true">
+        <span class="swipe-peek-chip" id="swipePeekLeftText">← Day 01</span>
+      </div>
+      <div id="swipePeekRight" class="swipe-peek swipe-peek-right" aria-hidden="true">
+        <span class="swipe-peek-chip" id="swipePeekRightText">Day 02 →</span>
+      </div>
+
+      <!-- Desktop subtle side navigation arrows -->
+      <button id="navPrevBtn" class="side-nav side-nav-prev" type="button" aria-label="Previous day">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="side-nav-label" id="navPrevLabel">Prev</span>
+      </button>
+      <button id="navNextBtn" class="side-nav side-nav-next" type="button" aria-label="Next day">
+        <span class="side-nav-label" id="navNextLabel">Next</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <!-- Scrollable Lesson Surface -->
+      <div id="lessonScroller" class="lesson-scroller">
+        <article id="lessonCard" class="lesson-container"></article>
+      </div>
+    </main>
+
+    <!-- Bottom Swipe-Up Dock for Practice & Resources -->
+    <footer class="bottom-chrome">
+      <div id="bottomSwipeHandle" class="edge-handle edge-handle-bottom" role="button" tabindex="0" aria-label="Swipe up or click to open practice problems and resources">
+        <span class="grab-bar" aria-hidden="true"></span>
+        <div class="bottom-dock-row">
+          <span class="bottom-dock-title">
+            <svg class="icon-xs" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 9.75L8 6.25l3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Swipe up for Practice &amp; Resources</span>
+          </span>
+          <span class="bottom-dock-meta" id="bottomDockMeta">2 problems · 15 min</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Shared Dimmed Backdrop -->
+    <div id="sheetBackdrop" class="sheet-backdrop" hidden></div>
+
+    <!-- SWIPE DOWN SHEET: AI Practice Prompt Generator -->
+    <section id="promptSheet" class="sheet sheet-top" role="dialog" aria-modal="true" aria-labelledby="promptSheetTitle" aria-hidden="true">
+      <div class="sheet-inner">
+        <div class="sheet-header">
+          <div>
+            <p class="sheet-eyebrow" id="promptSheetDayLabel">DAY 01 · AI PRACTICE PROMPT</p>
+            <h2 id="promptSheetTitle" class="sheet-title">Practice with your AI tool</h2>
+          </div>
+          <button id="closePromptBtn" class="icon-btn" type="button" aria-label="Close AI prompt sheet">
+            <svg class="icon-sm" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <div id="promptScroller" class="sheet-body">
+          <div class="prompt-controls">
+            <div class="control-group">
+              <span class="control-label">Study mode</span>
+              <div class="chip-row" id="promptModeChips" role="radiogroup" aria-label="Prompt mode">
+                <button class="chip active" type="button" data-mode="practice" role="radio" aria-checked="true">Guided Practice</button>
+                <button class="chip" type="button" data-mode="coach" role="radio" aria-checked="false">Concept Coach</button>
+                <button class="chip" type="button" data-mode="repair" role="radio" aria-checked="false">Mistake Repair</button>
+                <button class="chip" type="button" data-mode="quiz" role="radio" aria-checked="false">Mini Checkpoint</button>
+              </div>
+            </div>
+
+            <div class="control-row-split">
+              <div class="control-group">
+                <span class="control-label">Difficulty</span>
+                <div class="segmented-sm" id="promptDifficultyGroup" role="radiogroup" aria-label="Difficulty">
+                  <button type="button" data-difficulty="gentle" role="radio" aria-checked="false">Gentle</button>
+                  <button type="button" class="active" data-difficulty="standard" role="radio" aria-checked="true">Standard</button>
+                  <button type="button" data-difficulty="stretch" role="radio" aria-checked="false">Stretch</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <span class="control-label">Context</span>
+                <div class="toggle-pills">
+                  <label class="toggle-pill"><input type="checkbox" id="optIncludeProgress" checked><span>My progress &amp; error log</span></label>
+                  <label class="toggle-pill"><input type="checkbox" id="optIncludeFormulas" checked><span>Key formulas</span></label>
+                  <label class="toggle-pill"><input type="checkbox" id="optShortSession" checked><span>15-min focus</span></label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="prompt-box-wrap">
+            <div class="prompt-box-bar">
+              <span class="prompt-hint" id="promptStats">Ready to copy &amp; paste</span>
+              <button id="resetPromptBtn" class="text-btn" type="button" hidden>Regenerate</button>
+            </div>
+            <textarea id="promptOutput" class="prompt-textarea" rows="11" spellcheck="true" aria-label="Generated AI study prompt"></textarea>
+          </div>
+
+          <div class="prompt-footer-actions">
+            <button id="copyPromptBtn" class="primary-btn" type="button">
+              <svg class="icon-sm" viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="9.5" height="10.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 13H4.5A2 2 0 0 1 2.5 11V4.5A2 2 0 0 1 4.5 2.5H11A2 2 0 0 1 13 4.5V5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              <span id="copyPromptLabel">Copy Prompt</span>
+            </button>
+            <button id="regenerateVariantBtn" class="secondary-btn" type="button" title="Refresh focus angle">Fresh Angle</button>
+          </div>
+        </div>
+
+        <div id="promptSheetHandle" class="sheet-dismiss-handle sheet-dismiss-bottom" role="button" tabindex="0" aria-label="Swipe up to return to lesson">
+          <span class="sheet-dismiss-hint">Swipe up to return to lesson</span>
+          <span class="grab-bar" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SWIPE UP SHEET: Practice Problems & Resources -->
+    <section id="practiceSheet" class="sheet sheet-bottom" role="dialog" aria-modal="true" aria-labelledby="practiceSheetTitle" aria-hidden="true">
+      <div class="sheet-inner">
+        <div id="practiceSheetHandle" class="sheet-dismiss-handle sheet-dismiss-top" role="button" tabindex="0" aria-label="Swipe down to return to lesson">
+          <span class="grab-bar" aria-hidden="true"></span>
+        </div>
+
+        <div class="sheet-header sheet-header-practice">
+          <div>
+            <p class="sheet-eyebrow" id="practiceSheetDayLabel">DAY 01 · DESK &amp; RESOURCES</p>
+            <h2 id="practiceSheetTitle" class="sheet-title">Practice &amp; Resources</h2>
+          </div>
+          <button id="closePracticeBtn" class="icon-btn" type="button" aria-label="Close practice and resources sheet">
+            <svg class="icon-sm" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <div class="sheet-tabs" role="tablist" aria-label="Practice and resources tabs">
+          <button id="tabPracticeBtn" class="sheet-tab active" type="button" role="tab" aria-selected="true" aria-controls="panelPractice">
+            Desk Practice <span class="tab-count" id="tabPracticeCount">2</span>
+          </button>
+          <button id="tabResourcesBtn" class="sheet-tab" type="button" role="tab" aria-selected="false" aria-controls="panelResources">
+            Resources &amp; Files
+          </button>
+        </div>
+
+        <div id="practiceScroller" class="sheet-body">
+          <div id="panelPractice" class="tab-panel" role="tabpanel" aria-labelledby="tabPracticeBtn"></div>
+          <div id="panelResources" class="tab-panel" role="tabpanel" aria-labelledby="tabResourcesBtn" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSE OVERVIEW / 28-DAY JUMP MODAL -->
+    <div id="overviewModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="overviewTitle" hidden>
+      <div class="modal-card modal-card-wide">
+        <div class="modal-header">
+          <div>
+            <p class="sheet-eyebrow">DEC 14, 2026 – JAN 10, 2027</p>
+            <h2 id="overviewTitle" class="sheet-title">MATH 2320 Readiness Plan</h2>
+          </div>
+          <button id="closeOverviewBtn" class="icon-btn" type="button" aria-label="Close course overview">
+            <svg class="icon-sm" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div class="modal-body" id="overviewBody"></div>
+      </div>
+    </div>
+
+    <!-- INLINE RESOURCE READER MODAL (Transcripts, Markdown, Audio Segments) -->
+    <div id="resourceModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="resourceModalTitle" hidden>
+      <div class="modal-card modal-card-wide">
+        <div class="modal-header">
+          <div>
+            <p class="sheet-eyebrow" id="resourceModalPath">FILE</p>
+            <h2 id="resourceModalTitle" class="sheet-title">Resource</h2>
+          </div>
+          <div class="modal-header-actions">
+            <a id="resourceRawLink" class="ghost-pill" href="#" target="_blank" rel="noopener">Open file ↗</a>
+            <button id="closeResourceBtn" class="icon-btn" type="button" aria-label="Close reader">
+              <svg class="icon-sm" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="modal-body resource-reader-body" id="resourceModalBody"></div>
+      </div>
+    </div>
+
+    <!-- Subtle Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <!-- Course Data + Precompiled Native MathML (works offline & via file://) -->
+  <script src="Math_2320_45min_App_Ready/app_data.js"></script>
+  <script src="prompt-generator.js"></script>
+  <script src="gestures.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

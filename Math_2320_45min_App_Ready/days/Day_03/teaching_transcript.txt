@@ -1,0 +1,29 @@
+[00:00] Day 3. Products, trigonometry, and second derivatives. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Differentiate a product and take a second derivative without losing chain-rule factors.
+
+[00:21] [Short pause]
+
+[00:22] When two changing factors are multiplied, both can contribute to the change. The product rule captures both contributions: derivative of the first times the second, plus the first times derivative of the second. Multiplying the two derivatives is not the product rule. A constant factor is simpler because its own derivative is zero.
+
+[00:45] [Short pause]
+
+[00:46] For a quotient, a dependable alternative to memorizing another pattern is to rewrite the denominator as a negative power and use the product and chain rules. The quotient formula is included for reference, but today's written work concentrates on products and trigonometric functions because they return in second-order equations.
+
+[01:08] [Short pause]
+
+[01:09] For angles measured in radians, sine differentiates to cosine and cosine differentiates to negative sine. If the argument is three times t, each differentiation introduces a factor of three. Taking two derivatives means applying the rules twice, not putting a second prime on the first answer. The sign change after two derivatives is why sine and cosine fit many oscillation equations.
+
+[01:36] [Short pause]
+
+[01:37] Connect this to your physics work: position, velocity, and acceleration are successive derivatives. A sinusoidal position has an acceleration pointing toward the equilibrium position. The negative sign is not a bookkeeping detail; it is the mathematical signature of that restoring tendency in the simple oscillator model.
+
+[01:59] [Short pause]
+
+[02:00] At the desk, leave intermediate lines visible. It is easier to find a missing factor in two short derivative steps than in one compressed expression. Exact trig integrals and more elaborate identities are not a separate assignment today; the goal is a small dependable toolkit.
+
+[02:18] [Short pause]
+
+[02:19] Worked example. For x times e to the two x, there are two changing factors. Differentiate x and leave the exponential alone for the first contribution. Then leave x alone and differentiate the exponential for the second contribution. Add the two contributions. The result is e to the two x plus two x times e to the two x. You can factor the exponential, but factoring is optional. Now consider cosine of three t. The first derivative is negative three sine of three t. The second derivative is negative nine cosine of three t. The factor of three appears twice. This will later let you recognize an oscillation equation directly.
+
+[03:03] [Short pause]
+
+[03:04] Main error to avoid. Do not multiply derivatives of factors, and do not apply the inner multiplier only once when differentiating twice. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

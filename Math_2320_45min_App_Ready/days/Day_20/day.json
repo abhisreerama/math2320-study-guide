@@ -1,0 +1,176 @@
+{
+  "number": 20,
+  "id": "day-20",
+  "date": "2027-01-02",
+  "title": "Repeated roots and complex roots",
+  "stage": "Head start",
+  "zill": "Chapter 4, constant-coefficient homogeneous equations",
+  "objective": "Write the correct two-function solution form for each quadratic root pattern.",
+  "concept": "The characteristic polynomial can produce two distinct real roots, one repeated real root, or a complex-conjugate pair. You already know the distinct-real case. The other two cases require different pairs of independent real solution functions.\n\nWith a repeated root r, writing two copies of the same exponential does not produce two independent solutions. The constants would combine into one. A second independent solution is x times that exponential, so the general form is a linear expression in x multiplied by e to the r x.\n\nWith roots alpha plus or minus beta i, the real solution form is e to the alpha x multiplying a combination of cosine beta x and sine beta x. The real part alpha controls exponential growth or decay. The imaginary frequency beta controls the oscillation. A zero real part produces an undamped sine-cosine combination in the simple constant-coefficient model.\n\nThis connects directly to oscillations from physics. A restoring-force equation can produce sine and cosine because their second derivatives are negative multiples of the original functions. Damping introduces an exponential envelope in the oscillatory case. Do not interpret every negative real root as an oscillation; real roots alone produce exponential terms without the sine-cosine factor.\n\nAt the desk, classify the roots first and choose the matching template. Do not force the distinct-real template onto a repeated-root equation. Today's questions ask only for general solutions so that the limited written block can focus on this structural choice.",
+  "rules": [
+    "\\text{Repeated }r:\\quad y=(C_1+C_2x)e^{rx}",
+    "r=\\alpha\\pm\\beta i:\\quad y=e^{\\alpha x}[C_1\\cos(\\beta x)+C_2\\sin(\\beta x)]"
+  ],
+  "example": {
+    "prompt": "Find the general solution of $y''+2y'+5y=0$.",
+    "steps": [
+      "The characteristic equation is $r^2+2r+5=0$.",
+      "The roots are $-1\\pm2i$.",
+      "$y=e^{-x}[C_1\\cos(2x)+C_2\\sin(2x)]$."
+    ]
+  },
+  "spoken_example": "Consider roots negative one plus or minus two i. The real part is negative one, so the envelope is e to the negative x. The imaginary magnitude is two, so the sine and cosine arguments are two x. The result is a decaying oscillation, with two constants still available for initial conditions. Now compare a repeated root of positive two. Its solution has the form C one plus C two times x, all multiplied by e to the two x. Repeating the same exponential twice would not supply two independent choices.",
+  "checks": [
+    {
+      "question": "Why does a repeated root need an x multiplier?",
+      "answer": "Two identical exponentials are dependent and their constants merge. Multiplying one by x supplies a second independent solution."
+    },
+    {
+      "question": "What does the real part of a complex root control?",
+      "answer": "The exponential envelope: growth, decay, or neither."
+    },
+    {
+      "question": "What does the imaginary magnitude control?",
+      "answer": "The frequency in the sine and cosine arguments."
+    },
+    {
+      "question": "Does a negative real root by itself imply oscillation?",
+      "answer": "No. Oscillation in these templates comes from the complex-conjugate pair."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Find the general solution of $y''-4y'+4y=0$.",
+      "answer": "$y=(C_1+C_2x)e^{2x}$.",
+      "steps": [
+        "$r^2-4r+4=(r-2)^2$.",
+        "Use the repeated-root form with $r=2$."
+      ],
+      "hint": "Do not use two copies of e to the 2x as independent solutions.",
+      "skill_id": "repeated-roots",
+      "estimated_minutes": 4,
+      "id": "D20-P01"
+    },
+    {
+      "prompt": "Find the general solution of $y''+9y=0$.",
+      "answer": "$y=C_1\\cos(3x)+C_2\\sin(3x)$.",
+      "steps": [
+        "$r^2+9=0$, so $r=\\pm3i$.",
+        "The real part is zero and the oscillation factor is 3."
+      ],
+      "hint": "Use sine and cosine with the imaginary root magnitude.",
+      "skill_id": "complex-roots",
+      "estimated_minutes": 4,
+      "id": "D20-P02"
+    }
+  ],
+  "common_error": "The oscillation argument is the imaginary magnitude times x, not the coefficient of y itself.",
+  "repair": {
+    "prompt": "Find the general solution of $y''+4y=0$.",
+    "answer": "$C_1\\cos(2x)+C_2\\sin(2x)$.",
+    "action": "Take the square root when converting r squared plus a positive constant into imaginary roots."
+  },
+  "retrieval_from_days": [
+    19,
+    17
+  ],
+  "spaced_checks": [
+    {
+      "question": "What is today's priority if Checkpoint 2 was weak?",
+      "answer": "Repair the missed separable or linear initial-value problem within the existing desk block.",
+      "source_day": 19
+    },
+    {
+      "question": "Which point supplies the slope for a forward Euler step?",
+      "answer": "The current point, using both the current x and the current approximate y.",
+      "source_day": 17
+    }
+  ],
+  "teachback_prompts": [
+    "Explain the main idea of repeated roots and complex roots without looking at a formula.",
+    "Explain why this common error is wrong: The oscillation argument is the imaginary magnitude times x, not the coefficient of y itself.",
+    "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+  ],
+  "prerequisite_day_ids": [
+    "day-18"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 2,
+      "task": "From memory, write the rule or first step needed today; consult the lesson only after trying."
+    },
+    {
+      "minutes": 10,
+      "task": "Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work."
+    },
+    {
+      "minutes": 3,
+      "task": "Check the solutions, correct the first wrong step, and record one error-log entry."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors."
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 30,
+  "desk_minutes": 15,
+  "commute_plan": [
+    {
+      "start_minute": 0,
+      "end_minute": 12,
+      "task": "The full recording guides the explanation, worked-example review, and reflection. No manual replay is needed."
+    },
+    {
+      "start_minute": 12,
+      "end_minute": 22,
+      "task": "The full recording asks retrieval questions, gives thinking time and feedback, and revisits earlier skills."
+    },
+    {
+      "start_minute": 22,
+      "end_minute": 30,
+      "task": "Follow the spoken teach-back prompts and mentally prepare the first desk step. Skip demanding prompts whenever traffic needs attention."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "full_session": {
+      "path": "days/Day_20/audio/00_commute_30min.mp3",
+      "duration_seconds": 1800.0,
+      "title": "30-minute guided session",
+      "includes_reflection_pauses": true
+    },
+    "teaching": {
+      "path": "days/Day_20/audio/01_teaching.mp3",
+      "duration_seconds": 182.775,
+      "title": "Short teaching track",
+      "includes_reflection_pauses": false
+    },
+    "recall": {
+      "path": "days/Day_20/audio/02_recall.mp3",
+      "duration_seconds": 208.081,
+      "title": "Short recall track",
+      "includes_reflection_pauses": true
+    },
+    "voice": "eSpeak en-us+m3, synthetic",
+    "spoken_seconds_full": 632.97,
+    "reflection_seconds_full": 1162.04
+  },
+  "folder": "days/Day_20",
+  "assets": {
+    "lesson": "days/Day_20/lesson.md",
+    "practice": "days/Day_20/practice.md",
+    "solutions": "days/Day_20/solutions.md",
+    "repair": "days/Day_20/repair.md",
+    "calendar": "days/Day_20/calendar.ics",
+    "calendar_text": "days/Day_20/calendar.txt",
+    "transcript": "days/Day_20/commute_transcript.txt",
+    "audio_segments": "days/Day_20/audio_segments.json"
+  }
+}

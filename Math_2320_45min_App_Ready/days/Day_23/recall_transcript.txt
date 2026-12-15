@@ -1,0 +1,55 @@
+[00:00] Day 23. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
+
+[00:13] Question 1. Why are factorials in Taylor coefficients?
+
+[00:17] [Intentional thinking pause: 12 seconds]
+
+[00:29] Compare with this answer. Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them.
+
+[00:39] [Short pause]
+
+[00:40] Question 2. Is a finite Taylor polynomial generally equal to the original function?
+
+[00:46] [Intentional thinking pause: 12 seconds]
+
+[00:58] Compare with this answer. No. It is a truncation used as an approximation, unless the function itself is that polynomial.
+
+[01:07] [Short pause]
+
+[01:08] Question 3. When replacing x by two x, what must be raised to each power?
+
+[01:14] [Intentional thinking pause: 12 seconds]
+
+[01:26] Compare with this answer. The entire expression two x, not only x.
+
+[01:31] [Short pause]
+
+[01:32] Question 4. Does every power series converge for all inputs?
+
+[01:37] [Intentional thinking pause: 12 seconds]
+
+[01:49] Compare with this answer. No. The convergence interval must be considered. The geometric series is a familiar restricted example.
+
+[01:59] [Short pause]
+
+[02:00] Question 5. Where do the arbitrary constants belong?
+
+[02:04] [Intentional thinking pause: 12 seconds]
+
+[02:16] Compare with this answer. In the homogeneous part of the general solution.
+
+[02:21] [Short pause]
+
+[02:22] Question 6. What does the real part of a complex root control?
+
+[02:27] [Intentional thinking pause: 12 seconds]
+
+[02:39] Compare with this answer. The exponential envelope: growth, decay, or neither.
+
+[02:46] [Short pause]
+
+[02:47] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+
+[02:54] [Intentional thinking pause: 20 seconds]
+
+[03:14] Final reminder. A Taylor coefficient is the derivative value divided by n factorial, not the derivative value alone. Listening alone is not completion; the written work tests whether the idea is usable.

@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-15-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261228T073000
+DTEND;TZID=America/Chicago:20261228T080000
+SUMMARY:MATH 2320 | Day 15 | Commute: Checkpoint 2: first-order methods an
+ d cooling
+DESCRIPTION:DAY 15 | 2026-12-28 | COMMUTE 30 MINUTES\nCheckpoint 2: first-
+ order methods and cooling\nGOAL: Choose separable or linear methods indep
+ endently and interpret a cooling solution.\n\nQueue while parked: days/Da
+ y_15/audio/00_commute_30min.mp3\nFull session includes intentional thinki
+ ng pauses and automatic review. Short versions are in the same audio fold
+ er.\n\n0-12 min: teaching and worked-example review.\n12-22 min: guided r
+ etrieval and spaced review.\n22-30 min: teach-back and desk preparation.\
+ n\nRECALL:\nCan an equation be both separable and linear?\nWhat temperatu
+ re is the equilibrium in the cooling model?\nWhat is the coefficient of t
+ he decaying exponential in that model?\nWhich checkpoint items are essent
+ ial before expanding into previews?\n\nNo reading\, writing\, device inte
+ raction\, or demanding calculation while driving.\nTranscript: days/Day_1
+ 5/commute_transcript.txt\nLesson: days/Day_15/lesson.md\nLocal viewer: ST
+ ART_HERE.html#day-15\nOptional reference: https://tutorial.math.lamar.edu
+ /Classes/DE/DE.aspx\nTimes are editable placeholders in America/Chicago. 
+ Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Checkpoint
+X-STUDY-DAY-ID:day-15
+X-STUDY-LOCAL-PATH:days/Day_15
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-15-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261228T080000
+DTEND;TZID=America/Chicago:20261228T081500
+SUMMARY:MATH 2320 | Day 15 | Desk: Checkpoint 2: first-order methods and c
+ ooling
+DESCRIPTION:DAY 15 | 2026-12-28 | DESK 15 MINUTES\nCheckpoint 2: first-ord
+ er methods and cooling\nGOAL: Choose separable or linear methods independ
+ ently and interpret a cooling solution.\n\n12 min: Attempt the checkpoint
+  without notes\; stop at twelve minutes.\n3 min: Check the worked solutio
+ ns\, record independent items\, and choose one repair.\n\nPRACTICE:\nD15-
+ P01: Solve y'=2xy\, y(0)=1.\nD15-P02: Solve y'+y=3\, y(0)=0.\nD15-P03: Fi
+ nd T(t) if T'=-0.1(T-20) and T(0)=70.\n\nWatch for: The amplitude of a co
+ oling transient is the difference from the environment\, not the initial 
+ temperature by itself.\nGate: Core gate: P01 and P02 independently correc
+ t. P03 checks modeling. Missed core work takes priority on Day 19 and ove
+ r later previews.\nRepair: If the separable or linear checkpoint is misse
+ d\, prioritize that method on Day 19 and replace a later preview if neede
+ d.\n\nQuestions: days/Day_15/practice.md\nAnswers: days/Day_15/solutions.
+ md\nLocal viewer: START_HERE.html#day-15\nOptional reference: https://tut
+ orial.math.lamar.edu/Classes/DE/DE.aspx\nRepair replaces the default assi
+ gnment\; it is not extra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Checkpoint
+X-STUDY-DAY-ID:day-15
+X-STUDY-LOCAL-PATH:days/Day_15
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

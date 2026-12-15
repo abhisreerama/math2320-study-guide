@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-25-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20270107T073000
+DTEND;TZID=America/Chicago:20270107T080000
+SUMMARY:MATH 2320 | Day 25 | Commute: Laplace transforms and improper inte
+ grals
+DESCRIPTION:DAY 25 | 2027-01-07 | COMMUTE 30 MINUTES\nLaplace transforms a
+ nd improper integrals\nGOAL: Understand the transform as a weighted impro
+ per integral and use three basic pairs.\n\nQueue while parked: days/Day_2
+ 5/audio/00_commute_30min.mp3\nFull session includes intentional thinking 
+ pauses and automatic review. Short versions are in the same audio folder.
+ \n\n0-12 min: teaching and worked-example review.\n12-22 min: guided retr
+ ieval and spaced review.\n22-30 min: teach-back and desk preparation.\n\n
+ RECALL:\nWhat makes the Laplace definition an improper integral?\nIs s si
+ mply another name for time?\nWhat information accompanies s times Y when 
+ transforming y prime?\nWhy include a convergence restriction?\n\nNo readi
+ ng\, writing\, device interaction\, or demanding calculation while drivin
+ g.\nTranscript: days/Day_25/commute_transcript.txt\nLesson: days/Day_25/l
+ esson.md\nLocal viewer: START_HERE.html#day-25\nOptional reference: https
+ ://tutorial.math.lamar.edu/Classes/DE/DE.aspx\nTimes are editable placeho
+ lders in America/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-25
+X-STUDY-LOCAL-PATH:days/Day_25
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-25-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20270107T080000
+DTEND;TZID=America/Chicago:20270107T081500
+SUMMARY:MATH 2320 | Day 25 | Desk: Laplace transforms and improper integra
+ ls
+DESCRIPTION:DAY 25 | 2027-01-07 | DESK 15 MINUTES\nLaplace transforms and 
+ improper integrals\nGOAL: Understand the transform as a weighted improper
+  integral and use three basic pairs.\n\n2 min: From memory\, write the ru
+ le or first step needed today\; consult the lesson only after trying.\n10
+  min: Attempt the assigned practice. A repair replaces these questions wh
+ en directed\; it is not extra work.\n3 min: Check the solutions\, correct
+  the first wrong step\, and record one error-log entry.\n\nPRACTICE:\nD25
+ -P01: Evaluate integral _0^infinity e^{-3t} dt.\nD25-P02: Find Laplace{3+
+ 2e^{-t}}.\n\nWatch for: The transform of y prime is sY minus the initial 
+ value\, not simply sY.\nGate: Mark each item independent\, repaired\, or 
+ not yet. A repaired item is progress but not an independent pass. Use the
+  next review block for unresolved core errors.\nRepair: Substitute a=-2 i
+ nto the transform pair rather than guessing the denominator sign.\n\nQues
+ tions: days/Day_25/practice.md\nAnswers: days/Day_25/solutions.md\nLocal 
+ viewer: START_HERE.html#day-25\nOptional reference: https://tutorial.math
+ .lamar.edu/Classes/DE/DE.aspx\nRepair replaces the default assignment\; i
+ t is not extra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Preview
+X-STUDY-DAY-ID:day-25
+X-STUDY-LOCAL-PATH:days/Day_25
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

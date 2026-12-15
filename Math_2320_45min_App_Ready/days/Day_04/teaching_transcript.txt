@@ -1,0 +1,29 @@
+[00:00] Day 4. Substitution and logarithmic integrals. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Recognize the derivative-over-function pattern and carry out a substitution.
+
+[00:19] [Short pause]
+
+[00:20] Integration by substitution reverses the chain rule. Instead of asking how an outside operation changes, you identify an inner expression and use it as a new variable. The goal is not to make the problem look different; it is to replace a complicated expression and its matching differential with a simpler integral.
+
+[00:41] [Short pause]
+
+[00:42] Your diagnostic gap was an integral with two x in the numerator and x squared plus one in the denominator. The numerator is exactly the derivative of the denominator. Naming the denominator u makes its differential two x times dx. Both the numerator and dx are replaced together. The remaining integral is one over u with respect to u, which gives the logarithm of the absolute value of u plus a constant.
+
+[01:09] [Short pause]
+
+[01:10] A constant mismatch can be repaired. With x rather than two x in the numerator, factor out one half to build the needed differential. A variable mismatch is different: you cannot declare an arbitrary extra x to be a constant. A proposed substitution must account for every remaining factor and differential.
+
+[01:32] [Short pause]
+
+[01:33] The general derivative-over-function pattern produces log absolute value of the denominator, on an interval where it is nonzero. When the denominator is always positive, as x squared plus nine is, the absolute-value bars are unnecessary. Do not omit the integration constant for an indefinite integral.
+
+[01:53] [Short pause]
+
+[01:54] The final check is especially valuable: differentiate your proposed antiderivative. If it returns the original integrand, the method and multiplier are consistent. This gives you a way to catch a missing factor without looking at an answer key.
+
+[02:10] [Short pause]
+
+[02:11] Worked example. Use the integral of x divided by x squared plus one. The natural inside is the denominator. Its derivative is two x, but the numerator contains only x. So x times dx is one half of du. That one half must remain in front of the new integral. Integrating one over u gives log absolute u. Restore x squared plus one, which is positive, and keep the factor of one half. To check, differentiate one half of log of x squared plus one. The chain rule produces one half times two x over x squared plus one, exactly the original integrand. The derivative check explains both the logarithm and the factor.
+
+[02:56] [Short pause]
+
+[02:57] Main error to avoid. If du requires 2x dx but the integral has x dx, the missing factor must be compensated. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

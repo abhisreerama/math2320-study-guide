@@ -1,0 +1,49 @@
+COMMUTE EVENT
+
+DAY 21 | 2027-01-03 | COMMUTE 30 MINUTES
+Second-order initial values and oscillations
+GOAL: Apply position and derivative conditions to a sine-cosine solution.
+
+Queue while parked: days/Day_21/audio/00_commute_30min.mp3
+Full session includes intentional thinking pauses and automatic review. Short versions are in the same audio folder.
+
+0-12 min: teaching and worked-example review.
+12-22 min: guided retrieval and spaced review.
+22-30 min: teach-back and desk preparation.
+
+RECALL:
+Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?
+Why is the sine coefficient not generally equal to the initial velocity?
+What derivative rule is needed when an exponential envelope multiplies an oscillation?
+What sign in a restoring-force equation is physically important?
+
+No reading, writing, device interaction, or demanding calculation while driving.
+Transcript: days/Day_21/commute_transcript.txt
+Lesson: days/Day_21/lesson.md
+Local viewer: START_HERE.html#day-21
+Optional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+Times are editable placeholders in America/Chicago. Relative paths are local, not hosted links.
+
+DESK EVENT
+
+DAY 21 | 2027-01-03 | DESK 15 MINUTES
+Second-order initial values and oscillations
+GOAL: Apply position and derivative conditions to a sine-cosine solution.
+
+2 min: From memory, write the rule or first step needed today; consult the lesson only after trying.
+10 min: Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work.
+3 min: Check the solutions, correct the first wrong step, and record one error-log entry.
+
+PRACTICE:
+D21-P01: Solve y''+4y=0, y(0)=3, y'(0)=0.
+D21-P02: Solve y''+9y=0, y(0)=0, y'(0)=6.
+
+Watch for: Do not assign the initial velocity directly to the sine coefficient without its frequency factor.
+Gate: Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors.
+Repair: Differentiate before substituting t=0; write the frequency factor explicitly.
+
+Questions: days/Day_21/practice.md
+Answers: days/Day_21/solutions.md
+Local viewer: START_HERE.html#day-21
+Optional reference: https://tutorial.math.lamar.edu/Classes/DE/DE.aspx
+Repair replaces the default assignment; it is not extra time.

@@ -1,0 +1,157 @@
+[00:00] Day 7. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
+
+[00:22] Today measures usable skills rather than how familiar the explanations sound. The three priorities are the same ones revealed by your diagnostic: exponential derivatives, substitution, and solution verification. Basic power integration is included as a maintenance check because it was already a strength.
+
+[00:42] [Short pause]
+
+[00:43] For an exponential derivative, ask what the exponent is and how fast it changes. For a substitution integral, identify the inside and look for its derivative in the rest of the integrand. For verification, calculate the derivative and the equation's right side separately, then apply the initial value. These are short procedures you should be able to explain without reading a formula sheet.
+
+[01:09] [Short pause]
+
+[01:10] The written checkpoint is limited to twelve minutes. Stop at the limit and mark unanswered items honestly; the remaining three minutes are for checking and selecting a repair. The objective is to locate the first incorrect step, not to copy an entire answer key. An error about a coefficient calls for a different repair from an error about which method applies.
+
+[01:34] [Short pause]
+
+[01:35] The progress gate is three out of four correct without help, including both the exponential derivative and the substitution integral. This is a planning rule for this packet, not a prediction of your course grade. A correct answer reached only after looking at a solution is a repaired answer, not an independent pass.
+
+[01:55] [Short pause]
+
+[01:56] If the gate is not met, use tomorrow's desk block to redo the two missed foundation types before attempting integration by parts. The December twenty-fifth consolidation day and later optional preview slots can absorb the displaced lesson. Never make up the difference by doubling the next day's time.
+
+[02:16] [Short pause]
+
+[02:17] Worked example. Imagine that you recognize the derivative in the numerator but write a reciprocal as the antiderivative. The recognition was partly right, but the basic integral was wrong. After substituting u, you are integrating one over u, which gives a logarithm, not another reciprocal. A different student writes the right logarithm but misses a factor of one half. That student needs a differential-matching repair, not a new explanation of what a logarithm is. Name the first wrong step precisely. That is how a short review session becomes useful instead of repetitive.
+
+[02:56] Explain the purpose of the method, without reproducing the calculation.
+
+[03:01] [Intentional thinking pause: 64 seconds]
+
+[04:05] Compare your explanation with this second pass. For an exponential derivative, ask what the exponent is and how fast it changes. For a substitution integral, identify the inside and look for its derivative in the rest of the integrand. For verification, calculate the derivative and the equation's right side separately, then apply the initial value. These are short procedures you should be able to explain without reading a formula sheet. The written checkpoint is limited to twelve minutes. Stop at the limit and mark unanswered items honestly; the remaining three minutes are for checking and selecting a repair. The objective is to locate the first incorrect step, not to copy an entire answer key. An error about a coefficient calls for a different repair from an error about which method applies.
+
+[04:58] Name the feature that tells you which rule or method applies.
+
+[05:02] [Intentional thinking pause: 64 seconds]
+
+[06:06] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Imagine that you recognize the derivative in the numerator but write a reciprocal as the antiderivative. The recognition was partly right, but the basic integral was wrong. After substituting u, you are integrating one over u, which gives a logarithm, not another reciprocal. A different student writes the right logarithm but misses a factor of one half. That student needs a differential-matching repair, not a new explanation of what a logarithm is. Name the first wrong step precisely. That is how a short review session becomes useful instead of repetitive.
+
+[06:50] Describe how you would check the result.
+
+[06:53] [Intentional thinking pause: 64 seconds]
+
+[07:57] The error to avoid is this. Do not count a copied solution as an independent correct answer. Explain why that mistake changes the reasoning.
+
+[08:07] [Intentional thinking pause: 64 seconds]
+
+[09:11] One more check. What counts as an independent checkpoint pass?
+
+[09:16] [Intentional thinking pause: 64 seconds]
+
+[10:20] A correct result and a defensible method without consulting the worked solution.
+
+[10:26] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+
+[10:33] [Intentional thinking pause: 64 seconds]
+
+[11:37] If the gate is not met, use tomorrow's desk block to redo the two missed foundation types before attempting integration by parts. The December twenty-fifth consolidation day and later optional preview slots can absorb the displaced lesson. Never make up the difference by doubling the next day's time. We are moving to guided retrieval now.
+
+[12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
+
+[12:10] Question 1. What counts as an independent checkpoint pass?
+
+[12:15] [Intentional thinking pause: 36 seconds]
+
+[12:51] A correct result and a defensible method without consulting the worked solution.
+
+[12:56] Question 2. Why identify the first wrong step?
+
+[13:00] [Intentional thinking pause: 36 seconds]
+
+[13:37] It distinguishes a rule-choice error from algebra or arithmetic, so the repair targets the actual gap.
+
+[13:43] Question 3. What is the minimum foundation gate for this packet?
+
+[13:48] [Intentional thinking pause: 36 seconds]
+
+[14:24] Three of four checkpoint questions correct, including the exponential derivative and the substitution integral.
+
+[14:32] Question 4. What should happen if the gate is missed?
+
+[14:36] [Intentional thinking pause: 36 seconds]
+
+[15:13] Use a repair block within the same time budget. Do not race into advanced material or double the next session.
+
+[15:20] Question 5. Does a coefficient involving x automatically make an equation nonlinear?
+
+[15:27] [Intentional thinking pause: 36 seconds]
+
+[16:03] No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear.
+
+[16:10] Question 6. What does du replace?
+
+[16:13] [Intentional thinking pause: 36 seconds]
+
+[16:49] The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
+
+[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+
+[17:04] Recall 1. What counts as an independent checkpoint pass?
+
+[17:09] [Intentional thinking pause: 36 seconds]
+
+[17:45] Recall 2. Why identify the first wrong step?
+
+[17:49] [Intentional thinking pause: 36 seconds]
+
+[18:25] Recall 3. What is the minimum foundation gate for this packet?
+
+[18:30] [Intentional thinking pause: 36 seconds]
+
+[19:06] Recall 4. What should happen if the gate is missed?
+
+[19:10] [Intentional thinking pause: 36 seconds]
+
+[19:46] Recall 5. Does a coefficient involving x automatically make an equation nonlinear?
+
+[19:53] [Intentional thinking pause: 36 seconds]
+
+[20:29] Recall 6. What does du replace?
+
+[20:32] [Intentional thinking pause: 36 seconds]
+
+[21:08] Review summary. A correct result and a defensible method without consulting the worked solution. It distinguishes a rule-choice error from algebra or arithmetic, so the repair targets the actual gap. Three of four checkpoint questions correct, including the exponential derivative and the substitution integral. Use a repair block within the same time budget. Do not race into advanced material or double the next session. No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
+
+[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+
+[22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
+
+[22:13] Explain the main idea of checkpoint 1: chain rule, substitution, verification without looking at a formula.
+
+[22:21] [Intentional thinking pause: 61 seconds]
+
+[23:23] Compare with this reminder. Today measures usable skills rather than how familiar the explanations sound. The three priorities are the same ones revealed by your diagnostic: exponential derivatives, substitution, and solution verification. Basic power integration is included as a maintenance check because it was already a strength.
+
+[23:45] Explain why this common error is wrong: Do not count a copied solution as an independent correct answer.
+
+[23:52] [Intentional thinking pause: 61 seconds]
+
+[24:53] Compare with this reminder. Do not count a copied solution as an independent correct answer. It distinguishes a rule-choice error from algebra or arithmetic, so the repair targets the actual gap.
+
+[25:07] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+
+[25:13] [Intentional thinking pause: 61 seconds]
+
+[26:14] Compare with this reminder. If the gate is not met, use tomorrow's desk block to redo the two missed foundation types before attempting integration by parts. The December twenty-fifth consolidation day and later optional preview slots can absorb the displaced lesson. Never make up the difference by doubling the next day's time.
+
+[26:36] Review the central example one last time, concentrating on the sequence. Imagine that you recognize the derivative in the numerator but write a reciprocal as the antiderivative. The recognition was partly right, but the basic integral was wrong. After substituting u, you are integrating one over u, which gives a logarithm, not another reciprocal. A different student writes the right logarithm but misses a factor of one half. That student needs a differential-matching repair, not a new explanation of what a logarithm is. Name the first wrong step precisely. That is how a short review session becomes useful instead of repetitive.
+
+[27:19] Plan your first desk step. Attempt the checkpoint for twelve minutes and check for three.
+
+[27:26] [Intentional thinking pause: 61 seconds]
+
+[28:27] Final spaced review. What does du replace?
+
+[28:31] [Intentional thinking pause: 61 seconds]
+
+[29:32] The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
+
+[29:41] Session close. Complete four short checks independently and select the next repair target. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

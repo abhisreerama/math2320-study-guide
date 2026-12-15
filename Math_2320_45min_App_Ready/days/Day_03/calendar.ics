@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-03-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261216T073000
+DTEND;TZID=America/Chicago:20261216T080000
+SUMMARY:MATH 2320 | Day 03 | Commute: Products\, trigonometry\, and second
+  derivatives
+DESCRIPTION:DAY 03 | 2026-12-16 | COMMUTE 30 MINUTES\nProducts\, trigonome
+ try\, and second derivatives\nGOAL: Differentiate a product and take a se
+ cond derivative without losing chain-rule factors.\n\nQueue while parked:
+  days/Day_03/audio/00_commute_30min.mp3\nFull session includes intentiona
+ l thinking pauses and automatic review. Short versions are in the same au
+ dio folder.\n\n0-12 min: teaching and worked-example review.\n12-22 min: 
+ guided retrieval and spaced review.\n22-30 min: teach-back and desk prepa
+ ration.\n\nRECALL:\nWhy are there two terms in the product rule?\nWhat ex
+ tra factor comes from differentiating sine of a constant times t?\nWhat d
+ oes a second derivative require?\nWhat does the second derivative represe
+ nt when the original function is position?\n\nNo reading\, writing\, devi
+ ce interaction\, or demanding calculation while driving.\nTranscript: day
+ s/Day_03/commute_transcript.txt\nLesson: days/Day_03/lesson.md\nLocal vie
+ wer: START_HERE.html#day-03\nOptional reference: https://tutorial.math.la
+ mar.edu/Classes/CalcI/CalcI.aspx\nTimes are editable placeholders in Amer
+ ica/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-03
+X-STUDY-LOCAL-PATH:days/Day_03
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-03-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261216T080000
+DTEND;TZID=America/Chicago:20261216T081500
+SUMMARY:MATH 2320 | Day 03 | Desk: Products\, trigonometry\, and second de
+ rivatives
+DESCRIPTION:DAY 03 | 2026-12-16 | DESK 15 MINUTES\nProducts\, trigonometry
+ \, and second derivatives\nGOAL: Differentiate a product and take a secon
+ d derivative without losing chain-rule factors.\n\n2 min: From memory\, w
+ rite the rule or first step needed today\; consult the lesson only after 
+ trying.\n10 min: Attempt the assigned practice. A repair replaces these q
+ uestions when directed\; it is not extra work.\n3 min: Check the solution
+ s\, correct the first wrong step\, and record one error-log entry.\n\nPRA
+ CTICE:\nD03-P01: Differentiate y=xe^{3x}.\nD03-P02: Find y'' for y=cos(2t
+ ).\n\nWatch for: Do not multiply derivatives of factors\, and do not appl
+ y the inner multiplier only once when differentiating twice.\nGate: Mark 
+ each item independent\, repaired\, or not yet. A repaired item is progres
+ s but not an independent pass. Use the next review block for unresolved c
+ ore errors.\nRepair: Restore the base trig rules\, then add a changing in
+ ner argument.\n\nQuestions: days/Day_03/practice.md\nAnswers: days/Day_03
+ /solutions.md\nLocal viewer: START_HERE.html#day-03\nOptional reference: 
+ https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx\nRepair replaces
+  the default assignment\; it is not extra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-03
+X-STUDY-LOCAL-PATH:days/Day_03
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

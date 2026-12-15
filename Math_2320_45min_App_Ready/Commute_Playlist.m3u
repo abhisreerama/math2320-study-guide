@@ -1,0 +1,57 @@
+#EXTM3U
+#EXTINF:1800,Day 01 - Exponential derivatives: repair the first gap
+days/Day_01/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 02 - Chain rule for logarithms and nested functions
+days/Day_02/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 03 - Products, trigonometry, and second derivatives
+days/Day_03/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 04 - Substitution and logarithmic integrals
+days/Day_04/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 05 - Substitution with exponentials and initial values
+days/Day_05/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 06 - Read, classify, and verify a differential equation
+days/Day_06/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 07 - Checkpoint 1: chain rule, substitution, verification
+days/Day_07/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 08 - Integration by parts: reverse the product rule
+days/Day_08/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 09 - Partial fractions and algebraic restrictions
+days/Day_09/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 10 - Separable equations: your first full solving method
+days/Day_10/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 11 - Separable equations: domains and equilibrium solutions
+days/Day_11/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 12 - Consolidation day: foundations and separable equations
+days/Day_12/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 13 - First-order linear equations and the integrating factor
+days/Day_13/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 14 - Linear equations: normalize first, then solve
+days/Day_14/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 15 - Checkpoint 2: first-order methods and cooling
+days/Day_15/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 16 - Picard iteration and local existence
+days/Day_16/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 17 - Euler steps and numerical approximation
+days/Day_17/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 18 - Second-order equations and characteristic roots
+days/Day_18/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 19 - Consolidation day: first-order repair and method selection
+days/Day_19/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 20 - Repeated roots and complex roots
+days/Day_20/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 21 - Second-order initial values and oscillations
+days/Day_21/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 22 - Preview: forcing and a particular solution
+days/Day_22/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 23 - Taylor series and factorials
+days/Day_23/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 24 - Preview: a series solution by matching coefficients
+days/Day_24/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 25 - Laplace transforms and improper integrals
+days/Day_25/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 26 - Preview: solve an IVP with Laplace transforms
+days/Day_26/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 27 - Preview: boundary values versus initial values
+days/Day_27/audio/00_commute_30min.mp3
+#EXTINF:1800,Day 28 - Final readiness check and the first week of class
+days/Day_28/audio/00_commute_30min.mp3

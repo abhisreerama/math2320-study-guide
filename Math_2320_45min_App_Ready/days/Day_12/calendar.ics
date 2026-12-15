@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-12-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261225T073000
+DTEND;TZID=America/Chicago:20261225T080000
+SUMMARY:MATH 2320 | Day 12 | Commute: Consolidation day: foundations and s
+ eparable equations
+DESCRIPTION:DAY 12 | 2026-12-25 | COMMUTE 30 MINUTES\nConsolidation day: f
+ oundations and separable equations\nGOAL: Repair one weak skill and compl
+ ete a short mixed review without extending the time budget.\n\nQueue whil
+ e parked: days/Day_12/audio/00_commute_30min.mp3\nFull session includes i
+ ntentional thinking pauses and automatic review. Short versions are in th
+ e same audio folder.\n\n0-12 min: teaching and worked-example review.\n12
+ -22 min: guided retrieval and spaced review.\n22-30 min: teach-back and d
+ esk preparation.\n\nRECALL:\nWhat takes priority on a consolidation day?\
+ nWhat should you write in an error log?\nDoes recognizing a method prove 
+ you can execute it?\nHow should a missed day be handled?\n\nNo reading\, 
+ writing\, device interaction\, or demanding calculation while driving.\nT
+ ranscript: days/Day_12/commute_transcript.txt\nLesson: days/Day_12/lesson
+ .md\nLocal viewer: START_HERE.html#day-12\nOptional reference: https://tu
+ torial.math.lamar.edu/Classes/DE/DE.aspx\nTimes are editable placeholders
+  in America/Chicago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Review
+X-STUDY-DAY-ID:day-12
+X-STUDY-LOCAL-PATH:days/Day_12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-12-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261225T080000
+DTEND;TZID=America/Chicago:20261225T081500
+SUMMARY:MATH 2320 | Day 12 | Desk: Consolidation day: foundations and sepa
+ rable equations
+DESCRIPTION:DAY 12 | 2026-12-25 | DESK 15 MINUTES\nConsolidation day: foun
+ dations and separable equations\nGOAL: Repair one weak skill and complete
+  a short mixed review without extending the time budget.\n\n2 min: From m
+ emory\, write the rule or first step needed today\; consult the lesson on
+ ly after trying.\n10 min: Attempt the assigned practice. A repair replace
+ s these questions when directed\; it is not extra work.\n3 min: Check the
+  solutions\, correct the first wrong step\, and record one error-log entr
+ y.\n\nPRACTICE:\nD12-P01: Solve y'=-2y\, y(0)=5.\nD12-P02: Evaluate integ
+ ral  3/(3x+2) dx.\n\nWatch for: Repair replaces the default questions\; i
+ t is not an additional task beyond the fifteen-minute desk block.\nGate: 
+ Mark each item independent\, repaired\, or not yet. A repaired item is pr
+ ogress but not an independent pass. Use the next review block for unresol
+ ved core errors.\nRepair: Choose the weaker foundation type\, then redo a
+  missed question of that type without the answer visible.\n\nQuestions: d
+ ays/Day_12/practice.md\nAnswers: days/Day_12/solutions.md\nLocal viewer: 
+ START_HERE.html#day-12\nOptional reference: https://tutorial.math.lamar.e
+ du/Classes/DE/DE.aspx\nRepair replaces the default assignment\; it is not
+  extra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Review
+X-STUDY-DAY-ID:day-12
+X-STUDY-LOCAL-PATH:days/Day_12
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

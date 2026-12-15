@@ -1,0 +1,179 @@
+{
+  "number": 5,
+  "id": "day-05",
+  "date": "2026-12-18",
+  "title": "Substitution with exponentials and initial values",
+  "stage": "Foundation",
+  "zill": "Calculus bridge; prepares Chapters 1-2",
+  "objective": "Reverse the exponential chain rule and determine an integration constant.",
+  "concept": "The same substitution idea applies when the outside function is exponential rather than logarithmic. An exponential whose exponent is x squared often suggests choosing that exponent as the new variable. If the rest of the integrand contains two x times dx, the chain-rule match is exact. Once the replacement is made, the integral of e to the u is e to the u plus a constant.\n\nLinear exponents have a useful shortcut. To integrate e to the k x for nonzero constant k, divide by k. Differentiation multiplies by k, so integration must undo that multiplication. A negative k therefore gives a negative coefficient in the antiderivative. That does not mean the original exponential is negative.\n\nAn initial-value problem adds information that selects one member from the antiderivative family. First integrate. Then plug the specified input and output into the resulting formula and solve for the constant. Do not set the constant equal to the initial value automatically. That is true only when the rest of the formula vanishes at the initial input.\n\nYou already solved a power-rule initial-value problem in the diagnostic. Today extends that same reasoning to exponentials. The structure is unchanged: rate, family of functions, starting condition, particular function. Verification still has two parts. Its derivative must satisfy the rate equation, and its value at the specified input must match the given starting value.\n\nA definite integral accumulates change between two inputs; an indefinite integral describes a family. In an initial-value solution you can alternatively write starting value plus an integral from the starting input to the current input. That form will return when you learn Picard iteration.",
+  "rules": [
+    "\\int e^{kx}\\,dx=\\frac{1}{k}e^{kx}+C\\quad(k\\ne0)",
+    "\\int g'(x)e^{g(x)}\\,dx=e^{g(x)}+C",
+    "y(x)=y(x_0)+\\int_{x_0}^{x}y'(t)\\,dt"
+  ],
+  "example": {
+    "prompt": "Solve $y'=2e^{2x}$, $y(0)=3$.",
+    "steps": [
+      "Integrate: $y=e^{2x}+C$.",
+      "Apply the initial value: $3=e^0+C=1+C$, so $C=2$.",
+      "The solution is $y=e^{2x}+2$."
+    ]
+  },
+  "spoken_example": "Suppose the rate is two times e to the two x and the starting value is three. Integrating the rate gives e to the two x plus a constant, because differentiating that exponential returns the factor of two. At x equal to zero, the exponential is one, not zero. So the equation for the constant is three equals one plus C. The constant is two. This is a useful warning: the initial value is three, but the integration constant is two. Finally, differentiate to check the rate and substitute zero to check the starting value. The same two checks work no matter which integration technique produced the candidate.",
+  "checks": [
+    {
+      "question": "Why divide by k when integrating e to the k x?",
+      "answer": "Differentiation would multiply by k. The antiderivative must compensate with one over k."
+    },
+    {
+      "question": "Is the integration constant always the initial value?",
+      "answer": "No. Substitute the initial input into the whole antiderivative first, then solve for the constant."
+    },
+    {
+      "question": "What does a definite integral of a rate represent?",
+      "answer": "The net change over the interval, rather than the total value including the initial amount."
+    },
+    {
+      "question": "Why can choosing an exponent as u help?",
+      "answer": "Its derivative may already appear as a factor, converting the integrand into a simple exponential in u."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Evaluate $\\int 2xe^{x^2}\\,dx$.",
+      "answer": "$e^{x^2}+C$.",
+      "steps": [
+        "$u=x^2$, $du=2x\\,dx$.",
+        "Integrate $\\int e^u\\,du=e^u+C$ and restore $x^2$."
+      ],
+      "hint": "Choose the exponent as u.",
+      "skill_id": "u-exp",
+      "estimated_minutes": 5,
+      "id": "D05-P01"
+    },
+    {
+      "prompt": "Solve $y'=4e^{2x}$ with $y(0)=3$.",
+      "answer": "$y=2e^{2x}+1$.",
+      "steps": [
+        "$y=2e^{2x}+C$.",
+        "$3=2e^0+C=2+C$, hence $C=1$.",
+        "Check: $y'=4e^{2x}$ and $y(0)=3$."
+      ],
+      "hint": "Integrate before applying the initial condition.",
+      "skill_id": "initial-value",
+      "estimated_minutes": 5,
+      "id": "D05-P02"
+    }
+  ],
+  "common_error": "For an exponential, e to the zero is one. Do not treat it as zero when finding C.",
+  "repair": {
+    "prompt": "Evaluate $\\int e^{2x}\\,dx$.",
+    "answer": "$\\frac12e^{2x}+C$.",
+    "action": "Differentiate the answer and confirm that its factor of one half cancels the chain-rule two."
+  },
+  "retrieval_from_days": [
+    4,
+    2
+  ],
+  "spaced_checks": [
+    {
+      "question": "What does du replace?",
+      "answer": "The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.",
+      "source_day": 4
+    },
+    {
+      "question": "What is the logarithm chain-rule pattern?",
+      "answer": "The derivative of the inside divided by the inside, wherever the input is valid and nonzero.",
+      "source_day": 2
+    }
+  ],
+  "teachback_prompts": [
+    "Explain the main idea of substitution with exponentials and initial values without looking at a formula.",
+    "Explain why this common error is wrong: For an exponential, e to the zero is one. Do not treat it as zero when finding C.",
+    "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+  ],
+  "prerequisite_day_ids": [
+    "day-01",
+    "day-04"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 2,
+      "task": "From memory, write the rule or first step needed today; consult the lesson only after trying."
+    },
+    {
+      "minutes": 10,
+      "task": "Attempt the assigned practice. A repair replaces these questions when directed; it is not extra work."
+    },
+    {
+      "minutes": 3,
+      "task": "Check the solutions, correct the first wrong step, and record one error-log entry."
+    }
+  ],
+  "gate": {
+    "type": "practice",
+    "independent_required": 2,
+    "required_problem_ids": [],
+    "message": "Mark each item independent, repaired, or not yet. A repaired item is progress but not an independent pass. Use the next review block for unresolved core errors."
+  },
+  "source_ids": [
+    "zill12",
+    "paul-calculus"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 30,
+  "desk_minutes": 15,
+  "commute_plan": [
+    {
+      "start_minute": 0,
+      "end_minute": 12,
+      "task": "The full recording guides the explanation, worked-example review, and reflection. No manual replay is needed."
+    },
+    {
+      "start_minute": 12,
+      "end_minute": 22,
+      "task": "The full recording asks retrieval questions, gives thinking time and feedback, and revisits earlier skills."
+    },
+    {
+      "start_minute": 22,
+      "end_minute": 30,
+      "task": "Follow the spoken teach-back prompts and mentally prepare the first desk step. Skip demanding prompts whenever traffic needs attention."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx",
+  "audio": {
+    "full_session": {
+      "path": "days/Day_05/audio/00_commute_30min.mp3",
+      "duration_seconds": 1800.0,
+      "title": "30-minute guided session",
+      "includes_reflection_pauses": true
+    },
+    "teaching": {
+      "path": "days/Day_05/audio/01_teaching.mp3",
+      "duration_seconds": 202.635,
+      "title": "Short teaching track",
+      "includes_reflection_pauses": false
+    },
+    "recall": {
+      "path": "days/Day_05/audio/02_recall.mp3",
+      "duration_seconds": 209.452,
+      "title": "Short recall track",
+      "includes_reflection_pauses": true
+    },
+    "voice": "eSpeak en-us+m3, synthetic",
+    "spoken_seconds_full": 684.26,
+    "reflection_seconds_full": 1110.73
+  },
+  "folder": "days/Day_05",
+  "assets": {
+    "lesson": "days/Day_05/lesson.md",
+    "practice": "days/Day_05/practice.md",
+    "solutions": "days/Day_05/solutions.md",
+    "repair": "days/Day_05/repair.md",
+    "calendar": "days/Day_05/calendar.ics",
+    "calendar_text": "days/Day_05/calendar.txt",
+    "transcript": "days/Day_05/commute_transcript.txt",
+    "audio_segments": "days/Day_05/audio_segments.json"
+  }
+}

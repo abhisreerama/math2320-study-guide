@@ -1,0 +1,47 @@
+[00:00] Day 1. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
+
+[00:13] Question 1. When the variable is in the exponent, do you use the ordinary power rule?
+
+[00:19] [Intentional thinking pause: 12 seconds]
+
+[00:31] Compare with this answer. No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent.
+
+[00:40] [Short pause]
+
+[00:41] Question 2. What stays unchanged when you differentiate e to a changing exponent?
+
+[00:47] [Intentional thinking pause: 12 seconds]
+
+[00:59] Compare with this answer. The exponential expression itself stays in place. The derivative of the exponent becomes an additional factor.
+
+[01:09] [Short pause]
+
+[01:10] Question 3. Can a positive function have a negative derivative?
+
+[01:15] [Intentional thinking pause: 12 seconds]
+
+[01:27] Compare with this answer. Yes. Its value is positive while it is decreasing. A positive decaying exponential is an example.
+
+[01:36] [Short pause]
+
+[01:37] Question 4. What rate law does C times e to the k x naturally satisfy?
+
+[01:43] [Intentional thinking pause: 12 seconds]
+
+[01:55] Compare with this answer. Its derivative is k times itself. The constant C sets the starting scale; k controls the proportional rate.
+
+[02:05] [Short pause]
+
+[02:06] Question 5. What did your diagnostic already establish?
+
+[02:11] [Intentional thinking pause: 12 seconds]
+
+[02:23] Compare with this answer. You correctly factored the quadratic, simplified the logarithm, differentiated a power, integrated a polynomial, and applied an initial condition. Those are maintained rather than retaught from scratch.
+
+[02:38] [Short pause]
+
+[02:39] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+
+[02:46] [Intentional thinking pause: 20 seconds]
+
+[03:06] Final reminder. Do not lower an exponential exponent by one. That is the power rule, not the exponential rule. Listening alone is not completion; the written work tests whether the idea is usable.

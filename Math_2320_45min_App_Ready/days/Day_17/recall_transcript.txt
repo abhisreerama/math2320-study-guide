@@ -1,0 +1,55 @@
+[00:00] Day 17. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
+
+[00:13] Question 1. Which point supplies the slope for a forward Euler step?
+
+[00:18] [Intentional thinking pause: 12 seconds]
+
+[00:30] Compare with this answer. The current point, using both the current x and the current approximate y.
+
+[00:37] [Short pause]
+
+[00:38] Question 2. What quantity is added to the current y?
+
+[00:43] [Intentional thinking pause: 12 seconds]
+
+[00:55] Compare with this answer. The step size multiplied by the current slope.
+
+[01:00] [Short pause]
+
+[01:01] Question 3. How is Euler different from Picard iteration?
+
+[01:05] [Intentional thinking pause: 12 seconds]
+
+[01:17] Compare with this answer. Euler advances approximate point values; Picard constructs successive approximate functions through an integral equation.
+
+[01:28] [Short pause]
+
+[01:29] Question 4. Why compare two step sizes?
+
+[01:33] [Intentional thinking pause: 12 seconds]
+
+[01:45] Compare with this answer. To see whether the result is sensitive to the discretization and whether refinement is improving the estimate in the situation being studied.
+
+[01:55] [Short pause]
+
+[01:56] Question 5. Why does the starting value stay correct in each iterate?
+
+[02:02] [Intentional thinking pause: 12 seconds]
+
+[02:14] Compare with this answer. At the initial input, the definite integral has identical limits and is zero.
+
+[02:21] [Short pause]
+
+[02:22] Question 6. Must the right side also be divided during normalization?
+
+[02:28] [Intentional thinking pause: 12 seconds]
+
+[02:40] Compare with this answer. Yes. Every term is divided by the leading coefficient.
+
+[02:46] [Short pause]
+
+[02:47] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+
+[02:54] [Intentional thinking pause: 20 seconds]
+
+[03:14] Final reminder. Do not reuse the original slope or original y after advancing to a new point. Listening alone is not completion; the written work tests whether the idea is usable.

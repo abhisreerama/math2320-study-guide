@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 22.113,
+      "text": "Day 7. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 22.113,
+      "duration_seconds": 20.34,
+      "text": "Today measures usable skills rather than how familiar the explanations sound. The three priorities are the same ones revealed by your diagnostic: exponential derivatives, substitution, and solution verification. Basic power integration is included as a maintenance check because it was already a strength."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 42.452,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 43.452,
+      "duration_seconds": 26.195,
+      "text": "For an exponential derivative, ask what the exponent is and how fast it changes. For a substitution integral, identify the inside and look for its derivative in the rest of the integrand. For verification, calculate the derivative and the equation's right side separately, then apply the initial value. These are short procedures you should be able to explain without reading a formula sheet."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 69.647,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 70.647,
+      "duration_seconds": 23.432,
+      "text": "The written checkpoint is limited to twelve minutes. Stop at the limit and mark unanswered items honestly; the remaining three minutes are for checking and selecting a repair. The objective is to locate the first incorrect step, not to copy an entire answer key. An error about a coefficient calls for a different repair from an error about which method applies."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 94.079,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 95.079,
+      "duration_seconds": 20.368,
+      "text": "The progress gate is three out of four correct without help, including both the exponential derivative and the substitution integral. This is a planning rule for this packet, not a prediction of your course grade. A correct answer reached only after looking at a solution is a repaired answer, not an independent pass."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 115.447,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 116.447,
+      "duration_seconds": 19.861,
+      "text": "If the gate is not met, use tomorrow's desk block to redo the two missed foundation types before attempting integration by parts. The December twenty-fifth consolidation day and later optional preview slots can absorb the displaced lesson. Never make up the difference by doubling the next day's time."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 136.308,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 137.308,
+      "duration_seconds": 39.119,
+      "text": "Worked example. Imagine that you recognize the derivative in the numerator but write a reciprocal as the antiderivative. The recognition was partly right, but the basic integral was wrong. After substituting u, you are integrating one over u, which gives a logarithm, not another reciprocal. A different student writes the right logarithm but misses a factor of one half. That student needs a differential-matching repair, not a new explanation of what a logarithm is. Name the first wrong step precisely. That is how a short review session becomes useful instead of repetitive."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 176.427,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 181.264,
+      "duration_seconds": 64.181,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 245.445,
+      "duration_seconds": 52.919,
+      "text": "Compare your explanation with this second pass. For an exponential derivative, ask what the exponent is and how fast it changes. For a substitution integral, identify the inside and look for its derivative in the rest of the integrand. For verification, calculate the derivative and the equation's right side separately, then apply the initial value. These are short procedures you should be able to explain without reading a formula sheet. The written checkpoint is limited to twelve minutes. Stop at the limit and mark unanswered items honestly; the remaining three minutes are for checking and selecting a repair. The objective is to locate the first incorrect step, not to copy an entire answer key. An error about a coefficient calls for a different repair from an error about which method applies."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 298.364,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 302.439,
+      "duration_seconds": 64.181,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 366.62,
+      "duration_seconds": 44.201,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Imagine that you recognize the derivative in the numerator but write a reciprocal as the antiderivative. The recognition was partly right, but the basic integral was wrong. After substituting u, you are integrating one over u, which gives a logarithm, not another reciprocal. A different student writes the right logarithm but misses a factor of one half. That student needs a differential-matching repair, not a new explanation of what a logarithm is. Name the first wrong step precisely. That is how a short review session becomes useful instead of repetitive."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 410.821,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 413.446,
+      "duration_seconds": 64.181,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 477.627,
+      "duration_seconds": 9.781,
+      "text": "The error to avoid is this. Do not count a copied solution as an independent correct answer. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 487.408,
+      "duration_seconds": 64.181,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 551.589,
+      "duration_seconds": 4.752,
+      "text": "One more check. What counts as an independent checkpoint pass?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 556.341,
+      "duration_seconds": 64.181,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 620.521,
+      "duration_seconds": 5.478,
+      "text": "A correct result and a defensible method without consulting the worked solution."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 626.0,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 633.233,
+      "duration_seconds": 64.181,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 697.414,
+      "duration_seconds": 22.586,
+      "text": "If the gate is not met, use tomorrow's desk block to redo the two missed foundation types before attempting integration by parts. The December twenty-fifth consolidation day and later optional preview slots can absorb the displaced lesson. Never make up the difference by doubling the next day's time. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 4.877,
+      "text": "Question 1. What counts as an independent checkpoint pass?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 735.078,
+      "duration_seconds": 36.243,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 771.32,
+      "duration_seconds": 5.478,
+      "text": "A correct result and a defensible method without consulting the worked solution."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 776.799,
+      "duration_seconds": 3.987,
+      "text": "Question 2. Why identify the first wrong step?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 780.785,
+      "duration_seconds": 36.243,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 817.028,
+      "duration_seconds": 6.873,
+      "text": "It distinguishes a rule-choice error from algebra or arithmetic, so the repair targets the actual gap."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 823.901,
+      "duration_seconds": 4.853,
+      "text": "Question 3. What is the minimum foundation gate for this packet?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 828.754,
+      "duration_seconds": 36.243,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 864.997,
+      "duration_seconds": 7.589,
+      "text": "Three of four checkpoint questions correct, including the exponential derivative and the substitution integral."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 872.585,
+      "duration_seconds": 4.217,
+      "text": "Question 4. What should happen if the gate is missed?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 876.802,
+      "duration_seconds": 36.243,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 913.045,
+      "duration_seconds": 7.611,
+      "text": "Use a repair block within the same time budget. Do not race into advanced material or double the next session."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 920.656,
+      "duration_seconds": 6.437,
+      "text": "Question 5. Does a coefficient involving x automatically make an equation nonlinear?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 927.094,
+      "duration_seconds": 36.243,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 963.336,
+      "duration_seconds": 7.004,
+      "text": "No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 970.34,
+      "duration_seconds": 3.268,
+      "text": "Question 6. What does du replace?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 973.608,
+      "duration_seconds": 36.243,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1009.85,
+      "duration_seconds": 8.489,
+      "text": "The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.34,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.441,
+      "duration_seconds": 4.751,
+      "text": "Recall 1. What counts as an independent checkpoint pass?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1029.193,
+      "duration_seconds": 36.243,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1065.435,
+      "duration_seconds": 3.819,
+      "text": "Recall 2. Why identify the first wrong step?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1069.254,
+      "duration_seconds": 36.243,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1105.496,
+      "duration_seconds": 4.694,
+      "text": "Recall 3. What is the minimum foundation gate for this packet?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1110.191,
+      "duration_seconds": 36.243,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1146.433,
+      "duration_seconds": 4.049,
+      "text": "Recall 4. What should happen if the gate is missed?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1150.482,
+      "duration_seconds": 36.243,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1186.725,
+      "duration_seconds": 6.278,
+      "text": "Recall 5. Does a coefficient involving x automatically make an equation nonlinear?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1193.002,
+      "duration_seconds": 36.243,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1229.245,
+      "duration_seconds": 3.109,
+      "text": "Recall 6. What does du replace?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1232.354,
+      "duration_seconds": 36.243,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1268.596,
+      "duration_seconds": 44.362,
+      "text": "Review summary. A correct result and a defensible method without consulting the worked solution. It distinguishes a rule-choice error from algebra or arithmetic, so the repair targets the actual gap. Three of four checkpoint questions correct, including the exponential derivative and the substitution integral. Use a repair block within the same time budget. Do not race into advanced material or double the next session. No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 8.151,
+      "text": "Explain the main idea of checkpoint 1: chain rule, substitution, verification without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1341.62,
+      "duration_seconds": 61.488,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1403.108,
+      "duration_seconds": 22.343,
+      "text": "Compare with this reminder. Today measures usable skills rather than how familiar the explanations sound. The three priorities are the same ones revealed by your diagnostic: exponential derivatives, substitution, and solution verification. Basic power integration is included as a maintenance check because it was already a strength."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1425.451,
+      "duration_seconds": 7.045,
+      "text": "Explain why this common error is wrong: Do not count a copied solution as an independent correct answer."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1432.496,
+      "duration_seconds": 61.488,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1493.984,
+      "duration_seconds": 13.363,
+      "text": "Compare with this reminder. Do not count a copied solution as an independent correct answer. It distinguishes a rule-choice error from algebra or arithmetic, so the repair targets the actual gap."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1507.346,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1513.438,
+      "duration_seconds": 61.488,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1574.926,
+      "duration_seconds": 21.883,
+      "text": "Compare with this reminder. If the gate is not met, use tomorrow's desk block to redo the two missed foundation types before attempting integration by parts. The December twenty-fifth consolidation day and later optional preview slots can absorb the displaced lesson. Never make up the difference by doubling the next day's time."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1596.81,
+      "duration_seconds": 42.95,
+      "text": "Review the central example one last time, concentrating on the sequence. Imagine that you recognize the derivative in the numerator but write a reciprocal as the antiderivative. The recognition was partly right, but the basic integral was wrong. After substituting u, you are integrating one over u, which gives a logarithm, not another reciprocal. A different student writes the right logarithm but misses a factor of one half. That student needs a differential-matching repair, not a new explanation of what a logarithm is. Name the first wrong step precisely. That is how a short review session becomes useful instead of repetitive."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1639.76,
+      "duration_seconds": 6.575,
+      "text": "Plan your first desk step. Attempt the checkpoint for twelve minutes and check for three."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1646.334,
+      "duration_seconds": 61.488,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1707.823,
+      "duration_seconds": 3.54,
+      "text": "Final spaced review. What does du replace?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1711.363,
+      "duration_seconds": 61.488,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1772.851,
+      "duration_seconds": 8.489,
+      "text": "The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1781.34,
+      "duration_seconds": 18.66,
+      "text": "Session close. Complete four short checks independently and select the next repair target. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

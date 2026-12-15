@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 22.337,
+      "text": "Day 17. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 22.337,
+      "duration_seconds": 19.036,
+      "text": "Euler's method advances from one point to the next using the slope given by the differential equation. The change in the dependent variable is approximately slope times step size. Add that change to the current value, and advance the independent variable by the same step size."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 41.373,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 42.373,
+      "duration_seconds": 19.871,
+      "text": "The slope must be evaluated at the current point, including the current approximate y value. Reusing the original y at every step would create a different and usually incorrect calculation. A small table with the step number, x, y, and slope keeps the update order clear."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 62.244,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 63.244,
+      "duration_seconds": 26.507,
+      "text": "The method uses a tangent-line approximation over each step. A curved solution does not exactly follow that straight line, so error is introduced. Under ordinary smoothness and stability conditions, reducing the step size improves accuracy, but a smaller step is not an unconditional cure for every problem. Stiff or unstable numerical situations require more care than this preview covers."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 89.751,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 90.751,
+      "duration_seconds": 24.734,
+      "text": "For y prime equal to y, starting at one, a step size of one tenth first gives one point one. The next slope is then one point one, not one. The next approximate value is one point two one. The exact value at two tenths is e to the one fifth, slightly larger. This comparison separates the exact solution from a numerical estimate."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 115.485,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 116.485,
+      "duration_seconds": 23.164,
+      "text": "More advanced methods improve how the slope is sampled. Improved Euler methods combine slope information, and Runge-Kutta methods use several evaluations per step. You are not being asked to memorize those formulas today. The head start is understanding the repeated update and checking whether changes in step size materially change the answer."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 139.649,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 140.649,
+      "duration_seconds": 41.893,
+      "text": "Worked example. Imagine moving along a curve by short straight-line steps. At the starting point, read the slope from the differential equation, multiply by the step size, and add to the current height. Then recompute the slope at the new point. In the example with rate equal to the current amount, the amount grows after the first step, so the next slope grows too. Holding the original slope fixed would miss that change. The resulting numbers are approximations, even though the arithmetic in each update may be exact. A written table makes the difference between an exact formula and an estimated value visible."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 182.541,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 187.378,
+      "duration_seconds": 62.539,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 249.917,
+      "duration_seconds": 49.709,
+      "text": "Compare your explanation with this second pass. The slope must be evaluated at the current point, including the current approximate y value. Reusing the original y at every step would create a different and usually incorrect calculation. A small table with the step number, x, y, and slope keeps the update order clear. The method uses a tangent-line approximation over each step. A curved solution does not exactly follow that straight line, so error is introduced. Under ordinary smoothness and stability conditions, reducing the step size improves accuracy, but a smaller step is not an unconditional cure for every problem. Stiff or unstable numerical situations require more care than this preview covers."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 299.626,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 303.701,
+      "duration_seconds": 62.539,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 366.24,
+      "duration_seconds": 46.962,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Imagine moving along a curve by short straight-line steps. At the starting point, read the slope from the differential equation, multiply by the step size, and add to the current height. Then recompute the slope at the new point. In the example with rate equal to the current amount, the amount grows after the first step, so the next slope grows too. Holding the original slope fixed would miss that change. The resulting numbers are approximations, even though the arithmetic in each update may be exact. A written table makes the difference between an exact formula and an estimated value visible."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 413.202,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 415.828,
+      "duration_seconds": 62.539,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 478.367,
+      "duration_seconds": 10.551,
+      "text": "The error to avoid is this. Do not reuse the original slope or original y after advancing to a new point. Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 488.918,
+      "duration_seconds": 62.539,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 551.457,
+      "duration_seconds": 5.176,
+      "text": "One more check. Which point supplies the slope for a forward Euler step?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 556.633,
+      "duration_seconds": 62.539,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 619.172,
+      "duration_seconds": 5.15,
+      "text": "The current point, using both the current x and the current approximate y."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 624.322,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 631.555,
+      "duration_seconds": 62.539,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 694.094,
+      "duration_seconds": 25.906,
+      "text": "More advanced methods improve how the slope is sampled. Improved Euler methods combine slope information, and Runge-Kutta methods use several evaluations per step. You are not being asked to memorize those formulas today. The head start is understanding the repeated update and checking whether changes in step size materially change the answer. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 5.302,
+      "text": "Question 1. Which point supplies the slope for a forward Euler step?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 735.503,
+      "duration_seconds": 37.241,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 772.744,
+      "duration_seconds": 5.15,
+      "text": "The current point, using both the current x and the current approximate y."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 777.894,
+      "duration_seconds": 4.433,
+      "text": "Question 2. What quantity is added to the current y?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 782.326,
+      "duration_seconds": 37.241,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 819.567,
+      "duration_seconds": 3.395,
+      "text": "The step size multiplied by the current slope."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 822.962,
+      "duration_seconds": 4.522,
+      "text": "Question 3. How is Euler different from Picard iteration?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 827.484,
+      "duration_seconds": 37.241,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 864.726,
+      "duration_seconds": 8.732,
+      "text": "Euler advances approximate point values; Picard constructs successive approximate functions through an integral equation."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 873.458,
+      "duration_seconds": 3.836,
+      "text": "Question 4. Why compare two step sizes?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 877.294,
+      "duration_seconds": 37.241,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 914.535,
+      "duration_seconds": 8.81,
+      "text": "To see whether the result is sensitive to the discretization and whether refinement is improving the estimate in the situation being studied."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 923.345,
+      "duration_seconds": 5.283,
+      "text": "Question 5. Why does the starting value stay correct in each iterate?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 928.628,
+      "duration_seconds": 37.241,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 965.869,
+      "duration_seconds": 5.471,
+      "text": "At the initial input, the definite integral has identical limits and is zero."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 971.341,
+      "duration_seconds": 5.512,
+      "text": "Question 6. Must the right side also be divided during normalization?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 976.853,
+      "duration_seconds": 37.241,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1014.094,
+      "duration_seconds": 4.254,
+      "text": "Yes. Every term is divided by the leading coefficient."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.348,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.45,
+      "duration_seconds": 5.166,
+      "text": "Recall 1. Which point supplies the slope for a forward Euler step?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1029.616,
+      "duration_seconds": 37.241,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1066.857,
+      "duration_seconds": 4.273,
+      "text": "Recall 2. What quantity is added to the current y?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1071.131,
+      "duration_seconds": 37.241,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1108.372,
+      "duration_seconds": 4.363,
+      "text": "Recall 3. How is Euler different from Picard iteration?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1112.735,
+      "duration_seconds": 37.241,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1149.976,
+      "duration_seconds": 3.677,
+      "text": "Recall 4. Why compare two step sizes?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1153.653,
+      "duration_seconds": 37.241,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1190.894,
+      "duration_seconds": 5.124,
+      "text": "Recall 5. Why does the starting value stay correct in each iterate?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1196.018,
+      "duration_seconds": 37.241,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1233.259,
+      "duration_seconds": 5.353,
+      "text": "Recall 6. Must the right side also be divided during normalization?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1238.613,
+      "duration_seconds": 37.241,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1275.854,
+      "duration_seconds": 37.105,
+      "text": "Review summary. The current point, using both the current x and the current approximate y. The step size multiplied by the current slope. Euler advances approximate point values; Picard constructs successive approximate functions through an integral equation. To see whether the result is sensitive to the discretization and whether refinement is improving the estimate in the situation being studied. At the initial input, the definite integral has identical limits and is zero. Yes. Every term is divided by the leading coefficient."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 6.434,
+      "text": "Explain the main idea of euler steps and numerical approximation without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1339.904,
+      "duration_seconds": 61.271,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1401.175,
+      "duration_seconds": 21.049,
+      "text": "Compare with this reminder. Euler's method advances from one point to the next using the slope given by the differential equation. The change in the dependent variable is approximately slope times step size. Add that change to the current value, and advance the independent variable by the same step size."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1422.224,
+      "duration_seconds": 7.826,
+      "text": "Explain why this common error is wrong: Do not reuse the original slope or original y after advancing to a new point."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1430.05,
+      "duration_seconds": 61.271,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1491.32,
+      "duration_seconds": 10.666,
+      "text": "Compare with this reminder. Do not reuse the original slope or original y after advancing to a new point. The step size multiplied by the current slope."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1501.986,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1508.078,
+      "duration_seconds": 61.271,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1569.349,
+      "duration_seconds": 25.18,
+      "text": "Compare with this reminder. More advanced methods improve how the slope is sampled. Improved Euler methods combine slope information, and Runge-Kutta methods use several evaluations per step. You are not being asked to memorize those formulas today. The head start is understanding the repeated update and checking whether changes in step size materially change the answer."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1594.529,
+      "duration_seconds": 45.705,
+      "text": "Review the central example one last time, concentrating on the sequence. Imagine moving along a curve by short straight-line steps. At the starting point, read the slope from the differential equation, multiply by the step size, and add to the current height. Then recompute the slope at the new point. In the example with rate equal to the current amount, the amount grows after the first step, so the next slope grows too. Holding the original slope fixed would miss that change. The resulting numbers are approximations, even though the arithmetic in each update may be exact. A written table makes the difference between an exact formula and an estimated value visible."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1640.234,
+      "duration_seconds": 9.111,
+      "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1649.345,
+      "duration_seconds": 61.271,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1710.616,
+      "duration_seconds": 5.785,
+      "text": "Final spaced review. Must the right side also be divided during normalization?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1716.401,
+      "duration_seconds": 61.271,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1777.672,
+      "duration_seconds": 4.254,
+      "text": "Yes. Every term is divided by the leading coefficient."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1781.926,
+      "duration_seconds": 18.074,
+      "text": "Session close. Compute two Euler steps and explain why a step-size check matters. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

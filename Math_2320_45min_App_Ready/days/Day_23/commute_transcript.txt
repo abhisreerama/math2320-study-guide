@@ -1,0 +1,157 @@
+[00:00] Day 23. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
+
+[00:22] A power series represents a function through powers of the distance from a chosen center. A Taylor series chooses its coefficients from the derivatives of the function at that center, divided by factorials. At center zero it is often called a Maclaurin series. A finite truncation is a polynomial approximation, not automatically an exact equality.
+
+[00:45] [Short pause]
+
+[00:46] A factorial multiplies the positive integers up to its argument, with zero factorial defined as one. The factorial denominator compensates for the repeated differentiation of a power. That is why a coefficient is not simply the corresponding derivative value. For the exponential, every derivative equals the exponential, so the derivatives at zero are all one and the factorial pattern is especially transparent.
+
+[01:15] [Short pause]
+
+[01:16] For e to the x, the opening terms are one, x, x squared over two, and x cubed over six. Replacing x by two x introduces powers of two into each nonconstant term. Keep the entire substituted expression raised to the relevant power before simplifying; otherwise it is easy to lose a coefficient.
+
+[01:37] [Short pause]
+
+[01:38] A power series can converge only on part of the real line, depending on the function. The exponential series converges for every real input, but the geometric series represents one divided by one minus x only when the absolute value of x is less than one. Formal algebra with an infinite sum must be paired with a convergence domain when claiming a function identity.
+
+[02:03] [Short pause]
+
+[02:04] This lesson prepares the series-solution method: instead of guessing one familiar function, write an unknown coefficient series and let the differential equation determine the coefficients. Tomorrow you will see that process on a short example.
+
+[02:20] [Short pause]
+
+[02:21] Worked example. Take the first four terms of the exponential series and substitute two x for the input. The square term contains the whole quantity two x squared, so it becomes four x squared divided by two. The cubic term contains eight x cubed divided by six. Simplifying gives coefficients two for the square term and four thirds for the cubic term. The polynomial approximates e to the two x near zero, while the infinite series equals the exponential for every real x. Those are different claims. Keep the approximation sign for a truncated numerical estimate.
+
+[03:01] Explain the purpose of the method, without reproducing the calculation.
+
+[03:06] [Intentional thinking pause: 63 seconds]
+
+[04:09] Compare your explanation with this second pass. A factorial multiplies the positive integers up to its argument, with zero factorial defined as one. The factorial denominator compensates for the repeated differentiation of a power. That is why a coefficient is not simply the corresponding derivative value. For the exponential, every derivative equals the exponential, so the derivatives at zero are all one and the factorial pattern is especially transparent. For e to the x, the opening terms are one, x, x squared over two, and x cubed over six. Replacing x by two x introduces powers of two into each nonconstant term. Keep the entire substituted expression raised to the relevant power before simplifying; otherwise it is easy to lose a coefficient.
+
+[05:02] Name the feature that tells you which rule or method applies.
+
+[05:06] [Intentional thinking pause: 63 seconds]
+
+[06:09] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Take the first four terms of the exponential series and substitute two x for the input. The square term contains the whole quantity two x squared, so it becomes four x squared divided by two. The cubic term contains eight x cubed divided by six. Simplifying gives coefficients two for the square term and four thirds for the cubic term. The polynomial approximates e to the two x near zero, while the infinite series equals the exponential for every real x. Those are different claims. Keep the approximation sign for a truncated numerical estimate.
+
+[06:54] Describe how you would check the result.
+
+[06:57] [Intentional thinking pause: 63 seconds]
+
+[08:00] The error to avoid is this. A Taylor coefficient is the derivative value divided by n factorial, not the derivative value alone. Explain why that mistake changes the reasoning.
+
+[08:12] [Intentional thinking pause: 63 seconds]
+
+[09:15] One more check. Why are factorials in Taylor coefficients?
+
+[09:20] [Intentional thinking pause: 63 seconds]
+
+[10:23] Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them.
+
+[10:30] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+
+[10:38] [Intentional thinking pause: 63 seconds]
+
+[11:41] This lesson prepares the series-solution method: instead of guessing one familiar function, write an unknown coefficient series and let the differential equation determine the coefficients. Tomorrow you will see that process on a short example. We are moving to guided retrieval now.
+
+[12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
+
+[12:10] Question 1. Why are factorials in Taylor coefficients?
+
+[12:14] [Intentional thinking pause: 37 seconds]
+
+[12:51] Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them.
+
+[12:59] Question 2. Is a finite Taylor polynomial generally equal to the original function?
+
+[13:05] [Intentional thinking pause: 37 seconds]
+
+[13:42] No. It is a truncation used as an approximation, unless the function itself is that polynomial.
+
+[13:49] Question 3. When replacing x by two x, what must be raised to each power?
+
+[13:55] [Intentional thinking pause: 37 seconds]
+
+[14:33] The entire expression two x, not only x.
+
+[14:36] Question 4. Does every power series converge for all inputs?
+
+[14:41] [Intentional thinking pause: 37 seconds]
+
+[15:18] No. The convergence interval must be considered. The geometric series is a familiar restricted example.
+
+[15:26] Question 5. Where do the arbitrary constants belong?
+
+[15:30] [Intentional thinking pause: 37 seconds]
+
+[16:08] In the homogeneous part of the general solution.
+
+[16:11] Question 6. What does the real part of a complex root control?
+
+[16:16] [Intentional thinking pause: 37 seconds]
+
+[16:53] The exponential envelope: growth, decay, or neither.
+
+[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+
+[17:04] Recall 1. Why are factorials in Taylor coefficients?
+
+[17:08] [Intentional thinking pause: 37 seconds]
+
+[17:45] Recall 2. Is a finite Taylor polynomial generally equal to the original function?
+
+[17:51] [Intentional thinking pause: 37 seconds]
+
+[18:29] Recall 3. When replacing x by two x, what must be raised to each power?
+
+[18:34] [Intentional thinking pause: 37 seconds]
+
+[19:12] Recall 4. Does every power series converge for all inputs?
+
+[19:17] [Intentional thinking pause: 37 seconds]
+
+[19:54] Recall 5. Where do the arbitrary constants belong?
+
+[19:58] [Intentional thinking pause: 37 seconds]
+
+[20:36] Recall 6. What does the real part of a complex root control?
+
+[20:41] [Intentional thinking pause: 37 seconds]
+
+[21:18] Review summary. Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them. No. It is a truncation used as an approximation, unless the function itself is that polynomial. The entire expression two x, not only x. No. The convergence interval must be considered. The geometric series is a familiar restricted example. In the homogeneous part of the general solution. The exponential envelope: growth, decay, or neither.
+
+[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+
+[22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
+
+[22:13] Explain the main idea of taylor series and factorials without looking at a formula.
+
+[22:19] [Intentional thinking pause: 61 seconds]
+
+[23:19] Compare with this reminder. A power series represents a function through powers of the distance from a chosen center. A Taylor series chooses its coefficients from the derivatives of the function at that center, divided by factorials. At center zero it is often called a Maclaurin series. A finite truncation is a polynomial approximation, not automatically an exact equality.
+
+[23:45] Explain why this common error is wrong: A Taylor coefficient is the derivative value divided by n factorial, not the derivative value alone.
+
+[23:55] [Intentional thinking pause: 61 seconds]
+
+[24:55] Compare with this reminder. A Taylor coefficient is the derivative value divided by n factorial, not the derivative value alone. No. It is a truncation used as an approximation, unless the function itself is that polynomial.
+
+[25:12] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+
+[25:18] [Intentional thinking pause: 61 seconds]
+
+[26:18] Compare with this reminder. This lesson prepares the series-solution method: instead of guessing one familiar function, write an unknown coefficient series and let the differential equation determine the coefficients. Tomorrow you will see that process on a short example.
+
+[26:36] Review the central example one last time, concentrating on the sequence. Take the first four terms of the exponential series and substitute two x for the input. The square term contains the whole quantity two x squared, so it becomes four x squared divided by two. The cubic term contains eight x cubed divided by six. Simplifying gives coefficients two for the square term and four thirds for the cubic term. The polynomial approximates e to the two x near zero, while the infinite series equals the exponential for every real x. Those are different claims. Keep the approximation sign for a truncated numerical estimate.
+
+[27:20] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+
+[27:29] [Intentional thinking pause: 61 seconds]
+
+[28:30] Final spaced review. What does the real part of a complex root control?
+
+[28:36] [Intentional thinking pause: 61 seconds]
+
+[29:36] The exponential envelope: growth, decay, or neither.
+
+[29:41] Session close. Build a short Taylor polynomial and keep coefficients distinct from derivatives. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

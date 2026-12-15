@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-04-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261217T073000
+DTEND;TZID=America/Chicago:20261217T080000
+SUMMARY:MATH 2320 | Day 04 | Commute: Substitution and logarithmic integra
+ ls
+DESCRIPTION:DAY 04 | 2026-12-17 | COMMUTE 30 MINUTES\nSubstitution and log
+ arithmic integrals\nGOAL: Recognize the derivative-over-function pattern 
+ and carry out a substitution.\n\nQueue while parked: days/Day_04/audio/00
+ _commute_30min.mp3\nFull session includes intentional thinking pauses and
+  automatic review. Short versions are in the same audio folder.\n\n0-12 m
+ in: teaching and worked-example review.\n12-22 min: guided retrieval and 
+ spaced review.\n22-30 min: teach-back and desk preparation.\n\nRECALL:\nW
+ hat relationship makes a logarithmic substitution promising?\nWhat does d
+ u replace?\nCan a missing constant factor be repaired?\nHow do you check 
+ an indefinite integral?\n\nNo reading\, writing\, device interaction\, or
+  demanding calculation while driving.\nTranscript: days/Day_04/commute_tr
+ anscript.txt\nLesson: days/Day_04/lesson.md\nLocal viewer: START_HERE.htm
+ l#day-04\nOptional reference: https://tutorial.math.lamar.edu/Classes/Cal
+ cI/CalcI.aspx\nTimes are editable placeholders in America/Chicago. Relati
+ ve paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-04
+X-STUDY-LOCAL-PATH:days/Day_04
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-04-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261217T080000
+DTEND;TZID=America/Chicago:20261217T081500
+SUMMARY:MATH 2320 | Day 04 | Desk: Substitution and logarithmic integrals
+DESCRIPTION:DAY 04 | 2026-12-17 | DESK 15 MINUTES\nSubstitution and logari
+ thmic integrals\nGOAL: Recognize the derivative-over-function pattern and
+  carry out a substitution.\n\n2 min: From memory\, write the rule or firs
+ t step needed today\; consult the lesson only after trying.\n10 min: Atte
+ mpt the assigned practice. A repair replaces these questions when directe
+ d\; it is not extra work.\n3 min: Check the solutions\, correct the first
+  wrong step\, and record one error-log entry.\n\nPRACTICE:\nD04-P01: Eval
+ uate integral  2x/(x^2+9) dx.\nD04-P02: Evaluate integral  x/(x^2+4) dx.\
+ n\nWatch for: If du requires 2x dx but the integral has x dx\, the missin
+ g factor must be compensated.\nGate: Mark each item independent\, repaire
+ d\, or not yet. A repaired item is progress but not an independent pass. 
+ Use the next review block for unresolved core errors.\nRepair: Name the d
+ enominator and its derivative before integrating.\n\nQuestions: days/Day_
+ 04/practice.md\nAnswers: days/Day_04/solutions.md\nLocal viewer: START_HE
+ RE.html#day-04\nOptional reference: https://tutorial.math.lamar.edu/Class
+ es/CalcI/CalcI.aspx\nRepair replaces the default assignment\; it is not e
+ xtra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Foundation
+X-STUDY-DAY-ID:day-04
+X-STUDY-LOCAL-PATH:days/Day_04
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MATH 2320 Study Guide">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B3F72"/>
+      <stop offset="100%" stop-color="#295EA4"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="44" y="44" width="424" height="424" rx="80" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="4"/>
+  <path d="M132 346 C188 338, 224 274, 256 208 C288 142, 326 116, 384 112" fill="none" stroke="#8CC4FF" stroke-width="14" stroke-linecap="round" opacity="0.45"/>
+  <text x="256" y="286" text-anchor="middle" fill="#FFFDF9" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="188" font-weight="600">eˣ</text>
+  <text x="256" y="388" text-anchor="middle" fill="#D7E7FA" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="600" letter-spacing="6">2320</text>
+</svg>

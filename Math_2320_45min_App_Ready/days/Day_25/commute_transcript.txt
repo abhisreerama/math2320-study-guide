@@ -1,0 +1,157 @@
+[00:00] Day 25. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
+
+[00:22] A Laplace transform converts a function of time into a function of a new variable, usually called s. It is defined by integrating the time function multiplied by an exponential weighting factor over nonnegative time. The infinite upper limit makes this an improper integral, which must be interpreted as a limit.
+
+[00:42] [Short pause]
+
+[00:43] For a decaying exponential, integrate to a finite upper limit first, then take that limit to infinity. Whether the exponential decays after weighting depends on s. The transform of e to the a t is one over s minus a when s is greater than a. The denominator and the convergence restriction both come from the weighted integral.
+
+[01:04] [Short pause]
+
+[01:05] Three basic transform pairs are enough for this preview: the constant one becomes one over s; time t becomes one over s squared; and e to the a t becomes one over s minus a. The transform is linear, so constants and sums can be handled term by term when the transforms exist on a common domain.
+
+[01:26] [Short pause]
+
+[01:27] The power of the method appears when transforming derivatives. A first derivative becomes s times the transform of the original function minus its initial value. Thus a differential equation becomes an algebraic equation in the transformed unknown. The initial condition is built into the algebra rather than applied only at the very end.
+
+[01:48] [Short pause]
+
+[01:49] Do not treat s as time or assume the transform is simply the original function with its variable renamed. It is a different function created by an integral. Today learn the dictionary and the initial-value term; tomorrow will use them in a complete short example.
+
+[02:07] [Short pause]
+
+[02:08] Worked example. The exponential weighting is e to the negative s t. Multiplying it by e to the two t combines the exponents into negative quantity s minus two, times t. That weighted exponential decays only when s is greater than two. Integrating the decay over all nonnegative time yields one over s minus two. This explains both the transform formula and its domain. A table gives the same result quickly, but the integral tells you why the denominator has a minus sign and why a convergence condition is part of the statement.
+
+[02:44] Explain the purpose of the method, without reproducing the calculation.
+
+[02:48] [Intentional thinking pause: 68 seconds]
+
+[03:57] Compare your explanation with this second pass. For a decaying exponential, integrate to a finite upper limit first, then take that limit to infinity. Whether the exponential decays after weighting depends on s. The transform of e to the a t is one over s minus a when s is greater than a. The denominator and the convergence restriction both come from the weighted integral. Three basic transform pairs are enough for this preview: the constant one becomes one over s; time t becomes one over s squared; and e to the a t becomes one over s minus a. The transform is linear, so constants and sums can be handled term by term when the transforms exist on a common domain.
+
+[04:42] Name the feature that tells you which rule or method applies.
+
+[04:46] [Intentional thinking pause: 68 seconds]
+
+[05:54] Review the worked example again, following the order of the steps rather than doing mental arithmetic. The exponential weighting is e to the negative s t. Multiplying it by e to the two t combines the exponents into negative quantity s minus two, times t. That weighted exponential decays only when s is greater than two. Integrating the decay over all nonnegative time yields one over s minus two. This explains both the transform formula and its domain. A table gives the same result quickly, but the integral tells you why the denominator has a minus sign and why a convergence condition is part of the statement.
+
+[06:35] Describe how you would check the result.
+
+[06:37] [Intentional thinking pause: 68 seconds]
+
+[07:45] The error to avoid is this. The transform of y prime is sY minus the initial value, not simply sY. Explain why that mistake changes the reasoning.
+
+[07:56] [Intentional thinking pause: 68 seconds]
+
+[09:04] One more check. What makes the Laplace definition an improper integral?
+
+[09:09] [Intentional thinking pause: 68 seconds]
+
+[10:17] Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.
+
+[10:24] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+
+[10:31] [Intentional thinking pause: 68 seconds]
+
+[11:39] Do not treat s as time or assume the transform is simply the original function with its variable renamed. It is a different function created by an integral. Today learn the dictionary and the initial-value term; tomorrow will use them in a complete short example. We are moving to guided retrieval now.
+
+[12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
+
+[12:10] Question 1. What makes the Laplace definition an improper integral?
+
+[12:15] [Intentional thinking pause: 39 seconds]
+
+[12:53] Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.
+
+[13:00] Question 2. Is s simply another name for time?
+
+[13:04] [Intentional thinking pause: 39 seconds]
+
+[13:43] No. It is the new transform variable.
+
+[13:46] Question 3. What information accompanies s times Y when transforming y prime?
+
+[13:52] [Intentional thinking pause: 39 seconds]
+
+[14:31] Subtract the initial value y of zero.
+
+[14:34] Question 4. Why include a convergence restriction?
+
+[14:38] [Intentional thinking pause: 39 seconds]
+
+[15:17] The weighted integral may converge only for part of the s domain; the formula is not valid as that integral everywhere.
+
+[15:25] Question 5. What must be aligned before comparing two series?
+
+[15:30] [Intentional thinking pause: 39 seconds]
+
+[16:08] Equal powers of the independent variable.
+
+[16:11] Question 6. Where do the arbitrary constants belong?
+
+[16:16] [Intentional thinking pause: 39 seconds]
+
+[16:55] In the homogeneous part of the general solution.
+
+[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+
+[17:04] Recall 1. What makes the Laplace definition an improper integral?
+
+[17:09] [Intentional thinking pause: 39 seconds]
+
+[17:48] Recall 2. Is s simply another name for time?
+
+[17:51] [Intentional thinking pause: 39 seconds]
+
+[18:30] Recall 3. What information accompanies s times Y when transforming y prime?
+
+[18:36] [Intentional thinking pause: 39 seconds]
+
+[19:15] Recall 4. Why include a convergence restriction?
+
+[19:19] [Intentional thinking pause: 39 seconds]
+
+[19:58] Recall 5. What must be aligned before comparing two series?
+
+[20:03] [Intentional thinking pause: 39 seconds]
+
+[20:41] Recall 6. Where do the arbitrary constants belong?
+
+[20:46] [Intentional thinking pause: 39 seconds]
+
+[21:24] Review summary. Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals. No. It is the new transform variable. Subtract the initial value y of zero. The weighted integral may converge only for part of the s domain; the formula is not valid as that integral everywhere. Equal powers of the independent variable. In the homogeneous part of the general solution.
+
+[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+
+[22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
+
+[22:13] Explain the main idea of laplace transforms and improper integrals without looking at a formula.
+
+[22:20] [Intentional thinking pause: 64 seconds]
+
+[23:23] Compare with this reminder. A Laplace transform converts a function of time into a function of a new variable, usually called s. It is defined by integrating the time function multiplied by an exponential weighting factor over nonnegative time. The infinite upper limit makes this an improper integral, which must be interpreted as a limit.
+
+[23:45] Explain why this common error is wrong: The transform of y prime is sY minus the initial value, not simply sY.
+
+[23:53] [Intentional thinking pause: 64 seconds]
+
+[24:57] Compare with this reminder. The transform of y prime is sY minus the initial value, not simply sY. No. It is the new transform variable.
+
+[25:07] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+
+[25:14] [Intentional thinking pause: 64 seconds]
+
+[26:17] Compare with this reminder. Do not treat s as time or assume the transform is simply the original function with its variable renamed. It is a different function created by an integral. Today learn the dictionary and the initial-value term; tomorrow will use them in a complete short example.
+
+[26:37] Review the central example one last time, concentrating on the sequence. The exponential weighting is e to the negative s t. Multiplying it by e to the two t combines the exponents into negative quantity s minus two, times t. That weighted exponential decays only when s is greater than two. Integrating the decay over all nonnegative time yields one over s minus two. This explains both the transform formula and its domain. A table gives the same result quickly, but the integral tells you why the denominator has a minus sign and why a convergence condition is part of the statement.
+
+[27:16] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+
+[27:25] [Intentional thinking pause: 64 seconds]
+
+[28:29] Final spaced review. Where do the arbitrary constants belong?
+
+[28:34] [Intentional thinking pause: 64 seconds]
+
+[29:38] In the homogeneous part of the general solution.
+
+[29:41] Session close. Understand the transform as a weighted improper integral and use three basic pairs. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

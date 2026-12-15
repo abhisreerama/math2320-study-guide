@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//MATH2320 Readiness Bridge//45 Minute Plan v2//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:MATH 2320 Prep - 45 min
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+X-LIC-LOCATION:America/Chicago
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:math2320-v2-day-06-commute@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261219T073000
+DTEND;TZID=America/Chicago:20261219T080000
+SUMMARY:MATH 2320 | Day 06 | Commute: Read\, classify\, and verify a diffe
+ rential equation
+DESCRIPTION:DAY 06 | 2026-12-19 | COMMUTE 30 MINUTES\nRead\, classify\, an
+ d verify a differential equation\nGOAL: Check a proposed solution and dis
+ tinguish order\, linearity\, and initial data.\n\nQueue while parked: day
+ s/Day_06/audio/00_commute_30min.mp3\nFull session includes intentional th
+ inking pauses and automatic review. Short versions are in the same audio 
+ folder.\n\n0-12 min: teaching and worked-example review.\n12-22 min: guid
+ ed retrieval and spaced review.\n22-30 min: teach-back and desk preparati
+ on.\n\nRECALL:\nWhat determines the order of an equation?\nDoes a coeffic
+ ient involving x automatically make an equation nonlinear?\nWhat are the 
+ two independent checks for an initial-value solution?\nWhat does a first-
+ order equation prescribe at a point?\n\nNo reading\, writing\, device int
+ eraction\, or demanding calculation while driving.\nTranscript: days/Day_
+ 06/commute_transcript.txt\nLesson: days/Day_06/lesson.md\nLocal viewer: S
+ TART_HERE.html#day-06\nOptional reference: https://tutorial.math.lamar.ed
+ u/Classes/CalcI/CalcI.aspx\nTimes are editable placeholders in America/Ch
+ icago. Relative paths are local\, not hosted links.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-06
+X-STUDY-LOCAL-PATH:days/Day_06
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:math2320-v2-day-06-desk@study.local
+DTSTAMP:20261214T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/Chicago:20261219T080000
+DTEND;TZID=America/Chicago:20261219T081500
+SUMMARY:MATH 2320 | Day 06 | Desk: Read\, classify\, and verify a differen
+ tial equation
+DESCRIPTION:DAY 06 | 2026-12-19 | DESK 15 MINUTES\nRead\, classify\, and v
+ erify a differential equation\nGOAL: Check a proposed solution and distin
+ guish order\, linearity\, and initial data.\n\n2 min: From memory\, write
+  the rule or first step needed today\; consult the lesson only after tryi
+ ng.\n10 min: Attempt the assigned practice. A repair replaces these quest
+ ions when directed\; it is not extra work.\n3 min: Check the solutions\, 
+ correct the first wrong step\, and record one error-log entry.\n\nPRACTIC
+ E:\nD06-P01: Does y=3e^{2x} solve y'=2y\, y(0)=3?\nD06-P02: Classify y''+
+ xy'+y^2=0 by order and linearity.\n\nWatch for: A correct initial value a
+ lone is not enough to verify a differential-equation solution.\nGate: Mar
+ k each item independent\, repaired\, or not yet. A repaired item is progr
+ ess but not an independent pass. Use the next review block for unresolved
+  core errors.\nRepair: Write the two sides separately instead of relying 
+ on pattern recognition.\n\nQuestions: days/Day_06/practice.md\nAnswers: d
+ ays/Day_06/solutions.md\nLocal viewer: START_HERE.html#day-06\nOptional r
+ eference: https://tutorial.math.lamar.edu/Classes/CalcI/CalcI.aspx\nRepai
+ r replaces the default assignment\; it is not extra time.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:MATH2320,Head start
+X-STUDY-DAY-ID:day-06
+X-STUDY-LOCAL-PATH:days/Day_06
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:MATH 2320 study session
+END:VALARM
+END:VEVENT
+END:VCALENDAR

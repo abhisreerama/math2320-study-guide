@@ -1,0 +1,487 @@
+{
+  "chapters": [
+    {
+      "title": "Teaching and review",
+      "start_seconds": 0
+    },
+    {
+      "title": "Guided retrieval",
+      "start_seconds": 720
+    },
+    {
+      "title": "Teach-back and desk preparation",
+      "start_seconds": 1320
+    }
+  ],
+  "segments": [
+    {
+      "kind": "speech",
+      "start_seconds": 0,
+      "duration_seconds": 22.553,
+      "text": "Day 26. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 22.553,
+      "duration_seconds": 19.632,
+      "text": "The Laplace workflow has four steps: transform the differential equation, insert the initial values through the derivative formulas, solve algebraically for the transformed unknown, and invert using familiar transform pairs. The final object is a function of time again, not an expression in s."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 42.185,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 43.185,
+      "duration_seconds": 22.084,
+      "text": "For a first-order equation, the derivative transform introduces one initial value. A second derivative would introduce both the initial function value and initial derivative value. This is one reason transforms are convenient for initial-value problems, especially when inputs later become discontinuous or piecewise specified."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 65.269,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 66.269,
+      "duration_seconds": 21.637,
+      "text": "After solving for Y, the algebraic expression may need partial fractions before its inverse is recognizable. This is the same decomposition skill you practiced earlier. A term with denominator s corresponds to a constant. A term with denominator s plus a positive constant corresponds to a decaying exponential."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 87.906,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 88.906,
+      "duration_seconds": 21.606,
+      "text": "For y prime plus y equal to two with zero initial value, the transformed equation is s Y plus Y equals two over s. Solving gives two divided by s times s plus one. Decompose it into two over s minus two over s plus one. The inverse is two minus two e to the negative t, matching the first-order linear method."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 110.512,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 111.512,
+      "duration_seconds": 22.656,
+      "text": "The agreement between methods is a useful check, not a reason one method is pointless. Different forms of forcing make different tools convenient. Today the example is deliberately simple so that the transform steps remain visible rather than hidden in long algebra. Repairing first-order basics still takes priority over this preview if needed."
+    },
+    {
+      "kind": "silence",
+      "start_seconds": 134.167,
+      "duration_seconds": 1.0
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 135.167,
+      "duration_seconds": 42.245,
+      "text": "Worked example. Transform y prime into s times Y minus the starting value. Here the starting value is zero, so that term disappears, but write it first so the rule is not forgotten. The other y term becomes Y, and the constant forcing becomes two over s. Factor Y, solve, and decompose the resulting rational expression. Finally convert each fraction back to time. The constant two is the long-term equilibrium, and the exponential term enforces the zero initial value. Checking the result in the original differential equation confirms that no initial-value sign was lost in the transform step."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 177.413,
+      "duration_seconds": 4.837,
+      "text": "Explain the purpose of the method, without reproducing the calculation."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 182.25,
+      "duration_seconds": 63.927,
+      "prompt_label": "Purpose of the method"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 246.177,
+      "duration_seconds": 47.078,
+      "text": "Compare your explanation with this second pass. For a first-order equation, the derivative transform introduces one initial value. A second derivative would introduce both the initial function value and initial derivative value. This is one reason transforms are convenient for initial-value problems, especially when inputs later become discontinuous or piecewise specified. After solving for Y, the algebraic expression may need partial fractions before its inverse is recognizable. This is the same decomposition skill you practiced earlier. A term with denominator s corresponds to a constant. A term with denominator s plus a positive constant corresponds to a decaying exponential."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 293.255,
+      "duration_seconds": 4.074,
+      "text": "Name the feature that tells you which rule or method applies."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 297.329,
+      "duration_seconds": 63.927,
+      "prompt_label": "Method-selection cue"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 361.256,
+      "duration_seconds": 47.369,
+      "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Transform y prime into s times Y minus the starting value. Here the starting value is zero, so that term disappears, but write it first so the rule is not forgotten. The other y term becomes Y, and the constant forcing becomes two over s. Factor Y, solve, and decompose the resulting rational expression. Finally convert each fraction back to time. The constant two is the long-term equilibrium, and the exponential term enforces the zero initial value. Checking the result in the original differential equation confirms that no initial-value sign was lost in the transform step."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 408.625,
+      "duration_seconds": 2.625,
+      "text": "Describe how you would check the result."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 411.251,
+      "duration_seconds": 63.927,
+      "prompt_label": "Verification check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 475.178,
+      "duration_seconds": 10.581,
+      "text": "The error to avoid is this. Do not stop at Y(s); the solution requested is usually y(t). Explain why that mistake changes the reasoning."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 485.758,
+      "duration_seconds": 63.927,
+      "prompt_label": "Explain the error"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 549.686,
+      "duration_seconds": 5.359,
+      "text": "One more check. What should you solve for before taking an inverse transform?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 555.045,
+      "duration_seconds": 63.927,
+      "prompt_label": "First concept check"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 618.972,
+      "duration_seconds": 4.456,
+      "text": "The transformed unknown Y as an explicit algebraic expression."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 623.428,
+      "duration_seconds": 7.233,
+      "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 630.661,
+      "duration_seconds": 63.927,
+      "prompt_label": "Prerequisite connection"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 694.588,
+      "duration_seconds": 25.412,
+      "text": "The agreement between methods is a useful check, not a reason one method is pointless. Different forms of forcing make different tools convenient. Today the example is deliberately simple so that the transform steps remain visible rather than hidden in long algebra. Repairing first-order basics still takes priority over this preview if needed. We are moving to guided retrieval now."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 720,
+      "duration_seconds": 10.2,
+      "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 730.2,
+      "duration_seconds": 5.476,
+      "text": "Question 1. What should you solve for before taking an inverse transform?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 735.676,
+      "duration_seconds": 37.296,
+      "prompt_label": "Question 1, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 772.972,
+      "duration_seconds": 4.456,
+      "text": "The transformed unknown Y as an explicit algebraic expression."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 777.428,
+      "duration_seconds": 4.14,
+      "text": "Question 2. Why might partial fractions be needed?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 781.569,
+      "duration_seconds": 37.296,
+      "prompt_label": "Question 2, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 818.864,
+      "duration_seconds": 5.448,
+      "text": "To turn a rational expression into simple pieces with known inverse transform pairs."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 824.312,
+      "duration_seconds": 4.653,
+      "text": "Question 3. What does a denominator of s plus two suggest?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 828.965,
+      "duration_seconds": 37.296,
+      "prompt_label": "Question 3, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 866.261,
+      "duration_seconds": 6.299,
+      "text": "A time-domain exponential with exponent negative two t, up to its numerator constant."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 872.559,
+      "duration_seconds": 3.794,
+      "text": "Question 4. Where should the final answer live?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 876.353,
+      "duration_seconds": 37.296,
+      "prompt_label": "Question 4, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 913.649,
+      "duration_seconds": 6.506,
+      "text": "In the original time variable, with the initial conditions and differential equation satisfied."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 920.156,
+      "duration_seconds": 5.116,
+      "text": "Question 5. What makes the Laplace definition an improper integral?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 925.272,
+      "duration_seconds": 37.296,
+      "prompt_label": "Question 5, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 962.568,
+      "duration_seconds": 6.403,
+      "text": "Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 968.971,
+      "duration_seconds": 4.586,
+      "text": "Question 6. Why are factorials in Taylor coefficients?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 973.557,
+      "duration_seconds": 37.296,
+      "prompt_label": "Question 6, first pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1010.853,
+      "duration_seconds": 7.53,
+      "text": "Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1018.383,
+      "duration_seconds": 6.102,
+      "text": "Second pass. Give the key idea from memory. Exact wording is not required."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1024.485,
+      "duration_seconds": 5.349,
+      "text": "Recall 1. What should you solve for before taking an inverse transform?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1029.834,
+      "duration_seconds": 37.296,
+      "prompt_label": "Question 1, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1067.13,
+      "duration_seconds": 3.981,
+      "text": "Recall 2. Why might partial fractions be needed?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1071.111,
+      "duration_seconds": 37.296,
+      "prompt_label": "Question 2, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1108.407,
+      "duration_seconds": 4.494,
+      "text": "Recall 3. What does a denominator of s plus two suggest?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1112.9,
+      "duration_seconds": 37.296,
+      "prompt_label": "Question 3, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1150.196,
+      "duration_seconds": 3.635,
+      "text": "Recall 4. Where should the final answer live?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1153.831,
+      "duration_seconds": 37.296,
+      "prompt_label": "Question 4, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1191.127,
+      "duration_seconds": 4.957,
+      "text": "Recall 5. What makes the Laplace definition an improper integral?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1196.084,
+      "duration_seconds": 37.296,
+      "prompt_label": "Question 5, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1233.379,
+      "duration_seconds": 4.427,
+      "text": "Recall 6. Why are factorials in Taylor coefficients?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1237.806,
+      "duration_seconds": 37.296,
+      "prompt_label": "Question 6, second pass"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1275.102,
+      "duration_seconds": 37.857,
+      "text": "Review summary. The transformed unknown Y as an explicit algebraic expression. To turn a rational expression into simple pieces with known inverse transform pairs. A time-domain exponential with exponent negative two t, up to its numerator constant. In the original time variable, with the initial conditions and differential equation satisfied. Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals. Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1312.959,
+      "duration_seconds": 7.041,
+      "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1320,
+      "duration_seconds": 13.469,
+      "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1333.469,
+      "duration_seconds": 7.057,
+      "text": "Explain the main idea of preview: solve an ivp with laplace transforms without looking at a formula."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1340.526,
+      "duration_seconds": 59.85,
+      "prompt_label": "Teach-back 1"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1400.376,
+      "duration_seconds": 21.625,
+      "text": "Compare with this reminder. The Laplace workflow has four steps: transform the differential equation, insert the initial values through the derivative formulas, solve algebraically for the transformed unknown, and invert using familiar transform pairs. The final object is a function of time again, not an expression in s."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1422.001,
+      "duration_seconds": 7.855,
+      "text": "Explain why this common error is wrong: Do not stop at Y(s); the solution requested is usually y(t)."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1429.856,
+      "duration_seconds": 59.85,
+      "prompt_label": "Teach-back 2"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1489.706,
+      "duration_seconds": 12.749,
+      "text": "Compare with this reminder. Do not stop at Y(s); the solution requested is usually y(t). To turn a rational expression into simple pieces with known inverse transform pairs."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1502.455,
+      "duration_seconds": 6.092,
+      "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1508.547,
+      "duration_seconds": 59.85,
+      "prompt_label": "Teach-back 3"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1568.396,
+      "duration_seconds": 24.657,
+      "text": "Compare with this reminder. The agreement between methods is a useful check, not a reason one method is pointless. Different forms of forcing make different tools convenient. Today the example is deliberately simple so that the transform steps remain visible rather than hidden in long algebra. Repairing first-order basics still takes priority over this preview if needed."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1593.054,
+      "duration_seconds": 46.096,
+      "text": "Review the central example one last time, concentrating on the sequence. Transform y prime into s times Y minus the starting value. Here the starting value is zero, so that term disappears, but write it first so the rule is not forgotten. The other y term becomes Y, and the constant forcing becomes two over s. Factor Y, solve, and decompose the resulting rational expression. Finally convert each fraction back to time. The constant two is the long-term equilibrium, and the exponential term enforces the zero initial value. Checking the result in the original differential equation confirms that no initial-value sign was lost in the transform step."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1639.15,
+      "duration_seconds": 9.111,
+      "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1648.261,
+      "duration_seconds": 59.85,
+      "prompt_label": "Plan the first desk step"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1708.11,
+      "duration_seconds": 4.859,
+      "text": "Final spaced review. Why are factorials in Taylor coefficients?"
+    },
+    {
+      "kind": "reflection_pause",
+      "start_seconds": 1712.969,
+      "duration_seconds": 59.85,
+      "prompt_label": "Final recall"
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1772.819,
+      "duration_seconds": 7.53,
+      "text": "Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them."
+    },
+    {
+      "kind": "speech",
+      "start_seconds": 1780.349,
+      "duration_seconds": 19.651,
+      "text": "Session close. Transform a short initial-value problem, solve for Y, and invert simple fractions. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
+    }
+  ]
+}

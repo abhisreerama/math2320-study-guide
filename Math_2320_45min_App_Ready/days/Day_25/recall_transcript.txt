@@ -1,0 +1,55 @@
+[00:00] Day 25. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
+
+[00:13] Question 1. What makes the Laplace definition an improper integral?
+
+[00:18] [Intentional thinking pause: 12 seconds]
+
+[00:30] Compare with this answer. Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.
+
+[00:38] [Short pause]
+
+[00:39] Question 2. Is s simply another name for time?
+
+[00:43] [Intentional thinking pause: 12 seconds]
+
+[00:55] Compare with this answer. No. It is the new transform variable.
+
+[01:01] [Short pause]
+
+[01:02] Question 3. What information accompanies s times Y when transforming y prime?
+
+[01:08] [Intentional thinking pause: 12 seconds]
+
+[01:20] Compare with this answer. Subtract the initial value y of zero.
+
+[01:25] [Short pause]
+
+[01:26] Question 4. Why include a convergence restriction?
+
+[01:30] [Intentional thinking pause: 12 seconds]
+
+[01:42] Compare with this answer. The weighted integral may converge only for part of the s domain; the formula is not valid as that integral everywhere.
+
+[01:52] [Short pause]
+
+[01:53] Question 5. What must be aligned before comparing two series?
+
+[01:58] [Intentional thinking pause: 12 seconds]
+
+[02:10] Compare with this answer. Equal powers of the independent variable.
+
+[02:14] [Short pause]
+
+[02:15] Question 6. Where do the arbitrary constants belong?
+
+[02:20] [Intentional thinking pause: 12 seconds]
+
+[02:32] Compare with this answer. In the homogeneous part of the general solution.
+
+[02:37] [Short pause]
+
+[02:38] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+
+[02:45] [Intentional thinking pause: 20 seconds]
+
+[03:05] Final reminder. The transform of y prime is sY minus the initial value, not simply sY. Listening alone is not completion; the written work tests whether the idea is usable.

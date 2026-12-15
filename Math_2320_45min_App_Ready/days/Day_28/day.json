@@ -1,0 +1,202 @@
+{
+  "number": 28,
+  "id": "day-28",
+  "date": "2027-01-10",
+  "title": "Final readiness check and the first week of class",
+  "stage": "Checkpoint",
+  "zill": "Chapters 1-4 readiness; later topics remain previews",
+  "objective": "Confirm the core prerequisites and introductory methods, then carry a specific repair list into class.",
+  "concept": "The final check measures the skills most useful at the beginning of class. It does not certify mastery of the semester. The core targets are exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem. A second-order oscillation question is included as a head-start measure.\n\nUse twelve minutes for the four questions and three minutes to check and record the result. The first three are the core gate. Correct independent work on all three indicates that this packet's main preparation targets are in place. Missing the fourth identifies a second-order practice need without erasing the first-order progress. A missed core question becomes a first-week repair priority.\n\nThe listening portion is a method map, not a new lecture. Chain rule explains exponentials and nested functions. Substitution reverses the chain rule; parts reverses the product rule. Separation reorganizes a first-order equation into two integrals. An integrating factor creates a product derivative. Characteristic roots organize constant-coefficient second-order solutions. Picard, Euler, series, Laplace, and boundary values are now familiar ideas rather than unexplained names.\n\nBefore class begins on January eleventh, organize the materials and the error log. Read the instructor's actual syllabus when it becomes available and follow its order, notation, and assignments. The publisher chapter map is an orientation, not a claim that the instructor will teach the chapters in this schedule's order.\n\nFor the first course week, reuse the commute for the current lesson's concepts and the desk block for one representative problem plus checking. The class may require more total time than this preparation budget; adjust to its actual workload rather than treating forty-five minutes as a guaranteed sufficient allowance for the entire semester.",
+  "rules": [
+    "\\text{Core gate: exponential derivative + separable IVP + linear IVP}",
+    "\\text{Head-start indicator: second-order IVP}"
+  ],
+  "example": {
+    "prompt": "Explain why $y=3-3e^{-2t}$ is a plausible solution of $y'+2y=6$, $y(0)=0$.",
+    "steps": [
+      "The constant equilibrium is $3$ because $2(3)=6$.",
+      "The decaying term makes the initial value $3-3=0$.",
+      "$y'=6e^{-2t}$, so $y'+2y=6$."
+    ]
+  },
+  "spoken_example": "Consider a solution approaching the equilibrium value three, with a negative exponential transient that cancels it at time zero. This makes qualitative sense for a stable first-order linear equation with positive coefficient two and constant forcing six. But a plausible shape is not proof. Differentiate, substitute, and check the starting value. This final example connects interpretation with algebraic verification. In class, use both: the interpretation catches unreasonable behavior, while the substitution checks the exact formula.",
+  "checks": [
+    {
+      "question": "What does this final check establish?",
+      "answer": "Readiness on the packet's targeted prerequisite and introductory skills, not mastery of the full course."
+    },
+    {
+      "question": "Which three written items form the core gate?",
+      "answer": "Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem."
+    },
+    {
+      "question": "What should happen to an unresolved error?",
+      "answer": "Record its precise cause and make it a targeted first-week repair rather than hiding it behind more preview material."
+    },
+    {
+      "question": "Which source sets the actual course order and required workload?",
+      "answer": "The instructor syllabus and assignments. This preparation schedule is a bridge, not a replacement."
+    }
+  ],
+  "practice": [
+    {
+      "prompt": "Differentiate $e^{-2t}$.",
+      "answer": "$-2e^{-2t}$.",
+      "steps": [
+        "The exponent derivative is $-2$.",
+        "Multiply it by the unchanged exponential."
+      ],
+      "hint": "Name the exponent and its derivative.",
+      "skill_id": "chain-exp",
+      "estimated_minutes": 1,
+      "id": "D28-P01"
+    },
+    {
+      "prompt": "Solve $y'=2ty$, $y(0)=3$.",
+      "answer": "$y=3e^{t^2}$.",
+      "steps": [
+        "$dy/y=2t\\,dt$ gives $\\ln|y|=t^2+C_1$.",
+        "$y=Ce^{t^2}$; the initial value gives $C=3$."
+      ],
+      "hint": "Separate the variables and integrate.",
+      "skill_id": "separable",
+      "estimated_minutes": 3,
+      "id": "D28-P02"
+    },
+    {
+      "prompt": "Solve $y'+2y=6$, $y(0)=0$.",
+      "answer": "$y=3-3e^{-2t}$.",
+      "steps": [
+        "$\\mu=e^{2t}$, so $(e^{2t}y)'=6e^{2t}$.",
+        "$y=3+Ce^{-2t}$ and the initial value gives $C=-3$."
+      ],
+      "hint": "Use the integrating factor and then determine C.",
+      "skill_id": "linear-first",
+      "estimated_minutes": 4,
+      "id": "D28-P03"
+    },
+    {
+      "prompt": "Solve $y''+4y=0$, $y(0)=1$, $y'(0)=0$.",
+      "answer": "$y=\\cos(2t)$.",
+      "steps": [
+        "$y=C_1\\cos(2t)+C_2\\sin(2t)$.",
+        "$C_1=1$ and $2C_2=0$, so $C_2=0$."
+      ],
+      "hint": "This is the head-start indicator, not part of the three-item core gate.",
+      "skill_id": "second-order-ivp",
+      "estimated_minutes": 4,
+      "id": "D28-P04"
+    }
+  ],
+  "common_error": "Do not interpret familiarity with all topic names as independent problem-solving readiness.",
+  "repair": {
+    "prompt": "Resolve the first missed core question without the worked answer visible.",
+    "answer": "Use the worked steps only after an independent retry; label the result repaired if a hint was needed.",
+    "action": "Carry the exact missed skill into the first course week. A preview gap is secondary to a core gap."
+  },
+  "retrieval_from_days": [
+    27,
+    25
+  ],
+  "spaced_checks": [
+    {
+      "question": "What distinguishes the data placement in a boundary-value problem?",
+      "answer": "The conditions are imposed at different inputs rather than all at one initial input.",
+      "source_day": 27
+    },
+    {
+      "question": "What makes the Laplace definition an improper integral?",
+      "answer": "Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.",
+      "source_day": 25
+    }
+  ],
+  "teachback_prompts": [
+    "Explain the main idea of final readiness check and the first week of class without looking at a formula.",
+    "Explain why this common error is wrong: Do not interpret familiarity with all topic names as independent problem-solving readiness.",
+    "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
+  ],
+  "prerequisite_day_ids": [
+    "day-07",
+    "day-15",
+    "day-21"
+  ],
+  "desk_plan": [
+    {
+      "minutes": 12,
+      "task": "Attempt the checkpoint without notes; stop at twelve minutes."
+    },
+    {
+      "minutes": 3,
+      "task": "Check the worked solutions, record independent items, and choose one repair."
+    }
+  ],
+  "gate": {
+    "type": "checkpoint",
+    "independent_required": 3,
+    "required_problem_ids": [
+      "D28-P01",
+      "D28-P02",
+      "D28-P03"
+    ],
+    "message": "Core readiness: P01, P02, P03 independently correct. P04 measures the second-order head start. Carry missed core skills into the first course week."
+  },
+  "source_ids": [
+    "zill12",
+    "paul-de"
+  ],
+  "total_minutes": 45,
+  "commute_minutes": 30,
+  "desk_minutes": 15,
+  "commute_plan": [
+    {
+      "start_minute": 0,
+      "end_minute": 12,
+      "task": "The full recording guides the explanation, worked-example review, and reflection. No manual replay is needed."
+    },
+    {
+      "start_minute": 12,
+      "end_minute": 22,
+      "task": "The full recording asks retrieval questions, gives thinking time and feedback, and revisits earlier skills."
+    },
+    {
+      "start_minute": 22,
+      "end_minute": 30,
+      "task": "Follow the spoken teach-back prompts and mentally prepare the first desk step. Skip demanding prompts whenever traffic needs attention."
+    }
+  ],
+  "reference_url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+  "audio": {
+    "full_session": {
+      "path": "days/Day_28/audio/00_commute_30min.mp3",
+      "duration_seconds": 1800.0,
+      "title": "30-minute guided session",
+      "includes_reflection_pauses": true
+    },
+    "teaching": {
+      "path": "days/Day_28/audio/01_teaching.mp3",
+      "duration_seconds": 210.01,
+      "title": "Short teaching track",
+      "includes_reflection_pauses": false
+    },
+    "recall": {
+      "path": "days/Day_28/audio/02_recall.mp3",
+      "duration_seconds": 214.037,
+      "title": "Short recall track",
+      "includes_reflection_pauses": true
+    },
+    "voice": "eSpeak en-us+m3, synthetic",
+    "spoken_seconds_full": 708.56,
+    "reflection_seconds_full": 1086.43
+  },
+  "folder": "days/Day_28",
+  "assets": {
+    "lesson": "days/Day_28/lesson.md",
+    "practice": "days/Day_28/practice.md",
+    "solutions": "days/Day_28/solutions.md",
+    "repair": "days/Day_28/repair.md",
+    "calendar": "days/Day_28/calendar.ics",
+    "calendar_text": "days/Day_28/calendar.txt",
+    "transcript": "days/Day_28/commute_transcript.txt",
+    "audio_segments": "days/Day_28/audio_segments.json"
+  }
+}

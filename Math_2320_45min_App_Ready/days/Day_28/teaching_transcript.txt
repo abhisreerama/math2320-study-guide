@@ -1,0 +1,29 @@
+[00:00] Day 28. Final readiness check and the first week of class. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Confirm the core prerequisites and introductory methods, then carry a specific repair list into class.
+
+[00:22] [Short pause]
+
+[00:23] The final check measures the skills most useful at the beginning of class. It does not certify mastery of the semester. The core targets are exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem. A second-order oscillation question is included as a head-start measure.
+
+[00:44] [Short pause]
+
+[00:45] Use twelve minutes for the four questions and three minutes to check and record the result. The first three are the core gate. Correct independent work on all three indicates that this packet's main preparation targets are in place. Missing the fourth identifies a second-order practice need without erasing the first-order progress. A missed core question becomes a first-week repair priority.
+
+[01:11] [Short pause]
+
+[01:12] The listening portion is a method map, not a new lecture. Chain rule explains exponentials and nested functions. Substitution reverses the chain rule; parts reverses the product rule. Separation reorganizes a first-order equation into two integrals. An integrating factor creates a product derivative. Characteristic roots organize constant-coefficient second-order solutions. Picard, Euler, series, Laplace, and boundary values are now familiar ideas rather than unexplained names.
+
+[01:47] [Short pause]
+
+[01:48] Before class begins on January eleventh, organize the materials and the error log. Read the instructor's actual syllabus when it becomes available and follow its order, notation, and assignments. The publisher chapter map is an orientation, not a claim that the instructor will teach the chapters in this schedule's order.
+
+[02:09] [Short pause]
+
+[02:10] For the first course week, reuse the commute for the current lesson's concepts and the desk block for one representative problem plus checking. The class may require more total time than this preparation budget; adjust to its actual workload rather than treating forty-five minutes as a guaranteed sufficient allowance for the entire semester.
+
+[02:32] [Short pause]
+
+[02:33] Worked example. Consider a solution approaching the equilibrium value three, with a negative exponential transient that cancels it at time zero. This makes qualitative sense for a stable first-order linear equation with positive coefficient two and constant forcing six. But a plausible shape is not proof. Differentiate, substitute, and check the starting value. This final example connects interpretation with algebraic verification. In class, use both: the interpretation catches unreasonable behavior, while the substitution checks the exact formula.
+
+[03:13] [Short pause]
+
+[03:14] Main error to avoid. Do not interpret familiarity with all topic names as independent problem-solving readiness. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.
