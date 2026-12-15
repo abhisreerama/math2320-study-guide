@@ -1,55 +1,55 @@
 [00:00] Day 7. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
 
-[00:13] Question 1. What counts as an independent checkpoint pass?
+[00:12] Question 1. What counts as an independent checkpoint pass?
 
-[00:17] [Intentional thinking pause: 12 seconds]
+[00:16] [Intentional thinking pause: 12 seconds]
 
-[00:29] Compare with this answer. A correct result and a defensible method without consulting the worked solution.
+[00:28] Compare with this answer. A correct result and a defensible method without consulting the worked solution.
 
-[00:37] [Short pause]
+[00:34] [Short pause]
 
-[00:38] Question 2. Why identify the first wrong step?
+[00:35] Question 2. Why identify the first wrong step?
 
-[00:42] [Intentional thinking pause: 12 seconds]
+[00:38] [Intentional thinking pause: 12 seconds]
 
-[00:54] Compare with this answer. It distinguishes a rule-choice error from algebra or arithmetic, so the repair targets the actual gap.
+[00:50] Compare with this answer. It distinguishes a rule-choice error from algebra or arithmetic, so the repair targets the actual gap.
 
-[01:03] [Short pause]
+[00:59] [Short pause]
 
-[01:04] Question 3. What is the minimum foundation gate for this packet?
+[01:00] Question 3. What is the minimum foundation gate for this packet?
 
-[01:08] [Intentional thinking pause: 12 seconds]
+[01:04] [Intentional thinking pause: 12 seconds]
 
-[01:20] Compare with this answer. Three of four checkpoint questions correct, including the exponential derivative and the substitution integral.
+[01:16] Compare with this answer. Three of four checkpoint questions correct, including the exponential derivative and the substitution integral.
 
-[01:30] [Short pause]
+[01:24] [Short pause]
 
-[01:31] Question 4. What should happen if the gate is missed?
+[01:25] Question 4. What should happen if the gate is missed?
 
-[01:35] [Intentional thinking pause: 12 seconds]
+[01:28] [Intentional thinking pause: 12 seconds]
 
-[01:47] Compare with this answer. Use a repair block within the same time budget. Do not race into advanced material or double the next session.
+[01:40] Compare with this answer. Use a repair block within the same time budget. Do not race into advanced material or double the next session.
 
-[01:57] [Short pause]
+[01:48] [Short pause]
 
-[01:58] Question 5. Does a coefficient involving x automatically make an equation nonlinear?
+[01:49] Question 5. Does a coefficient involving x automatically make an equation nonlinear?
 
-[02:04] [Intentional thinking pause: 12 seconds]
+[01:55] [Intentional thinking pause: 12 seconds]
 
-[02:16] Compare with this answer. No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear.
+[02:07] Compare with this answer. No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear.
 
-[02:25] [Short pause]
+[02:15] [Short pause]
 
-[02:26] Question 6. What does du replace?
+[02:16] Question 6. What does du replace?
 
-[02:29] [Intentional thinking pause: 12 seconds]
+[02:18] [Intentional thinking pause: 12 seconds]
 
-[02:41] Compare with this answer. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
+[02:30] Compare with this answer. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
 
-[02:51] [Short pause]
+[02:40] [Short pause]
 
-[02:52] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+[02:41] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
 
-[03:00] [Intentional thinking pause: 20 seconds]
+[02:48] [Intentional thinking pause: 20 seconds]
 
-[03:20] Final reminder. Do not count a copied solution as an independent correct answer. Listening alone is not completion; the written work tests whether the idea is usable.
+[03:08] Final reminder. Do not count a copied solution as an independent correct answer. Listening alone is not completion; the written work tests whether the idea is usable.

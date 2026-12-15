@@ -1,29 +1,29 @@
 [00:00] Day 9. Partial fractions and algebraic restrictions. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Break a simple rational expression into terms that integrate or invert easily.
 
-[00:19] [Short pause]
+[00:18] [Short pause]
 
-[00:20] Partial fractions breaks a rational function into simpler fractions. The point is to replace a complicated denominator with pieces whose integrals you already know. Later, the same algebra will help convert a Laplace-transform expression back into a function of time.
+[00:19] Partial fractions breaks a rational function into simpler fractions. The point is to replace a complicated denominator with pieces whose integrals you already know. Later, the same algebra will help convert a Laplace-transform expression back into a function of time.
 
-[00:38] [Short pause]
+[00:36] [Short pause]
 
-[00:39] Start by factoring the denominator. For distinct linear factors, assign an unknown constant over each factor. Multiply the proposed decomposition by the entire denominator to clear fractions, then determine the constants. Substituting roots of the denominator into this polynomial identity is legal after denominators have been cleared; you are solving an algebraic identity, not evaluating the original undefined rational function there.
+[00:37] Start by factoring the denominator. For distinct linear factors, assign an unknown constant over each factor. Multiply the proposed decomposition by the entire denominator to clear fractions, then determine the constants. Substituting roots of the denominator into this polynomial identity is legal after denominators have been cleared; you are solving an algebraic identity, not evaluating the original undefined rational function there.
 
-[01:09] [Short pause]
+[01:07] [Short pause]
 
-[01:10] Once the coefficients are known, integrate each simple reciprocal with a logarithm. Keep absolute-value bars when the linear factor can be negative. The result is valid on intervals that do not cross a zero of the original denominator. An initial value selects an interval containing its starting input.
+[01:08] Once the coefficients are known, integrate each simple reciprocal with a logarithm. Keep absolute-value bars when the linear factor can be negative. The result is valid on intervals that do not cross a zero of the original denominator. An initial value selects an interval containing its starting input.
 
-[01:30] [Short pause]
+[01:27] [Short pause]
 
-[01:31] If the numerator's degree is at least as large as the denominator's, polynomial division usually comes first. Repeated factors and irreducible quadratic factors require additional types of terms; they are outside today's limited practice. You do not need every partial-fractions case to obtain a useful head start.
+[01:28] If the numerator's degree is at least as large as the denominator's, polynomial division usually comes first. Repeated factors and irreducible quadratic factors require additional types of terms; they are outside today's limited practice. You do not need every partial-fractions case to obtain a useful head start.
 
-[01:51] [Short pause]
+[01:49] [Short pause]
 
-[01:52] Be careful with signs. A negative coefficient in a decomposition may look odd even when the original expression is positive on some interval. Verify the decomposition by recombining the fractions. This algebraic check is usually faster than redoing the entire integration.
+[01:50] Be careful with signs. A negative coefficient in a decomposition may look odd even when the original expression is positive on some interval. Verify the decomposition by recombining the fractions. This algebraic check is usually faster than redoing the entire integration.
 
-[02:11] [Short pause]
+[02:08] [Short pause]
 
-[02:12] Worked example. Take one divided by x times x plus one. Propose A over x plus B over x plus one. After clearing denominators, the identity becomes one equals A times x plus one, plus B times x. Set x to zero in this polynomial identity and A is one. Set x to negative one and B is negative one. So the expression is one over x minus one over x plus one. Each piece integrates to a logarithm. The original rational function is still undefined at zero and negative one; clearing denominators did not make those points part of its domain.
+[02:09] Worked example. Take one divided by x times x plus one. Propose A over x plus B over x plus one. After clearing denominators, the identity becomes one equals A times x plus one, plus B times x. Set x to zero in this polynomial identity and A is one. Set x to negative one and B is negative one. So the expression is one over x minus one over x plus one. Each piece integrates to a logarithm. The original rational function is still undefined at zero and negative one; clearing denominators did not make those points part of its domain.
 
-[02:52] [Short pause]
+[02:49] [Short pause]
 
-[02:53] Main error to avoid. Denominator zeros remain excluded even when you use them to solve the cleared polynomial identity. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.
+[02:50] Main error to avoid. Denominator zeros remain excluded even when you use them to solve the cleared polynomial identity. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

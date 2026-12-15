@@ -1,55 +1,55 @@
 [00:00] Day 13. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
 
-[00:13] Question 1. What must be done before identifying p?
+[00:12] Question 1. What must be done before identifying p?
 
-[00:17] [Intentional thinking pause: 12 seconds]
+[00:16] [Intentional thinking pause: 12 seconds]
 
-[00:29] Compare with this answer. Divide by the coefficient of y prime so that its coefficient is one.
+[00:28] Compare with this answer. Divide by the coefficient of y prime so that its coefficient is one.
 
-[00:36] [Short pause]
+[00:34] [Short pause]
 
-[00:37] Question 2. What is the integrating factor designed to create?
+[00:35] Question 2. What is the integrating factor designed to create?
 
-[00:42] [Intentional thinking pause: 12 seconds]
+[00:39] [Intentional thinking pause: 12 seconds]
 
-[00:54] Compare with this answer. A derivative of a product, allowing the equation to be integrated directly.
+[00:51] Compare with this answer. A derivative of a product, allowing the equation to be integrated directly.
 
-[01:01] [Short pause]
+[00:57] [Short pause]
 
-[01:02] Question 3. Why is there no need for an arbitrary constant in the chosen integrating factor?
+[00:58] Question 3. Why is there no need for an arbitrary constant in the chosen integrating factor?
 
-[01:08] [Intentional thinking pause: 12 seconds]
+[01:04] [Intentional thinking pause: 12 seconds]
 
-[01:20] Compare with this answer. A nonzero constant multiple works equally well, so choose the simplest representative.
+[01:16] Compare with this answer. A nonzero constant multiple works equally well, so choose the simplest representative.
 
-[01:28] [Short pause]
+[01:23] [Short pause]
 
-[01:29] Question 4. Where must the integration constant still appear?
+[01:24] Question 4. Where must the integration constant still appear?
 
-[01:34] [Intentional thinking pause: 12 seconds]
+[01:28] [Intentional thinking pause: 12 seconds]
 
-[01:46] Compare with this answer. When integrating the transformed equation to obtain the solution family.
+[01:40] Compare with this answer. When integrating the transformed equation to obtain the solution family.
 
-[01:53] [Short pause]
+[01:46] [Short pause]
 
-[01:54] Question 5. What should you write in an error log?
+[01:47] Question 5. What should you write in an error log?
 
-[01:58] [Intentional thinking pause: 12 seconds]
+[01:49] [Intentional thinking pause: 12 seconds]
 
-[02:10] Compare with this answer. The first incorrect step and the rule or check that corrects it, rather than only the final answer.
+[02:01] Compare with this answer. The first incorrect step and the rule or check that corrects it, rather than only the final answer.
 
-[02:18] [Short pause]
+[02:09] [Short pause]
 
-[02:19] Question 6. What should be checked before dividing by a function of y?
+[02:10] Question 6. What should be checked before dividing by a function of y?
 
-[02:25] [Intentional thinking pause: 12 seconds]
+[02:14] [Intentional thinking pause: 12 seconds]
 
-[02:37] Compare with this answer. Its zeros, because they may give constant equilibrium solutions.
+[02:26] Compare with this answer. Its zeros, because they may give constant equilibrium solutions.
 
-[02:43] [Short pause]
+[02:32] [Short pause]
 
-[02:44] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+[02:33] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
 
-[02:52] [Intentional thinking pause: 20 seconds]
+[02:40] [Intentional thinking pause: 20 seconds]
 
-[03:12] Final reminder. You must multiply every term by the integrating factor, including the right side. Listening alone is not completion; the written work tests whether the idea is usable.
+[03:00] Final reminder. You must multiply every term by the integrating factor, including the right side. Listening alone is not completion; the written work tests whether the idea is usable.

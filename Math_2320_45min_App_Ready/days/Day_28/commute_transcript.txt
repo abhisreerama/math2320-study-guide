@@ -1,157 +1,157 @@
 [00:00] Day 28. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
 
-[00:22] The final check measures the skills most useful at the beginning of class. It does not certify mastery of the semester. The core targets are exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem. A second-order oscillation question is included as a head-start measure.
+[00:20] The final check measures the skills most useful at the beginning of class. It does not certify mastery of the semester. The core targets are exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem. A second-order oscillation question is included as a head-start measure.
 
-[00:43] [Short pause]
+[00:41] [Short pause]
 
-[00:44] Use twelve minutes for the four questions and three minutes to check and record the result. The first three are the core gate. Correct independent work on all three indicates that this packet's main preparation targets are in place. Missing the fourth identifies a second-order practice need without erasing the first-order progress. A missed core question becomes a first-week repair priority.
+[00:42] Use twelve minutes for the four questions and three minutes to check and record the result. The first three are the core gate. Correct independent work on all three indicates that this packet's main preparation targets are in place. Missing the fourth identifies a second-order practice need without erasing the first-order progress. A missed core question becomes a first-week repair priority.
 
-[01:10] [Short pause]
+[01:06] [Short pause]
 
-[01:11] The listening portion is a method map, not a new lecture. Chain rule explains exponentials and nested functions. Substitution reverses the chain rule; parts reverses the product rule. Separation reorganizes a first-order equation into two integrals. An integrating factor creates a product derivative. Characteristic roots organize constant-coefficient second-order solutions. Picard, Euler, series, Laplace, and boundary values are now familiar ideas rather than unexplained names.
+[01:07] The listening portion is a method map, not a new lecture. Chain rule explains exponentials and nested functions. Substitution reverses the chain rule; parts reverses the product rule. Separation reorganizes a first-order equation into two integrals. An integrating factor creates a product derivative. Characteristic roots organize constant-coefficient second-order solutions. Picard, Euler, series, Laplace, and boundary values are now familiar ideas rather than unexplained names.
 
-[01:46] [Short pause]
+[01:41] [Short pause]
 
-[01:47] Before class begins on January eleventh, organize the materials and the error log. Read the instructor's actual syllabus when it becomes available and follow its order, notation, and assignments. The publisher chapter map is an orientation, not a claim that the instructor will teach the chapters in this schedule's order.
+[01:42] Before class begins on January eleventh, organize the materials and the error log. Read the instructor's actual syllabus when it becomes available and follow its order, notation, and assignments. The publisher chapter map is an orientation, not a claim that the instructor will teach the chapters in this schedule's order.
 
-[02:09] [Short pause]
+[02:03] [Short pause]
 
-[02:10] For the first course week, reuse the commute for the current lesson's concepts and the desk block for one representative problem plus checking. The class may require more total time than this preparation budget; adjust to its actual workload rather than treating forty-five minutes as a guaranteed sufficient allowance for the entire semester.
+[02:04] For the first course week, reuse the commute for the current lesson's concepts and the desk block for one representative problem plus checking. The class may require more total time than this preparation budget; adjust to its actual workload rather than treating forty-five minutes as a guaranteed sufficient allowance for the entire semester.
 
-[02:31] [Short pause]
+[02:25] [Short pause]
 
-[02:32] Worked example. Consider a solution approaching the equilibrium value three, with a negative exponential transient that cancels it at time zero. This makes qualitative sense for a stable first-order linear equation with positive coefficient two and constant forcing six. But a plausible shape is not proof. Differentiate, substitute, and check the starting value. This final example connects interpretation with algebraic verification. In class, use both: the interpretation catches unreasonable behavior, while the substitution checks the exact formula.
+[02:26] Worked example. Consider a solution approaching the equilibrium value three, with a negative exponential transient that cancels it at time zero. This makes qualitative sense for a stable first-order linear equation with positive coefficient two and constant forcing six. But a plausible shape is not proof. Differentiate, substitute, and check the starting value. This final example connects interpretation with algebraic verification. In class, use both: the interpretation catches unreasonable behavior, while the substitution checks the exact formula.
 
-[03:12] Explain the purpose of the method, without reproducing the calculation.
+[03:03] Explain the purpose of the method, without reproducing the calculation.
 
-[03:17] [Intentional thinking pause: 59 seconds]
+[03:08] [Intentional thinking pause: 62 seconds]
 
-[04:16] Compare your explanation with this second pass. Use twelve minutes for the four questions and three minutes to check and record the result. The first three are the core gate. Correct independent work on all three indicates that this packet's main preparation targets are in place. Missing the fourth identifies a second-order practice need without erasing the first-order progress. A missed core question becomes a first-week repair priority. The listening portion is a method map, not a new lecture. Chain rule explains exponentials and nested functions. Substitution reverses the chain rule; parts reverses the product rule. Separation reorganizes a first-order equation into two integrals. An integrating factor creates a product derivative. Characteristic roots organize constant-coefficient second-order solutions. Picard, Euler, series, Laplace, and boundary values are now familiar ideas rather than unexplained names.
+[04:09] Compare your explanation with this second pass. Use twelve minutes for the four questions and three minutes to check and record the result. The first three are the core gate. Correct independent work on all three indicates that this packet's main preparation targets are in place. Missing the fourth identifies a second-order practice need without erasing the first-order progress. A missed core question becomes a first-week repair priority. The listening portion is a method map, not a new lecture. Chain rule explains exponentials and nested functions. Substitution reverses the chain rule; parts reverses the product rule. Separation reorganizes a first-order equation into two integrals. An integrating factor creates a product derivative. Characteristic roots organize constant-coefficient second-order solutions. Picard, Euler, series, Laplace, and boundary values are now familiar ideas rather than unexplained names.
 
-[05:20] Name the feature that tells you which rule or method applies.
+[05:11] Name the feature that tells you which rule or method applies.
 
-[05:24] [Intentional thinking pause: 59 seconds]
+[05:14] [Intentional thinking pause: 62 seconds]
 
-[06:23] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Consider a solution approaching the equilibrium value three, with a negative exponential transient that cancels it at time zero. This makes qualitative sense for a stable first-order linear equation with positive coefficient two and constant forcing six. But a plausible shape is not proof. Differentiate, substitute, and check the starting value. This final example connects interpretation with algebraic verification. In class, use both: the interpretation catches unreasonable behavior, while the substitution checks the exact formula.
+[06:16] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Consider a solution approaching the equilibrium value three, with a negative exponential transient that cancels it at time zero. This makes qualitative sense for a stable first-order linear equation with positive coefficient two and constant forcing six. But a plausible shape is not proof. Differentiate, substitute, and check the starting value. This final example connects interpretation with algebraic verification. In class, use both: the interpretation catches unreasonable behavior, while the substitution checks the exact formula.
 
-[07:08] Describe how you would check the result.
+[06:59] Describe how you would check the result.
 
-[07:10] [Intentional thinking pause: 59 seconds]
+[07:01] [Intentional thinking pause: 62 seconds]
 
-[08:09] The error to avoid is this. Do not interpret familiarity with all topic names as independent problem-solving readiness. Explain why that mistake changes the reasoning.
+[08:03] The error to avoid is this. Do not interpret familiarity with all topic names as independent problem-solving readiness. Explain why that mistake changes the reasoning.
 
-[08:20] [Intentional thinking pause: 59 seconds]
+[08:14] [Intentional thinking pause: 62 seconds]
 
-[09:19] One more check. What does this final check establish?
+[09:16] One more check. What does this final check establish?
 
-[09:23] [Intentional thinking pause: 59 seconds]
+[09:19] [Intentional thinking pause: 62 seconds]
 
-[10:22] Readiness on the packet's targeted prerequisite and introductory skills, not mastery of the full course.
+[10:21] Readiness on the packet's targeted prerequisite and introductory skills, not mastery of the full course.
 
-[10:29] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+[10:28] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
 
-[10:36] [Intentional thinking pause: 59 seconds]
+[10:34] [Intentional thinking pause: 62 seconds]
 
-[11:35] For the first course week, reuse the commute for the current lesson's concepts and the desk block for one representative problem plus checking. The class may require more total time than this preparation budget; adjust to its actual workload rather than treating forty-five minutes as a guaranteed sufficient allowance for the entire semester. We are moving to guided retrieval now.
+[11:36] For the first course week, reuse the commute for the current lesson's concepts and the desk block for one representative problem plus checking. The class may require more total time than this preparation budget; adjust to its actual workload rather than treating forty-five minutes as a guaranteed sufficient allowance for the entire semester. We are moving to guided retrieval now.
 
 [12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
 
-[12:10] Question 1. What does this final check establish?
+[12:09] Question 1. What does this final check establish?
 
-[12:14] [Intentional thinking pause: 36 seconds]
+[12:12] [Intentional thinking pause: 38 seconds]
 
 [12:50] Readiness on the packet's targeted prerequisite and introductory skills, not mastery of the full course.
 
-[12:57] Question 2. Which three written items form the core gate?
+[12:56] Question 2. Which three written items form the core gate?
 
-[13:02] [Intentional thinking pause: 36 seconds]
+[13:00] [Intentional thinking pause: 38 seconds]
 
-[13:38] Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem.
+[13:37] Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem.
 
-[13:46] Question 3. What should happen to an unresolved error?
+[13:44] Question 3. What should happen to an unresolved error?
 
-[13:50] [Intentional thinking pause: 36 seconds]
+[13:48] [Intentional thinking pause: 38 seconds]
 
-[14:26] Record its precise cause and make it a targeted first-week repair rather than hiding it behind more preview material.
+[14:25] Record its precise cause and make it a targeted first-week repair rather than hiding it behind more preview material.
 
 [14:33] Question 4. Which source sets the actual course order and required workload?
 
-[14:39] [Intentional thinking pause: 36 seconds]
+[14:37] [Intentional thinking pause: 38 seconds]
 
-[15:16] The instructor syllabus and assignments. This preparation schedule is a bridge, not a replacement.
+[15:15] The instructor syllabus and assignments. This preparation schedule is a bridge, not a replacement.
 
-[15:23] Question 5. What distinguishes the data placement in a boundary-value problem?
+[15:21] Question 5. What distinguishes the data placement in a boundary-value problem?
 
-[15:29] [Intentional thinking pause: 36 seconds]
+[15:26] [Intentional thinking pause: 38 seconds]
 
-[16:05] The conditions are imposed at different inputs rather than all at one initial input.
+[16:04] The conditions are imposed at different inputs rather than all at one initial input.
 
-[16:10] Question 6. What makes the Laplace definition an improper integral?
+[16:09] Question 6. What makes the Laplace definition an improper integral?
 
-[16:15] [Intentional thinking pause: 36 seconds]
+[16:13] [Intentional thinking pause: 38 seconds]
 
 [16:51] Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.
 
-[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+[16:57] Second pass. Give the key idea from memory. Exact wording is not required.
 
-[17:04] Recall 1. What does this final check establish?
+[17:02] Recall 1. What does this final check establish?
 
-[17:08] [Intentional thinking pause: 36 seconds]
+[17:05] [Intentional thinking pause: 38 seconds]
 
-[17:44] Recall 2. Which three written items form the core gate?
+[17:43] Recall 2. Which three written items form the core gate?
 
-[17:48] [Intentional thinking pause: 36 seconds]
+[17:46] [Intentional thinking pause: 38 seconds]
 
-[18:25] Recall 3. What should happen to an unresolved error?
+[18:24] Recall 3. What should happen to an unresolved error?
 
-[18:29] [Intentional thinking pause: 36 seconds]
+[18:27] [Intentional thinking pause: 38 seconds]
 
 [19:05] Recall 4. Which source sets the actual course order and required workload?
 
-[19:11] [Intentional thinking pause: 36 seconds]
+[19:10] [Intentional thinking pause: 38 seconds]
 
 [19:47] Recall 5. What distinguishes the data placement in a boundary-value problem?
 
-[19:53] [Intentional thinking pause: 36 seconds]
+[19:52] [Intentional thinking pause: 38 seconds]
 
-[20:29] Recall 6. What makes the Laplace definition an improper integral?
+[20:30] Recall 6. What makes the Laplace definition an improper integral?
 
-[20:34] [Intentional thinking pause: 36 seconds]
+[20:34] [Intentional thinking pause: 38 seconds]
 
-[21:10] Review summary. Readiness on the packet's targeted prerequisite and introductory skills, not mastery of the full course. Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem. Record its precise cause and make it a targeted first-week repair rather than hiding it behind more preview material. The instructor syllabus and assignments. This preparation schedule is a bridge, not a replacement. The conditions are imposed at different inputs rather than all at one initial input. Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.
+[21:12] Review summary. Readiness on the packet's targeted prerequisite and introductory skills, not mastery of the full course. Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem. Record its precise cause and make it a targeted first-week repair rather than hiding it behind more preview material. The instructor syllabus and assignments. This preparation schedule is a bridge, not a replacement. The conditions are imposed at different inputs rather than all at one initial input. Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.
 
-[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+[21:53] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
 
 [22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
 
-[22:13] Explain the main idea of final readiness check and the first week of class without looking at a formula.
+[22:12] Explain the main idea of final readiness check and the first week of class without looking at a formula.
 
-[22:20] [Intentional thinking pause: 60 seconds]
+[22:18] [Intentional thinking pause: 62 seconds]
 
-[23:19] Compare with this reminder. The final check measures the skills most useful at the beginning of class. It does not certify mastery of the semester. The core targets are exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem. A second-order oscillation question is included as a head-start measure.
+[23:20] Compare with this reminder. The final check measures the skills most useful at the beginning of class. It does not certify mastery of the semester. The core targets are exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem. A second-order oscillation question is included as a head-start measure.
 
 [23:43] Explain why this common error is wrong: Do not interpret familiarity with all topic names as independent problem-solving readiness.
 
-[23:52] [Intentional thinking pause: 60 seconds]
+[23:52] [Intentional thinking pause: 62 seconds]
 
-[24:51] Compare with this reminder. Do not interpret familiarity with all topic names as independent problem-solving readiness. Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem.
+[24:54] Compare with this reminder. Do not interpret familiarity with all topic names as independent problem-solving readiness. Exponential differentiation, a separable initial-value problem, and a first-order linear initial-value problem.
 
-[25:07] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+[25:09] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
 
-[25:13] [Intentional thinking pause: 60 seconds]
+[25:15] [Intentional thinking pause: 62 seconds]
 
-[26:13] Compare with this reminder. For the first course week, reuse the commute for the current lesson's concepts and the desk block for one representative problem plus checking. The class may require more total time than this preparation budget; adjust to its actual workload rather than treating forty-five minutes as a guaranteed sufficient allowance for the entire semester.
+[26:17] Compare with this reminder. For the first course week, reuse the commute for the current lesson's concepts and the desk block for one representative problem plus checking. The class may require more total time than this preparation budget; adjust to its actual workload rather than treating forty-five minutes as a guaranteed sufficient allowance for the entire semester.
 
-[26:37] Review the central example one last time, concentrating on the sequence. Consider a solution approaching the equilibrium value three, with a negative exponential transient that cancels it at time zero. This makes qualitative sense for a stable first-order linear equation with positive coefficient two and constant forcing six. But a plausible shape is not proof. Differentiate, substitute, and check the starting value. This final example connects interpretation with algebraic verification. In class, use both: the interpretation catches unreasonable behavior, while the substitution checks the exact formula.
+[26:40] Review the central example one last time, concentrating on the sequence. Consider a solution approaching the equilibrium value three, with a negative exponential transient that cancels it at time zero. This makes qualitative sense for a stable first-order linear equation with positive coefficient two and constant forcing six. But a plausible shape is not proof. Differentiate, substitute, and check the starting value. This final example connects interpretation with algebraic verification. In class, use both: the interpretation catches unreasonable behavior, while the substitution checks the exact formula.
 
 [27:21] Plan your first desk step. Attempt the checkpoint for twelve minutes and check for three.
 
-[27:27] [Intentional thinking pause: 60 seconds]
+[27:26] [Intentional thinking pause: 62 seconds]
 
-[28:27] Final spaced review. What makes the Laplace definition an improper integral?
+[28:28] Final spaced review. What makes the Laplace definition an improper integral?
 
-[28:33] [Intentional thinking pause: 60 seconds]
+[28:33] [Intentional thinking pause: 62 seconds]
 
-[29:32] Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.
+[29:36] Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.
 
-[29:39] Session close. Confirm the core prerequisites and introductory methods, then carry a specific repair list into class. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.
+[29:42] Session close. Confirm the core prerequisites and introductory methods, then carry a specific repair list into class. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

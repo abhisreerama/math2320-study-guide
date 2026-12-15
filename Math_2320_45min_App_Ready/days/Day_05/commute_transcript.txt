@@ -1,157 +1,157 @@
 [00:00] Day 5. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
 
-[00:22] The same substitution idea applies when the outside function is exponential rather than logarithmic. An exponential whose exponent is x squared often suggests choosing that exponent as the new variable. If the rest of the integrand contains two x times dx, the chain-rule match is exact. Once the replacement is made, the integral of e to the u is e to the u plus a constant.
+[00:20] The same substitution idea applies when the outside function is exponential rather than logarithmic. An exponential whose exponent is x squared often suggests choosing that exponent as the new variable. If the rest of the integrand contains two x times dx, the chain-rule match is exact. Once the replacement is made, the integral of e to the u is e to the u plus a constant.
 
-[00:47] [Short pause]
+[00:46] [Short pause]
 
-[00:48] Linear exponents have a useful shortcut. To integrate e to the k x for nonzero constant k, divide by k. Differentiation multiplies by k, so integration must undo that multiplication. A negative k therefore gives a negative coefficient in the antiderivative. That does not mean the original exponential is negative.
+[00:47] Linear exponents have a useful shortcut. To integrate e to the k x for nonzero constant k, divide by k. Differentiation multiplies by k, so integration must undo that multiplication. A negative k therefore gives a negative coefficient in the antiderivative. That does not mean the original exponential is negative.
 
-[01:11] [Short pause]
+[01:09] [Short pause]
 
-[01:12] An initial-value problem adds information that selects one member from the antiderivative family. First integrate. Then plug the specified input and output into the resulting formula and solve for the constant. Do not set the constant equal to the initial value automatically. That is true only when the rest of the formula vanishes at the initial input.
+[01:10] An initial-value problem adds information that selects one member from the antiderivative family. First integrate. Then plug the specified input and output into the resulting formula and solve for the constant. Do not set the constant equal to the initial value automatically. That is true only when the rest of the formula vanishes at the initial input.
 
-[01:35] [Short pause]
+[01:34] [Short pause]
 
-[01:36] You already solved a power-rule initial-value problem in the diagnostic. Today extends that same reasoning to exponentials. The structure is unchanged: rate, family of functions, starting condition, particular function. Verification still has two parts. Its derivative must satisfy the rate equation, and its value at the specified input must match the given starting value.
+[01:35] You already solved a power-rule initial-value problem in the diagnostic. Today extends that same reasoning to exponentials. The structure is unchanged: rate, family of functions, starting condition, particular function. Verification still has two parts. Its derivative must satisfy the rate equation, and its value at the specified input must match the given starting value.
 
-[02:03] [Short pause]
+[02:00] [Short pause]
 
-[02:04] A definite integral accumulates change between two inputs; an indefinite integral describes a family. In an initial-value solution you can alternatively write starting value plus an integral from the starting input to the current input. That form will return when you learn Picard iteration.
+[02:01] A definite integral accumulates change between two inputs; an indefinite integral describes a family. In an initial-value solution you can alternatively write starting value plus an integral from the starting input to the current input. That form will return when you learn Picard iteration.
 
-[02:23] [Short pause]
+[02:19] [Short pause]
 
-[02:24] Worked example. Suppose the rate is two times e to the two x and the starting value is three. Integrating the rate gives e to the two x plus a constant, because differentiating that exponential returns the factor of two. At x equal to zero, the exponential is one, not zero. So the equation for the constant is three equals one plus C. The constant is two. This is a useful warning: the initial value is three, but the integration constant is two. Finally, differentiate to check the rate and substitute zero to check the starting value. The same two checks work no matter which integration technique produced the candidate.
+[02:20] Worked example. Suppose the rate is two times e to the two x and the starting value is three. Integrating the rate gives e to the two x plus a constant, because differentiating that exponential returns the factor of two. At x equal to zero, the exponential is one, not zero. So the equation for the constant is three equals one plus C. The constant is two. This is a useful warning: the initial value is three, but the integration constant is two. Finally, differentiate to check the rate and substitute zero to check the starting value. The same two checks work no matter which integration technique produced the candidate.
 
-[03:07] Explain the purpose of the method, without reproducing the calculation.
+[03:02] Explain the purpose of the method, without reproducing the calculation.
 
-[03:12] [Intentional thinking pause: 62 seconds]
+[03:06] [Intentional thinking pause: 64 seconds]
 
-[04:14] Compare your explanation with this second pass. Linear exponents have a useful shortcut. To integrate e to the k x for nonzero constant k, divide by k. Differentiation multiplies by k, so integration must undo that multiplication. A negative k therefore gives a negative coefficient in the antiderivative. That does not mean the original exponential is negative. An initial-value problem adds information that selects one member from the antiderivative family. First integrate. Then plug the specified input and output into the resulting formula and solve for the constant. Do not set the constant equal to the initial value automatically. That is true only when the rest of the formula vanishes at the initial input.
+[04:10] Compare your explanation with this second pass. Linear exponents have a useful shortcut. To integrate e to the k x for nonzero constant k, divide by k. Differentiation multiplies by k, so integration must undo that multiplication. A negative k therefore gives a negative coefficient in the antiderivative. That does not mean the original exponential is negative. An initial-value problem adds information that selects one member from the antiderivative family. First integrate. Then plug the specified input and output into the resulting formula and solve for the constant. Do not set the constant equal to the initial value automatically. That is true only when the rest of the formula vanishes at the initial input.
 
-[05:04] Name the feature that tells you which rule or method applies.
+[04:59] Name the feature that tells you which rule or method applies.
 
-[05:08] [Intentional thinking pause: 62 seconds]
+[05:02] [Intentional thinking pause: 64 seconds]
 
-[06:10] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Suppose the rate is two times e to the two x and the starting value is three. Integrating the rate gives e to the two x plus a constant, because differentiating that exponential returns the factor of two. At x equal to zero, the exponential is one, not zero. So the equation for the constant is three equals one plus C. The constant is two. This is a useful warning: the initial value is three, but the integration constant is two. Finally, differentiate to check the rate and substitute zero to check the starting value. The same two checks work no matter which integration technique produced the candidate.
+[06:06] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Suppose the rate is two times e to the two x and the starting value is three. Integrating the rate gives e to the two x plus a constant, because differentiating that exponential returns the factor of two. At x equal to zero, the exponential is one, not zero. So the equation for the constant is three equals one plus C. The constant is two. This is a useful warning: the initial value is three, but the integration constant is two. Finally, differentiate to check the rate and substitute zero to check the starting value. The same two checks work no matter which integration technique produced the candidate.
 
-[06:59] Describe how you would check the result.
+[06:53] Describe how you would check the result.
 
-[07:02] [Intentional thinking pause: 62 seconds]
+[06:55] [Intentional thinking pause: 64 seconds]
 
-[08:04] The error to avoid is this. For an exponential, e to the zero is one. Do not treat it as zero when finding C. Explain why that mistake changes the reasoning.
+[07:59] The error to avoid is this. For an exponential, e to the zero is one. Do not treat it as zero when finding C. Explain why that mistake changes the reasoning.
 
-[08:14] [Intentional thinking pause: 62 seconds]
+[08:10] [Intentional thinking pause: 64 seconds]
 
-[09:16] One more check. Why divide by k when integrating e to the k x?
+[09:14] One more check. Why divide by k when integrating e to the k x?
 
-[09:21] [Intentional thinking pause: 62 seconds]
+[09:19] [Intentional thinking pause: 64 seconds]
 
 [10:23] Differentiation would multiply by k. The antiderivative must compensate with one over k.
 
 [10:29] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
 
-[10:36] [Intentional thinking pause: 62 seconds]
+[10:35] [Intentional thinking pause: 64 seconds]
 
-[11:38] A definite integral accumulates change between two inputs; an indefinite integral describes a family. In an initial-value solution you can alternatively write starting value plus an integral from the starting input to the current input. That form will return when you learn Picard iteration. We are moving to guided retrieval now.
+[11:39] A definite integral accumulates change between two inputs; an indefinite integral describes a family. In an initial-value solution you can alternatively write starting value plus an integral from the starting input to the current input. That form will return when you learn Picard iteration. We are moving to guided retrieval now.
 
 [12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
 
-[12:10] Question 1. Why divide by k when integrating e to the k x?
+[12:09] Question 1. Why divide by k when integrating e to the k x?
 
-[12:15] [Intentional thinking pause: 37 seconds]
+[12:14] [Intentional thinking pause: 38 seconds]
 
 [12:52] Differentiation would multiply by k. The antiderivative must compensate with one over k.
 
-[12:57] Question 2. Is the integration constant always the initial value?
+[12:58] Question 2. Is the integration constant always the initial value?
 
-[13:02] [Intentional thinking pause: 37 seconds]
+[13:02] [Intentional thinking pause: 38 seconds]
 
-[13:39] No. Substitute the initial input into the whole antiderivative first, then solve for the constant.
+[13:40] No. Substitute the initial input into the whole antiderivative first, then solve for the constant.
 
-[13:46] Question 3. What does a definite integral of a rate represent?
+[13:47] Question 3. What does a definite integral of a rate represent?
 
-[13:51] [Intentional thinking pause: 37 seconds]
+[13:50] [Intentional thinking pause: 38 seconds]
 
 [14:28] The net change over the interval, rather than the total value including the initial amount.
 
-[14:34] Question 4. Why can choosing an exponent as u help?
+[14:33] Question 4. Why can choosing an exponent as u help?
 
-[14:38] [Intentional thinking pause: 37 seconds]
+[14:37] [Intentional thinking pause: 38 seconds]
 
 [15:15] Its derivative may already appear as a factor, converting the integrand into a simple exponential in u.
 
-[15:22] Question 5. What does du replace?
+[15:21] Question 5. What does du replace?
 
-[15:25] [Intentional thinking pause: 37 seconds]
+[15:23] [Intentional thinking pause: 38 seconds]
 
-[16:02] The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
+[16:01] The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
 
-[16:10] Question 6. What is the logarithm chain-rule pattern?
+[16:09] Question 6. What is the logarithm chain-rule pattern?
 
-[16:15] [Intentional thinking pause: 37 seconds]
+[16:13] [Intentional thinking pause: 38 seconds]
 
 [16:51] The derivative of the inside divided by the inside, wherever the input is valid and nonzero.
 
-[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+[16:57] Second pass. Give the key idea from memory. Exact wording is not required.
 
-[17:04] Recall 1. Why divide by k when integrating e to the k x?
+[17:02] Recall 1. Why divide by k when integrating e to the k x?
 
-[17:09] [Intentional thinking pause: 37 seconds]
+[17:07] [Intentional thinking pause: 38 seconds]
 
-[17:46] Recall 2. Is the integration constant always the initial value?
+[17:45] Recall 2. Is the integration constant always the initial value?
 
-[17:51] [Intentional thinking pause: 37 seconds]
+[17:49] [Intentional thinking pause: 38 seconds]
 
-[18:28] Recall 3. What does a definite integral of a rate represent?
+[18:27] Recall 3. What does a definite integral of a rate represent?
 
-[18:32] [Intentional thinking pause: 37 seconds]
+[18:31] [Intentional thinking pause: 38 seconds]
 
 [19:09] Recall 4. Why can choosing an exponent as u help?
 
-[19:13] [Intentional thinking pause: 37 seconds]
+[19:12] [Intentional thinking pause: 38 seconds]
 
 [19:50] Recall 5. What does du replace?
 
-[19:53] [Intentional thinking pause: 37 seconds]
+[19:53] [Intentional thinking pause: 38 seconds]
 
 [20:30] Recall 6. What is the logarithm chain-rule pattern?
 
-[20:34] [Intentional thinking pause: 37 seconds]
+[20:34] [Intentional thinking pause: 38 seconds]
 
-[21:11] Review summary. Differentiation would multiply by k. The antiderivative must compensate with one over k. No. Substitute the initial input into the whole antiderivative first, then solve for the constant. The net change over the interval, rather than the total value including the initial amount. Its derivative may already appear as a factor, converting the integrand into a simple exponential in u. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter. The derivative of the inside divided by the inside, wherever the input is valid and nonzero.
+[21:12] Review summary. Differentiation would multiply by k. The antiderivative must compensate with one over k. No. Substitute the initial input into the whole antiderivative first, then solve for the constant. The net change over the interval, rather than the total value including the initial amount. Its derivative may already appear as a factor, converting the integrand into a simple exponential in u. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter. The derivative of the inside divided by the inside, wherever the input is valid and nonzero.
 
-[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+[21:53] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
 
 [22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
 
-[22:13] Explain the main idea of substitution with exponentials and initial values without looking at a formula.
+[22:12] Explain the main idea of substitution with exponentials and initial values without looking at a formula.
 
-[22:20] [Intentional thinking pause: 59 seconds]
+[22:19] [Intentional thinking pause: 61 seconds]
 
-[23:19] Compare with this reminder. The same substitution idea applies when the outside function is exponential rather than logarithmic. An exponential whose exponent is x squared often suggests choosing that exponent as the new variable. If the rest of the integrand contains two x times dx, the chain-rule match is exact. Once the replacement is made, the integral of e to the u is e to the u plus a constant.
+[23:20] Compare with this reminder. The same substitution idea applies when the outside function is exponential rather than logarithmic. An exponential whose exponent is x squared often suggests choosing that exponent as the new variable. If the rest of the integrand contains two x times dx, the chain-rule match is exact. Once the replacement is made, the integral of e to the u is e to the u plus a constant.
 
 [23:47] Explain why this common error is wrong: For an exponential, e to the zero is one. Do not treat it as zero when finding C.
 
-[23:55] [Intentional thinking pause: 59 seconds]
+[23:56] [Intentional thinking pause: 61 seconds]
 
-[24:54] Compare with this reminder. For an exponential, e to the zero is one. Do not treat it as zero when finding C. No. Substitute the initial input into the whole antiderivative first, then solve for the constant.
+[24:57] Compare with this reminder. For an exponential, e to the zero is one. Do not treat it as zero when finding C. No. Substitute the initial input into the whole antiderivative first, then solve for the constant.
 
-[25:09] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+[25:12] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
 
-[25:15] [Intentional thinking pause: 59 seconds]
+[25:17] [Intentional thinking pause: 61 seconds]
 
-[26:15] Compare with this reminder. A definite integral accumulates change between two inputs; an indefinite integral describes a family. In an initial-value solution you can alternatively write starting value plus an integral from the starting input to the current input. That form will return when you learn Picard iteration.
+[26:18] Compare with this reminder. A definite integral accumulates change between two inputs; an indefinite integral describes a family. In an initial-value solution you can alternatively write starting value plus an integral from the starting input to the current input. That form will return when you learn Picard iteration.
 
-[26:35] Review the central example one last time, concentrating on the sequence. Suppose the rate is two times e to the two x and the starting value is three. Integrating the rate gives e to the two x plus a constant, because differentiating that exponential returns the factor of two. At x equal to zero, the exponential is one, not zero. So the equation for the constant is three equals one plus C. The constant is two. This is a useful warning: the initial value is three, but the integration constant is two. Finally, differentiate to check the rate and substitute zero to check the starting value. The same two checks work no matter which integration technique produced the candidate.
+[26:38] Review the central example one last time, concentrating on the sequence. Suppose the rate is two times e to the two x and the starting value is three. Integrating the rate gives e to the two x plus a constant, because differentiating that exponential returns the factor of two. At x equal to zero, the exponential is one, not zero. So the equation for the constant is three equals one plus C. The constant is two. This is a useful warning: the initial value is three, but the integration constant is two. Finally, differentiate to check the rate and substitute zero to check the starting value. The same two checks work no matter which integration technique produced the candidate.
 
 [27:23] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
 
-[27:32] [Intentional thinking pause: 59 seconds]
+[27:31] [Intentional thinking pause: 61 seconds]
 
-[28:31] Final spaced review. What is the logarithm chain-rule pattern?
+[28:32] Final spaced review. What is the logarithm chain-rule pattern?
 
-[28:36] [Intentional thinking pause: 59 seconds]
+[28:36] [Intentional thinking pause: 61 seconds]
 
-[29:35] The derivative of the inside divided by the inside, wherever the input is valid and nonzero.
+[29:37] The derivative of the inside divided by the inside, wherever the input is valid and nonzero.
 
-[29:42] Session close. Reverse the exponential chain rule and determine an integration constant. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.
+[29:44] Session close. Reverse the exponential chain rule and determine an integration constant. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

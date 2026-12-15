@@ -16,471 +16,471 @@
   "segments": [
     {
       "kind": "speech",
-      "start_seconds": 0,
-      "duration_seconds": 22.028,
+      "start_seconds": 0.0,
+      "duration_seconds": 19.603,
       "text": "Day 4. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
     },
     {
       "kind": "speech",
-      "start_seconds": 22.028,
-      "duration_seconds": 20.804,
+      "start_seconds": 19.603,
+      "duration_seconds": 20.039,
       "text": "Integration by substitution reverses the chain rule. Instead of asking how an outside operation changes, you identify an inner expression and use it as a new variable. The goal is not to make the problem look different; it is to replace a complicated expression and its matching differential with a simpler integral."
     },
     {
       "kind": "silence",
-      "start_seconds": 42.833,
+      "start_seconds": 39.642,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 43.833,
-      "duration_seconds": 27.529,
+      "start_seconds": 40.642,
+      "duration_seconds": 27.854,
       "text": "Your diagnostic gap was an integral with two x in the numerator and x squared plus one in the denominator. The numerator is exactly the derivative of the denominator. Naming the denominator u makes its differential two x times dx. Both the numerator and dx are replaced together. The remaining integral is one over u with respect to u, which gives the logarithm of the absolute value of u plus a constant."
     },
     {
       "kind": "silence",
-      "start_seconds": 71.362,
+      "start_seconds": 68.496,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 72.362,
-      "duration_seconds": 21.429,
+      "start_seconds": 69.496,
+      "duration_seconds": 19.823,
       "text": "A constant mismatch can be repaired. With x rather than two x in the numerator, factor out one half to build the needed differential. A variable mismatch is different: you cannot declare an arbitrary extra x to be a constant. A proposed substitution must account for every remaining factor and differential."
     },
     {
       "kind": "silence",
-      "start_seconds": 93.791,
+      "start_seconds": 89.319,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 94.791,
-      "duration_seconds": 20.452,
+      "start_seconds": 90.319,
+      "duration_seconds": 20.802,
       "text": "The general derivative-over-function pattern produces log absolute value of the denominator, on an interval where it is nonzero. When the denominator is always positive, as x squared plus nine is, the absolute-value bars are unnecessary. Do not omit the integration constant for an indefinite integral."
     },
     {
       "kind": "silence",
-      "start_seconds": 115.242,
+      "start_seconds": 111.121,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 116.242,
-      "duration_seconds": 16.077,
+      "start_seconds": 112.121,
+      "duration_seconds": 15.239,
       "text": "The final check is especially valuable: differentiate your proposed antiderivative. If it returns the original integrand, the method and multiplier are consistent. This gives you a way to catch a missing factor without looking at an answer key."
     },
     {
       "kind": "silence",
-      "start_seconds": 132.32,
+      "start_seconds": 127.36,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 133.32,
-      "duration_seconds": 45.086,
+      "start_seconds": 128.36,
+      "duration_seconds": 44.083,
       "text": "Worked example. Use the integral of x divided by x squared plus one. The natural inside is the denominator. Its derivative is two x, but the numerator contains only x. So x times dx is one half of du. That one half must remain in front of the new integral. Integrating one over u gives log absolute u. Restore x squared plus one, which is positive, and keep the factor of one half. To check, differentiate one half of log of x squared plus one. The chain rule produces one half times two x over x squared plus one, exactly the original integrand. The derivative check explains both the logarithm and the factor."
     },
     {
       "kind": "speech",
-      "start_seconds": 178.406,
-      "duration_seconds": 4.837,
+      "start_seconds": 172.443,
+      "duration_seconds": 4.064,
       "text": "Explain the purpose of the method, without reproducing the calculation."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 183.243,
-      "duration_seconds": 62.91,
+      "start_seconds": 176.507,
+      "duration_seconds": 65.142,
       "prompt_label": "Purpose of the method"
     },
     {
       "kind": "speech",
-      "start_seconds": 246.153,
-      "duration_seconds": 52.252,
+      "start_seconds": 241.649,
+      "duration_seconds": 50.903,
       "text": "Compare your explanation with this second pass. Your diagnostic gap was an integral with two x in the numerator and x squared plus one in the denominator. The numerator is exactly the derivative of the denominator. Naming the denominator u makes its differential two x times dx. Both the numerator and dx are replaced together. The remaining integral is one over u with respect to u, which gives the logarithm of the absolute value of u plus a constant. A constant mismatch can be repaired. With x rather than two x in the numerator, factor out one half to build the needed differential. A variable mismatch is different: you cannot declare an arbitrary extra x to be a constant. A proposed substitution must account for every remaining factor and differential."
     },
     {
       "kind": "speech",
-      "start_seconds": 298.405,
-      "duration_seconds": 4.074,
+      "start_seconds": 292.553,
+      "duration_seconds": 3.379,
       "text": "Name the feature that tells you which rule or method applies."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 302.479,
-      "duration_seconds": 62.91,
+      "start_seconds": 295.932,
+      "duration_seconds": 65.142,
       "prompt_label": "Method-selection cue"
     },
     {
       "kind": "speech",
-      "start_seconds": 365.389,
-      "duration_seconds": 50.138,
+      "start_seconds": 361.074,
+      "duration_seconds": 49.046,
       "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Use the integral of x divided by x squared plus one. The natural inside is the denominator. Its derivative is two x, but the numerator contains only x. So x times dx is one half of du. That one half must remain in front of the new integral. Integrating one over u gives log absolute u. Restore x squared plus one, which is positive, and keep the factor of one half. To check, differentiate one half of log of x squared plus one. The chain rule produces one half times two x over x squared plus one, exactly the original integrand. The derivative check explains both the logarithm and the factor."
     },
     {
       "kind": "speech",
-      "start_seconds": 415.527,
-      "duration_seconds": 2.625,
+      "start_seconds": 410.12,
+      "duration_seconds": 2.192,
       "text": "Describe how you would check the result."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 418.152,
-      "duration_seconds": 62.91,
+      "start_seconds": 412.312,
+      "duration_seconds": 65.142,
       "prompt_label": "Verification check"
     },
     {
       "kind": "speech",
-      "start_seconds": 481.062,
-      "duration_seconds": 12.622,
+      "start_seconds": 477.454,
+      "duration_seconds": 12.113,
       "text": "The error to avoid is this. If du requires 2x dx but the integral has x dx, the missing factor must be compensated. Explain why that mistake changes the reasoning."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 493.684,
-      "duration_seconds": 62.91,
+      "start_seconds": 489.567,
+      "duration_seconds": 65.142,
       "prompt_label": "Explain the error"
     },
     {
       "kind": "speech",
-      "start_seconds": 556.594,
-      "duration_seconds": 5.669,
+      "start_seconds": 554.709,
+      "duration_seconds": 4.957,
       "text": "One more check. What relationship makes a logarithmic substitution promising?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 562.264,
-      "duration_seconds": 62.91,
+      "start_seconds": 559.666,
+      "duration_seconds": 65.142,
       "prompt_label": "First concept check"
     },
     {
       "kind": "speech",
-      "start_seconds": 625.173,
-      "duration_seconds": 5.807,
+      "start_seconds": 624.808,
+      "duration_seconds": 5.583,
       "text": "The numerator matches, or is a constant multiple of, the derivative of the denominator."
     },
     {
       "kind": "speech",
-      "start_seconds": 630.981,
-      "duration_seconds": 7.233,
+      "start_seconds": 630.391,
+      "duration_seconds": 6.611,
       "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 638.214,
-      "duration_seconds": 62.91,
+      "start_seconds": 637.002,
+      "duration_seconds": 65.142,
       "prompt_label": "Prerequisite connection"
     },
     {
       "kind": "speech",
-      "start_seconds": 701.124,
-      "duration_seconds": 18.876,
+      "start_seconds": 702.144,
+      "duration_seconds": 17.856,
       "text": "The final check is especially valuable: differentiate your proposed antiderivative. If it returns the original integrand, the method and multiplier are consistent. This gives you a way to catch a missing factor without looking at an answer key. We are moving to guided retrieval now."
     },
     {
       "kind": "speech",
-      "start_seconds": 720,
-      "duration_seconds": 10.2,
+      "start_seconds": 720.0,
+      "duration_seconds": 9.366,
       "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
     },
     {
       "kind": "speech",
-      "start_seconds": 730.2,
-      "duration_seconds": 5.786,
+      "start_seconds": 729.366,
+      "duration_seconds": 4.903,
       "text": "Question 1. What relationship makes a logarithmic substitution promising?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 735.987,
-      "duration_seconds": 36.26,
+      "start_seconds": 734.269,
+      "duration_seconds": 37.816,
       "prompt_label": "Question 1, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 772.246,
-      "duration_seconds": 5.807,
+      "start_seconds": 772.085,
+      "duration_seconds": 5.583,
       "text": "The numerator matches, or is a constant multiple of, the derivative of the denominator."
     },
     {
       "kind": "speech",
-      "start_seconds": 778.054,
-      "duration_seconds": 3.152,
+      "start_seconds": 777.668,
+      "duration_seconds": 2.377,
       "text": "Question 2. What does du replace?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 781.206,
-      "duration_seconds": 36.26,
+      "start_seconds": 780.045,
+      "duration_seconds": 37.816,
       "prompt_label": "Question 2, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 817.465,
-      "duration_seconds": 8.489,
+      "start_seconds": 817.861,
+      "duration_seconds": 8.026,
       "text": "The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter."
     },
     {
       "kind": "speech",
-      "start_seconds": 825.954,
-      "duration_seconds": 4.475,
+      "start_seconds": 825.887,
+      "duration_seconds": 3.353,
       "text": "Question 3. Can a missing constant factor be repaired?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 830.43,
-      "duration_seconds": 36.26,
+      "start_seconds": 829.24,
+      "duration_seconds": 37.816,
       "prompt_label": "Question 3, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 866.689,
-      "duration_seconds": 7.008,
+      "start_seconds": 867.056,
+      "duration_seconds": 5.773,
       "text": "Yes. Introduce and compensate for the constant. Do not invent a missing variable factor."
     },
     {
       "kind": "speech",
-      "start_seconds": 873.697,
-      "duration_seconds": 4.156,
+      "start_seconds": 872.83,
+      "duration_seconds": 3.097,
       "text": "Question 4. How do you check an indefinite integral?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 877.853,
-      "duration_seconds": 36.26,
+      "start_seconds": 875.927,
+      "duration_seconds": 37.816,
       "prompt_label": "Question 4, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 914.113,
-      "duration_seconds": 5.622,
+      "start_seconds": 913.743,
+      "duration_seconds": 5.075,
       "text": "Differentiate the proposed antiderivative and compare it with the original integrand."
     },
     {
       "kind": "speech",
-      "start_seconds": 919.734,
-      "duration_seconds": 4.335,
+      "start_seconds": 918.818,
+      "duration_seconds": 3.397,
       "text": "Question 5. Why are there two terms in the product rule?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 924.069,
-      "duration_seconds": 36.26,
+      "start_seconds": 922.214,
+      "duration_seconds": 37.816,
       "prompt_label": "Question 5, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 960.329,
-      "duration_seconds": 7.756,
+      "start_seconds": 960.03,
+      "duration_seconds": 6.79,
       "text": "Either factor can change while the other contributes its current value. Both contributions must be included."
     },
     {
       "kind": "speech",
-      "start_seconds": 968.085,
-      "duration_seconds": 6.333,
+      "start_seconds": 966.821,
+      "duration_seconds": 5.297,
       "text": "Question 6. When the variable is in the exponent, do you use the ordinary power rule?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 974.417,
-      "duration_seconds": 36.26,
+      "start_seconds": 972.118,
+      "duration_seconds": 37.816,
       "prompt_label": "Question 6, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1010.677,
-      "duration_seconds": 7.669,
+      "start_seconds": 1009.934,
+      "duration_seconds": 6.855,
       "text": "No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent."
     },
     {
       "kind": "speech",
-      "start_seconds": 1018.346,
-      "duration_seconds": 6.102,
+      "start_seconds": 1016.788,
+      "duration_seconds": 5.103,
       "text": "Second pass. Give the key idea from memory. Exact wording is not required."
     },
     {
       "kind": "speech",
-      "start_seconds": 1024.448,
-      "duration_seconds": 5.66,
+      "start_seconds": 1021.891,
+      "duration_seconds": 4.985,
       "text": "Recall 1. What relationship makes a logarithmic substitution promising?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1030.108,
-      "duration_seconds": 36.26,
+      "start_seconds": 1026.877,
+      "duration_seconds": 37.816,
       "prompt_label": "Question 1, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1066.367,
-      "duration_seconds": 2.993,
+      "start_seconds": 1064.693,
+      "duration_seconds": 2.388,
       "text": "Recall 2. What does du replace?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1069.36,
-      "duration_seconds": 36.26,
+      "start_seconds": 1067.081,
+      "duration_seconds": 37.816,
       "prompt_label": "Question 2, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1105.62,
-      "duration_seconds": 4.316,
+      "start_seconds": 1104.897,
+      "duration_seconds": 3.307,
       "text": "Recall 3. Can a missing constant factor be repaired?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1109.936,
-      "duration_seconds": 36.26,
+      "start_seconds": 1108.204,
+      "duration_seconds": 37.816,
       "prompt_label": "Question 3, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1146.196,
-      "duration_seconds": 3.996,
+      "start_seconds": 1146.02,
+      "duration_seconds": 3.099,
       "text": "Recall 4. How do you check an indefinite integral?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1150.192,
-      "duration_seconds": 36.26,
+      "start_seconds": 1149.118,
+      "duration_seconds": 37.816,
       "prompt_label": "Question 4, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1186.452,
-      "duration_seconds": 4.176,
+      "start_seconds": 1186.934,
+      "duration_seconds": 3.419,
       "text": "Recall 5. Why are there two terms in the product rule?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1190.627,
-      "duration_seconds": 36.26,
+      "start_seconds": 1190.353,
+      "duration_seconds": 37.816,
       "prompt_label": "Question 5, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1226.887,
-      "duration_seconds": 6.164,
+      "start_seconds": 1228.169,
+      "duration_seconds": 5.276,
       "text": "Recall 6. When the variable is in the exponent, do you use the ordinary power rule?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1233.051,
-      "duration_seconds": 36.26,
+      "start_seconds": 1233.445,
+      "duration_seconds": 37.816,
       "prompt_label": "Question 6, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1269.311,
-      "duration_seconds": 43.648,
+      "start_seconds": 1271.261,
+      "duration_seconds": 41.905,
       "text": "Review summary. The numerator matches, or is a constant multiple of, the derivative of the denominator. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter. Yes. Introduce and compensate for the constant. Do not invent a missing variable factor. Differentiate the proposed antiderivative and compare it with the original integrand. Either factor can change while the other contributes its current value. Both contributions must be included. No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent."
     },
     {
       "kind": "speech",
-      "start_seconds": 1312.959,
-      "duration_seconds": 7.041,
+      "start_seconds": 1313.166,
+      "duration_seconds": 6.834,
       "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
     },
     {
       "kind": "speech",
-      "start_seconds": 1320,
-      "duration_seconds": 13.469,
+      "start_seconds": 1320.0,
+      "duration_seconds": 11.85,
       "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
     },
     {
       "kind": "speech",
-      "start_seconds": 1333.469,
-      "duration_seconds": 6.319,
+      "start_seconds": 1331.85,
+      "duration_seconds": 6.196,
       "text": "Explain the main idea of substitution and logarithmic integrals without looking at a formula."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1339.788,
-      "duration_seconds": 58.956,
+      "start_seconds": 1338.046,
+      "duration_seconds": 61.141,
       "prompt_label": "Teach-back 1"
     },
     {
       "kind": "speech",
-      "start_seconds": 1398.745,
-      "duration_seconds": 22.826,
+      "start_seconds": 1399.187,
+      "duration_seconds": 21.763,
       "text": "Compare with this reminder. Integration by substitution reverses the chain rule. Instead of asking how an outside operation changes, you identify an inner expression and use it as a new variable. The goal is not to make the problem look different; it is to replace a complicated expression and its matching differential with a simpler integral."
     },
     {
       "kind": "speech",
-      "start_seconds": 1421.571,
-      "duration_seconds": 9.911,
+      "start_seconds": 1420.95,
+      "duration_seconds": 9.872,
       "text": "Explain why this common error is wrong: If du requires 2x dx but the integral has x dx, the missing factor must be compensated."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1431.482,
-      "duration_seconds": 58.956,
+      "start_seconds": 1430.822,
+      "duration_seconds": 61.141,
       "prompt_label": "Teach-back 2"
     },
     {
       "kind": "speech",
-      "start_seconds": 1490.438,
-      "duration_seconds": 17.832,
+      "start_seconds": 1491.962,
+      "duration_seconds": 17.121,
       "text": "Compare with this reminder. If du requires 2x dx but the integral has x dx, the missing factor must be compensated. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter."
     },
     {
       "kind": "speech",
-      "start_seconds": 1508.27,
-      "duration_seconds": 6.092,
+      "start_seconds": 1509.083,
+      "duration_seconds": 5.388,
       "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1514.361,
-      "duration_seconds": 58.956,
+      "start_seconds": 1514.471,
+      "duration_seconds": 61.141,
       "prompt_label": "Teach-back 3"
     },
     {
       "kind": "speech",
-      "start_seconds": 1573.318,
-      "duration_seconds": 18.09,
+      "start_seconds": 1575.612,
+      "duration_seconds": 17.036,
       "text": "Compare with this reminder. The final check is especially valuable: differentiate your proposed antiderivative. If it returns the original integrand, the method and multiplier are consistent. This gives you a way to catch a missing factor without looking at an answer key."
     },
     {
       "kind": "speech",
-      "start_seconds": 1591.408,
-      "duration_seconds": 48.888,
+      "start_seconds": 1592.647,
+      "duration_seconds": 47.771,
       "text": "Review the central example one last time, concentrating on the sequence. Use the integral of x divided by x squared plus one. The natural inside is the denominator. Its derivative is two x, but the numerator contains only x. So x times dx is one half of du. That one half must remain in front of the new integral. Integrating one over u gives log absolute u. Restore x squared plus one, which is positive, and keep the factor of one half. To check, differentiate one half of log of x squared plus one. The chain rule produces one half times two x over x squared plus one, exactly the original integrand. The derivative check explains both the logarithm and the factor."
     },
     {
       "kind": "speech",
-      "start_seconds": 1640.296,
-      "duration_seconds": 9.111,
+      "start_seconds": 1640.418,
+      "duration_seconds": 7.666,
       "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1649.407,
-      "duration_seconds": 58.956,
+      "start_seconds": 1648.084,
+      "duration_seconds": 61.141,
       "prompt_label": "Plan the first desk step"
     },
     {
       "kind": "speech",
-      "start_seconds": 1708.363,
-      "duration_seconds": 6.605,
+      "start_seconds": 1709.225,
+      "duration_seconds": 5.993,
       "text": "Final spaced review. When the variable is in the exponent, do you use the ordinary power rule?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1714.968,
-      "duration_seconds": 58.956,
+      "start_seconds": 1715.218,
+      "duration_seconds": 61.141,
       "prompt_label": "Final recall"
     },
     {
       "kind": "speech",
-      "start_seconds": 1773.925,
-      "duration_seconds": 7.669,
+      "start_seconds": 1776.359,
+      "duration_seconds": 6.855,
       "text": "No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent."
     },
     {
       "kind": "speech",
-      "start_seconds": 1781.594,
-      "duration_seconds": 18.406,
+      "start_seconds": 1783.213,
+      "duration_seconds": 16.787,
       "text": "Session close. Recognize the derivative-over-function pattern and carry out a substitution. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
     }
   ]

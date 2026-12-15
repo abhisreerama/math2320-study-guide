@@ -1,55 +1,55 @@
 [00:00] Day 11. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
 
-[00:13] Question 1. What is an equilibrium solution?
+[00:12] Question 1. What is an equilibrium solution?
 
-[00:16] [Intentional thinking pause: 12 seconds]
+[00:15] [Intentional thinking pause: 12 seconds]
 
-[00:28] Compare with this answer. A constant function whose rate is zero everywhere along that solution.
+[00:27] Compare with this answer. A constant function whose rate is zero everywhere along that solution.
 
-[00:35] [Short pause]
+[00:33] [Short pause]
 
-[00:36] Question 2. Why is the initial point important when selecting a solution interval?
+[00:34] Question 2. Why is the initial point important when selecting a solution interval?
 
-[00:42] [Intentional thinking pause: 12 seconds]
+[00:39] [Intentional thinking pause: 12 seconds]
 
-[00:54] Compare with this answer. The connected interval must contain the given initial input and avoid points where the solution or equation is undefined.
+[00:51] Compare with this answer. The connected interval must contain the given initial input and avoid points where the solution or equation is undefined.
 
-[01:04] [Short pause]
+[01:00] [Short pause]
 
-[01:05] Question 3. Does an algebraic formula valid on both sides of a singularity define one continuous initial-value solution across it?
+[01:01] Question 3. Does an algebraic formula valid on both sides of a singularity define one continuous initial-value solution across it?
 
-[01:15] [Intentional thinking pause: 12 seconds]
+[01:11] [Intentional thinking pause: 12 seconds]
 
-[01:27] Compare with this answer. No. A solution cannot cross a point where the required function is undefined.
+[01:23] Compare with this answer. No. A solution cannot cross a point where the required function is undefined.
 
-[01:34] [Short pause]
+[01:29] [Short pause]
 
-[01:35] Question 4. What does the chain rule contribute when an exponential has a quadratic exponent?
+[01:30] Question 4. What does the chain rule contribute when an exponential has a quadratic exponent?
 
-[01:42] [Intentional thinking pause: 12 seconds]
+[01:36] [Intentional thinking pause: 12 seconds]
 
-[01:54] Compare with this answer. It supplies a variable multiplier, allowing the derivative to match a rate such as x times the function.
+[01:48] Compare with this answer. It supplies a variable multiplier, allowing the derivative to match a rate such as x times the function.
 
-[02:03] [Short pause]
+[01:56] [Short pause]
 
-[02:04] Question 5. What should be checked before dividing by a function of y?
+[01:57] Question 5. What should be checked before dividing by a function of y?
 
-[02:10] [Intentional thinking pause: 12 seconds]
+[02:01] [Intentional thinking pause: 12 seconds]
 
-[02:22] Compare with this answer. Its zeros, because they may give constant equilibrium solutions.
+[02:13] Compare with this answer. Its zeros, because they may give constant equilibrium solutions.
 
-[02:28] [Short pause]
+[02:19] [Short pause]
 
-[02:29] Question 6. What makes a useful choice of u?
+[02:20] Question 6. What makes a useful choice of u?
 
-[02:33] [Intentional thinking pause: 12 seconds]
+[02:23] [Intentional thinking pause: 12 seconds]
 
-[02:45] Compare with this answer. Differentiating u simplifies that factor, while the remaining factor can be integrated.
+[02:35] Compare with this answer. Differentiating u simplifies that factor, while the remaining factor can be integrated.
 
-[02:53] [Short pause]
+[02:42] [Short pause]
 
-[02:54] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+[02:43] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
 
-[03:02] [Intentional thinking pause: 20 seconds]
+[02:50] [Intentional thinking pause: 20 seconds]
 
-[03:22] Final reminder. Checking only the formula but not its domain can turn a correct expression into an incorrect initial-value answer. Listening alone is not completion; the written work tests whether the idea is usable.
+[03:10] Final reminder. Checking only the formula but not its domain can turn a correct expression into an incorrect initial-value answer. Listening alone is not completion; the written work tests whether the idea is usable.

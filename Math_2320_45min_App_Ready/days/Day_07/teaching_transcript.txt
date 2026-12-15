@@ -1,29 +1,29 @@
 [00:00] Day 7. Checkpoint 1: chain rule, substitution, verification. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Complete four short checks independently and select the next repair target.
 
-[00:21] [Short pause]
+[00:18] [Short pause]
 
-[00:22] Today measures usable skills rather than how familiar the explanations sound. The three priorities are the same ones revealed by your diagnostic: exponential derivatives, substitution, and solution verification. Basic power integration is included as a maintenance check because it was already a strength.
+[00:19] Today measures usable skills rather than how familiar the explanations sound. The three priorities are the same ones revealed by your diagnostic: exponential derivatives, substitution, and solution verification. Basic power integration is included as a maintenance check because it was already a strength.
 
-[00:42] [Short pause]
+[00:39] [Short pause]
 
-[00:43] For an exponential derivative, ask what the exponent is and how fast it changes. For a substitution integral, identify the inside and look for its derivative in the rest of the integrand. For verification, calculate the derivative and the equation's right side separately, then apply the initial value. These are short procedures you should be able to explain without reading a formula sheet.
+[00:40] For an exponential derivative, ask what the exponent is and how fast it changes. For a substitution integral, identify the inside and look for its derivative in the rest of the integrand. For verification, calculate the derivative and the equation's right side separately, then apply the initial value. These are short procedures you should be able to explain without reading a formula sheet.
 
-[01:10] [Short pause]
+[01:05] [Short pause]
 
-[01:11] The written checkpoint is limited to twelve minutes. Stop at the limit and mark unanswered items honestly; the remaining three minutes are for checking and selecting a repair. The objective is to locate the first incorrect step, not to copy an entire answer key. An error about a coefficient calls for a different repair from an error about which method applies.
+[01:06] The written checkpoint is limited to twelve minutes. Stop at the limit and mark unanswered items honestly; the remaining three minutes are for checking and selecting a repair. The objective is to locate the first incorrect step, not to copy an entire answer key. An error about a coefficient calls for a different repair from an error about which method applies.
 
-[01:34] [Short pause]
+[01:28] [Short pause]
 
-[01:35] The progress gate is three out of four correct without help, including both the exponential derivative and the substitution integral. This is a planning rule for this packet, not a prediction of your course grade. A correct answer reached only after looking at a solution is a repaired answer, not an independent pass.
+[01:29] The progress gate is three out of four correct without help, including both the exponential derivative and the substitution integral. This is a planning rule for this packet, not a prediction of your course grade. A correct answer reached only after looking at a solution is a repaired answer, not an independent pass.
 
-[01:55] [Short pause]
+[01:49] [Short pause]
 
-[01:56] If the gate is not met, use tomorrow's desk block to redo the two missed foundation types before attempting integration by parts. The December twenty-fifth consolidation day and later optional preview slots can absorb the displaced lesson. Never make up the difference by doubling the next day's time.
+[01:50] If the gate is not met, use tomorrow's desk block to redo the two missed foundation types before attempting integration by parts. The December twenty-fifth consolidation day and later optional preview slots can absorb the displaced lesson. Never make up the difference by doubling the next day's time.
 
-[02:16] [Short pause]
+[02:09] [Short pause]
 
-[02:17] Worked example. Imagine that you recognize the derivative in the numerator but write a reciprocal as the antiderivative. The recognition was partly right, but the basic integral was wrong. After substituting u, you are integrating one over u, which gives a logarithm, not another reciprocal. A different student writes the right logarithm but misses a factor of one half. That student needs a differential-matching repair, not a new explanation of what a logarithm is. Name the first wrong step precisely. That is how a short review session becomes useful instead of repetitive.
+[02:10] Worked example. Imagine that you recognize the derivative in the numerator but write a reciprocal as the antiderivative. The recognition was partly right, but the basic integral was wrong. After substituting u, you are integrating one over u, which gives a logarithm, not another reciprocal. A different student writes the right logarithm but misses a factor of one half. That student needs a differential-matching repair, not a new explanation of what a logarithm is. Name the first wrong step precisely. That is how a short review session becomes useful instead of repetitive.
 
-[02:56] [Short pause]
+[02:47] [Short pause]
 
-[02:57] Main error to avoid. Do not count a copied solution as an independent correct answer. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.
+[02:48] Main error to avoid. Do not count a copied solution as an independent correct answer. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

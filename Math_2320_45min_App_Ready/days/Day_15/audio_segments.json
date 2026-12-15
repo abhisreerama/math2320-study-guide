@@ -16,471 +16,471 @@
   "segments": [
     {
       "kind": "speech",
-      "start_seconds": 0,
-      "duration_seconds": 22.202,
+      "start_seconds": 0.0,
+      "duration_seconds": 19.779,
       "text": "Day 15. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
     },
     {
       "kind": "speech",
-      "start_seconds": 22.202,
-      "duration_seconds": 24.58,
+      "start_seconds": 19.779,
+      "duration_seconds": 23.926,
       "text": "You now have two main first-order methods. A separable equation permits a rearrangement into one variable on each side. A linear equation can be written with y prime plus a coefficient times y equal to a known function. An equation can belong to both categories, so method labels are not mutually exclusive. Choose the method that gives a clear short solution."
     },
     {
       "kind": "silence",
-      "start_seconds": 46.782,
+      "start_seconds": 43.705,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 47.782,
-      "duration_seconds": 26.502,
+      "start_seconds": 44.705,
+      "duration_seconds": 25.019,
       "text": "Newton's cooling model says that the rate of temperature change is proportional to the difference between the object and its surroundings. With a positive cooling constant, the sign is negative times that temperature difference. Above room temperature, the rate is negative. Below room temperature, the same model predicts warming. The model's equilibrium is the surrounding temperature, not absolute zero."
     },
     {
       "kind": "silence",
-      "start_seconds": 74.284,
+      "start_seconds": 69.724,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 75.284,
-      "duration_seconds": 22.522,
+      "start_seconds": 70.724,
+      "duration_seconds": 23.283,
       "text": "A constant surrounding temperature leads to a solution equal to the surrounding temperature plus the initial temperature difference times a decaying exponential. The initial difference, rather than the object's initial temperature alone, is the amplitude of the transient term. This interpretation can catch a wrong constant before you differentiate anything."
     },
     {
       "kind": "silence",
-      "start_seconds": 97.806,
+      "start_seconds": 94.007,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 98.806,
-      "duration_seconds": 19.421,
+      "start_seconds": 95.007,
+      "duration_seconds": 17.862,
       "text": "The checkpoint asks for three short solutions. The first two are the core gate: one separable and one linear initial-value problem. The model question tests interpretation as well as algebra. Use twelve minutes for the work and three minutes to check and record the first failed step."
     },
     {
       "kind": "silence",
-      "start_seconds": 118.227,
+      "start_seconds": 112.869,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 119.227,
-      "duration_seconds": 19.968,
+      "start_seconds": 113.869,
+      "duration_seconds": 18.896,
       "text": "If either core solution cannot be completed independently, reserve the January first consolidation block for it. Later preview days may also be exchanged for first-order repair. Your main preparation goal is dependable introductory work, not the appearance of having encountered every chapter."
     },
     {
       "kind": "silence",
-      "start_seconds": 139.195,
+      "start_seconds": 132.765,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 140.195,
-      "duration_seconds": 38.737,
+      "start_seconds": 133.765,
+      "duration_seconds": 37.29,
       "text": "Worked example. Suppose an object begins at eighty degrees in a room at twenty degrees. The starting excess is sixty degrees. In the cooling formula, twenty is the equilibrium term and sixty multiplies the decaying exponential. Putting eighty in front of the exponential would make the initial temperature one hundred, which fails the initial condition. The sign is also meaningful. Above room temperature the object cools, so the initial rate must be negative. These qualitative checks do not replace differentiation, but they help you reject an implausible answer quickly."
     },
     {
       "kind": "speech",
-      "start_seconds": 178.931,
-      "duration_seconds": 4.837,
+      "start_seconds": 171.054,
+      "duration_seconds": 4.064,
       "text": "Explain the purpose of the method, without reproducing the calculation."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 183.768,
-      "duration_seconds": 63.351,
+      "start_seconds": 175.119,
+      "duration_seconds": 66.068,
       "prompt_label": "Purpose of the method"
     },
     {
       "kind": "speech",
-      "start_seconds": 247.119,
-      "duration_seconds": 52.3,
+      "start_seconds": 241.187,
+      "duration_seconds": 51.822,
       "text": "Compare your explanation with this second pass. Newton's cooling model says that the rate of temperature change is proportional to the difference between the object and its surroundings. With a positive cooling constant, the sign is negative times that temperature difference. Above room temperature, the rate is negative. Below room temperature, the same model predicts warming. The model's equilibrium is the surrounding temperature, not absolute zero. A constant surrounding temperature leads to a solution equal to the surrounding temperature plus the initial temperature difference times a decaying exponential. The initial difference, rather than the object's initial temperature alone, is the amplitude of the transient term. This interpretation can catch a wrong constant before you differentiate anything."
     },
     {
       "kind": "speech",
-      "start_seconds": 299.42,
-      "duration_seconds": 4.074,
+      "start_seconds": 293.009,
+      "duration_seconds": 3.379,
       "text": "Name the feature that tells you which rule or method applies."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 303.494,
-      "duration_seconds": 63.351,
+      "start_seconds": 296.388,
+      "duration_seconds": 66.068,
       "prompt_label": "Method-selection cue"
     },
     {
       "kind": "speech",
-      "start_seconds": 366.845,
-      "duration_seconds": 43.827,
+      "start_seconds": 362.456,
+      "duration_seconds": 42.136,
       "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Suppose an object begins at eighty degrees in a room at twenty degrees. The starting excess is sixty degrees. In the cooling formula, twenty is the equilibrium term and sixty multiplies the decaying exponential. Putting eighty in front of the exponential would make the initial temperature one hundred, which fails the initial condition. The sign is also meaningful. Above room temperature the object cools, so the initial rate must be negative. These qualitative checks do not replace differentiation, but they help you reject an implausible answer quickly."
     },
     {
       "kind": "speech",
-      "start_seconds": 410.672,
-      "duration_seconds": 2.625,
+      "start_seconds": 404.592,
+      "duration_seconds": 2.192,
       "text": "Describe how you would check the result."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 413.297,
-      "duration_seconds": 63.351,
+      "start_seconds": 406.784,
+      "duration_seconds": 66.068,
       "prompt_label": "Verification check"
     },
     {
       "kind": "speech",
-      "start_seconds": 476.648,
-      "duration_seconds": 12.434,
+      "start_seconds": 472.853,
+      "duration_seconds": 12.24,
       "text": "The error to avoid is this. The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself. Explain why that mistake changes the reasoning."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 489.082,
-      "duration_seconds": 63.351,
+      "start_seconds": 485.092,
+      "duration_seconds": 66.068,
       "prompt_label": "Explain the error"
     },
     {
       "kind": "speech",
-      "start_seconds": 552.433,
-      "duration_seconds": 4.649,
+      "start_seconds": 551.161,
+      "duration_seconds": 3.574,
       "text": "One more check. Can an equation be both separable and linear?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 557.081,
-      "duration_seconds": 63.351,
+      "start_seconds": 554.735,
+      "duration_seconds": 66.068,
       "prompt_label": "First concept check"
     },
     {
       "kind": "speech",
-      "start_seconds": 620.432,
-      "duration_seconds": 6.259,
+      "start_seconds": 620.803,
+      "duration_seconds": 5.03,
       "text": "Yes. The categories can overlap; choose a method that is efficient and reliable."
     },
     {
       "kind": "speech",
-      "start_seconds": 626.691,
-      "duration_seconds": 7.233,
+      "start_seconds": 625.833,
+      "duration_seconds": 6.611,
       "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 633.924,
-      "duration_seconds": 63.351,
+      "start_seconds": 632.444,
+      "duration_seconds": 66.068,
       "prompt_label": "Prerequisite connection"
     },
     {
       "kind": "speech",
-      "start_seconds": 697.275,
-      "duration_seconds": 22.725,
+      "start_seconds": 698.512,
+      "duration_seconds": 21.488,
       "text": "If either core solution cannot be completed independently, reserve the January first consolidation block for it. Later preview days may also be exchanged for first-order repair. Your main preparation goal is dependable introductory work, not the appearance of having encountered every chapter. We are moving to guided retrieval now."
     },
     {
       "kind": "speech",
-      "start_seconds": 720,
-      "duration_seconds": 10.2,
+      "start_seconds": 720.0,
+      "duration_seconds": 9.366,
       "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
     },
     {
       "kind": "speech",
-      "start_seconds": 730.2,
-      "duration_seconds": 4.756,
+      "start_seconds": 729.366,
+      "duration_seconds": 3.567,
       "text": "Question 1. Can an equation be both separable and linear?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 734.956,
-      "duration_seconds": 37.832,
+      "start_seconds": 732.932,
+      "duration_seconds": 39.437,
       "prompt_label": "Question 1, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 772.789,
-      "duration_seconds": 6.259,
+      "start_seconds": 772.37,
+      "duration_seconds": 5.03,
       "text": "Yes. The categories can overlap; choose a method that is efficient and reliable."
     },
     {
       "kind": "speech",
-      "start_seconds": 779.047,
-      "duration_seconds": 4.958,
+      "start_seconds": 777.4,
+      "duration_seconds": 4.262,
       "text": "Question 2. What temperature is the equilibrium in the cooling model?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 784.006,
-      "duration_seconds": 37.832,
+      "start_seconds": 781.661,
+      "duration_seconds": 39.437,
       "prompt_label": "Question 2, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 821.838,
-      "duration_seconds": 2.686,
+      "start_seconds": 821.099,
+      "duration_seconds": 1.84,
       "text": "The constant surrounding temperature."
     },
     {
       "kind": "speech",
-      "start_seconds": 824.524,
-      "duration_seconds": 5.631,
+      "start_seconds": 822.939,
+      "duration_seconds": 4.787,
       "text": "Question 3. What is the coefficient of the decaying exponential in that model?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 830.155,
-      "duration_seconds": 37.832,
+      "start_seconds": 827.726,
+      "duration_seconds": 39.437,
       "prompt_label": "Question 3, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 867.987,
-      "duration_seconds": 3.653,
+      "start_seconds": 867.163,
+      "duration_seconds": 3.344,
       "text": "The initial temperature minus the surrounding temperature."
     },
     {
       "kind": "speech",
-      "start_seconds": 871.64,
-      "duration_seconds": 6.06,
+      "start_seconds": 870.507,
+      "duration_seconds": 4.972,
       "text": "Question 4. Which checkpoint items are essential before expanding into previews?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 877.7,
-      "duration_seconds": 37.832,
+      "start_seconds": 875.479,
+      "duration_seconds": 39.437,
       "prompt_label": "Question 4, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 915.532,
-      "duration_seconds": 6.918,
+      "start_seconds": 914.916,
+      "duration_seconds": 6.287,
       "text": "The separable and first-order linear initial-value problems. Both should be solved independently."
     },
     {
       "kind": "speech",
-      "start_seconds": 922.451,
-      "duration_seconds": 5.534,
+      "start_seconds": 921.203,
+      "duration_seconds": 4.704,
       "text": "Question 5. Must the right side also be divided during normalization?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 927.985,
-      "duration_seconds": 37.832,
+      "start_seconds": 925.906,
+      "duration_seconds": 39.437,
       "prompt_label": "Question 5, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 965.817,
-      "duration_seconds": 4.254,
+      "start_seconds": 965.344,
+      "duration_seconds": 3.402,
       "text": "Yes. Every term is divided by the leading coefficient."
     },
     {
       "kind": "speech",
-      "start_seconds": 970.071,
-      "duration_seconds": 3.797,
+      "start_seconds": 968.745,
+      "duration_seconds": 2.747,
       "text": "Question 6. What should you write in an error log?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 973.868,
-      "duration_seconds": 37.832,
+      "start_seconds": 971.492,
+      "duration_seconds": 39.437,
       "prompt_label": "Question 6, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1011.7,
-      "duration_seconds": 6.685,
+      "start_seconds": 1010.929,
+      "duration_seconds": 6.077,
       "text": "The first incorrect step and the rule or check that corrects it, rather than only the final answer."
     },
     {
       "kind": "speech",
-      "start_seconds": 1018.385,
-      "duration_seconds": 6.102,
+      "start_seconds": 1017.007,
+      "duration_seconds": 5.103,
       "text": "Second pass. Give the key idea from memory. Exact wording is not required."
     },
     {
       "kind": "speech",
-      "start_seconds": 1024.487,
-      "duration_seconds": 4.629,
+      "start_seconds": 1022.11,
+      "duration_seconds": 3.522,
       "text": "Recall 1. Can an equation be both separable and linear?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1029.116,
-      "duration_seconds": 37.832,
+      "start_seconds": 1025.632,
+      "duration_seconds": 39.437,
       "prompt_label": "Question 1, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1066.948,
-      "duration_seconds": 4.799,
+      "start_seconds": 1065.069,
+      "duration_seconds": 4.294,
       "text": "Recall 2. What temperature is the equilibrium in the cooling model?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1071.748,
-      "duration_seconds": 37.832,
+      "start_seconds": 1069.363,
+      "duration_seconds": 39.437,
       "prompt_label": "Question 2, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1109.58,
-      "duration_seconds": 5.472,
+      "start_seconds": 1108.801,
+      "duration_seconds": 4.894,
       "text": "Recall 3. What is the coefficient of the decaying exponential in that model?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1115.052,
-      "duration_seconds": 37.832,
+      "start_seconds": 1113.694,
+      "duration_seconds": 39.437,
       "prompt_label": "Question 3, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1152.884,
-      "duration_seconds": 5.901,
+      "start_seconds": 1153.132,
+      "duration_seconds": 5.001,
       "text": "Recall 4. Which checkpoint items are essential before expanding into previews?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1158.785,
-      "duration_seconds": 37.832,
+      "start_seconds": 1158.132,
+      "duration_seconds": 39.437,
       "prompt_label": "Question 4, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1196.618,
-      "duration_seconds": 5.374,
+      "start_seconds": 1197.57,
+      "duration_seconds": 4.682,
       "text": "Recall 5. Must the right side also be divided during normalization?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1201.992,
-      "duration_seconds": 37.832,
+      "start_seconds": 1202.252,
+      "duration_seconds": 39.437,
       "prompt_label": "Question 5, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1239.824,
-      "duration_seconds": 3.638,
+      "start_seconds": 1241.689,
+      "duration_seconds": 2.65,
       "text": "Recall 6. What should you write in an error log?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1243.462,
-      "duration_seconds": 37.832,
+      "start_seconds": 1244.339,
+      "duration_seconds": 39.437,
       "prompt_label": "Question 6, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1281.294,
-      "duration_seconds": 31.665,
+      "start_seconds": 1283.777,
+      "duration_seconds": 29.389,
       "text": "Review summary. Yes. The categories can overlap; choose a method that is efficient and reliable. The constant surrounding temperature. The initial temperature minus the surrounding temperature. The separable and first-order linear initial-value problems. Both should be solved independently. Yes. Every term is divided by the leading coefficient. The first incorrect step and the rule or check that corrects it, rather than only the final answer."
     },
     {
       "kind": "speech",
-      "start_seconds": 1312.959,
-      "duration_seconds": 7.041,
+      "start_seconds": 1313.166,
+      "duration_seconds": 6.834,
       "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
     },
     {
       "kind": "speech",
-      "start_seconds": 1320,
-      "duration_seconds": 13.469,
+      "start_seconds": 1320.0,
+      "duration_seconds": 11.85,
       "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
     },
     {
       "kind": "speech",
-      "start_seconds": 1333.469,
-      "duration_seconds": 7.092,
+      "start_seconds": 1331.85,
+      "duration_seconds": 6.302,
       "text": "Explain the main idea of checkpoint 2: first-order methods and cooling without looking at a formula."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1340.561,
-      "duration_seconds": 60.913,
+      "start_seconds": 1338.152,
+      "duration_seconds": 63.419,
       "prompt_label": "Teach-back 1"
     },
     {
       "kind": "speech",
-      "start_seconds": 1401.474,
-      "duration_seconds": 26.583,
+      "start_seconds": 1401.57,
+      "duration_seconds": 25.563,
       "text": "Compare with this reminder. You now have two main first-order methods. A separable equation permits a rearrangement into one variable on each side. A linear equation can be written with y prime plus a coefficient times y equal to a known function. An equation can belong to both categories, so method labels are not mutually exclusive. Choose the method that gives a clear short solution."
     },
     {
       "kind": "speech",
-      "start_seconds": 1428.057,
-      "duration_seconds": 9.693,
+      "start_seconds": 1427.133,
+      "duration_seconds": 9.792,
       "text": "Explain why this common error is wrong: The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1437.75,
-      "duration_seconds": 60.913,
+      "start_seconds": 1436.925,
+      "duration_seconds": 63.419,
       "prompt_label": "Teach-back 2"
     },
     {
       "kind": "speech",
-      "start_seconds": 1498.663,
-      "duration_seconds": 11.848,
+      "start_seconds": 1500.343,
+      "duration_seconds": 11.507,
       "text": "Compare with this reminder. The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself. The constant surrounding temperature."
     },
     {
       "kind": "speech",
-      "start_seconds": 1510.512,
-      "duration_seconds": 6.092,
+      "start_seconds": 1511.851,
+      "duration_seconds": 5.388,
       "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1516.603,
-      "duration_seconds": 60.913,
+      "start_seconds": 1517.238,
+      "duration_seconds": 63.419,
       "prompt_label": "Teach-back 3"
     },
     {
       "kind": "speech",
-      "start_seconds": 1577.516,
-      "duration_seconds": 21.971,
+      "start_seconds": 1580.657,
+      "duration_seconds": 20.813,
       "text": "Compare with this reminder. If either core solution cannot be completed independently, reserve the January first consolidation block for it. Later preview days may also be exchanged for first-order repair. Your main preparation goal is dependable introductory work, not the appearance of having encountered every chapter."
     },
     {
       "kind": "speech",
-      "start_seconds": 1599.487,
-      "duration_seconds": 42.564,
+      "start_seconds": 1601.47,
+      "duration_seconds": 40.757,
       "text": "Review the central example one last time, concentrating on the sequence. Suppose an object begins at eighty degrees in a room at twenty degrees. The starting excess is sixty degrees. In the cooling formula, twenty is the equilibrium term and sixty multiplies the decaying exponential. Putting eighty in front of the exponential would make the initial temperature one hundred, which fails the initial condition. The sign is also meaningful. Above room temperature the object cools, so the initial rate must be negative. These qualitative checks do not replace differentiation, but they help you reject an implausible answer quickly."
     },
     {
       "kind": "speech",
-      "start_seconds": 1642.052,
-      "duration_seconds": 6.575,
+      "start_seconds": 1642.227,
+      "duration_seconds": 4.763,
       "text": "Plan your first desk step. Attempt the checkpoint for twelve minutes and check for three."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1648.626,
-      "duration_seconds": 60.913,
+      "start_seconds": 1646.99,
+      "duration_seconds": 63.419,
       "prompt_label": "Plan the first desk step"
     },
     {
       "kind": "speech",
-      "start_seconds": 1709.54,
-      "duration_seconds": 4.069,
+      "start_seconds": 1710.409,
+      "duration_seconds": 3.291,
       "text": "Final spaced review. What should you write in an error log?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1713.609,
-      "duration_seconds": 60.913,
+      "start_seconds": 1713.699,
+      "duration_seconds": 63.419,
       "prompt_label": "Final recall"
     },
     {
       "kind": "speech",
-      "start_seconds": 1774.522,
-      "duration_seconds": 6.685,
+      "start_seconds": 1777.118,
+      "duration_seconds": 6.077,
       "text": "The first incorrect step and the rule or check that corrects it, rather than only the final answer."
     },
     {
       "kind": "speech",
-      "start_seconds": 1781.207,
-      "duration_seconds": 18.793,
+      "start_seconds": 1783.195,
+      "duration_seconds": 16.805,
       "text": "Session close. Choose separable or linear methods independently and interpret a cooling solution. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
     }
   ]

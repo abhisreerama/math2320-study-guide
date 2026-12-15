@@ -1,29 +1,29 @@
 [00:00] Day 22. Preview: forcing and a particular solution. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Distinguish the homogeneous solution from a particular solution and recognize a repeated trial.
 
-[00:21] [Short pause]
+[00:19] [Short pause]
 
-[00:22] A homogeneous linear equation has zero on its right side. A nonhomogeneous equation has a specified forcing term. Its general solution is the sum of a homogeneous solution and one particular solution that accounts for the forcing. The arbitrary constants belong to the homogeneous part.
+[00:20] A homogeneous linear equation has zero on its right side. A nonhomogeneous equation has a specified forcing term. Its general solution is the sum of a homogeneous solution and one particular solution that accounts for the forcing. The arbitrary constants belong to the homogeneous part.
 
-[00:41] [Short pause]
+[00:39] [Short pause]
 
-[00:42] For a constant forcing in a simple equation, try a constant particular solution. Its derivatives vanish, so substituting it often turns the problem into one algebraic equation. For polynomial, exponential, or sinusoidal forcing with constant coefficients, the method of undetermined coefficients chooses a trial of the same general type and determines its coefficients by substitution.
+[00:40] For a constant forcing in a simple equation, try a constant particular solution. Its derivatives vanish, so substituting it often turns the problem into one algebraic equation. For polynomial, exponential, or sinusoidal forcing with constant coefficients, the method of undetermined coefficients chooses a trial of the same general type and determines its coefficients by substitution.
 
-[01:09] [Short pause]
+[01:06] [Short pause]
 
-[01:10] A trial that already belongs to the homogeneous solution cannot produce the required nonzero forcing. In that case multiply the trial by enough powers of the independent variable to remove the overlap. This is the algebraic signal behind resonant trial adjustments. The full catalog of cases is not required for this preview.
+[01:07] A trial that already belongs to the homogeneous solution cannot produce the required nonzero forcing. In that case multiply the trial by enough powers of the independent variable to remove the overlap. This is the algebraic signal behind resonant trial adjustments. The full catalog of cases is not required for this preview.
 
-[01:32] [Short pause]
+[01:30] [Short pause]
 
-[01:33] For y double prime plus y equal to two, the homogeneous solution combines cosine and sine, and a constant particular solution of two works. The general solution is the sine-cosine combination plus two. For forcing proportional to sine in that same equation, an unmodified sine-cosine trial overlaps the homogeneous solution and must be adjusted.
+[01:31] For y double prime plus y equal to two, the homogeneous solution combines cosine and sine, and a constant particular solution of two works. The general solution is the sine-cosine combination plus two. For forcing proportional to sine in that same equation, an unmodified sine-cosine trial overlaps the homogeneous solution and must be adjusted.
 
-[01:57] [Short pause]
+[01:55] [Short pause]
 
-[01:58] Do not memorize a particular solution without checking it. Substitute only the candidate particular solution into the nonhomogeneous equation to see whether it produces the forcing. If a first-order skill is still unresolved, this is the first preview slot to exchange for repair.
+[01:56] Do not memorize a particular solution without checking it. Substitute only the candidate particular solution into the nonhomogeneous equation to see whether it produces the forcing. If a first-order skill is still unresolved, this is the first preview slot to exchange for repair.
 
-[02:16] [Short pause]
+[02:14] [Short pause]
 
-[02:17] Worked example. For a constant forcing of two, try a constant particular response. Its first and second derivatives are zero. The equation then asks the constant itself to equal two, so the trial works. Add this particular response to the homogeneous cosine-sine family. Do not remove that family; it carries the freedom needed to satisfy initial conditions. Now imagine trying a cosine response to an equation whose homogeneous solutions already include cosine and sine at that frequency. Substitution cancels the trial instead of reproducing the forcing. That is why a factor of the independent variable is needed in the adjusted trial.
+[02:15] Worked example. For a constant forcing of two, try a constant particular response. Its first and second derivatives are zero. The equation then asks the constant itself to equal two, so the trial works. Add this particular response to the homogeneous cosine-sine family. Do not remove that family; it carries the freedom needed to satisfy initial conditions. Now imagine trying a cosine response to an equation whose homogeneous solutions already include cosine and sine at that frequency. Substitution cancels the trial instead of reproducing the forcing. That is why a factor of the independent variable is needed in the adjusted trial.
 
-[03:02] [Short pause]
+[02:59] [Short pause]
 
-[03:03] Main error to avoid. A particular solution alone is not the full general solution. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.
+[03:00] Main error to avoid. A particular solution alone is not the full general solution. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

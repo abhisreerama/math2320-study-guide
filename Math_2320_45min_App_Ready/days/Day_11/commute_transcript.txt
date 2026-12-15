@@ -1,157 +1,157 @@
 [00:00] Day 11. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
 
-[00:22] Separation still works when the time-dependent factor is not constant. For example, a rate equal to x times y produces a logarithm on the y side and an integral of x on the other side. The final exponential has a quadratic exponent. Your chain-rule work is exactly what is needed to verify it.
+[00:20] Separation still works when the time-dependent factor is not constant. For example, a rate equal to x times y produces a logarithm on the y side and an integral of x on the other side. The final exponential has a quadratic exponent. Your chain-rule work is exactly what is needed to verify it.
 
-[00:42] [Short pause]
+[00:40] [Short pause]
 
-[00:43] The solution interval matters. A formula with a denominator that becomes zero cannot define a solution through that point. When an initial condition is given, choose a connected interval containing the initial input and avoiding the singularity. An algebraic expression may make sense again on the other side, but that is not the same connected initial-value solution.
+[00:41] The solution interval matters. A formula with a denominator that becomes zero cannot define a solution through that point. When an initial condition is given, choose a connected interval containing the initial input and avoiding the singularity. An algebraic expression may make sense again on the other side, but that is not the same connected initial-value solution.
 
-[01:07] [Short pause]
+[01:04] [Short pause]
 
-[01:08] A simple example is a rate equal to y squared with initial value one at zero. Separation gives negative one over y equal to x plus a constant. Solving produces one divided by one minus x, which blows up at x equal to one. The solution exists on the maximal interval extending from negative infinity to one, not on all real inputs.
+[01:05] A simple example is a rate equal to y squared with initial value one at zero. Separation gives negative one over y equal to x plus a constant. Solving produces one divided by one minus x, which blows up at x equal to one. The solution exists on the maximal interval extending from negative infinity to one, not on all real inputs.
 
-[01:32] [Short pause]
+[01:29] [Short pause]
 
-[01:33] Equilibria are constant solutions. To find them for an autonomous equation, set the right side equal to zero and solve for the constant value. For y times one minus y, the equilibria are zero and one. You do not need the entire logistic solution to identify those stationary possibilities.
+[01:30] Equilibria are constant solutions. To find them for an autonomous equation, set the right side equal to zero and solve for the constant value. For y times one minus y, the equilibria are zero and one. You do not need the entire logistic solution to identify those stationary possibilities.
 
-[01:54] [Short pause]
+[01:50] [Short pause]
 
-[01:55] These checks guard against a common misconception: solving the algebra is not the whole task. The proposed function must be differentiable where it is used, must satisfy the equation, and must live on an interval compatible with its starting condition. Domain restrictions are part of the answer.
+[01:51] These checks guard against a common misconception: solving the algebra is not the whole task. The proposed function must be differentiable where it is used, must satisfy the equation, and must live on an interval compatible with its starting condition. Domain restrictions are part of the answer.
 
-[02:14] [Short pause]
+[02:10] [Short pause]
 
-[02:15] Worked example. For y prime equal to y squared, a constant zero solution is immediately visible. For the initial value one, divide by y squared and integrate. Negative one over y equals x plus a constant. At zero the left side is negative one, so the constant is negative one. Solving gives one over one minus x. The denominator reaches zero at x equal to one, so the solution cannot pass through that input. The interval containing the starting point stops there. The singularity is not a failure of the separation method; it is a feature of this differential equation's solution.
+[02:11] Worked example. For y prime equal to y squared, a constant zero solution is immediately visible. For the initial value one, divide by y squared and integrate. Negative one over y equals x plus a constant. At zero the left side is negative one, so the constant is negative one. Solving gives one over one minus x. The denominator reaches zero at x equal to one, so the solution cannot pass through that input. The interval containing the starting point stops there. The singularity is not a failure of the separation method; it is a feature of this differential equation's solution.
 
-[02:56] Explain the purpose of the method, without reproducing the calculation.
+[02:51] Explain the purpose of the method, without reproducing the calculation.
 
-[03:01] [Intentional thinking pause: 64 seconds]
+[02:55] [Intentional thinking pause: 66 seconds]
 
-[04:05] Compare your explanation with this second pass. The solution interval matters. A formula with a denominator that becomes zero cannot define a solution through that point. When an initial condition is given, choose a connected interval containing the initial input and avoiding the singularity. An algebraic expression may make sense again on the other side, but that is not the same connected initial-value solution. A simple example is a rate equal to y squared with initial value one at zero. Separation gives negative one over y equal to x plus a constant. Solving produces one divided by one minus x, which blows up at x equal to one. The solution exists on the maximal interval extending from negative infinity to one, not on all real inputs.
+[04:01] Compare your explanation with this second pass. The solution interval matters. A formula with a denominator that becomes zero cannot define a solution through that point. When an initial condition is given, choose a connected interval containing the initial input and avoiding the singularity. An algebraic expression may make sense again on the other side, but that is not the same connected initial-value solution. A simple example is a rate equal to y squared with initial value one at zero. Separation gives negative one over y equal to x plus a constant. Solving produces one divided by one minus x, which blows up at x equal to one. The solution exists on the maximal interval extending from negative infinity to one, not on all real inputs.
 
-[04:56] Name the feature that tells you which rule or method applies.
+[04:51] Name the feature that tells you which rule or method applies.
 
-[05:00] [Intentional thinking pause: 64 seconds]
+[04:54] [Intentional thinking pause: 66 seconds]
 
-[06:04] Review the worked example again, following the order of the steps rather than doing mental arithmetic. For y prime equal to y squared, a constant zero solution is immediately visible. For the initial value one, divide by y squared and integrate. Negative one over y equals x plus a constant. At zero the left side is negative one, so the constant is negative one. Solving gives one over one minus x. The denominator reaches zero at x equal to one, so the solution cannot pass through that input. The interval containing the starting point stops there. The singularity is not a failure of the separation method; it is a feature of this differential equation's solution.
+[06:01] Review the worked example again, following the order of the steps rather than doing mental arithmetic. For y prime equal to y squared, a constant zero solution is immediately visible. For the initial value one, divide by y squared and integrate. Negative one over y equals x plus a constant. At zero the left side is negative one, so the constant is negative one. Solving gives one over one minus x. The denominator reaches zero at x equal to one, so the solution cannot pass through that input. The interval containing the starting point stops there. The singularity is not a failure of the separation method; it is a feature of this differential equation's solution.
 
-[06:50] Describe how you would check the result.
+[06:46] Describe how you would check the result.
 
-[06:52] [Intentional thinking pause: 64 seconds]
+[06:48] [Intentional thinking pause: 66 seconds]
 
-[07:56] The error to avoid is this. Checking only the formula but not its domain can turn a correct expression into an incorrect initial-value answer. Explain why that mistake changes the reasoning.
+[07:54] The error to avoid is this. Checking only the formula but not its domain can turn a correct expression into an incorrect initial-value answer. Explain why that mistake changes the reasoning.
 
-[08:09] [Intentional thinking pause: 64 seconds]
+[08:06] [Intentional thinking pause: 66 seconds]
 
 [09:13] One more check. What is an equilibrium solution?
 
-[09:17] [Intentional thinking pause: 64 seconds]
+[09:16] [Intentional thinking pause: 66 seconds]
 
-[10:21] A constant function whose rate is zero everywhere along that solution.
+[10:22] A constant function whose rate is zero everywhere along that solution.
 
 [10:26] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
 
-[10:33] [Intentional thinking pause: 64 seconds]
+[10:33] [Intentional thinking pause: 66 seconds]
 
-[11:37] These checks guard against a common misconception: solving the algebra is not the whole task. The proposed function must be differentiable where it is used, must satisfy the equation, and must live on an interval compatible with its starting condition. Domain restrictions are part of the answer. We are moving to guided retrieval now.
+[11:39] These checks guard against a common misconception: solving the algebra is not the whole task. The proposed function must be differentiable where it is used, must satisfy the equation, and must live on an interval compatible with its starting condition. Domain restrictions are part of the answer. We are moving to guided retrieval now.
 
 [12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
 
-[12:10] Question 1. What is an equilibrium solution?
+[12:09] Question 1. What is an equilibrium solution?
 
-[12:13] [Intentional thinking pause: 36 seconds]
+[12:12] [Intentional thinking pause: 37 seconds]
 
-[12:49] A constant function whose rate is zero everywhere along that solution.
+[12:50] A constant function whose rate is zero everywhere along that solution.
 
 [12:54] Question 2. Why is the initial point important when selecting a solution interval?
 
-[13:00] [Intentional thinking pause: 36 seconds]
+[12:59] [Intentional thinking pause: 37 seconds]
 
 [13:36] The connected interval must contain the given initial input and avoid points where the solution or equation is undefined.
 
 [13:44] Question 3. Does an algebraic formula valid on both sides of a singularity define one continuous initial-value solution across it?
 
-[13:54] [Intentional thinking pause: 36 seconds]
+[13:54] [Intentional thinking pause: 37 seconds]
 
-[14:30] No. A solution cannot cross a point where the required function is undefined.
+[14:31] No. A solution cannot cross a point where the required function is undefined.
 
 [14:36] Question 4. What does the chain rule contribute when an exponential has a quadratic exponent?
 
-[14:42] [Intentional thinking pause: 36 seconds]
+[14:42] [Intentional thinking pause: 37 seconds]
 
-[15:18] It supplies a variable multiplier, allowing the derivative to match a rate such as x times the function.
+[15:19] It supplies a variable multiplier, allowing the derivative to match a rate such as x times the function.
 
 [15:26] Question 5. What should be checked before dividing by a function of y?
 
-[15:31] [Intentional thinking pause: 36 seconds]
+[15:30] [Intentional thinking pause: 37 seconds]
 
-[16:07] Its zeros, because they may give constant equilibrium solutions.
+[16:08] Its zeros, because they may give constant equilibrium solutions.
 
 [16:12] Question 6. What makes a useful choice of u?
 
-[16:16] [Intentional thinking pause: 36 seconds]
+[16:15] [Intentional thinking pause: 37 seconds]
 
 [16:52] Differentiating u simplifies that factor, while the remaining factor can be integrated.
 
-[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+[16:57] Second pass. Give the key idea from memory. Exact wording is not required.
 
-[17:04] Recall 1. What is an equilibrium solution?
+[17:03] Recall 1. What is an equilibrium solution?
 
-[17:08] [Intentional thinking pause: 36 seconds]
+[17:05] [Intentional thinking pause: 37 seconds]
 
-[17:44] Recall 2. Why is the initial point important when selecting a solution interval?
+[17:43] Recall 2. Why is the initial point important when selecting a solution interval?
 
-[17:49] [Intentional thinking pause: 36 seconds]
+[17:48] [Intentional thinking pause: 37 seconds]
 
 [18:25] Recall 3. Does an algebraic formula valid on both sides of a singularity define one continuous initial-value solution across it?
 
-[18:35] [Intentional thinking pause: 36 seconds]
+[18:35] [Intentional thinking pause: 37 seconds]
 
-[19:10] Recall 4. What does the chain rule contribute when an exponential has a quadratic exponent?
+[19:12] Recall 4. What does the chain rule contribute when an exponential has a quadratic exponent?
 
-[19:17] [Intentional thinking pause: 36 seconds]
+[19:18] [Intentional thinking pause: 37 seconds]
 
-[19:53] Recall 5. What should be checked before dividing by a function of y?
+[19:55] Recall 5. What should be checked before dividing by a function of y?
 
-[19:58] [Intentional thinking pause: 36 seconds]
+[20:00] [Intentional thinking pause: 37 seconds]
 
-[20:34] Recall 6. What makes a useful choice of u?
+[20:37] Recall 6. What makes a useful choice of u?
 
-[20:38] [Intentional thinking pause: 36 seconds]
+[20:40] [Intentional thinking pause: 37 seconds]
 
-[21:14] Review summary. A constant function whose rate is zero everywhere along that solution. The connected interval must contain the given initial input and avoid points where the solution or equation is undefined. No. A solution cannot cross a point where the required function is undefined. It supplies a variable multiplier, allowing the derivative to match a rate such as x times the function. Its zeros, because they may give constant equilibrium solutions. Differentiating u simplifies that factor, while the remaining factor can be integrated.
+[21:17] Review summary. A constant function whose rate is zero everywhere along that solution. The connected interval must contain the given initial input and avoid points where the solution or equation is undefined. No. A solution cannot cross a point where the required function is undefined. It supplies a variable multiplier, allowing the derivative to match a rate such as x times the function. Its zeros, because they may give constant equilibrium solutions. Differentiating u simplifies that factor, while the remaining factor can be integrated.
 
-[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+[21:53] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
 
 [22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
 
-[22:13] Explain the main idea of separable equations: domains and equilibrium solutions without looking at a formula.
+[22:12] Explain the main idea of separable equations: domains and equilibrium solutions without looking at a formula.
 
-[22:20] [Intentional thinking pause: 59 seconds]
+[22:19] [Intentional thinking pause: 62 seconds]
 
-[23:20] Compare with this reminder. Separation still works when the time-dependent factor is not constant. For example, a rate equal to x times y produces a logarithm on the y side and an integral of x on the other side. The final exponential has a quadratic exponent. Your chain-rule work is exactly what is needed to verify it.
+[23:21] Compare with this reminder. Separation still works when the time-dependent factor is not constant. For example, a rate equal to x times y produces a logarithm on the y side and an integral of x on the other side. The final exponential has a quadratic exponent. Your chain-rule work is exactly what is needed to verify it.
 
 [23:43] Explain why this common error is wrong: Checking only the formula but not its domain can turn a correct expression into an incorrect initial-value answer.
 
-[23:53] [Intentional thinking pause: 59 seconds]
+[23:53] [Intentional thinking pause: 62 seconds]
 
-[24:52] Compare with this reminder. Checking only the formula but not its domain can turn a correct expression into an incorrect initial-value answer. The connected interval must contain the given initial input and avoid points where the solution or equation is undefined.
+[24:55] Compare with this reminder. Checking only the formula but not its domain can turn a correct expression into an incorrect initial-value answer. The connected interval must contain the given initial input and avoid points where the solution or equation is undefined.
 
-[25:10] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+[25:12] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
 
-[25:16] [Intentional thinking pause: 59 seconds]
+[25:17] [Intentional thinking pause: 62 seconds]
 
-[26:15] Compare with this reminder. These checks guard against a common misconception: solving the algebra is not the whole task. The proposed function must be differentiable where it is used, must satisfy the equation, and must live on an interval compatible with its starting condition. Domain restrictions are part of the answer.
+[26:19] Compare with this reminder. These checks guard against a common misconception: solving the algebra is not the whole task. The proposed function must be differentiable where it is used, must satisfy the equation, and must live on an interval compatible with its starting condition. Domain restrictions are part of the answer.
 
-[26:37] Review the central example one last time, concentrating on the sequence. For y prime equal to y squared, a constant zero solution is immediately visible. For the initial value one, divide by y squared and integrate. Negative one over y equals x plus a constant. At zero the left side is negative one, so the constant is negative one. Solving gives one over one minus x. The denominator reaches zero at x equal to one, so the solution cannot pass through that input. The interval containing the starting point stops there. The singularity is not a failure of the separation method; it is a feature of this differential equation's solution.
+[26:39] Review the central example one last time, concentrating on the sequence. For y prime equal to y squared, a constant zero solution is immediately visible. For the initial value one, divide by y squared and integrate. Negative one over y equals x plus a constant. At zero the left side is negative one, so the constant is negative one. Solving gives one over one minus x. The denominator reaches zero at x equal to one, so the solution cannot pass through that input. The interval containing the starting point stops there. The singularity is not a failure of the separation method; it is a feature of this differential equation's solution.
 
-[27:22] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+[27:23] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
 
-[27:31] [Intentional thinking pause: 59 seconds]
+[27:31] [Intentional thinking pause: 62 seconds]
 
-[28:31] Final spaced review. What makes a useful choice of u?
+[28:32] Final spaced review. What makes a useful choice of u?
 
-[28:35] [Intentional thinking pause: 59 seconds]
+[28:36] [Intentional thinking pause: 62 seconds]
 
-[29:34] Differentiating u simplifies that factor, while the remaining factor can be integrated.
+[29:37] Differentiating u simplifies that factor, while the remaining factor can be integrated.
 
-[29:41] Session close. Keep lost equilibria and identify the solution interval containing the initial point. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.
+[29:43] Session close. Keep lost equilibria and identify the solution interval containing the initial point. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

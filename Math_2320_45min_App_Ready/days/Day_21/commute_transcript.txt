@@ -1,157 +1,157 @@
 [00:00] Day 21. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
 
-[00:22] The general second-order solution is only the starting point for an initial-value problem. Write the solution form, differentiate it carefully, and then apply the value and derivative conditions. The derivative condition usually contains factors from the chain rule, so it cannot be read directly from the coefficients in the original solution.
+[00:20] The general second-order solution is only the starting point for an initial-value problem. Write the solution form, differentiate it carefully, and then apply the value and derivative conditions. The derivative condition usually contains factors from the chain rule, so it cannot be read directly from the coefficients in the original solution.
 
-[00:45] [Short pause]
+[00:42] [Short pause]
 
-[00:46] For y double prime plus four y equal to zero, the general solution is a cosine and sine combination with argument two t. At t equal to zero, cosine is one and sine is zero. The initial position therefore identifies the cosine coefficient. After differentiating, the initial velocity identifies twice the sine coefficient, not the sine coefficient itself.
+[00:43] For y double prime plus four y equal to zero, the general solution is a cosine and sine combination with argument two t. At t equal to zero, cosine is one and sine is zero. The initial position therefore identifies the cosine coefficient. After differentiating, the initial velocity identifies twice the sine coefficient, not the sine coefficient itself.
 
-[01:11] [Short pause]
+[01:08] [Short pause]
 
-[01:12] In a mass-spring interpretation, the equation says acceleration is proportional to the negative of displacement. If the mass is displaced and released with zero initial velocity, the cosine term naturally describes that starting state. A nonzero initial velocity adds a sine contribution. You need not memorize a separate physics formula when the general solution and initial conditions already determine the motion.
+[01:09] In a mass-spring interpretation, the equation says acceleration is proportional to the negative of displacement. If the mass is displaced and released with zero initial velocity, the cosine term naturally describes that starting state. A nonzero initial velocity adds a sine contribution. You need not memorize a separate physics formula when the general solution and initial conditions already determine the motion.
 
-[01:39] [Short pause]
+[01:37] [Short pause]
 
-[01:40] For a damped oscillation, an exponential factor multiplies the sine-cosine part, and the product rule becomes necessary when applying a derivative condition. That more elaborate calculation is not today's required desk task. The useful preview is recognizing which derivative rules would be needed.
+[01:38] For a damped oscillation, an exponential factor multiplies the sine-cosine part, and the product rule becomes necessary when applying a derivative condition. That more elaborate calculation is not today's required desk task. The useful preview is recognizing which derivative rules would be needed.
 
-[02:00] [Short pause]
+[01:57] [Short pause]
 
-[02:01] Always finish with a quick check. Does the value at zero match? Does the first derivative at zero match? Does the second derivative cancel the restoring term? Because the examples are short, these checks fit inside the final three minutes rather than becoming another assignment.
+[01:58] Always finish with a quick check. Does the value at zero match? Does the first derivative at zero match? Does the second derivative cancel the restoring term? Because the examples are short, these checks fit inside the final three minutes rather than becoming another assignment.
 
-[02:20] [Short pause]
+[02:15] [Short pause]
 
-[02:21] Worked example. Start with cosine of two t times one constant, plus sine of two t times another. At zero, the cosine term survives and the sine term vanishes, so the first constant is the initial position. Differentiate next. The sine term becomes twice its constant times cosine of two t. At zero, that surviving term must equal the initial velocity. Therefore the sine coefficient is half the initial velocity in this example. The factor of two is exactly the chain-rule factor from your first week. Missing it would satisfy the position condition but not the velocity condition.
+[02:16] Worked example. Start with cosine of two t times one constant, plus sine of two t times another. At zero, the cosine term survives and the sine term vanishes, so the first constant is the initial position. Differentiate next. The sine term becomes twice its constant times cosine of two t. At zero, that surviving term must equal the initial velocity. Therefore the sine coefficient is half the initial velocity in this example. The factor of two is exactly the chain-rule factor from your first week. Missing it would satisfy the position condition but not the velocity condition.
 
-[03:02] Explain the purpose of the method, without reproducing the calculation.
+[02:56] Explain the purpose of the method, without reproducing the calculation.
 
-[03:07] [Intentional thinking pause: 61 seconds]
+[03:00] [Intentional thinking pause: 64 seconds]
 
-[04:09] Compare your explanation with this second pass. For y double prime plus four y equal to zero, the general solution is a cosine and sine combination with argument two t. At t equal to zero, cosine is one and sine is zero. The initial position therefore identifies the cosine coefficient. After differentiating, the initial velocity identifies twice the sine coefficient, not the sine coefficient itself. In a mass-spring interpretation, the equation says acceleration is proportional to the negative of displacement. If the mass is displaced and released with zero initial velocity, the cosine term naturally describes that starting state. A nonzero initial velocity adds a sine contribution. You need not memorize a separate physics formula when the general solution and initial conditions already determine the motion.
+[04:04] Compare your explanation with this second pass. For y double prime plus four y equal to zero, the general solution is a cosine and sine combination with argument two t. At t equal to zero, cosine is one and sine is zero. The initial position therefore identifies the cosine coefficient. After differentiating, the initial velocity identifies twice the sine coefficient, not the sine coefficient itself. In a mass-spring interpretation, the equation says acceleration is proportional to the negative of displacement. If the mass is displaced and released with zero initial velocity, the cosine term naturally describes that starting state. A nonzero initial velocity adds a sine contribution. You need not memorize a separate physics formula when the general solution and initial conditions already determine the motion.
 
-[05:05] Name the feature that tells you which rule or method applies.
+[05:01] Name the feature that tells you which rule or method applies.
 
-[05:09] [Intentional thinking pause: 61 seconds]
+[05:04] [Intentional thinking pause: 64 seconds]
 
-[06:10] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Start with cosine of two t times one constant, plus sine of two t times another. At zero, the cosine term survives and the sine term vanishes, so the first constant is the initial position. Differentiate next. The sine term becomes twice its constant times cosine of two t. At zero, that surviving term must equal the initial velocity. Therefore the sine coefficient is half the initial velocity in this example. The factor of two is exactly the chain-rule factor from your first week. Missing it would satisfy the position condition but not the velocity condition.
+[06:08] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Start with cosine of two t times one constant, plus sine of two t times another. At zero, the cosine term survives and the sine term vanishes, so the first constant is the initial position. Differentiate next. The sine term becomes twice its constant times cosine of two t. At zero, that surviving term must equal the initial velocity. Therefore the sine coefficient is half the initial velocity in this example. The factor of two is exactly the chain-rule factor from your first week. Missing it would satisfy the position condition but not the velocity condition.
 
-[06:57] Describe how you would check the result.
+[06:52] Describe how you would check the result.
 
-[06:59] [Intentional thinking pause: 61 seconds]
+[06:55] [Intentional thinking pause: 64 seconds]
 
-[08:01] The error to avoid is this. Do not assign the initial velocity directly to the sine coefficient without its frequency factor. Explain why that mistake changes the reasoning.
+[07:58] The error to avoid is this. Do not assign the initial velocity directly to the sine coefficient without its frequency factor. Explain why that mistake changes the reasoning.
 
-[08:13] [Intentional thinking pause: 61 seconds]
+[08:10] [Intentional thinking pause: 64 seconds]
 
 [09:14] One more check. Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?
 
-[09:22] [Intentional thinking pause: 61 seconds]
+[09:21] [Intentional thinking pause: 64 seconds]
 
-[10:23] The cosine coefficient, because cosine of zero is one and sine of zero is zero.
+[10:25] The cosine coefficient, because cosine of zero is one and sine of zero is zero.
 
-[10:29] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+[10:30] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
 
-[10:36] [Intentional thinking pause: 61 seconds]
+[10:37] [Intentional thinking pause: 64 seconds]
 
-[11:38] Always finish with a quick check. Does the value at zero match? Does the first derivative at zero match? Does the second derivative cancel the restoring term? Because the examples are short, these checks fit inside the final three minutes rather than becoming another assignment. We are moving to guided retrieval now.
+[11:41] Always finish with a quick check. Does the value at zero match? Does the first derivative at zero match? Does the second derivative cancel the restoring term? Because the examples are short, these checks fit inside the final three minutes rather than becoming another assignment. We are moving to guided retrieval now.
 
 [12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
 
-[12:10] Question 1. Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?
+[12:09] Question 1. Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?
 
-[12:17] [Intentional thinking pause: 37 seconds]
+[12:17] [Intentional thinking pause: 38 seconds]
 
-[12:54] The cosine coefficient, because cosine of zero is one and sine of zero is zero.
+[12:55] The cosine coefficient, because cosine of zero is one and sine of zero is zero.
 
 [13:00] Question 2. Why is the sine coefficient not generally equal to the initial velocity?
 
-[13:06] [Intentional thinking pause: 37 seconds]
+[13:06] [Intentional thinking pause: 38 seconds]
 
-[13:43] Differentiating the sine brings down its frequency factor.
+[13:44] Differentiating the sine brings down its frequency factor.
 
 [13:48] Question 3. What derivative rule is needed when an exponential envelope multiplies an oscillation?
 
-[13:54] [Intentional thinking pause: 37 seconds]
+[13:54] [Intentional thinking pause: 38 seconds]
 
-[14:31] The product rule, together with the chain rule for the exponential and trig arguments.
+[14:32] The product rule, together with the chain rule for the exponential and trig arguments.
 
 [14:37] Question 4. What sign in a restoring-force equation is physically important?
 
-[14:43] [Intentional thinking pause: 37 seconds]
+[14:42] [Intentional thinking pause: 38 seconds]
 
 [15:20] The acceleration is opposite to displacement in the simple undamped oscillator.
 
-[15:25] Question 5. What does the real part of a complex root control?
+[15:26] Question 5. What does the real part of a complex root control?
 
-[15:30] [Intentional thinking pause: 37 seconds]
+[15:30] [Intentional thinking pause: 38 seconds]
 
-[16:07] The exponential envelope: growth, decay, or neither.
+[16:08] The exponential envelope: growth, decay, or neither.
 
-[16:12] Question 6. What does each distinct real characteristic root produce?
+[16:11] Question 6. What does each distinct real characteristic root produce?
 
-[16:17] [Intentional thinking pause: 37 seconds]
+[16:16] [Intentional thinking pause: 38 seconds]
 
 [16:54] An exponential solution with that root in the exponent.
 
-[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+[16:57] Second pass. Give the key idea from memory. Exact wording is not required.
 
-[17:04] Recall 1. Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?
+[17:02] Recall 1. Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?
 
-[17:11] [Intentional thinking pause: 37 seconds]
+[17:09] [Intentional thinking pause: 38 seconds]
 
 [17:48] Recall 2. Why is the sine coefficient not generally equal to the initial velocity?
 
-[17:54] [Intentional thinking pause: 37 seconds]
+[17:53] [Intentional thinking pause: 38 seconds]
 
 [18:31] Recall 3. What derivative rule is needed when an exponential envelope multiplies an oscillation?
 
-[18:38] [Intentional thinking pause: 37 seconds]
+[18:38] [Intentional thinking pause: 38 seconds]
 
-[19:15] Recall 4. What sign in a restoring-force equation is physically important?
+[19:16] Recall 4. What sign in a restoring-force equation is physically important?
 
-[19:20] [Intentional thinking pause: 37 seconds]
+[19:21] [Intentional thinking pause: 38 seconds]
 
-[19:57] Recall 5. What does the real part of a complex root control?
+[19:59] Recall 5. What does the real part of a complex root control?
 
-[20:02] [Intentional thinking pause: 37 seconds]
+[20:03] [Intentional thinking pause: 38 seconds]
 
-[20:39] Recall 6. What does each distinct real characteristic root produce?
+[20:42] Recall 6. What does each distinct real characteristic root produce?
 
-[20:45] [Intentional thinking pause: 37 seconds]
+[20:46] [Intentional thinking pause: 38 seconds]
 
-[21:22] Review summary. The cosine coefficient, because cosine of zero is one and sine of zero is zero. Differentiating the sine brings down its frequency factor. The product rule, together with the chain rule for the exponential and trig arguments. The acceleration is opposite to displacement in the simple undamped oscillator. The exponential envelope: growth, decay, or neither. An exponential solution with that root in the exponent.
+[21:24] Review summary. The cosine coefficient, because cosine of zero is one and sine of zero is zero. Differentiating the sine brings down its frequency factor. The product rule, together with the chain rule for the exponential and trig arguments. The acceleration is opposite to displacement in the simple undamped oscillator. The exponential envelope: growth, decay, or neither. An exponential solution with that root in the exponent.
 
-[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+[21:53] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
 
 [22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
 
-[22:13] Explain the main idea of second-order initial values and oscillations without looking at a formula.
+[22:12] Explain the main idea of second-order initial values and oscillations without looking at a formula.
 
-[22:20] [Intentional thinking pause: 61 seconds]
+[22:18] [Intentional thinking pause: 64 seconds]
 
-[23:21] Compare with this reminder. The general second-order solution is only the starting point for an initial-value problem. Write the solution form, differentiate it carefully, and then apply the value and derivative conditions. The derivative condition usually contains factors from the chain rule, so it cannot be read directly from the coefficients in the original solution.
+[23:22] Compare with this reminder. The general second-order solution is only the starting point for an initial-value problem. Write the solution form, differentiate it carefully, and then apply the value and derivative conditions. The derivative condition usually contains factors from the chain rule, so it cannot be read directly from the coefficients in the original solution.
 
 [23:45] Explain why this common error is wrong: Do not assign the initial velocity directly to the sine coefficient without its frequency factor.
 
-[23:54] [Intentional thinking pause: 61 seconds]
+[23:54] [Intentional thinking pause: 64 seconds]
 
-[24:55] Compare with this reminder. Do not assign the initial velocity directly to the sine coefficient without its frequency factor. Differentiating the sine brings down its frequency factor.
+[24:58] Compare with this reminder. Do not assign the initial velocity directly to the sine coefficient without its frequency factor. Differentiating the sine brings down its frequency factor.
 
-[25:08] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+[25:09] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
 
-[25:14] [Intentional thinking pause: 61 seconds]
+[25:15] [Intentional thinking pause: 64 seconds]
 
-[26:15] Compare with this reminder. Always finish with a quick check. Does the value at zero match? Does the first derivative at zero match? Does the second derivative cancel the restoring term? Because the examples are short, these checks fit inside the final three minutes rather than becoming another assignment.
+[26:19] Compare with this reminder. Always finish with a quick check. Does the value at zero match? Does the first derivative at zero match? Does the second derivative cancel the restoring term? Because the examples are short, these checks fit inside the final three minutes rather than becoming another assignment.
 
-[26:36] Review the central example one last time, concentrating on the sequence. Start with cosine of two t times one constant, plus sine of two t times another. At zero, the cosine term survives and the sine term vanishes, so the first constant is the initial position. Differentiate next. The sine term becomes twice its constant times cosine of two t. At zero, that surviving term must equal the initial velocity. Therefore the sine coefficient is half the initial velocity in this example. The factor of two is exactly the chain-rule factor from your first week. Missing it would satisfy the position condition but not the velocity condition.
+[26:37] Review the central example one last time, concentrating on the sequence. Start with cosine of two t times one constant, plus sine of two t times another. At zero, the cosine term survives and the sine term vanishes, so the first constant is the initial position. Differentiate next. The sine term becomes twice its constant times cosine of two t. At zero, that surviving term must equal the initial velocity. Therefore the sine coefficient is half the initial velocity in this example. The factor of two is exactly the chain-rule factor from your first week. Missing it would satisfy the position condition but not the velocity condition.
 
-[27:21] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+[27:20] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
 
-[27:30] [Intentional thinking pause: 61 seconds]
+[27:27] [Intentional thinking pause: 64 seconds]
 
 [28:31] Final spaced review. What does each distinct real characteristic root produce?
 
-[28:37] [Intentional thinking pause: 61 seconds]
+[28:36] [Intentional thinking pause: 64 seconds]
 
-[29:38] An exponential solution with that root in the exponent.
+[29:40] An exponential solution with that root in the exponent.
 
-[29:42] Session close. Apply position and derivative conditions to a sine-cosine solution. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.
+[29:43] Session close. Apply position and derivative conditions to a sine-cosine solution. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

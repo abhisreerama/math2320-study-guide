@@ -2,54 +2,54 @@
 
 [00:12] Question 1. What relationship makes a logarithmic substitution promising?
 
-[00:18] [Intentional thinking pause: 12 seconds]
+[00:17] [Intentional thinking pause: 12 seconds]
 
-[00:30] Compare with this answer. The numerator matches, or is a constant multiple of, the derivative of the denominator.
+[00:29] Compare with this answer. The numerator matches, or is a constant multiple of, the derivative of the denominator.
 
-[00:38] [Short pause]
+[00:36] [Short pause]
 
-[00:39] Question 2. What does du replace?
+[00:37] Question 2. What does du replace?
 
-[00:42] [Intentional thinking pause: 12 seconds]
+[00:39] [Intentional thinking pause: 12 seconds]
 
-[00:54] Compare with this answer. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
+[00:51] Compare with this answer. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
 
-[01:04] [Short pause]
+[01:01] [Short pause]
 
-[01:05] Question 3. Can a missing constant factor be repaired?
+[01:02] Question 3. Can a missing constant factor be repaired?
 
-[01:10] [Intentional thinking pause: 12 seconds]
+[01:05] [Intentional thinking pause: 12 seconds]
 
-[01:22] Compare with this answer. Yes. Introduce and compensate for the constant. Do not invent a missing variable factor.
+[01:17] Compare with this answer. Yes. Introduce and compensate for the constant. Do not invent a missing variable factor.
 
-[01:31] [Short pause]
+[01:25] [Short pause]
 
-[01:32] Question 4. How do you check an indefinite integral?
+[01:26] Question 4. How do you check an indefinite integral?
 
-[01:36] [Intentional thinking pause: 12 seconds]
+[01:29] [Intentional thinking pause: 12 seconds]
 
-[01:48] Compare with this answer. Differentiate the proposed antiderivative and compare it with the original integrand.
+[01:41] Compare with this answer. Differentiate the proposed antiderivative and compare it with the original integrand.
 
-[01:55] [Short pause]
+[01:47] [Short pause]
 
-[01:56] Question 5. Why are there two terms in the product rule?
+[01:48] Question 5. Why are there two terms in the product rule?
 
-[02:01] [Intentional thinking pause: 12 seconds]
+[01:52] [Intentional thinking pause: 12 seconds]
 
-[02:13] Compare with this answer. Either factor can change while the other contributes its current value. Both contributions must be included.
+[02:04] Compare with this answer. Either factor can change while the other contributes its current value. Both contributions must be included.
 
-[02:22] [Short pause]
+[02:12] [Short pause]
 
-[02:23] Question 6. When the variable is in the exponent, do you use the ordinary power rule?
+[02:13] Question 6. When the variable is in the exponent, do you use the ordinary power rule?
 
-[02:30] [Intentional thinking pause: 12 seconds]
+[02:19] [Intentional thinking pause: 12 seconds]
 
-[02:42] Compare with this answer. No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent.
+[02:31] Compare with this answer. No. For an exponential with base e, keep the exponential and multiply by the derivative of the exponent.
 
-[02:51] [Short pause]
+[02:39] [Short pause]
 
-[02:52] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+[02:40] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
 
-[03:00] [Intentional thinking pause: 20 seconds]
+[02:47] [Intentional thinking pause: 20 seconds]
 
-[03:20] Final reminder. If du requires 2x dx but the integral has x dx, the missing factor must be compensated. Listening alone is not completion; the written work tests whether the idea is usable.
+[03:07] Final reminder. If du requires 2x dx but the integral has x dx, the missing factor must be compensated. Listening alone is not completion; the written work tests whether the idea is usable.

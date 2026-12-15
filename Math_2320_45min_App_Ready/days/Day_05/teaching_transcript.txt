@@ -1,29 +1,29 @@
 [00:00] Day 5. Substitution with exponentials and initial values. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Reverse the exponential chain rule and determine an integration constant.
 
-[00:19] [Short pause]
+[00:18] [Short pause]
 
-[00:20] The same substitution idea applies when the outside function is exponential rather than logarithmic. An exponential whose exponent is x squared often suggests choosing that exponent as the new variable. If the rest of the integrand contains two x times dx, the chain-rule match is exact. Once the replacement is made, the integral of e to the u is e to the u plus a constant.
+[00:19] The same substitution idea applies when the outside function is exponential rather than logarithmic. An exponential whose exponent is x squared often suggests choosing that exponent as the new variable. If the rest of the integrand contains two x times dx, the chain-rule match is exact. Once the replacement is made, the integral of e to the u is e to the u plus a constant.
 
-[00:46] [Short pause]
+[00:45] [Short pause]
 
-[00:47] Linear exponents have a useful shortcut. To integrate e to the k x for nonzero constant k, divide by k. Differentiation multiplies by k, so integration must undo that multiplication. A negative k therefore gives a negative coefficient in the antiderivative. That does not mean the original exponential is negative.
+[00:46] Linear exponents have a useful shortcut. To integrate e to the k x for nonzero constant k, divide by k. Differentiation multiplies by k, so integration must undo that multiplication. A negative k therefore gives a negative coefficient in the antiderivative. That does not mean the original exponential is negative.
 
-[01:09] [Short pause]
+[01:08] [Short pause]
 
-[01:10] An initial-value problem adds information that selects one member from the antiderivative family. First integrate. Then plug the specified input and output into the resulting formula and solve for the constant. Do not set the constant equal to the initial value automatically. That is true only when the rest of the formula vanishes at the initial input.
+[01:09] An initial-value problem adds information that selects one member from the antiderivative family. First integrate. Then plug the specified input and output into the resulting formula and solve for the constant. Do not set the constant equal to the initial value automatically. That is true only when the rest of the formula vanishes at the initial input.
 
-[01:34] [Short pause]
+[01:33] [Short pause]
 
-[01:35] You already solved a power-rule initial-value problem in the diagnostic. Today extends that same reasoning to exponentials. The structure is unchanged: rate, family of functions, starting condition, particular function. Verification still has two parts. Its derivative must satisfy the rate equation, and its value at the specified input must match the given starting value.
+[01:34] You already solved a power-rule initial-value problem in the diagnostic. Today extends that same reasoning to exponentials. The structure is unchanged: rate, family of functions, starting condition, particular function. Verification still has two parts. Its derivative must satisfy the rate equation, and its value at the specified input must match the given starting value.
 
-[02:02] [Short pause]
+[01:59] [Short pause]
 
-[02:03] A definite integral accumulates change between two inputs; an indefinite integral describes a family. In an initial-value solution you can alternatively write starting value plus an integral from the starting input to the current input. That form will return when you learn Picard iteration.
+[02:00] A definite integral accumulates change between two inputs; an indefinite integral describes a family. In an initial-value solution you can alternatively write starting value plus an integral from the starting input to the current input. That form will return when you learn Picard iteration.
 
-[02:21] [Short pause]
+[02:18] [Short pause]
 
-[02:22] Worked example. Suppose the rate is two times e to the two x and the starting value is three. Integrating the rate gives e to the two x plus a constant, because differentiating that exponential returns the factor of two. At x equal to zero, the exponential is one, not zero. So the equation for the constant is three equals one plus C. The constant is two. This is a useful warning: the initial value is three, but the integration constant is two. Finally, differentiate to check the rate and substitute zero to check the starting value. The same two checks work no matter which integration technique produced the candidate.
+[02:19] Worked example. Suppose the rate is two times e to the two x and the starting value is three. Integrating the rate gives e to the two x plus a constant, because differentiating that exponential returns the factor of two. At x equal to zero, the exponential is one, not zero. So the equation for the constant is three equals one plus C. The constant is two. This is a useful warning: the initial value is three, but the integration constant is two. Finally, differentiate to check the rate and substitute zero to check the starting value. The same two checks work no matter which integration technique produced the candidate.
 
-[03:06] [Short pause]
+[03:01] [Short pause]
 
-[03:07] Main error to avoid. For an exponential, e to the zero is one. Do not treat it as zero when finding C. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.
+[03:02] Main error to avoid. For an exponential, e to the zero is one. Do not treat it as zero when finding C. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

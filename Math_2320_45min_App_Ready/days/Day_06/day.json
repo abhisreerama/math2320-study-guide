@@ -149,19 +149,19 @@
     },
     "teaching": {
       "path": "days/Day_06/audio/01_teaching.mp3",
-      "duration_seconds": 203.431,
+      "duration_seconds": 194.074,
       "title": "Short teaching track",
       "includes_reflection_pauses": false
     },
     "recall": {
       "path": "days/Day_06/audio/02_recall.mp3",
-      "duration_seconds": 210.769,
+      "duration_seconds": 199.58,
       "title": "Short recall track",
       "includes_reflection_pauses": true
     },
-    "voice": "eSpeak en-us+m3, synthetic",
-    "spoken_seconds_full": 684.85,
-    "reflection_seconds_full": 1110.15
+    "voice": "Kokoro-82M (af_bella)",
+    "spoken_seconds_full": 644.3,
+    "reflection_seconds_full": 1150.7
   },
   "folder": "days/Day_06",
   "assets": {

@@ -1,5 +1,5 @@
-const APP_CACHE = 'math2320-guide-v2';
-const AUDIO_CACHE = 'math2320-audio-v1';
+const APP_CACHE = 'math2320-guide-v3';
+const AUDIO_CACHE = 'math2320-audio-v2';
 
 const APP_SHELL = [
   './',

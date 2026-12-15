@@ -1,55 +1,55 @@
 [00:00] Day 15. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
 
-[00:13] Question 1. Can an equation be both separable and linear?
+[00:12] Question 1. Can an equation be both separable and linear?
 
-[00:17] [Intentional thinking pause: 12 seconds]
+[00:16] [Intentional thinking pause: 12 seconds]
 
-[00:29] Compare with this answer. Yes. The categories can overlap; choose a method that is efficient and reliable.
+[00:28] Compare with this answer. Yes. The categories can overlap; choose a method that is efficient and reliable.
 
-[00:38] [Short pause]
+[00:34] [Short pause]
 
-[00:39] Question 2. What temperature is the equilibrium in the cooling model?
+[00:35] Question 2. What temperature is the equilibrium in the cooling model?
 
-[00:44] [Intentional thinking pause: 12 seconds]
+[00:40] [Intentional thinking pause: 12 seconds]
 
-[00:56] Compare with this answer. The constant surrounding temperature.
+[00:52] Compare with this answer. The constant surrounding temperature.
 
-[01:00] [Short pause]
+[00:55] [Short pause]
 
-[01:01] Question 3. What is the coefficient of the decaying exponential in that model?
+[00:56] Question 3. What is the coefficient of the decaying exponential in that model?
 
-[01:07] [Intentional thinking pause: 12 seconds]
+[01:01] [Intentional thinking pause: 12 seconds]
 
-[01:19] Compare with this answer. The initial temperature minus the surrounding temperature.
+[01:13] Compare with this answer. The initial temperature minus the surrounding temperature.
 
-[01:24] [Short pause]
+[01:18] [Short pause]
 
-[01:25] Question 4. Which checkpoint items are essential before expanding into previews?
+[01:19] Question 4. Which checkpoint items are essential before expanding into previews?
 
-[01:31] [Intentional thinking pause: 12 seconds]
+[01:24] [Intentional thinking pause: 12 seconds]
 
-[01:43] Compare with this answer. The separable and first-order linear initial-value problems. Both should be solved independently.
+[01:36] Compare with this answer. The separable and first-order linear initial-value problems. Both should be solved independently.
 
-[01:52] [Short pause]
+[01:43] [Short pause]
 
-[01:53] Question 5. Must the right side also be divided during normalization?
+[01:44] Question 5. Must the right side also be divided during normalization?
 
-[01:59] [Intentional thinking pause: 12 seconds]
+[01:49] [Intentional thinking pause: 12 seconds]
 
-[02:11] Compare with this answer. Yes. Every term is divided by the leading coefficient.
+[02:01] Compare with this answer. Yes. Every term is divided by the leading coefficient.
 
-[02:17] [Short pause]
+[02:06] [Short pause]
 
-[02:18] Question 6. What should you write in an error log?
+[02:07] Question 6. What should you write in an error log?
 
-[02:22] [Intentional thinking pause: 12 seconds]
+[02:10] [Intentional thinking pause: 12 seconds]
 
-[02:34] Compare with this answer. The first incorrect step and the rule or check that corrects it, rather than only the final answer.
+[02:22] Compare with this answer. The first incorrect step and the rule or check that corrects it, rather than only the final answer.
 
-[02:42] [Short pause]
+[02:29] [Short pause]
 
-[02:43] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+[02:30] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
 
-[02:50] [Intentional thinking pause: 20 seconds]
+[02:37] [Intentional thinking pause: 20 seconds]
 
-[03:10] Final reminder. The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself. Listening alone is not completion; the written work tests whether the idea is usable.
+[02:57] Final reminder. The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself. Listening alone is not completion; the written work tests whether the idea is usable.

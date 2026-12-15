@@ -16,471 +16,471 @@
   "segments": [
     {
       "kind": "speech",
-      "start_seconds": 0,
-      "duration_seconds": 22.067,
+      "start_seconds": 0.0,
+      "duration_seconds": 19.652,
       "text": "Day 6. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
     },
     {
       "kind": "speech",
-      "start_seconds": 22.067,
-      "duration_seconds": 20.014,
+      "start_seconds": 19.652,
+      "duration_seconds": 19.411,
       "text": "A differential equation is an equation involving an unknown function and one or more of its derivatives. The answer is therefore a function, usually on an interval, not just a number. A prime means one derivative; a double prime means two. The order is the highest derivative appearing in the equation."
     },
     {
       "kind": "silence",
-      "start_seconds": 42.081,
+      "start_seconds": 39.063,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 43.081,
-      "duration_seconds": 25.305,
+      "start_seconds": 40.063,
+      "duration_seconds": 24.458,
       "text": "Linearity is a different classification from order. A linear equation contains the unknown function and its derivatives only to the first power, without multiplying them together or placing them inside a nonlinear function. Coefficients may depend on the independent variable. Thus x times y is allowed in a linear equation, but y squared or y times y prime is not."
     },
     {
       "kind": "silence",
-      "start_seconds": 68.386,
+      "start_seconds": 64.521,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 69.386,
-      "duration_seconds": 27.435,
+      "start_seconds": 65.521,
+      "duration_seconds": 26.162,
       "text": "Verification does not require finding a general solution. Given a proposed function, calculate its derivatives and substitute them into the original equation. Check whether the equality holds throughout the proposed interval. Then check each initial condition separately. A function can satisfy the equation but fail the starting condition, or satisfy the starting condition while failing the equation."
     },
     {
       "kind": "silence",
-      "start_seconds": 96.82,
+      "start_seconds": 91.683,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 97.82,
-      "duration_seconds": 26.851,
+      "start_seconds": 92.683,
+      "duration_seconds": 25.81,
       "text": "A slope field gives a qualitative way to read a first-order equation. If y prime equals a function of x and y, that function assigns a slope at each point. A solution curve must follow those slopes. At a point where the right side is zero, the tangent is horizontal. A constant solution requires the slope to remain zero along the entire constant line, not merely at one point."
     },
     {
       "kind": "silence",
-      "start_seconds": 124.672,
+      "start_seconds": 118.494,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 125.672,
-      "duration_seconds": 18.878,
+      "start_seconds": 119.494,
+      "duration_seconds": 17.259,
       "text": "This vocabulary will help you recognize what an instructor is asking before you choose a method. At the desk today, the most important habit is to put the original left side and right side on separate lines. Do not just look at a familiar-looking exponential and declare it a solution."
     },
     {
       "kind": "silence",
-      "start_seconds": 144.549,
+      "start_seconds": 136.753,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 145.549,
-      "duration_seconds": 41.746,
+      "start_seconds": 137.753,
+      "duration_seconds": 41.888,
       "text": "Worked example. Consider two times e to the three x as a proposed solution to a rate law saying y prime equals two y. Differentiating gives six times e to the three x. Doubling the original function gives four times e to the three x. Those are different, so the equation fails. At zero, however, the function equals two. It passes the given starting condition. Passing one test does not rescue the other. Now classify the equation: the highest derivative is the first derivative, so it is first order. The unknown function occurs to its first power and is not multiplied by its derivative, so it is linear."
     },
     {
       "kind": "speech",
-      "start_seconds": 187.295,
-      "duration_seconds": 4.837,
+      "start_seconds": 179.641,
+      "duration_seconds": 4.064,
       "text": "Explain the purpose of the method, without reproducing the calculation."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 192.132,
-      "duration_seconds": 61.551,
+      "start_seconds": 183.706,
+      "duration_seconds": 64.036,
       "prompt_label": "Purpose of the method"
     },
     {
       "kind": "speech",
-      "start_seconds": 253.683,
-      "duration_seconds": 56.026,
+      "start_seconds": 247.742,
+      "duration_seconds": 54.397,
       "text": "Compare your explanation with this second pass. Linearity is a different classification from order. A linear equation contains the unknown function and its derivatives only to the first power, without multiplying them together or placing them inside a nonlinear function. Coefficients may depend on the independent variable. Thus x times y is allowed in a linear equation, but y squared or y times y prime is not. Verification does not require finding a general solution. Given a proposed function, calculate its derivatives and substitute them into the original equation. Check whether the equality holds throughout the proposed interval. Then check each initial condition separately. A function can satisfy the equation but fail the starting condition, or satisfy the starting condition while failing the equation."
     },
     {
       "kind": "speech",
-      "start_seconds": 309.709,
-      "duration_seconds": 4.074,
+      "start_seconds": 302.139,
+      "duration_seconds": 3.379,
       "text": "Name the feature that tells you which rule or method applies."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 313.783,
-      "duration_seconds": 61.551,
+      "start_seconds": 305.518,
+      "duration_seconds": 64.036,
       "prompt_label": "Method-selection cue"
     },
     {
       "kind": "speech",
-      "start_seconds": 375.334,
-      "duration_seconds": 46.819,
+      "start_seconds": 369.554,
+      "duration_seconds": 46.887,
       "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Consider two times e to the three x as a proposed solution to a rate law saying y prime equals two y. Differentiating gives six times e to the three x. Doubling the original function gives four times e to the three x. Those are different, so the equation fails. At zero, however, the function equals two. It passes the given starting condition. Passing one test does not rescue the other. Now classify the equation: the highest derivative is the first derivative, so it is first order. The unknown function occurs to its first power and is not multiplied by its derivative, so it is linear."
     },
     {
       "kind": "speech",
-      "start_seconds": 422.153,
-      "duration_seconds": 2.625,
+      "start_seconds": 416.441,
+      "duration_seconds": 2.192,
       "text": "Describe how you would check the result."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 424.779,
-      "duration_seconds": 61.551,
+      "start_seconds": 418.633,
+      "duration_seconds": 64.036,
       "prompt_label": "Verification check"
     },
     {
       "kind": "speech",
-      "start_seconds": 486.33,
-      "duration_seconds": 10.973,
+      "start_seconds": 482.669,
+      "duration_seconds": 10.832,
       "text": "The error to avoid is this. A correct initial value alone is not enough to verify a differential-equation solution. Explain why that mistake changes the reasoning."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 497.302,
-      "duration_seconds": 61.551,
+      "start_seconds": 493.501,
+      "duration_seconds": 64.036,
       "prompt_label": "Explain the error"
     },
     {
       "kind": "speech",
-      "start_seconds": 558.854,
-      "duration_seconds": 4.029,
+      "start_seconds": 557.537,
+      "duration_seconds": 3.341,
       "text": "One more check. What determines the order of an equation?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 562.883,
-      "duration_seconds": 61.551,
+      "start_seconds": 560.878,
+      "duration_seconds": 64.036,
       "prompt_label": "First concept check"
     },
     {
       "kind": "speech",
-      "start_seconds": 624.434,
-      "duration_seconds": 5.208,
+      "start_seconds": 624.914,
+      "duration_seconds": 4.561,
       "text": "The highest derivative that appears, not the exponent on the unknown function."
     },
     {
       "kind": "speech",
-      "start_seconds": 629.642,
-      "duration_seconds": 7.233,
+      "start_seconds": 629.475,
+      "duration_seconds": 6.611,
       "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 636.875,
-      "duration_seconds": 61.551,
+      "start_seconds": 636.086,
+      "duration_seconds": 64.036,
       "prompt_label": "Prerequisite connection"
     },
     {
       "kind": "speech",
-      "start_seconds": 698.426,
-      "duration_seconds": 21.574,
+      "start_seconds": 700.122,
+      "duration_seconds": 19.878,
       "text": "This vocabulary will help you recognize what an instructor is asking before you choose a method. At the desk today, the most important habit is to put the original left side and right side on separate lines. Do not just look at a familiar-looking exponential and declare it a solution. We are moving to guided retrieval now."
     },
     {
       "kind": "speech",
-      "start_seconds": 720,
-      "duration_seconds": 10.2,
+      "start_seconds": 720.0,
+      "duration_seconds": 9.366,
       "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
     },
     {
       "kind": "speech",
-      "start_seconds": 730.2,
-      "duration_seconds": 4.146,
+      "start_seconds": 729.366,
+      "duration_seconds": 3.332,
       "text": "Question 1. What determines the order of an equation?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 734.347,
-      "duration_seconds": 36.636,
+      "start_seconds": 732.698,
+      "duration_seconds": 37.938,
       "prompt_label": "Question 1, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 770.983,
-      "duration_seconds": 5.208,
+      "start_seconds": 770.636,
+      "duration_seconds": 4.561,
       "text": "The highest derivative that appears, not the exponent on the unknown function."
     },
     {
       "kind": "speech",
-      "start_seconds": 776.191,
-      "duration_seconds": 6.3,
+      "start_seconds": 775.197,
+      "duration_seconds": 5.532,
       "text": "Question 2. Does a coefficient involving x automatically make an equation nonlinear?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 782.491,
-      "duration_seconds": 36.636,
+      "start_seconds": 780.73,
+      "duration_seconds": 37.938,
       "prompt_label": "Question 2, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 819.127,
-      "duration_seconds": 7.004,
+      "start_seconds": 818.668,
+      "duration_seconds": 5.949,
       "text": "No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear."
     },
     {
       "kind": "speech",
-      "start_seconds": 826.131,
-      "duration_seconds": 5.618,
+      "start_seconds": 824.617,
+      "duration_seconds": 4.932,
       "text": "Question 3. What are the two independent checks for an initial-value solution?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 831.749,
-      "duration_seconds": 36.636,
+      "start_seconds": 829.549,
+      "duration_seconds": 37.938,
       "prompt_label": "Question 3, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 868.386,
-      "duration_seconds": 7.349,
+      "start_seconds": 867.488,
+      "duration_seconds": 6.526,
       "text": "Substitute the function and derivatives into the differential equation, then check the given initial values."
     },
     {
       "kind": "speech",
-      "start_seconds": 875.735,
-      "duration_seconds": 5.115,
+      "start_seconds": 874.014,
+      "duration_seconds": 4.008,
       "text": "Question 4. What does a first-order equation prescribe at a point?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 880.85,
-      "duration_seconds": 36.636,
+      "start_seconds": 878.022,
+      "duration_seconds": 37.938,
       "prompt_label": "Question 4, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 917.486,
-      "duration_seconds": 4.658,
+      "start_seconds": 915.96,
+      "duration_seconds": 4.41,
       "text": "A slope, when it is written as y prime equals a function of x and y."
     },
     {
       "kind": "speech",
-      "start_seconds": 922.144,
-      "duration_seconds": 5.091,
+      "start_seconds": 920.37,
+      "duration_seconds": 4.492,
       "text": "Question 5. Why divide by k when integrating e to the k x?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 927.235,
-      "duration_seconds": 36.636,
+      "start_seconds": 924.862,
+      "duration_seconds": 37.938,
       "prompt_label": "Question 5, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 963.871,
-      "duration_seconds": 5.719,
+      "start_seconds": 962.8,
+      "duration_seconds": 6.117,
       "text": "Differentiation would multiply by k. The antiderivative must compensate with one over k."
     },
     {
       "kind": "speech",
-      "start_seconds": 969.59,
-      "duration_seconds": 4.314,
+      "start_seconds": 968.918,
+      "duration_seconds": 3.351,
       "text": "Question 6. Why are there two terms in the product rule?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 973.904,
-      "duration_seconds": 36.636,
+      "start_seconds": 972.269,
+      "duration_seconds": 37.938,
       "prompt_label": "Question 6, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1010.54,
-      "duration_seconds": 7.756,
+      "start_seconds": 1010.207,
+      "duration_seconds": 6.79,
       "text": "Either factor can change while the other contributes its current value. Both contributions must be included."
     },
     {
       "kind": "speech",
-      "start_seconds": 1018.296,
-      "duration_seconds": 6.102,
+      "start_seconds": 1016.998,
+      "duration_seconds": 5.103,
       "text": "Second pass. Give the key idea from memory. Exact wording is not required."
     },
     {
       "kind": "speech",
-      "start_seconds": 1024.398,
-      "duration_seconds": 4.02,
+      "start_seconds": 1022.101,
+      "duration_seconds": 3.265,
       "text": "Recall 1. What determines the order of an equation?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1028.417,
-      "duration_seconds": 36.636,
+      "start_seconds": 1025.365,
+      "duration_seconds": 37.938,
       "prompt_label": "Question 1, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1065.053,
-      "duration_seconds": 6.141,
+      "start_seconds": 1063.304,
+      "duration_seconds": 5.506,
       "text": "Recall 2. Does a coefficient involving x automatically make an equation nonlinear?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1071.194,
-      "duration_seconds": 36.636,
+      "start_seconds": 1068.81,
+      "duration_seconds": 37.938,
       "prompt_label": "Question 2, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1107.831,
-      "duration_seconds": 5.459,
+      "start_seconds": 1106.748,
+      "duration_seconds": 4.811,
       "text": "Recall 3. What are the two independent checks for an initial-value solution?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1113.29,
-      "duration_seconds": 36.636,
+      "start_seconds": 1111.559,
+      "duration_seconds": 37.938,
       "prompt_label": "Question 3, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1149.926,
-      "duration_seconds": 4.955,
+      "start_seconds": 1149.497,
+      "duration_seconds": 4.008,
       "text": "Recall 4. What does a first-order equation prescribe at a point?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1154.881,
-      "duration_seconds": 36.636,
+      "start_seconds": 1153.506,
+      "duration_seconds": 37.938,
       "prompt_label": "Question 4, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1191.517,
-      "duration_seconds": 4.931,
+      "start_seconds": 1191.444,
+      "duration_seconds": 4.467,
       "text": "Recall 5. Why divide by k when integrating e to the k x?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1196.449,
-      "duration_seconds": 36.636,
+      "start_seconds": 1195.911,
+      "duration_seconds": 37.938,
       "prompt_label": "Question 5, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1233.085,
-      "duration_seconds": 4.154,
+      "start_seconds": 1233.85,
+      "duration_seconds": 3.326,
       "text": "Recall 6. Why are there two terms in the product rule?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1237.239,
-      "duration_seconds": 36.636,
+      "start_seconds": 1237.175,
+      "duration_seconds": 37.938,
       "prompt_label": "Question 6, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1273.875,
-      "duration_seconds": 39.083,
+      "start_seconds": 1275.113,
+      "duration_seconds": 38.053,
       "text": "Review summary. The highest derivative that appears, not the exponent on the unknown function. No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear. Substitute the function and derivatives into the differential equation, then check the given initial values. A slope, when it is written as y prime equals a function of x and y. Differentiation would multiply by k. The antiderivative must compensate with one over k. Either factor can change while the other contributes its current value. Both contributions must be included."
     },
     {
       "kind": "speech",
-      "start_seconds": 1312.959,
-      "duration_seconds": 7.041,
+      "start_seconds": 1313.166,
+      "duration_seconds": 6.834,
       "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
     },
     {
       "kind": "speech",
-      "start_seconds": 1320,
-      "duration_seconds": 13.469,
+      "start_seconds": 1320.0,
+      "duration_seconds": 11.85,
       "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
     },
     {
       "kind": "speech",
-      "start_seconds": 1333.469,
-      "duration_seconds": 7.363,
+      "start_seconds": 1331.85,
+      "duration_seconds": 7.124,
       "text": "Explain the main idea of read, classify, and verify a differential equation without looking at a formula."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1340.832,
-      "duration_seconds": 60.243,
+      "start_seconds": 1338.974,
+      "duration_seconds": 62.244,
       "prompt_label": "Teach-back 1"
     },
     {
       "kind": "speech",
-      "start_seconds": 1401.074,
-      "duration_seconds": 22.047,
+      "start_seconds": 1401.218,
+      "duration_seconds": 21.609,
       "text": "Compare with this reminder. A differential equation is an equation involving an unknown function and one or more of its derivatives. The answer is therefore a function, usually on an interval, not just a number. A prime means one derivative; a double prime means two. The order is the highest derivative appearing in the equation."
     },
     {
       "kind": "speech",
-      "start_seconds": 1423.122,
-      "duration_seconds": 8.278,
+      "start_seconds": 1422.826,
+      "duration_seconds": 8.394,
       "text": "Explain why this common error is wrong: A correct initial value alone is not enough to verify a differential-equation solution."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1431.4,
-      "duration_seconds": 60.243,
+      "start_seconds": 1431.22,
+      "duration_seconds": 62.244,
       "prompt_label": "Teach-back 2"
     },
     {
       "kind": "speech",
-      "start_seconds": 1491.643,
-      "duration_seconds": 14.686,
+      "start_seconds": 1493.464,
+      "duration_seconds": 14.026,
       "text": "Compare with this reminder. A correct initial value alone is not enough to verify a differential-equation solution. No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear."
     },
     {
       "kind": "speech",
-      "start_seconds": 1506.329,
-      "duration_seconds": 6.092,
+      "start_seconds": 1507.49,
+      "duration_seconds": 5.388,
       "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1512.42,
-      "duration_seconds": 60.243,
+      "start_seconds": 1512.878,
+      "duration_seconds": 62.244,
       "prompt_label": "Teach-back 3"
     },
     {
       "kind": "speech",
-      "start_seconds": 1572.663,
-      "duration_seconds": 20.89,
+      "start_seconds": 1575.121,
+      "duration_seconds": 19.362,
       "text": "Compare with this reminder. This vocabulary will help you recognize what an instructor is asking before you choose a method. At the desk today, the most important habit is to put the original left side and right side on separate lines. Do not just look at a familiar-looking exponential and declare it a solution."
     },
     {
       "kind": "speech",
-      "start_seconds": 1593.553,
-      "duration_seconds": 45.58,
+      "start_seconds": 1594.483,
+      "duration_seconds": 45.723,
       "text": "Review the central example one last time, concentrating on the sequence. Consider two times e to the three x as a proposed solution to a rate law saying y prime equals two y. Differentiating gives six times e to the three x. Doubling the original function gives four times e to the three x. Those are different, so the equation fails. At zero, however, the function equals two. It passes the given starting condition. Passing one test does not rescue the other. Now classify the equation: the highest derivative is the first derivative, so it is first order. The unknown function occurs to its first power and is not multiplied by its derivative, so it is linear."
     },
     {
       "kind": "speech",
-      "start_seconds": 1639.132,
-      "duration_seconds": 9.111,
+      "start_seconds": 1640.206,
+      "duration_seconds": 7.666,
       "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1648.243,
-      "duration_seconds": 60.243,
+      "start_seconds": 1647.871,
+      "duration_seconds": 62.244,
       "prompt_label": "Plan the first desk step"
     },
     {
       "kind": "speech",
-      "start_seconds": 1708.486,
-      "duration_seconds": 4.586,
+      "start_seconds": 1710.115,
+      "duration_seconds": 3.942,
       "text": "Final spaced review. Why are there two terms in the product rule?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1713.072,
-      "duration_seconds": 60.243,
+      "start_seconds": 1714.057,
+      "duration_seconds": 62.244,
       "prompt_label": "Final recall"
     },
     {
       "kind": "speech",
-      "start_seconds": 1773.314,
-      "duration_seconds": 7.756,
+      "start_seconds": 1776.301,
+      "duration_seconds": 6.79,
       "text": "Either factor can change while the other contributes its current value. Both contributions must be included."
     },
     {
       "kind": "speech",
-      "start_seconds": 1781.07,
-      "duration_seconds": 18.93,
+      "start_seconds": 1783.091,
+      "duration_seconds": 16.909,
       "text": "Session close. Check a proposed solution and distinguish order, linearity, and initial data. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
     }
   ]

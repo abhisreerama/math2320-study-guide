@@ -1,55 +1,55 @@
 [00:00] Day 10. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
 
-[00:13] Question 1. What makes an equation separable?
+[00:12] Question 1. What makes an equation separable?
 
-[00:16] [Intentional thinking pause: 12 seconds]
+[00:15] [Intentional thinking pause: 12 seconds]
 
-[00:28] Compare with this answer. It can be rearranged into a function of y times dy equal to a function of x times dx.
+[00:27] Compare with this answer. It can be rearranged into a function of y times dy equal to a function of x times dx.
 
-[00:37] [Short pause]
+[00:35] [Short pause]
 
-[00:38] Question 2. What should be checked before dividing by a function of y?
+[00:36] Question 2. What should be checked before dividing by a function of y?
 
-[00:43] [Intentional thinking pause: 12 seconds]
+[00:40] [Intentional thinking pause: 12 seconds]
 
-[00:55] Compare with this answer. Its zeros, because they may give constant equilibrium solutions.
+[00:52] Compare with this answer. Its zeros, because they may give constant equilibrium solutions.
 
-[01:02] [Short pause]
+[00:58] [Short pause]
 
-[01:03] Question 3. Why does dividing by y often lead to exponentials?
+[00:59] Question 3. Why does dividing by y often lead to exponentials?
 
-[01:08] [Intentional thinking pause: 12 seconds]
+[01:04] [Intentional thinking pause: 12 seconds]
 
-[01:20] Compare with this answer. The integral of one over y is a logarithm; exponentiating the resulting relation produces an exponential.
+[01:16] Compare with this answer. The integral of one over y is a logarithm; exponentiating the resulting relation produces an exponential.
 
-[01:29] [Short pause]
+[01:25] [Short pause]
 
-[01:30] Question 4. How many arbitrary constants are needed after integrating both sides of a first-order separable equation?
+[01:26] Question 4. How many arbitrary constants are needed after integrating both sides of a first-order separable equation?
 
-[01:39] [Intentional thinking pause: 12 seconds]
+[01:34] [Intentional thinking pause: 12 seconds]
 
-[01:51] Compare with this answer. One combined constant, because the two integration constants can be combined.
+[01:46] Compare with this answer. One combined constant, because the two integration constants can be combined.
 
-[01:58] [Short pause]
+[01:52] [Short pause]
 
-[01:59] Question 5. Why factor the denominator first?
+[01:53] Question 5. Why factor the denominator first?
 
-[02:03] [Intentional thinking pause: 12 seconds]
+[01:56] [Intentional thinking pause: 12 seconds]
 
-[02:15] Compare with this answer. Its factors determine the form of the simpler fractions.
+[02:08] Compare with this answer. Its factors determine the form of the simpler fractions.
 
-[02:21] [Short pause]
+[02:13] [Short pause]
 
-[02:22] Question 6. What counts as an independent checkpoint pass?
+[02:14] Question 6. What counts as an independent checkpoint pass?
 
-[02:27] [Intentional thinking pause: 12 seconds]
+[02:18] [Intentional thinking pause: 12 seconds]
 
-[02:39] Compare with this answer. A correct result and a defensible method without consulting the worked solution.
+[02:30] Compare with this answer. A correct result and a defensible method without consulting the worked solution.
 
-[02:46] [Short pause]
+[02:36] [Short pause]
 
-[02:47] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+[02:37] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
 
-[02:54] [Intentional thinking pause: 20 seconds]
+[02:44] [Intentional thinking pause: 20 seconds]
 
-[03:14] Final reminder. Dividing by y without checking y=0 can discard a valid equilibrium solution. Listening alone is not completion; the written work tests whether the idea is usable.
+[03:04] Final reminder. Dividing by y without checking y=0 can discard a valid equilibrium solution. Listening alone is not completion; the written work tests whether the idea is usable.

@@ -1,55 +1,55 @@
 [00:00] Day 26. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
 
-[00:13] Question 1. What should you solve for before taking an inverse transform?
+[00:12] Question 1. What should you solve for before taking an inverse transform?
 
-[00:19] [Intentional thinking pause: 12 seconds]
+[00:17] [Intentional thinking pause: 12 seconds]
 
-[00:31] Compare with this answer. The transformed unknown Y as an explicit algebraic expression.
+[00:29] Compare with this answer. The transformed unknown Y as an explicit algebraic expression.
 
-[00:37] [Short pause]
+[00:35] [Short pause]
 
-[00:38] Question 2. Why might partial fractions be needed?
+[00:36] Question 2. Why might partial fractions be needed?
 
-[00:42] [Intentional thinking pause: 12 seconds]
+[00:39] [Intentional thinking pause: 12 seconds]
 
-[00:54] Compare with this answer. To turn a rational expression into simple pieces with known inverse transform pairs.
+[00:51] Compare with this answer. To turn a rational expression into simple pieces with known inverse transform pairs.
 
-[01:01] [Short pause]
+[00:58] [Short pause]
 
-[01:02] Question 3. What does a denominator of s plus two suggest?
+[00:59] Question 3. What does a denominator of s plus two suggest?
 
-[01:07] [Intentional thinking pause: 12 seconds]
+[01:03] [Intentional thinking pause: 12 seconds]
 
-[01:19] Compare with this answer. A time-domain exponential with exponent negative two t, up to its numerator constant.
+[01:15] Compare with this answer. A time-domain exponential with exponent negative two t, up to its numerator constant.
 
-[01:27] [Short pause]
+[01:23] [Short pause]
 
-[01:28] Question 4. Where should the final answer live?
+[01:24] Question 4. Where should the final answer live?
 
-[01:32] [Intentional thinking pause: 12 seconds]
+[01:26] [Intentional thinking pause: 12 seconds]
 
-[01:44] Compare with this answer. In the original time variable, with the initial conditions and differential equation satisfied.
+[01:38] Compare with this answer. In the original time variable, with the initial conditions and differential equation satisfied.
 
-[01:52] [Short pause]
+[01:46] [Short pause]
 
-[01:53] Question 5. What makes the Laplace definition an improper integral?
+[01:47] Question 5. What makes the Laplace definition an improper integral?
 
-[01:58] [Intentional thinking pause: 12 seconds]
+[01:51] [Intentional thinking pause: 12 seconds]
 
-[02:10] Compare with this answer. Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.
+[02:03] Compare with this answer. Its upper limit is infinity, so it must be evaluated as a limit of finite-interval integrals.
 
-[02:19] [Short pause]
+[02:11] [Short pause]
 
-[02:20] Question 6. Why are factorials in Taylor coefficients?
+[02:12] Question 6. Why are factorials in Taylor coefficients?
 
-[02:24] [Intentional thinking pause: 12 seconds]
+[02:15] [Intentional thinking pause: 12 seconds]
 
-[02:36] Compare with this answer. Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them.
+[02:27] Compare with this answer. Repeated differentiation of powers creates factorial factors, and the coefficients compensate for them.
 
-[02:46] [Short pause]
+[02:35] [Short pause]
 
-[02:47] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+[02:36] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
 
-[02:54] [Intentional thinking pause: 20 seconds]
+[02:43] [Intentional thinking pause: 20 seconds]
 
-[03:14] Final reminder. Do not stop at Y(s); the solution requested is usually y(t). Listening alone is not completion; the written work tests whether the idea is usable.
+[03:03] Final reminder. Do not stop at Y(s); the solution requested is usually y(t). Listening alone is not completion; the written work tests whether the idea is usable.

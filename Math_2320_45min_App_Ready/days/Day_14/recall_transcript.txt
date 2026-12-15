@@ -1,55 +1,55 @@
 [00:00] Day 14. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
 
-[00:13] Question 1. What goes wrong if you choose p before normalization?
+[00:12] Question 1. What goes wrong if you choose p before normalization?
 
-[00:18] [Intentional thinking pause: 12 seconds]
+[00:16] [Intentional thinking pause: 12 seconds]
 
-[00:30] Compare with this answer. You may use the wrong coefficient and construct an integrating factor that does not create the required product derivative.
+[00:28] Compare with this answer. You may use the wrong coefficient and construct an integrating factor that does not create the required product derivative.
 
-[00:40] [Short pause]
+[00:37] [Short pause]
 
-[00:41] Question 2. Must the right side also be divided during normalization?
+[00:38] Question 2. Must the right side also be divided during normalization?
 
-[00:46] [Intentional thinking pause: 12 seconds]
+[00:43] [Intentional thinking pause: 12 seconds]
 
-[00:58] Compare with this answer. Yes. Every term is divided by the leading coefficient.
+[00:55] Compare with this answer. Yes. Every term is divided by the leading coefficient.
 
-[01:04] [Short pause]
+[01:00] [Short pause]
 
-[01:05] Question 3. Can a linear equation have variable coefficients?
+[01:01] Question 3. Can a linear equation have variable coefficients?
 
-[01:10] [Intentional thinking pause: 12 seconds]
+[01:05] [Intentional thinking pause: 12 seconds]
 
-[01:22] Compare with this answer. Yes. Linearity concerns y and its derivatives, not whether the coefficients are constant.
+[01:17] Compare with this answer. Yes. Linearity concerns y and its derivatives, not whether the coefficients are constant.
 
-[01:31] [Short pause]
+[01:24] [Short pause]
 
-[01:32] Question 4. Why specify an interval such as positive x?
+[01:25] Question 4. Why specify an interval such as positive x?
 
-[01:37] [Intentional thinking pause: 12 seconds]
+[01:29] [Intentional thinking pause: 12 seconds]
 
-[01:49] Compare with this answer. Division by x and logarithms require domain control, and the solution must remain on an interval containing its initial point.
+[01:41] Compare with this answer. Division by x and logarithms require domain control, and the solution must remain on an interval containing its initial point.
 
-[02:00] [Short pause]
+[01:51] [Short pause]
 
-[02:01] Question 5. What must be done before identifying p?
+[01:52] Question 5. What must be done before identifying p?
 
-[02:05] [Intentional thinking pause: 12 seconds]
+[01:56] [Intentional thinking pause: 12 seconds]
 
-[02:17] Compare with this answer. Divide by the coefficient of y prime so that its coefficient is one.
+[02:08] Compare with this answer. Divide by the coefficient of y prime so that its coefficient is one.
 
-[02:24] [Short pause]
+[02:14] [Short pause]
 
-[02:25] Question 6. What is an equilibrium solution?
+[02:15] Question 6. What is an equilibrium solution?
 
-[02:29] [Intentional thinking pause: 12 seconds]
+[02:18] [Intentional thinking pause: 12 seconds]
 
-[02:41] Compare with this answer. A constant function whose rate is zero everywhere along that solution.
+[02:30] Compare with this answer. A constant function whose rate is zero everywhere along that solution.
 
-[02:48] [Short pause]
+[02:35] [Short pause]
 
-[02:49] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+[02:36] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
 
-[02:56] [Intentional thinking pause: 20 seconds]
+[02:43] [Intentional thinking pause: 20 seconds]
 
-[03:16] Final reminder. Dividing only the y-prime term does not normalize an equation; divide every term. Listening alone is not completion; the written work tests whether the idea is usable.
+[03:03] Final reminder. Dividing only the y-prime term does not normalize an equation; divide every term. Listening alone is not completion; the written work tests whether the idea is usable.

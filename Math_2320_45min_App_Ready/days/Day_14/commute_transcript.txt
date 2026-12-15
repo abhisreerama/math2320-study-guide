@@ -1,157 +1,157 @@
 [00:00] Day 14. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
 
-[00:22] A common error occurs before the integrating-factor formula is even used: reading the coefficient of y from an equation whose y-prime coefficient is not one. Normalize first by dividing the entire equation by the leading coefficient, on an interval where that coefficient is nonzero. Only then identify p and q.
+[00:20] A common error occurs before the integrating-factor formula is even used: reading the coefficient of y from an equation whose y-prime coefficient is not one. Normalize first by dividing the entire equation by the leading coefficient, on an interval where that coefficient is nonzero. Only then identify p and q.
 
-[00:43] [Short pause]
+[00:42] [Short pause]
 
-[00:44] For two y prime plus four y equal to eight, the standard form is y prime plus two y equal to four. The integrating factor is therefore e to the two x, not e to the four x. Division changes the right side as well as the coefficient of y.
+[00:43] For two y prime plus four y equal to eight, the standard form is y prime plus two y equal to four. The integrating factor is therefore e to the two x, not e to the four x. Division changes the right side as well as the coefficient of y.
 
-[01:00] [Short pause]
+[00:59] [Short pause]
 
-[01:01] Variable coefficients can still be linear. In x times y prime plus y equal to x squared, working for positive x allows division by x. The coefficient p is one over x. An integrating factor is x on that positive interval because the exponential of log x is x. The transformed left side is the derivative of x times y.
+[01:00] Variable coefficients can still be linear. In x times y prime plus y equal to x squared, working for positive x allows division by x. The coefficient p is one over x. An integrating factor is x on that positive interval because the exponential of log x is x. The transformed left side is the derivative of x times y.
 
-[01:23] [Short pause]
+[01:24] [Short pause]
 
-[01:24] You can sometimes recognize the product derivative immediately. That recognition is a shortcut, not a replacement for understanding the normalization and domain restrictions. For positive x, integrating the transformed equation and dividing by x produces an explicit formula with a constant divided by x. Apply an initial condition at a nonzero input inside the chosen interval.
+[01:25] You can sometimes recognize the product derivative immediately. That recognition is a shortcut, not a replacement for understanding the normalization and domain restrictions. For positive x, integrating the transformed equation and dividing by x produces an explicit formula with a constant divided by x. Apply an initial condition at a nonzero input inside the chosen interval.
 
-[01:50] [Short pause]
+[01:52] [Short pause]
 
-[01:51] Today's two tasks are short enough for the fifteen-minute desk limit if you keep the sequence organized: normalize, identify p, integrate p, multiply, integrate the equation, divide, and apply the initial value. If you stall, use the hint rather than spending the whole block on the first algebra line.
+[01:53] Today's two tasks are short enough for the fifteen-minute desk limit if you keep the sequence organized: normalize, identify p, integrate p, multiply, integrate the equation, divide, and apply the initial value. If you stall, use the hint rather than spending the whole block on the first algebra line.
 
-[02:12] [Short pause]
+[02:13] [Short pause]
 
-[02:13] Worked example. For x times y prime plus y equal to x squared, first restrict attention to positive x and divide by x. The coefficient of y becomes one over x. Integrating it gives log x, and exponentiating gives the integrating factor x. Multiply through by x, returning to the original-looking left side, but now recognize it as the derivative of x times y. Integrate x squared to obtain x cubed over three plus C. Divide by x. The condition at x equal to one determines C. The lesson is that the independent variable can appear in coefficients without destroying linearity.
+[02:14] Worked example. For x times y prime plus y equal to x squared, first restrict attention to positive x and divide by x. The coefficient of y becomes one over x. Integrating it gives log x, and exponentiating gives the integrating factor x. Multiply through by x, returning to the original-looking left side, but now recognize it as the derivative of x times y. Integrate x squared to obtain x cubed over three plus C. Divide by x. The condition at x equal to one determines C. The lesson is that the independent variable can appear in coefficients without destroying linearity.
 
-[02:53] Explain the purpose of the method, without reproducing the calculation.
+[02:56] Explain the purpose of the method, without reproducing the calculation.
 
-[02:58] [Intentional thinking pause: 65 seconds]
+[03:00] [Intentional thinking pause: 65 seconds]
 
-[04:04] Compare your explanation with this second pass. For two y prime plus four y equal to eight, the standard form is y prime plus two y equal to four. The integrating factor is therefore e to the two x, not e to the four x. Division changes the right side as well as the coefficient of y. Variable coefficients can still be linear. In x times y prime plus y equal to x squared, working for positive x allows division by x. The coefficient p is one over x. An integrating factor is x on that positive interval because the exponential of log x is x. The transformed left side is the derivative of x times y.
+[04:05] Compare your explanation with this second pass. For two y prime plus four y equal to eight, the standard form is y prime plus two y equal to four. The integrating factor is therefore e to the two x, not e to the four x. Division changes the right side as well as the coefficient of y. Variable coefficients can still be linear. In x times y prime plus y equal to x squared, working for positive x allows division by x. The coefficient p is one over x. An integrating factor is x on that positive interval because the exponential of log x is x. The transformed left side is the derivative of x times y.
 
-[04:45] Name the feature that tells you which rule or method applies.
+[04:49] Name the feature that tells you which rule or method applies.
 
-[04:49] [Intentional thinking pause: 65 seconds]
+[04:52] [Intentional thinking pause: 65 seconds]
 
-[05:55] Review the worked example again, following the order of the steps rather than doing mental arithmetic. For x times y prime plus y equal to x squared, first restrict attention to positive x and divide by x. The coefficient of y becomes one over x. Integrating it gives log x, and exponentiating gives the integrating factor x. Multiply through by x, returning to the original-looking left side, but now recognize it as the derivative of x times y. Integrate x squared to obtain x cubed over three plus C. Divide by x. The condition at x equal to one determines C. The lesson is that the independent variable can appear in coefficients without destroying linearity.
+[05:58] Review the worked example again, following the order of the steps rather than doing mental arithmetic. For x times y prime plus y equal to x squared, first restrict attention to positive x and divide by x. The coefficient of y becomes one over x. Integrating it gives log x, and exponentiating gives the integrating factor x. Multiply through by x, returning to the original-looking left side, but now recognize it as the derivative of x times y. Integrate x squared to obtain x cubed over three plus C. Divide by x. The condition at x equal to one determines C. The lesson is that the independent variable can appear in coefficients without destroying linearity.
 
-[06:40] Describe how you would check the result.
+[06:45] Describe how you would check the result.
 
-[06:42] [Intentional thinking pause: 65 seconds]
+[06:47] [Intentional thinking pause: 65 seconds]
 
-[07:48] The error to avoid is this. Dividing only the y-prime term does not normalize an equation; divide every term. Explain why that mistake changes the reasoning.
+[07:52] The error to avoid is this. Dividing only the y-prime term does not normalize an equation; divide every term. Explain why that mistake changes the reasoning.
 
-[07:59] [Intentional thinking pause: 65 seconds]
+[08:03] [Intentional thinking pause: 65 seconds]
 
-[09:04] One more check. What goes wrong if you choose p before normalization?
+[09:09] One more check. What goes wrong if you choose p before normalization?
 
-[09:09] [Intentional thinking pause: 65 seconds]
+[09:13] [Intentional thinking pause: 65 seconds]
 
-[10:15] You may use the wrong coefficient and construct an integrating factor that does not create the required product derivative.
+[10:18] You may use the wrong coefficient and construct an integrating factor that does not create the required product derivative.
 
-[10:23] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+[10:25] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
 
-[10:30] [Intentional thinking pause: 65 seconds]
+[10:32] [Intentional thinking pause: 65 seconds]
 
-[11:36] Today's two tasks are short enough for the fifteen-minute desk limit if you keep the sequence organized: normalize, identify p, integrate p, multiply, integrate the equation, divide, and apply the initial value. If you stall, use the hint rather than spending the whole block on the first algebra line. We are moving to guided retrieval now.
+[11:37] Today's two tasks are short enough for the fifteen-minute desk limit if you keep the sequence organized: normalize, identify p, integrate p, multiply, integrate the equation, divide, and apply the initial value. If you stall, use the hint rather than spending the whole block on the first algebra line. We are moving to guided retrieval now.
 
 [12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
 
-[12:10] Question 1. What goes wrong if you choose p before normalization?
+[12:09] Question 1. What goes wrong if you choose p before normalization?
 
-[12:15] [Intentional thinking pause: 37 seconds]
+[12:13] [Intentional thinking pause: 38 seconds]
 
 [12:52] You may use the wrong coefficient and construct an integrating factor that does not create the required product derivative.
 
-[13:00] Question 2. Must the right side also be divided during normalization?
+[12:59] Question 2. Must the right side also be divided during normalization?
 
-[13:05] [Intentional thinking pause: 37 seconds]
+[13:04] [Intentional thinking pause: 38 seconds]
 
 [13:42] Yes. Every term is divided by the leading coefficient.
 
 [13:46] Question 3. Can a linear equation have variable coefficients?
 
-[13:51] [Intentional thinking pause: 37 seconds]
+[13:50] [Intentional thinking pause: 38 seconds]
 
 [14:28] Yes. Linearity concerns y and its derivatives, not whether the coefficients are constant.
 
-[14:35] Question 4. Why specify an interval such as positive x?
+[14:34] Question 4. Why specify an interval such as positive x?
 
-[14:40] [Intentional thinking pause: 37 seconds]
+[14:38] [Intentional thinking pause: 38 seconds]
 
-[15:17] Division by x and logarithms require domain control, and the solution must remain on an interval containing its initial point.
+[15:16] Division by x and logarithms require domain control, and the solution must remain on an interval containing its initial point.
 
-[15:26] Question 5. What must be done before identifying p?
+[15:25] Question 5. What must be done before identifying p?
 
-[15:30] [Intentional thinking pause: 37 seconds]
+[15:28] [Intentional thinking pause: 38 seconds]
 
 [16:07] Divide by the coefficient of y prime so that its coefficient is one.
 
-[16:12] Question 6. What is an equilibrium solution?
+[16:11] Question 6. What is an equilibrium solution?
 
-[16:16] [Intentional thinking pause: 37 seconds]
+[16:14] [Intentional thinking pause: 38 seconds]
 
 [16:53] A constant function whose rate is zero everywhere along that solution.
 
-[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+[16:57] Second pass. Give the key idea from memory. Exact wording is not required.
 
-[17:04] Recall 1. What goes wrong if you choose p before normalization?
+[17:02] Recall 1. What goes wrong if you choose p before normalization?
 
-[17:09] [Intentional thinking pause: 37 seconds]
+[17:06] [Intentional thinking pause: 38 seconds]
 
-[17:46] Recall 2. Must the right side also be divided during normalization?
+[17:44] Recall 2. Must the right side also be divided during normalization?
 
-[17:51] [Intentional thinking pause: 37 seconds]
+[17:49] [Intentional thinking pause: 38 seconds]
 
 [18:28] Recall 3. Can a linear equation have variable coefficients?
 
-[18:32] [Intentional thinking pause: 37 seconds]
+[18:31] [Intentional thinking pause: 38 seconds]
 
-[19:09] Recall 4. Why specify an interval such as positive x?
+[19:10] Recall 4. Why specify an interval such as positive x?
 
-[19:14] [Intentional thinking pause: 37 seconds]
+[19:14] [Intentional thinking pause: 38 seconds]
 
-[19:51] Recall 5. What must be done before identifying p?
+[19:52] Recall 5. What must be done before identifying p?
 
-[19:56] [Intentional thinking pause: 37 seconds]
+[19:56] [Intentional thinking pause: 38 seconds]
 
-[20:33] Recall 6. What is an equilibrium solution?
+[20:34] Recall 6. What is an equilibrium solution?
 
-[20:36] [Intentional thinking pause: 37 seconds]
+[20:37] [Intentional thinking pause: 38 seconds]
 
-[21:13] Review summary. You may use the wrong coefficient and construct an integrating factor that does not create the required product derivative. Yes. Every term is divided by the leading coefficient. Yes. Linearity concerns y and its derivatives, not whether the coefficients are constant. Division by x and logarithms require domain control, and the solution must remain on an interval containing its initial point. Divide by the coefficient of y prime so that its coefficient is one. A constant function whose rate is zero everywhere along that solution.
+[21:16] Review summary. You may use the wrong coefficient and construct an integrating factor that does not create the required product derivative. Yes. Every term is divided by the leading coefficient. Yes. Linearity concerns y and its derivatives, not whether the coefficients are constant. Division by x and logarithms require domain control, and the solution must remain on an interval containing its initial point. Divide by the coefficient of y prime so that its coefficient is one. A constant function whose rate is zero everywhere along that solution.
 
-[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+[21:53] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
 
 [22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
 
-[22:13] Explain the main idea of linear equations: normalize first, then solve without looking at a formula.
+[22:12] Explain the main idea of linear equations: normalize first, then solve without looking at a formula.
 
-[22:20] [Intentional thinking pause: 61 seconds]
+[22:18] [Intentional thinking pause: 62 seconds]
 
 [23:21] Compare with this reminder. A common error occurs before the integrating-factor formula is even used: reading the coefficient of y from an equation whose y-prime coefficient is not one. Normalize first by dividing the entire equation by the leading coefficient, on an interval where that coefficient is nonzero. Only then identify p and q.
 
 [23:44] Explain why this common error is wrong: Dividing only the y-prime term does not normalize an equation; divide every term.
 
-[23:53] [Intentional thinking pause: 61 seconds]
+[23:53] [Intentional thinking pause: 62 seconds]
 
-[24:54] Compare with this reminder. Dividing only the y-prime term does not normalize an equation; divide every term. Yes. Every term is divided by the leading coefficient.
+[24:55] Compare with this reminder. Dividing only the y-prime term does not normalize an equation; divide every term. Yes. Every term is divided by the leading coefficient.
 
-[25:06] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+[25:07] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
 
-[25:12] [Intentional thinking pause: 61 seconds]
+[25:13] [Intentional thinking pause: 62 seconds]
 
-[26:13] Compare with this reminder. Today's two tasks are short enough for the fifteen-minute desk limit if you keep the sequence organized: normalize, identify p, integrate p, multiply, integrate the equation, divide, and apply the initial value. If you stall, use the hint rather than spending the whole block on the first algebra line.
+[26:15] Compare with this reminder. Today's two tasks are short enough for the fifteen-minute desk limit if you keep the sequence organized: normalize, identify p, integrate p, multiply, integrate the equation, divide, and apply the initial value. If you stall, use the hint rather than spending the whole block on the first algebra line.
 
-[26:36] Review the central example one last time, concentrating on the sequence. For x times y prime plus y equal to x squared, first restrict attention to positive x and divide by x. The coefficient of y becomes one over x. Integrating it gives log x, and exponentiating gives the integrating factor x. Multiply through by x, returning to the original-looking left side, but now recognize it as the derivative of x times y. Integrate x squared to obtain x cubed over three plus C. Divide by x. The condition at x equal to one determines C. The lesson is that the independent variable can appear in coefficients without destroying linearity.
+[26:37] Review the central example one last time, concentrating on the sequence. For x times y prime plus y equal to x squared, first restrict attention to positive x and divide by x. The coefficient of y becomes one over x. Integrating it gives log x, and exponentiating gives the integrating factor x. Multiply through by x, returning to the original-looking left side, but now recognize it as the derivative of x times y. Integrate x squared to obtain x cubed over three plus C. Divide by x. The condition at x equal to one determines C. The lesson is that the independent variable can appear in coefficients without destroying linearity.
 
-[27:20] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+[27:22] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
 
-[27:30] [Intentional thinking pause: 61 seconds]
+[27:30] [Intentional thinking pause: 62 seconds]
 
-[28:31] Final spaced review. What is an equilibrium solution?
+[28:33] Final spaced review. What is an equilibrium solution?
 
-[28:35] [Intentional thinking pause: 61 seconds]
+[28:36] [Intentional thinking pause: 62 seconds]
 
-[29:36] A constant function whose rate is zero everywhere along that solution.
+[29:38] A constant function whose rate is zero everywhere along that solution.
 
-[29:41] Session close. Handle a non-unit leading coefficient and a simple variable integrating factor. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.
+[29:43] Session close. Handle a non-unit leading coefficient and a simple variable integrating factor. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

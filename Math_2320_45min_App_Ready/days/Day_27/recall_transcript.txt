@@ -2,54 +2,54 @@
 
 [00:13] Question 1. What distinguishes the data placement in a boundary-value problem?
 
-[00:19] [Intentional thinking pause: 12 seconds]
+[00:17] [Intentional thinking pause: 12 seconds]
 
-[00:31] Compare with this answer. The conditions are imposed at different inputs rather than all at one initial input.
+[00:29] Compare with this answer. The conditions are imposed at different inputs rather than all at one initial input.
 
-[00:38] [Short pause]
+[00:36] [Short pause]
 
-[00:39] Question 2. Can two boundary conditions fail to determine two constants uniquely?
+[00:37] Question 2. Can two boundary conditions fail to determine two constants uniquely?
 
-[00:45] [Intentional thinking pause: 12 seconds]
+[00:42] [Intentional thinking pause: 12 seconds]
 
-[00:57] Compare with this answer. Yes. The resulting restrictions can be dependent or inconsistent.
+[00:54] Compare with this answer. Yes. The resulting restrictions can be dependent or inconsistent.
 
-[01:04] [Short pause]
+[01:00] [Short pause]
 
-[01:05] Question 3. Why does any multiple of sine x satisfy zero endpoints at zero and pi?
+[01:01] Question 3. Why does any multiple of sine x satisfy zero endpoints at zero and pi?
 
-[01:12] [Intentional thinking pause: 12 seconds]
+[01:07] [Intentional thinking pause: 12 seconds]
 
-[01:24] Compare with this answer. Sine vanishes at both endpoints, so those values do not determine its amplitude.
+[01:19] Compare with this answer. Sine vanishes at both endpoints, so those values do not determine its amplitude.
 
-[01:32] [Short pause]
+[01:26] [Short pause]
 
-[01:33] Question 4. What should you check after applying boundary conditions?
+[01:27] Question 4. What should you check after applying boundary conditions?
 
-[01:38] [Intentional thinking pause: 12 seconds]
+[01:31] [Intentional thinking pause: 12 seconds]
 
-[01:50] Compare with this answer. Whether the equations for constants have a unique solution, many solutions, or no solution.
+[01:43] Compare with this answer. Whether the equations for constants have a unique solution, many solutions, or no solution.
 
-[01:59] [Short pause]
+[01:51] [Short pause]
 
-[02:00] Question 5. Why might partial fractions be needed?
+[01:52] Question 5. Why might partial fractions be needed?
 
-[02:04] [Intentional thinking pause: 12 seconds]
+[01:55] [Intentional thinking pause: 12 seconds]
 
-[02:16] Compare with this answer. To turn a rational expression into simple pieces with known inverse transform pairs.
+[02:07] Compare with this answer. To turn a rational expression into simple pieces with known inverse transform pairs.
 
-[02:23] [Short pause]
+[02:14] [Short pause]
 
-[02:24] Question 6. What must be aligned before comparing two series?
+[02:15] Question 6. What must be aligned before comparing two series?
 
-[02:29] [Intentional thinking pause: 12 seconds]
+[02:19] [Intentional thinking pause: 12 seconds]
 
-[02:41] Compare with this answer. Equal powers of the independent variable.
+[02:31] Compare with this answer. Equal powers of the independent variable.
 
-[02:46] [Short pause]
+[02:35] [Short pause]
 
-[02:47] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+[02:36] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
 
-[02:54] [Intentional thinking pause: 20 seconds]
+[02:43] [Intentional thinking pause: 20 seconds]
 
-[03:14] Final reminder. Two conditions at different locations do not automatically imply a unique solution. Listening alone is not completion; the written work tests whether the idea is usable.
+[03:03] Final reminder. Two conditions at different locations do not automatically imply a unique solution. Listening alone is not completion; the written work tests whether the idea is usable.

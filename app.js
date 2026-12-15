@@ -13,7 +13,7 @@
   const ASSET_ROOT = 'Math_2320_45min_App_Ready/';
   const STORAGE_KEY = 'math2320-readiness-v2';
   const PREFS_KEY = 'math2320-ui-prefs-v1';
-  const AUDIO_CACHE_NAME = 'math2320-audio-v1';
+  const AUDIO_CACHE_NAME = 'math2320-audio-v2';
   const SUPPORTS_CACHE_API =
     typeof window !== 'undefined' &&
     'caches' in window &&
@@ -501,7 +501,7 @@
         <div class="offline-drive-row">
           <button id="saveOfflineDayBtn" class="offline-drive-btn" type="button">
             <svg class="icon-xs" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v7.5m0 0l-3-3m3 3l3-3M3 13h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            Save for Offline Driving (~8.5 MB)
+            Save for Offline Driving (~13 MB)
           </button>
           ${unsavedNext7.length > 1 ? `<button id="saveNextWeekBtn" class="text-btn" type="button">Save next ${unsavedNext7.length} days</button>` : ''}
         </div>
@@ -962,7 +962,7 @@
 
         <div id="audioLiveCaption" class="live-caption-bar" hidden></div>
         <div id="offlineDriveBar" class="offline-drive-bar"></div>
-        <p class="audio-meta-note">Synthetic narration with deliberate silent recall pauses — no screen needed while driving.</p>
+        <p class="audio-meta-note">Narrated with Kokoro-82M (af_bella) and deliberate silent recall pauses — no screen needed while driving.</p>
       </section>
 
       <!-- Key Rules & Formulas -->
@@ -1745,7 +1745,7 @@
       </div>
 
       <div>
-        <div class="resource-group-title">Offline Driving Audio (${cachedDayIds.size} / 28 Days Saved · ~${Math.round(cachedDayIds.size * 8.6)} MB)</div>
+        <div class="resource-group-title">Offline Driving Audio (${cachedDayIds.size} / 28 Days Saved · ~${Math.round(cachedDayIds.size * 13)} MB)</div>
         ${
           offlineJob
             ? `<div class="offline-drive-bar" style="margin-top:0;">
@@ -1757,7 +1757,7 @@
               </div>`
             : `<div class="overview-tools">
                 <button id="overviewSaveWeekBtn" class="btn-sm primary" type="button">Save Next 7 Days</button>
-                <button id="overviewSaveAllBtn" class="btn-sm" type="button">Save All 28 Days (~247 MB)</button>
+                <button id="overviewSaveAllBtn" class="btn-sm" type="button">Save All 28 Days (~364 MB)</button>
                 ${cachedDayIds.size ? '<button id="overviewClearOfflineBtn" class="btn-sm" type="button">Clear Saved Audio</button>' : ''}
               </div>`
         }

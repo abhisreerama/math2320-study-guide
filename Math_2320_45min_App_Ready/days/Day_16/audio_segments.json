@@ -16,471 +16,471 @@
   "segments": [
     {
       "kind": "speech",
-      "start_seconds": 0,
-      "duration_seconds": 22.24,
+      "start_seconds": 0.0,
+      "duration_seconds": 19.928,
       "text": "Day 16. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
     },
     {
       "kind": "speech",
-      "start_seconds": 22.24,
-      "duration_seconds": 19.895,
+      "start_seconds": 19.928,
+      "duration_seconds": 20.703,
       "text": "An initial-value problem can be rewritten as an integral equation: the current value equals the starting value plus the accumulated rate since the starting input. This is the same fundamental-theorem idea you used when integrating a known rate. The difference is that the rate now depends on the unknown function itself."
     },
     {
       "kind": "silence",
-      "start_seconds": 42.135,
+      "start_seconds": 40.631,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 43.135,
-      "duration_seconds": 24.016,
+      "start_seconds": 41.631,
+      "duration_seconds": 22.963,
       "text": "Picard iteration begins with a simple guess, often the constant initial value. Insert that guessed function into the right side of the integral equation, perform the integral, and obtain an improved function. Insert the new function into the same right side for the next approximation. Each iteration produces a whole function, not merely one numerical point."
     },
     {
       "kind": "silence",
-      "start_seconds": 67.151,
+      "start_seconds": 64.594,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 68.151,
-      "duration_seconds": 22.974,
+      "start_seconds": 65.594,
+      "duration_seconds": 22.763,
       "text": "For y prime equal to y with starting value one at zero, the initial guess is one. The first approximation is one plus x. The second is one plus x plus x squared over two. Continuing gives more terms of the exponential series. Today two iterations are enough to understand the mechanism; the series interpretation returns later."
     },
     {
       "kind": "silence",
-      "start_seconds": 91.126,
+      "start_seconds": 88.357,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 92.126,
-      "duration_seconds": 28.995,
+      "start_seconds": 89.357,
+      "duration_seconds": 28.002,
       "text": "A standard sufficient condition for local existence and uniqueness is that the right side f and its partial derivative with respect to y are continuous in a rectangle around the initial point. The conclusion concerns a sufficiently small interval near that point. It does not say every solution exists for all time. A failed sufficient condition also does not, by itself, prove that no solution or no unique solution exists."
     },
     {
       "kind": "silence",
-      "start_seconds": 121.121,
+      "start_seconds": 117.36,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 122.121,
-      "duration_seconds": 17.144,
+      "start_seconds": 118.36,
+      "duration_seconds": 16.349,
       "text": "Keep two roles separate: Picard is an iterative construction with theoretical importance, while Euler's method tomorrow advances numerical point values. Their shared theme is approximation, but the objects being approximated and the steps are different."
     },
     {
       "kind": "silence",
-      "start_seconds": 139.265,
+      "start_seconds": 134.708,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 140.265,
-      "duration_seconds": 43.604,
+      "start_seconds": 135.708,
+      "duration_seconds": 42.022,
       "text": "Worked example. Start with the constant function one. The integral equation says the next function is one plus the integral of the previous function from zero to x. Integrating the constant one gives x, so the first update is one plus x. For the next update, integrate one plus t over the same interval. That gives x plus x squared over two, and the leading one remains. Notice that the integration variable is t while the upper limit is x. Using different letters prevents you from confusing a variable of integration with the final input. Each update respects the starting value because an integral over a zero-length interval contributes zero."
     },
     {
       "kind": "speech",
-      "start_seconds": 183.87,
-      "duration_seconds": 4.837,
+      "start_seconds": 177.731,
+      "duration_seconds": 4.064,
       "text": "Explain the purpose of the method, without reproducing the calculation."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 188.706,
-      "duration_seconds": 62.373,
+      "start_seconds": 181.795,
+      "duration_seconds": 64.707,
       "prompt_label": "Purpose of the method"
     },
     {
       "kind": "speech",
-      "start_seconds": 251.08,
-      "duration_seconds": 50.438,
+      "start_seconds": 246.501,
+      "duration_seconds": 48.597,
       "text": "Compare your explanation with this second pass. Picard iteration begins with a simple guess, often the constant initial value. Insert that guessed function into the right side of the integral equation, perform the integral, and obtain an improved function. Insert the new function into the same right side for the next approximation. Each iteration produces a whole function, not merely one numerical point. For y prime equal to y with starting value one at zero, the initial guess is one. The first approximation is one plus x. The second is one plus x plus x squared over two. Continuing gives more terms of the exponential series. Today two iterations are enough to understand the mechanism; the series interpretation returns later."
     },
     {
       "kind": "speech",
-      "start_seconds": 301.517,
-      "duration_seconds": 4.074,
+      "start_seconds": 295.099,
+      "duration_seconds": 3.379,
       "text": "Name the feature that tells you which rule or method applies."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 305.592,
-      "duration_seconds": 62.373,
+      "start_seconds": 298.478,
+      "duration_seconds": 64.707,
       "prompt_label": "Method-selection cue"
     },
     {
       "kind": "speech",
-      "start_seconds": 367.965,
-      "duration_seconds": 48.653,
+      "start_seconds": 363.184,
+      "duration_seconds": 47.311,
       "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Start with the constant function one. The integral equation says the next function is one plus the integral of the previous function from zero to x. Integrating the constant one gives x, so the first update is one plus x. For the next update, integrate one plus t over the same interval. That gives x plus x squared over two, and the leading one remains. Notice that the integration variable is t while the upper limit is x. Using different letters prevents you from confusing a variable of integration with the final input. Each update respects the starting value because an integral over a zero-length interval contributes zero."
     },
     {
       "kind": "speech",
-      "start_seconds": 416.619,
-      "duration_seconds": 2.625,
+      "start_seconds": 410.495,
+      "duration_seconds": 2.192,
       "text": "Describe how you would check the result."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 419.244,
-      "duration_seconds": 62.373,
+      "start_seconds": 412.687,
+      "duration_seconds": 64.707,
       "prompt_label": "Verification check"
     },
     {
       "kind": "speech",
-      "start_seconds": 481.618,
-      "duration_seconds": 12.586,
+      "start_seconds": 477.394,
+      "duration_seconds": 12.412,
       "text": "The error to avoid is this. Do not reuse the new approximation inside its own defining integral; each step uses the previous function. Explain why that mistake changes the reasoning."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 494.203,
-      "duration_seconds": 62.373,
+      "start_seconds": 489.805,
+      "duration_seconds": 64.707,
       "prompt_label": "Explain the error"
     },
     {
       "kind": "speech",
-      "start_seconds": 556.577,
-      "duration_seconds": 5.745,
+      "start_seconds": 554.512,
+      "duration_seconds": 4.641,
       "text": "One more check. Does one Picard update produce a single point or a function?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 562.322,
-      "duration_seconds": 62.373,
+      "start_seconds": 559.153,
+      "duration_seconds": 64.707,
       "prompt_label": "First concept check"
     },
     {
       "kind": "speech",
-      "start_seconds": 624.696,
-      "duration_seconds": 5.857,
+      "start_seconds": 623.859,
+      "duration_seconds": 5.736,
       "text": "A function, obtained by inserting the previous approximation into an integral equation."
     },
     {
       "kind": "speech",
-      "start_seconds": 630.553,
-      "duration_seconds": 7.233,
+      "start_seconds": 629.596,
+      "duration_seconds": 6.611,
       "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 637.786,
-      "duration_seconds": 62.373,
+      "start_seconds": 636.206,
+      "duration_seconds": 64.707,
       "prompt_label": "Prerequisite connection"
     },
     {
       "kind": "speech",
-      "start_seconds": 700.16,
-      "duration_seconds": 19.84,
+      "start_seconds": 700.913,
+      "duration_seconds": 19.087,
       "text": "Keep two roles separate: Picard is an iterative construction with theoretical importance, while Euler's method tomorrow advances numerical point values. Their shared theme is approximation, but the objects being approximated and the steps are different. We are moving to guided retrieval now."
     },
     {
       "kind": "speech",
-      "start_seconds": 720,
-      "duration_seconds": 10.2,
+      "start_seconds": 720.0,
+      "duration_seconds": 9.366,
       "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
     },
     {
       "kind": "speech",
-      "start_seconds": 730.2,
-      "duration_seconds": 5.863,
+      "start_seconds": 729.366,
+      "duration_seconds": 4.61,
       "text": "Question 1. Does one Picard update produce a single point or a function?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 736.063,
-      "duration_seconds": 36.718,
+      "start_seconds": 733.976,
+      "duration_seconds": 38.235,
       "prompt_label": "Question 1, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 772.781,
-      "duration_seconds": 5.857,
+      "start_seconds": 772.21,
+      "duration_seconds": 5.736,
       "text": "A function, obtained by inserting the previous approximation into an integral equation."
     },
     {
       "kind": "speech",
-      "start_seconds": 778.638,
-      "duration_seconds": 5.146,
+      "start_seconds": 777.947,
+      "duration_seconds": 4.273,
       "text": "Question 2. Why does the starting value stay correct in each iterate?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 783.784,
-      "duration_seconds": 36.718,
+      "start_seconds": 782.219,
+      "duration_seconds": 38.235,
       "prompt_label": "Question 2, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 820.502,
-      "duration_seconds": 5.471,
+      "start_seconds": 820.454,
+      "duration_seconds": 4.754,
       "text": "At the initial input, the definite integral has identical limits and is zero."
     },
     {
       "kind": "speech",
-      "start_seconds": 825.974,
-      "duration_seconds": 5.447,
+      "start_seconds": 825.208,
+      "duration_seconds": 4.557,
       "text": "Question 3. What does a local existence and uniqueness guarantee mean?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 831.42,
-      "duration_seconds": 36.718,
+      "start_seconds": 829.766,
+      "duration_seconds": 38.235,
       "prompt_label": "Question 3, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 868.138,
-      "duration_seconds": 7.72,
+      "start_seconds": 868.0,
+      "duration_seconds": 7.287,
       "text": "There is one solution on some sufficiently small interval around the initial point under the stated sufficient conditions."
     },
     {
       "kind": "speech",
-      "start_seconds": 875.858,
-      "duration_seconds": 5.665,
+      "start_seconds": 875.288,
+      "duration_seconds": 4.958,
       "text": "Question 4. Does failure of a sufficient condition prove failure of uniqueness?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 881.523,
-      "duration_seconds": 36.718,
+      "start_seconds": 880.245,
+      "duration_seconds": 38.235,
       "prompt_label": "Question 4, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 918.24,
-      "duration_seconds": 6.107,
+      "start_seconds": 918.48,
+      "duration_seconds": 5.383,
       "text": "No. The theorem may be inconclusive; the actual problem needs further analysis."
     },
     {
       "kind": "speech",
-      "start_seconds": 924.347,
-      "duration_seconds": 4.858,
+      "start_seconds": 923.863,
+      "duration_seconds": 3.67,
       "text": "Question 5. Can an equation be both separable and linear?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 929.205,
-      "duration_seconds": 36.718,
+      "start_seconds": 927.534,
+      "duration_seconds": 38.235,
       "prompt_label": "Question 5, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 965.923,
-      "duration_seconds": 6.259,
+      "start_seconds": 965.769,
+      "duration_seconds": 5.03,
       "text": "Yes. The categories can overlap; choose a method that is efficient and reliable."
     },
     {
       "kind": "speech",
-      "start_seconds": 972.182,
-      "duration_seconds": 4.602,
+      "start_seconds": 970.798,
+      "duration_seconds": 3.529,
       "text": "Question 6. What must be done before identifying p?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 976.784,
-      "duration_seconds": 36.718,
+      "start_seconds": 974.328,
+      "duration_seconds": 38.235,
       "prompt_label": "Question 6, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1013.501,
-      "duration_seconds": 4.853,
+      "start_seconds": 1012.562,
+      "duration_seconds": 4.444,
       "text": "Divide by the coefficient of y prime so that its coefficient is one."
     },
     {
       "kind": "speech",
-      "start_seconds": 1018.354,
-      "duration_seconds": 6.102,
+      "start_seconds": 1017.007,
+      "duration_seconds": 5.103,
       "text": "Second pass. Give the key idea from memory. Exact wording is not required."
     },
     {
       "kind": "speech",
-      "start_seconds": 1024.456,
-      "duration_seconds": 5.736,
+      "start_seconds": 1022.11,
+      "duration_seconds": 4.664,
       "text": "Recall 1. Does one Picard update produce a single point or a function?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1030.193,
-      "duration_seconds": 36.718,
+      "start_seconds": 1026.774,
+      "duration_seconds": 38.235,
       "prompt_label": "Question 1, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1066.91,
-      "duration_seconds": 4.987,
+      "start_seconds": 1065.008,
+      "duration_seconds": 4.226,
       "text": "Recall 2. Why does the starting value stay correct in each iterate?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1071.897,
-      "duration_seconds": 36.718,
+      "start_seconds": 1069.235,
+      "duration_seconds": 38.235,
       "prompt_label": "Question 2, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1108.615,
-      "duration_seconds": 5.288,
+      "start_seconds": 1107.469,
+      "duration_seconds": 4.533,
       "text": "Recall 3. What does a local existence and uniqueness guarantee mean?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1113.903,
-      "duration_seconds": 36.718,
+      "start_seconds": 1112.003,
+      "duration_seconds": 38.235,
       "prompt_label": "Question 3, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1150.62,
-      "duration_seconds": 5.506,
+      "start_seconds": 1150.237,
+      "duration_seconds": 4.91,
       "text": "Recall 4. Does failure of a sufficient condition prove failure of uniqueness?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1156.126,
-      "duration_seconds": 36.718,
+      "start_seconds": 1155.147,
+      "duration_seconds": 38.235,
       "prompt_label": "Question 4, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1192.844,
-      "duration_seconds": 4.689,
+      "start_seconds": 1193.382,
+      "duration_seconds": 3.644,
       "text": "Recall 5. Can an equation be both separable and linear?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1197.532,
-      "duration_seconds": 36.718,
+      "start_seconds": 1197.026,
+      "duration_seconds": 38.235,
       "prompt_label": "Question 5, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1234.25,
-      "duration_seconds": 4.443,
+      "start_seconds": 1235.261,
+      "duration_seconds": 3.476,
       "text": "Recall 6. What must be done before identifying p?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1238.693,
-      "duration_seconds": 36.718,
+      "start_seconds": 1238.737,
+      "duration_seconds": 38.235,
       "prompt_label": "Question 6, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1275.411,
-      "duration_seconds": 37.548,
+      "start_seconds": 1276.972,
+      "duration_seconds": 36.194,
       "text": "Review summary. A function, obtained by inserting the previous approximation into an integral equation. At the initial input, the definite integral has identical limits and is zero. There is one solution on some sufficiently small interval around the initial point under the stated sufficient conditions. No. The theorem may be inconclusive; the actual problem needs further analysis. Yes. The categories can overlap; choose a method that is efficient and reliable. Divide by the coefficient of y prime so that its coefficient is one."
     },
     {
       "kind": "speech",
-      "start_seconds": 1312.959,
-      "duration_seconds": 7.041,
+      "start_seconds": 1313.166,
+      "duration_seconds": 6.834,
       "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
     },
     {
       "kind": "speech",
-      "start_seconds": 1320,
-      "duration_seconds": 13.469,
+      "start_seconds": 1320.0,
+      "duration_seconds": 11.85,
       "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
     },
     {
       "kind": "speech",
-      "start_seconds": 1333.469,
-      "duration_seconds": 6.33,
+      "start_seconds": 1331.85,
+      "duration_seconds": 6.205,
       "text": "Explain the main idea of picard iteration and local existence without looking at a formula."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1339.799,
-      "duration_seconds": 60.436,
+      "start_seconds": 1338.055,
+      "duration_seconds": 62.398,
       "prompt_label": "Teach-back 1"
     },
     {
       "kind": "speech",
-      "start_seconds": 1400.234,
-      "duration_seconds": 21.907,
+      "start_seconds": 1400.452,
+      "duration_seconds": 22.197,
       "text": "Compare with this reminder. An initial-value problem can be rewritten as an integral equation: the current value equals the starting value plus the accumulated rate since the starting input. This is the same fundamental-theorem idea you used when integrating a known rate. The difference is that the rate now depends on the unknown function itself."
     },
     {
       "kind": "speech",
-      "start_seconds": 1422.142,
-      "duration_seconds": 9.913,
+      "start_seconds": 1422.65,
+      "duration_seconds": 9.954,
       "text": "Explain why this common error is wrong: Do not reuse the new approximation inside its own defining integral; each step uses the previous function."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1432.054,
-      "duration_seconds": 60.436,
+      "start_seconds": 1432.603,
+      "duration_seconds": 62.398,
       "prompt_label": "Teach-back 2"
     },
     {
       "kind": "speech",
-      "start_seconds": 1492.49,
-      "duration_seconds": 14.823,
+      "start_seconds": 1495.001,
+      "duration_seconds": 14.356,
       "text": "Compare with this reminder. Do not reuse the new approximation inside its own defining integral; each step uses the previous function. At the initial input, the definite integral has identical limits and is zero."
     },
     {
       "kind": "speech",
-      "start_seconds": 1507.313,
-      "duration_seconds": 6.092,
+      "start_seconds": 1509.356,
+      "duration_seconds": 5.388,
       "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1513.405,
-      "duration_seconds": 60.435,
+      "start_seconds": 1514.744,
+      "duration_seconds": 62.398,
       "prompt_label": "Teach-back 3"
     },
     {
       "kind": "speech",
-      "start_seconds": 1573.84,
-      "duration_seconds": 19.178,
+      "start_seconds": 1577.142,
+      "duration_seconds": 17.902,
       "text": "Compare with this reminder. Keep two roles separate: Picard is an iterative construction with theoretical importance, while Euler's method tomorrow advances numerical point values. Their shared theme is approximation, but the objects being approximated and the steps are different."
     },
     {
       "kind": "speech",
-      "start_seconds": 1593.018,
-      "duration_seconds": 47.452,
+      "start_seconds": 1595.044,
+      "duration_seconds": 45.976,
       "text": "Review the central example one last time, concentrating on the sequence. Start with the constant function one. The integral equation says the next function is one plus the integral of the previous function from zero to x. Integrating the constant one gives x, so the first update is one plus x. For the next update, integrate one plus t over the same interval. That gives x plus x squared over two, and the leading one remains. Notice that the integration variable is t while the upper limit is x. Using different letters prevents you from confusing a variable of integration with the final input. Each update respects the starting value because an integral over a zero-length interval contributes zero."
     },
     {
       "kind": "speech",
-      "start_seconds": 1640.47,
-      "duration_seconds": 9.111,
+      "start_seconds": 1641.02,
+      "duration_seconds": 7.666,
       "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1649.581,
-      "duration_seconds": 60.435,
+      "start_seconds": 1648.686,
+      "duration_seconds": 62.398,
       "prompt_label": "Plan the first desk step"
     },
     {
       "kind": "speech",
-      "start_seconds": 1710.016,
-      "duration_seconds": 4.875,
+      "start_seconds": 1711.083,
+      "duration_seconds": 4.042,
       "text": "Final spaced review. What must be done before identifying p?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1714.891,
-      "duration_seconds": 60.435,
+      "start_seconds": 1715.125,
+      "duration_seconds": 62.398,
       "prompt_label": "Final recall"
     },
     {
       "kind": "speech",
-      "start_seconds": 1775.327,
-      "duration_seconds": 4.853,
+      "start_seconds": 1777.522,
+      "duration_seconds": 4.444,
       "text": "Divide by the coefficient of y prime so that its coefficient is one."
     },
     {
       "kind": "speech",
-      "start_seconds": 1780.18,
-      "duration_seconds": 19.82,
+      "start_seconds": 1781.967,
+      "duration_seconds": 18.033,
       "text": "Session close. Compute the first two Picard approximations and distinguish a local guarantee from a global claim. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
     }
   ]

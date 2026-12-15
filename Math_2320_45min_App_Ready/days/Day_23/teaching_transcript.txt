@@ -1,29 +1,29 @@
 [00:00] Day 23. Taylor series and factorials. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Build a short Taylor polynomial and keep coefficients distinct from derivatives.
 
-[00:19] [Short pause]
+[00:17] [Short pause]
 
-[00:20] A power series represents a function through powers of the distance from a chosen center. A Taylor series chooses its coefficients from the derivatives of the function at that center, divided by factorials. At center zero it is often called a Maclaurin series. A finite truncation is a polynomial approximation, not automatically an exact equality.
+[00:18] A power series represents a function through powers of the distance from a chosen center. A Taylor series chooses its coefficients from the derivatives of the function at that center, divided by factorials. At center zero it is often called a Maclaurin series. A finite truncation is a polynomial approximation, not automatically an exact equality.
 
-[00:44] [Short pause]
+[00:41] [Short pause]
 
-[00:45] A factorial multiplies the positive integers up to its argument, with zero factorial defined as one. The factorial denominator compensates for the repeated differentiation of a power. That is why a coefficient is not simply the corresponding derivative value. For the exponential, every derivative equals the exponential, so the derivatives at zero are all one and the factorial pattern is especially transparent.
+[00:42] A factorial multiplies the positive integers up to its argument, with zero factorial defined as one. The factorial denominator compensates for the repeated differentiation of a power. That is why a coefficient is not simply the corresponding derivative value. For the exponential, every derivative equals the exponential, so the derivatives at zero are all one and the factorial pattern is especially transparent.
 
-[01:13] [Short pause]
+[01:10] [Short pause]
 
-[01:14] For e to the x, the opening terms are one, x, x squared over two, and x cubed over six. Replacing x by two x introduces powers of two into each nonconstant term. Keep the entire substituted expression raised to the relevant power before simplifying; otherwise it is easy to lose a coefficient.
+[01:11] For e to the x, the opening terms are one, x, x squared over two, and x cubed over six. Replacing x by two x introduces powers of two into each nonconstant term. Keep the entire substituted expression raised to the relevant power before simplifying; otherwise it is easy to lose a coefficient.
 
-[01:36] [Short pause]
+[01:32] [Short pause]
 
-[01:37] A power series can converge only on part of the real line, depending on the function. The exponential series converges for every real input, but the geometric series represents one divided by one minus x only when the absolute value of x is less than one. Formal algebra with an infinite sum must be paired with a convergence domain when claiming a function identity.
+[01:33] A power series can converge only on part of the real line, depending on the function. The exponential series converges for every real input, but the geometric series represents one divided by one minus x only when the absolute value of x is less than one. Formal algebra with an infinite sum must be paired with a convergence domain when claiming a function identity.
 
-[02:01] [Short pause]
+[01:58] [Short pause]
 
-[02:02] This lesson prepares the series-solution method: instead of guessing one familiar function, write an unknown coefficient series and let the differential equation determine the coefficients. Tomorrow you will see that process on a short example.
+[01:59] This lesson prepares the series-solution method: instead of guessing one familiar function, write an unknown coefficient series and let the differential equation determine the coefficients. Tomorrow you will see that process on a short example.
 
-[02:18] [Short pause]
+[02:14] [Short pause]
 
-[02:19] Worked example. Take the first four terms of the exponential series and substitute two x for the input. The square term contains the whole quantity two x squared, so it becomes four x squared divided by two. The cubic term contains eight x cubed divided by six. Simplifying gives coefficients two for the square term and four thirds for the cubic term. The polynomial approximates e to the two x near zero, while the infinite series equals the exponential for every real x. Those are different claims. Keep the approximation sign for a truncated numerical estimate.
+[02:15] Worked example. Take the first four terms of the exponential series and substitute two x for the input. The square term contains the whole quantity two x squared, so it becomes four x squared divided by two. The cubic term contains eight x cubed divided by six. Simplifying gives coefficients two for the square term and four thirds for the cubic term. The polynomial approximates e to the two x near zero, while the infinite series equals the exponential for every real x. Those are different claims. Keep the approximation sign for a truncated numerical estimate.
 
-[02:59] [Short pause]
+[02:52] [Short pause]
 
-[03:00] Main error to avoid. A Taylor coefficient is the derivative value divided by n factorial, not the derivative value alone. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.
+[02:53] Main error to avoid. A Taylor coefficient is the derivative value divided by n factorial, not the derivative value alone. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

@@ -16,471 +16,471 @@
   "segments": [
     {
       "kind": "speech",
-      "start_seconds": 0,
-      "duration_seconds": 22.216,
+      "start_seconds": 0.0,
+      "duration_seconds": 19.826,
       "text": "Day 19. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
     },
     {
       "kind": "speech",
-      "start_seconds": 22.216,
-      "duration_seconds": 20.54,
+      "start_seconds": 19.826,
+      "duration_seconds": 19.634,
       "text": "Today protects your readiness goal. The main question is whether you can complete a separable or linear first-order initial-value problem without seeing the solution. If the second checkpoint exposed a weakness, that weakness is the desk assignment. The default questions are used only when the repair is already complete."
     },
     {
       "kind": "silence",
-      "start_seconds": 42.757,
+      "start_seconds": 39.461,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 43.757,
-      "duration_seconds": 27.701,
+      "start_seconds": 40.461,
+      "duration_seconds": 25.633,
       "text": "Before choosing a method, read the equation. Determine its order and whether it is linear. For a first-order equation, check whether variables separate or whether standard linear form is convenient. For the constant-coefficient homogeneous second-order equations you just met, construct the characteristic polynomial. These are choices based on structure, not on whichever formula was most recently studied."
     },
     {
       "kind": "silence",
-      "start_seconds": 71.457,
+      "start_seconds": 66.093,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 72.457,
-      "duration_seconds": 23.95,
+      "start_seconds": 67.093,
+      "duration_seconds": 23.123,
       "text": "The same verification routine crosses method boundaries. Substitute the proposed function and its required derivatives into the original equation. Then check the initial conditions. For a second-order initial-value problem, that often means a value and a derivative value at the same input. For a first-order problem, it usually means one value."
     },
     {
       "kind": "silence",
-      "start_seconds": 96.408,
+      "start_seconds": 90.216,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 97.408,
-      "duration_seconds": 21.167,
+      "start_seconds": 91.216,
+      "duration_seconds": 19.985,
       "text": "Use the commute coach to contrast methods, not to perform long mental calculations. At the desk, solve from a blank page, compare with the worked answer only after an attempt, and write a one-line correction. A result that becomes correct after a hint should be marked repaired rather than independently mastered."
     },
     {
       "kind": "silence",
-      "start_seconds": 118.574,
+      "start_seconds": 111.201,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 119.574,
-      "duration_seconds": 16.733,
+      "start_seconds": 112.201,
+      "duration_seconds": 16.191,
       "text": "The later syllabus previews remain flexible. Replacing a preview with an essential repair is part of the plan, not falling behind. There is no benefit in recognizing the word Laplace while still missing the chain-rule multiplier in an exponential derivative."
     },
     {
       "kind": "silence",
-      "start_seconds": 136.307,
+      "start_seconds": 128.393,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 137.307,
-      "duration_seconds": 38.446,
+      "start_seconds": 129.393,
+      "duration_seconds": 38.129,
       "text": "Worked example. Think of three different structures. A product of x and y on the right side of a first-order rate equation allows separation. A first-order equation with y prime plus a coefficient times y suggests an integrating factor. A homogeneous second-order equation with constant coefficients suggests a characteristic polynomial. The point is not that each equation has exactly one possible method. The point is to choose a justified method and carry it through. If you cannot explain why a method applies, pause before filling the page with algebra."
     },
     {
       "kind": "speech",
-      "start_seconds": 175.753,
-      "duration_seconds": 4.837,
+      "start_seconds": 167.522,
+      "duration_seconds": 4.064,
       "text": "Explain the purpose of the method, without reproducing the calculation."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 180.59,
-      "duration_seconds": 64.321,
+      "start_seconds": 171.586,
+      "duration_seconds": 67.149,
       "prompt_label": "Purpose of the method"
     },
     {
       "kind": "speech",
-      "start_seconds": 244.911,
-      "duration_seconds": 55.058,
+      "start_seconds": 238.736,
+      "duration_seconds": 51.566,
       "text": "Compare your explanation with this second pass. Before choosing a method, read the equation. Determine its order and whether it is linear. For a first-order equation, check whether variables separate or whether standard linear form is convenient. For the constant-coefficient homogeneous second-order equations you just met, construct the characteristic polynomial. These are choices based on structure, not on whichever formula was most recently studied. The same verification routine crosses method boundaries. Substitute the proposed function and its required derivatives into the original equation. Then check the initial conditions. For a second-order initial-value problem, that often means a value and a derivative value at the same input. For a first-order problem, it usually means one value."
     },
     {
       "kind": "speech",
-      "start_seconds": 299.969,
-      "duration_seconds": 4.074,
+      "start_seconds": 290.302,
+      "duration_seconds": 3.379,
       "text": "Name the feature that tells you which rule or method applies."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 304.044,
-      "duration_seconds": 64.321,
+      "start_seconds": 293.681,
+      "duration_seconds": 67.149,
       "prompt_label": "Method-selection cue"
     },
     {
       "kind": "speech",
-      "start_seconds": 368.365,
-      "duration_seconds": 43.506,
+      "start_seconds": 360.831,
+      "duration_seconds": 43.251,
       "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. Think of three different structures. A product of x and y on the right side of a first-order rate equation allows separation. A first-order equation with y prime plus a coefficient times y suggests an integrating factor. A homogeneous second-order equation with constant coefficients suggests a characteristic polynomial. The point is not that each equation has exactly one possible method. The point is to choose a justified method and carry it through. If you cannot explain why a method applies, pause before filling the page with algebra."
     },
     {
       "kind": "speech",
-      "start_seconds": 411.871,
-      "duration_seconds": 2.625,
+      "start_seconds": 404.082,
+      "duration_seconds": 2.192,
       "text": "Describe how you would check the result."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 414.496,
-      "duration_seconds": 64.321,
+      "start_seconds": 406.274,
+      "duration_seconds": 67.149,
       "prompt_label": "Verification check"
     },
     {
       "kind": "speech",
-      "start_seconds": 478.817,
-      "duration_seconds": 10.356,
+      "start_seconds": 473.423,
+      "duration_seconds": 10.087,
       "text": "The error to avoid is this. Do not replace independent written repair with simply replaying an explanation. Explain why that mistake changes the reasoning."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 489.173,
-      "duration_seconds": 64.321,
+      "start_seconds": 483.51,
+      "duration_seconds": 67.149,
       "prompt_label": "Explain the error"
     },
     {
       "kind": "speech",
-      "start_seconds": 553.494,
-      "duration_seconds": 5.148,
+      "start_seconds": 550.659,
+      "duration_seconds": 4.019,
       "text": "One more check. What is today's priority if Checkpoint 2 was weak?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 558.643,
-      "duration_seconds": 64.321,
+      "start_seconds": 554.678,
+      "duration_seconds": 67.149,
       "prompt_label": "First concept check"
     },
     {
       "kind": "speech",
-      "start_seconds": 622.964,
-      "duration_seconds": 6.038,
+      "start_seconds": 621.828,
+      "duration_seconds": 5.385,
       "text": "Repair the missed separable or linear initial-value problem within the existing desk block."
     },
     {
       "kind": "speech",
-      "start_seconds": 629.002,
-      "duration_seconds": 7.233,
+      "start_seconds": 627.213,
+      "duration_seconds": 6.611,
       "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 636.235,
-      "duration_seconds": 64.321,
+      "start_seconds": 633.824,
+      "duration_seconds": 67.149,
       "prompt_label": "Prerequisite connection"
     },
     {
       "kind": "speech",
-      "start_seconds": 700.556,
-      "duration_seconds": 19.444,
+      "start_seconds": 700.973,
+      "duration_seconds": 19.027,
       "text": "The later syllabus previews remain flexible. Replacing a preview with an essential repair is part of the plan, not falling behind. There is no benefit in recognizing the word Laplace while still missing the chain-rule multiplier in an exponential derivative. We are moving to guided retrieval now."
     },
     {
       "kind": "speech",
-      "start_seconds": 720,
-      "duration_seconds": 10.2,
+      "start_seconds": 720.0,
+      "duration_seconds": 9.366,
       "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
     },
     {
       "kind": "speech",
-      "start_seconds": 730.2,
-      "duration_seconds": 5.266,
+      "start_seconds": 729.366,
+      "duration_seconds": 3.941,
       "text": "Question 1. What is today's priority if Checkpoint 2 was weak?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 735.466,
-      "duration_seconds": 37.15,
+      "start_seconds": 733.307,
+      "duration_seconds": 38.836,
       "prompt_label": "Question 1, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 772.616,
-      "duration_seconds": 6.038,
+      "start_seconds": 772.142,
+      "duration_seconds": 5.385,
       "text": "Repair the missed separable or linear initial-value problem within the existing desk block."
     },
     {
       "kind": "speech",
-      "start_seconds": 778.654,
-      "duration_seconds": 5.374,
+      "start_seconds": 777.527,
+      "duration_seconds": 4.266,
       "text": "Question 2. What is the difference between repaired and independent work?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 784.029,
-      "duration_seconds": 37.15,
+      "start_seconds": 781.793,
+      "duration_seconds": 38.836,
       "prompt_label": "Question 2, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 821.178,
-      "duration_seconds": 6.491,
+      "start_seconds": 820.628,
+      "duration_seconds": 5.544,
       "text": "Repaired work used a hint or solution; independent work was completed without that help."
     },
     {
       "kind": "speech",
-      "start_seconds": 827.67,
-      "duration_seconds": 5.642,
+      "start_seconds": 826.172,
+      "duration_seconds": 4.678,
       "text": "Question 3. What verification step is shared by every method in the plan?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 833.311,
-      "duration_seconds": 37.15,
+      "start_seconds": 830.851,
+      "duration_seconds": 38.836,
       "prompt_label": "Question 3, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 870.461,
-      "duration_seconds": 7.163,
+      "start_seconds": 869.686,
+      "duration_seconds": 6.645,
       "text": "Substitute the candidate and its derivatives into the original equation and check the required conditions."
     },
     {
       "kind": "speech",
-      "start_seconds": 877.624,
-      "duration_seconds": 4.72,
+      "start_seconds": 876.331,
+      "duration_seconds": 3.561,
       "text": "Question 4. What can be exchanged for a core repair later?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 882.344,
-      "duration_seconds": 37.15,
+      "start_seconds": 879.892,
+      "duration_seconds": 38.836,
       "prompt_label": "Question 4, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 919.494,
-      "duration_seconds": 4.583,
+      "start_seconds": 918.728,
+      "duration_seconds": 4.126,
       "text": "A preview block, rather than adding time to a day that is already full."
     },
     {
       "kind": "speech",
-      "start_seconds": 924.077,
-      "duration_seconds": 5.561,
+      "start_seconds": 922.854,
+      "duration_seconds": 4.38,
       "text": "Question 5. What does each distinct real characteristic root produce?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 929.637,
-      "duration_seconds": 37.15,
+      "start_seconds": 927.234,
+      "duration_seconds": 38.836,
       "prompt_label": "Question 5, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 966.787,
-      "duration_seconds": 3.642,
+      "start_seconds": 966.07,
+      "duration_seconds": 3.352,
       "text": "An exponential solution with that root in the exponent."
     },
     {
       "kind": "speech",
-      "start_seconds": 970.429,
-      "duration_seconds": 5.262,
+      "start_seconds": 969.421,
+      "duration_seconds": 4.323,
       "text": "Question 6. Why does the starting value stay correct in each iterate?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 975.691,
-      "duration_seconds": 37.15,
+      "start_seconds": 973.744,
+      "duration_seconds": 38.836,
       "prompt_label": "Question 6, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1012.84,
-      "duration_seconds": 5.471,
+      "start_seconds": 1012.58,
+      "duration_seconds": 4.754,
       "text": "At the initial input, the definite integral has identical limits and is zero."
     },
     {
       "kind": "speech",
-      "start_seconds": 1018.312,
-      "duration_seconds": 6.102,
+      "start_seconds": 1017.334,
+      "duration_seconds": 5.103,
       "text": "Second pass. Give the key idea from memory. Exact wording is not required."
     },
     {
       "kind": "speech",
-      "start_seconds": 1024.413,
-      "duration_seconds": 5.139,
+      "start_seconds": 1022.437,
+      "duration_seconds": 3.899,
       "text": "Recall 1. What is today's priority if Checkpoint 2 was weak?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1029.553,
-      "duration_seconds": 37.15,
+      "start_seconds": 1026.336,
+      "duration_seconds": 38.836,
       "prompt_label": "Question 1, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1066.702,
-      "duration_seconds": 5.215,
+      "start_seconds": 1065.171,
+      "duration_seconds": 4.244,
       "text": "Recall 2. What is the difference between repaired and independent work?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1071.918,
-      "duration_seconds": 37.15,
+      "start_seconds": 1069.416,
+      "duration_seconds": 38.836,
       "prompt_label": "Question 2, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1109.067,
-      "duration_seconds": 5.483,
+      "start_seconds": 1108.251,
+      "duration_seconds": 4.711,
       "text": "Recall 3. What verification step is shared by every method in the plan?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1114.55,
-      "duration_seconds": 37.15,
+      "start_seconds": 1112.962,
+      "duration_seconds": 38.836,
       "prompt_label": "Question 3, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1151.699,
-      "duration_seconds": 4.561,
+      "start_seconds": 1151.797,
+      "duration_seconds": 3.539,
       "text": "Recall 4. What can be exchanged for a core repair later?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1156.26,
-      "duration_seconds": 37.15,
+      "start_seconds": 1155.337,
+      "duration_seconds": 38.836,
       "prompt_label": "Question 4, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1193.41,
-      "duration_seconds": 5.402,
+      "start_seconds": 1194.172,
+      "duration_seconds": 4.358,
       "text": "Recall 5. What does each distinct real characteristic root produce?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1198.811,
-      "duration_seconds": 37.15,
+      "start_seconds": 1198.531,
+      "duration_seconds": 38.836,
       "prompt_label": "Question 5, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1235.961,
-      "duration_seconds": 5.112,
+      "start_seconds": 1237.366,
+      "duration_seconds": 4.276,
       "text": "Recall 6. Why does the starting value stay correct in each iterate?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1241.073,
-      "duration_seconds": 37.15,
+      "start_seconds": 1241.642,
+      "duration_seconds": 38.836,
       "prompt_label": "Question 6, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1278.222,
-      "duration_seconds": 34.736,
+      "start_seconds": 1280.478,
+      "duration_seconds": 32.688,
       "text": "Review summary. Repair the missed separable or linear initial-value problem within the existing desk block. Repaired work used a hint or solution; independent work was completed without that help. Substitute the candidate and its derivatives into the original equation and check the required conditions. A preview block, rather than adding time to a day that is already full. An exponential solution with that root in the exponent. At the initial input, the definite integral has identical limits and is zero."
     },
     {
       "kind": "speech",
-      "start_seconds": 1312.959,
-      "duration_seconds": 7.041,
+      "start_seconds": 1313.166,
+      "duration_seconds": 6.834,
       "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
     },
     {
       "kind": "speech",
-      "start_seconds": 1320,
-      "duration_seconds": 13.469,
+      "start_seconds": 1320.0,
+      "duration_seconds": 11.85,
       "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
     },
     {
       "kind": "speech",
-      "start_seconds": 1333.469,
-      "duration_seconds": 7.891,
+      "start_seconds": 1331.85,
+      "duration_seconds": 7.301,
       "text": "Explain the main idea of consolidation day: first-order repair and method selection without looking at a formula."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1341.36,
-      "duration_seconds": 61.767,
+      "start_seconds": 1339.151,
+      "duration_seconds": 63.927,
       "prompt_label": "Teach-back 1"
     },
     {
       "kind": "speech",
-      "start_seconds": 1403.127,
-      "duration_seconds": 22.546,
+      "start_seconds": 1403.078,
+      "duration_seconds": 21.438,
       "text": "Compare with this reminder. Today protects your readiness goal. The main question is whether you can complete a separable or linear first-order initial-value problem without seeing the solution. If the second checkpoint exposed a weakness, that weakness is the desk assignment. The default questions are used only when the repair is already complete."
     },
     {
       "kind": "speech",
-      "start_seconds": 1425.673,
-      "duration_seconds": 7.618,
+      "start_seconds": 1424.516,
+      "duration_seconds": 7.657,
       "text": "Explain why this common error is wrong: Do not replace independent written repair with simply replaying an explanation."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1433.291,
-      "duration_seconds": 61.767,
+      "start_seconds": 1432.173,
+      "duration_seconds": 63.927,
       "prompt_label": "Teach-back 2"
     },
     {
       "kind": "speech",
-      "start_seconds": 1495.058,
-      "duration_seconds": 13.593,
+      "start_seconds": 1496.1,
+      "duration_seconds": 12.611,
       "text": "Compare with this reminder. Do not replace independent written repair with simply replaying an explanation. Repaired work used a hint or solution; independent work was completed without that help."
     },
     {
       "kind": "speech",
-      "start_seconds": 1508.651,
-      "duration_seconds": 6.092,
+      "start_seconds": 1508.711,
+      "duration_seconds": 5.388,
       "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1514.743,
-      "duration_seconds": 61.767,
+      "start_seconds": 1514.099,
+      "duration_seconds": 63.927,
       "prompt_label": "Teach-back 3"
     },
     {
       "kind": "speech",
-      "start_seconds": 1576.51,
-      "duration_seconds": 18.736,
+      "start_seconds": 1578.025,
+      "duration_seconds": 17.991,
       "text": "Compare with this reminder. The later syllabus previews remain flexible. Replacing a preview with an essential repair is part of the plan, not falling behind. There is no benefit in recognizing the word Laplace while still missing the chain-rule multiplier in an exponential derivative."
     },
     {
       "kind": "speech",
-      "start_seconds": 1595.246,
-      "duration_seconds": 42.266,
+      "start_seconds": 1596.017,
+      "duration_seconds": 42.005,
       "text": "Review the central example one last time, concentrating on the sequence. Think of three different structures. A product of x and y on the right side of a first-order rate equation allows separation. A first-order equation with y prime plus a coefficient times y suggests an integrating factor. A homogeneous second-order equation with constant coefficients suggests a characteristic polynomial. The point is not that each equation has exactly one possible method. The point is to choose a justified method and carry it through. If you cannot explain why a method applies, pause before filling the page with algebra."
     },
     {
       "kind": "speech",
-      "start_seconds": 1637.512,
-      "duration_seconds": 9.111,
+      "start_seconds": 1638.021,
+      "duration_seconds": 7.666,
       "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1646.622,
-      "duration_seconds": 61.767,
+      "start_seconds": 1645.687,
+      "duration_seconds": 63.927,
       "prompt_label": "Plan the first desk step"
     },
     {
       "kind": "speech",
-      "start_seconds": 1708.389,
-      "duration_seconds": 5.534,
+      "start_seconds": 1709.614,
+      "duration_seconds": 4.872,
       "text": "Final spaced review. Why does the starting value stay correct in each iterate?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1713.923,
-      "duration_seconds": 61.767,
+      "start_seconds": 1714.486,
+      "duration_seconds": 63.927,
       "prompt_label": "Final recall"
     },
     {
       "kind": "speech",
-      "start_seconds": 1775.69,
-      "duration_seconds": 5.471,
+      "start_seconds": 1778.413,
+      "duration_seconds": 4.754,
       "text": "At the initial input, the definite integral has identical limits and is zero."
     },
     {
       "kind": "speech",
-      "start_seconds": 1781.162,
-      "duration_seconds": 18.838,
+      "start_seconds": 1783.167,
+      "duration_seconds": 16.833,
       "text": "Session close. Resolve a missed first-order problem, then keep the second-order structure familiar. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
     }
   ]

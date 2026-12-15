@@ -46,7 +46,7 @@
   },
   "readiness_goal": "Independently differentiate basic compositions, integrate core patterns, verify solutions, and solve separable and first-order linear IVPs; gain introductory familiarity with second-order equations and the remaining syllabus topics.",
   "scope_limit": "A 21-hour preparation bridge, not mastery of the full course or a guarantee that 45 minutes daily will cover semester assignments.",
-  "audio_notice": "Computer-narrated synthetic voice. Full tracks are 30-minute guided sessions with deliberate retrieval pauses and automatic review, not 30 minutes of new narration. Short teaching and recall versions are also included.",
+  "audio_notice": "Narrated with Kokoro-82M (af_bella). Full tracks are 30-minute guided sessions with deliberate retrieval pauses and automatic review, not 30 minutes of continuous lecture. Short teaching and recall versions are also included.",
   "safety": "Queue audio while parked. No screen interaction, reading, writing, or demanding calculations while driving. Skip prompts when traffic needs attention.",
   "sources": [
     {
@@ -226,19 +226,19 @@
         },
         "teaching": {
           "path": "days/Day_01/audio/01_teaching.mp3",
-          "duration_seconds": 199.786,
+          "duration_seconds": 190.595,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_01/audio/02_recall.mp3",
-          "duration_seconds": 200.808,
+          "duration_seconds": 190.164,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 703.04,
-        "reflection_seconds_full": 1091.96
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 660.7,
+        "reflection_seconds_full": 1134.3
       },
       "folder": "days/Day_01",
       "assets": {
@@ -396,19 +396,19 @@
         },
         "teaching": {
           "path": "days/Day_02/audio/01_teaching.mp3",
-          "duration_seconds": 192.295,
+          "duration_seconds": 189.882,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_02/audio/02_recall.mp3",
-          "duration_seconds": 188.453,
+          "duration_seconds": 177.812,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 657.21,
-        "reflection_seconds_full": 1137.78
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 634.73,
+        "reflection_seconds_full": 1160.27
       },
       "folder": "days/Day_02",
       "assets": {
@@ -568,19 +568,19 @@
         },
         "teaching": {
           "path": "days/Day_03/audio/01_teaching.mp3",
-          "duration_seconds": 201.655,
+          "duration_seconds": 190.613,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_03/audio/02_recall.mp3",
-          "duration_seconds": 185.724,
+          "duration_seconds": 174.962,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 665.71,
-        "reflection_seconds_full": 1129.29
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 620.27,
+        "reflection_seconds_full": 1174.73
       },
       "folder": "days/Day_03",
       "assets": {
@@ -744,19 +744,19 @@
         },
         "teaching": {
           "path": "days/Day_04/audio/01_teaching.mp3",
-          "duration_seconds": 194.319,
+          "duration_seconds": 187.384,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_04/audio/02_recall.mp3",
-          "duration_seconds": 214.681,
+          "duration_seconds": 200.949,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 687.64,
-        "reflection_seconds_full": 1107.36
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 644.65,
+        "reflection_seconds_full": 1150.35
       },
       "folder": "days/Day_04",
       "assets": {
@@ -923,19 +923,19 @@
         },
         "teaching": {
           "path": "days/Day_05/audio/01_teaching.mp3",
-          "duration_seconds": 202.635,
+          "duration_seconds": 196.207,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_05/audio/02_recall.mp3",
-          "duration_seconds": 209.452,
+          "duration_seconds": 200.335,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 684.26,
-        "reflection_seconds_full": 1110.73
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 651.47,
+        "reflection_seconds_full": 1143.53
       },
       "folder": "days/Day_05",
       "assets": {
@@ -1100,19 +1100,19 @@
         },
         "teaching": {
           "path": "days/Day_06/audio/01_teaching.mp3",
-          "duration_seconds": 203.431,
+          "duration_seconds": 194.074,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_06/audio/02_recall.mp3",
-          "duration_seconds": 210.769,
+          "duration_seconds": 199.58,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 684.85,
-        "reflection_seconds_full": 1110.15
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 644.3,
+        "reflection_seconds_full": 1150.7
       },
       "folder": "days/Day_06",
       "assets": {
@@ -1303,19 +1303,19 @@
         },
         "teaching": {
           "path": "days/Day_07/audio/01_teaching.mp3",
-          "duration_seconds": 191.817,
+          "duration_seconds": 180.712,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_07/audio/02_recall.mp3",
-          "duration_seconds": 211.95,
+          "duration_seconds": 198.693,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 667.56,
-        "reflection_seconds_full": 1127.44
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 618.2,
+        "reflection_seconds_full": 1176.8
       },
       "folder": "days/Day_07",
       "assets": {
@@ -1480,19 +1480,19 @@
         },
         "teaching": {
           "path": "days/Day_08/audio/01_teaching.mp3",
-          "duration_seconds": 194.115,
+          "duration_seconds": 187.039,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_08/audio/02_recall.mp3",
-          "duration_seconds": 201.166,
+          "duration_seconds": 189.178,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 656.66,
-        "reflection_seconds_full": 1138.34
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 616.45,
+        "reflection_seconds_full": 1178.55
       },
       "folder": "days/Day_08",
       "assets": {
@@ -1657,19 +1657,19 @@
         },
         "teaching": {
           "path": "days/Day_09/audio/01_teaching.mp3",
-          "duration_seconds": 189.19,
+          "duration_seconds": 185.325,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_09/audio/02_recall.mp3",
-          "duration_seconds": 208.985,
+          "duration_seconds": 196.768,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 657.91,
-        "reflection_seconds_full": 1137.08
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 622.6,
+        "reflection_seconds_full": 1172.4
       },
       "folder": "days/Day_09",
       "assets": {
@@ -1837,19 +1837,19 @@
         },
         "teaching": {
           "path": "days/Day_10/audio/01_teaching.mp3",
-          "duration_seconds": 189.741,
+          "duration_seconds": 184.409,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_10/audio/02_recall.mp3",
-          "duration_seconds": 208.611,
+          "duration_seconds": 197.311,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 657.12,
-        "reflection_seconds_full": 1137.88
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 625.96,
+        "reflection_seconds_full": 1169.04
       },
       "folder": "days/Day_10",
       "assets": {
@@ -2014,19 +2014,19 @@
         },
         "teaching": {
           "path": "days/Day_11/audio/01_teaching.mp3",
-          "duration_seconds": 195.007,
+          "duration_seconds": 187.227,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_11/audio/02_recall.mp3",
-          "duration_seconds": 216.885,
+          "duration_seconds": 204.01,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 682.79,
-        "reflection_seconds_full": 1112.22
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 640.21,
+        "reflection_seconds_full": 1154.79
       },
       "folder": "days/Day_11",
       "assets": {
@@ -2191,19 +2191,19 @@
         },
         "teaching": {
           "path": "days/Day_12/audio/01_teaching.mp3",
-          "duration_seconds": 202.425,
+          "duration_seconds": 193.34,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_12/audio/02_recall.mp3",
-          "duration_seconds": 199.912,
+          "duration_seconds": 185.563,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 670.11,
-        "reflection_seconds_full": 1124.9
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 620.71,
+        "reflection_seconds_full": 1174.29
       },
       "folder": "days/Day_12",
       "assets": {
@@ -2370,19 +2370,19 @@
         },
         "teaching": {
           "path": "days/Day_13/audio/01_teaching.mp3",
-          "duration_seconds": 188.756,
+          "duration_seconds": 187.972,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_13/audio/02_recall.mp3",
-          "duration_seconds": 205.124,
+          "duration_seconds": 192.027,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 645.16,
-        "reflection_seconds_full": 1149.84
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 617.09,
+        "reflection_seconds_full": 1177.91
       },
       "folder": "days/Day_13",
       "assets": {
@@ -2548,19 +2548,19 @@
         },
         "teaching": {
           "path": "days/Day_14/audio/01_teaching.mp3",
-          "duration_seconds": 189.479,
+          "duration_seconds": 190.316,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_14/audio/02_recall.mp3",
-          "duration_seconds": 209.501,
+          "duration_seconds": 196.163,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 654.41,
-        "reflection_seconds_full": 1140.59
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 628.34,
+        "reflection_seconds_full": 1166.66
       },
       "folder": "days/Day_14",
       "assets": {
@@ -2737,19 +2737,19 @@
         },
         "teaching": {
           "path": "days/Day_15/audio/01_teaching.mp3",
-          "duration_seconds": 196.007,
+          "duration_seconds": 186.348,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_15/audio/02_recall.mp3",
-          "duration_seconds": 205.261,
+          "duration_seconds": 191.192,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 656.34,
-        "reflection_seconds_full": 1138.65
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 608.25,
+        "reflection_seconds_full": 1186.75
       },
       "folder": "days/Day_15",
       "assets": {
@@ -2915,19 +2915,19 @@
         },
         "teaching": {
           "path": "days/Day_16/audio/01_teaching.mp3",
-          "duration_seconds": 201.398,
+          "duration_seconds": 194.095,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_16/audio/02_recall.mp3",
-          "duration_seconds": 212.162,
+          "duration_seconds": 199.129,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 677.97,
-        "reflection_seconds_full": 1117.03
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 635.96,
+        "reflection_seconds_full": 1159.04
       },
       "folder": "days/Day_16",
       "assets": {
@@ -3091,19 +3091,19 @@
         },
         "teaching": {
           "path": "days/Day_17/audio/01_teaching.mp3",
-          "duration_seconds": 196.369,
+          "duration_seconds": 184.176,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_17/audio/02_recall.mp3",
-          "duration_seconds": 206.981,
+          "duration_seconds": 194.065,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 666.51,
-        "reflection_seconds_full": 1128.48
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 612.88,
+        "reflection_seconds_full": 1182.12
       },
       "folder": "days/Day_17",
       "assets": {
@@ -3269,19 +3269,19 @@
         },
         "teaching": {
           "path": "days/Day_18/audio/01_teaching.mp3",
-          "duration_seconds": 199.348,
+          "duration_seconds": 190.822,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_18/audio/02_recall.mp3",
-          "duration_seconds": 206.649,
+          "duration_seconds": 193.409,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 668.7,
-        "reflection_seconds_full": 1126.3
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 622.77,
+        "reflection_seconds_full": 1172.23
       },
       "folder": "days/Day_18",
       "assets": {
@@ -3445,19 +3445,19 @@
         },
         "teaching": {
           "path": "days/Day_19/audio/01_teaching.mp3",
-          "duration_seconds": 191.723,
+          "duration_seconds": 181.844,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_19/audio/02_recall.mp3",
-          "duration_seconds": 207.125,
+          "duration_seconds": 192.813,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 654.44,
-        "reflection_seconds_full": 1140.56
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 606.44,
+        "reflection_seconds_full": 1188.56
       },
       "folder": "days/Day_19",
       "assets": {
@@ -3621,19 +3621,19 @@
         },
         "teaching": {
           "path": "days/Day_20/audio/01_teaching.mp3",
-          "duration_seconds": 182.775,
+          "duration_seconds": 180.272,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_20/audio/02_recall.mp3",
-          "duration_seconds": 208.081,
+          "duration_seconds": 194.62,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 632.97,
-        "reflection_seconds_full": 1162.04
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 602.46,
+        "reflection_seconds_full": 1192.54
       },
       "folder": "days/Day_20",
       "assets": {
@@ -3799,19 +3799,19 @@
         },
         "teaching": {
           "path": "days/Day_21/audio/01_teaching.mp3",
-          "duration_seconds": 197.976,
+          "duration_seconds": 189.933,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_21/audio/02_recall.mp3",
-          "duration_seconds": 209.793,
+          "duration_seconds": 197.586,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 677.32,
-        "reflection_seconds_full": 1117.68
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 633.32,
+        "reflection_seconds_full": 1161.68
       },
       "folder": "days/Day_21",
       "assets": {
@@ -3977,19 +3977,19 @@
         },
         "teaching": {
           "path": "days/Day_22/audio/01_teaching.mp3",
-          "duration_seconds": 197.205,
+          "duration_seconds": 192.384,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_22/audio/02_recall.mp3",
-          "duration_seconds": 211.463,
+          "duration_seconds": 198.734,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 676.28,
-        "reflection_seconds_full": 1118.72
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 639.47,
+        "reflection_seconds_full": 1155.53
       },
       "folder": "days/Day_22",
       "assets": {
@@ -4154,19 +4154,19 @@
         },
         "teaching": {
           "path": "days/Day_23/audio/01_teaching.mp3",
-          "duration_seconds": 197.177,
+          "duration_seconds": 188.864,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_23/audio/02_recall.mp3",
-          "duration_seconds": 208.61,
+          "duration_seconds": 195.502,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 665.84,
-        "reflection_seconds_full": 1129.16
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 617.96,
+        "reflection_seconds_full": 1177.04
       },
       "folder": "days/Day_23",
       "assets": {
@@ -4330,19 +4330,19 @@
         },
         "teaching": {
           "path": "days/Day_24/audio/01_teaching.mp3",
-          "duration_seconds": 196.208,
+          "duration_seconds": 183.943,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_24/audio/02_recall.mp3",
-          "duration_seconds": 209.588,
+          "duration_seconds": 196.111,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 679.7,
-        "reflection_seconds_full": 1115.3
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 627.67,
+        "reflection_seconds_full": 1167.33
       },
       "folder": "days/Day_24",
       "assets": {
@@ -4508,19 +4508,19 @@
         },
         "teaching": {
           "path": "days/Day_25/audio/01_teaching.mp3",
-          "duration_seconds": 178.745,
+          "duration_seconds": 179.798,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_25/audio/02_recall.mp3",
-          "duration_seconds": 198.202,
+          "duration_seconds": 186.546,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 602.37,
-        "reflection_seconds_full": 1192.63
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 579.87,
+        "reflection_seconds_full": 1215.13
       },
       "folder": "days/Day_25",
       "assets": {
@@ -4688,19 +4688,19 @@
         },
         "teaching": {
           "path": "days/Day_26/audio/01_teaching.mp3",
-          "duration_seconds": 193.648,
+          "duration_seconds": 191.005,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_26/audio/02_recall.mp3",
-          "duration_seconds": 206.917,
+          "duration_seconds": 195.804,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 664.64,
-        "reflection_seconds_full": 1130.36
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 634.73,
+        "reflection_seconds_full": 1160.27
       },
       "folder": "days/Day_26",
       "assets": {
@@ -4866,19 +4866,19 @@
         },
         "teaching": {
           "path": "days/Day_27/audio/01_teaching.mp3",
-          "duration_seconds": 195.249,
+          "duration_seconds": 189.784,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_27/audio/02_recall.mp3",
-          "duration_seconds": 207.51,
+          "duration_seconds": 194.89,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 660.99,
-        "reflection_seconds_full": 1134.01
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 623.11,
+        "reflection_seconds_full": 1171.89
       },
       "folder": "days/Day_27",
       "assets": {
@@ -5068,19 +5068,19 @@
         },
         "teaching": {
           "path": "days/Day_28/audio/01_teaching.mp3",
-          "duration_seconds": 210.01,
+          "duration_seconds": 198.969,
           "title": "Short teaching track",
           "includes_reflection_pauses": false
         },
         "recall": {
           "path": "days/Day_28/audio/02_recall.mp3",
-          "duration_seconds": 214.037,
+          "duration_seconds": 201.597,
           "title": "Short recall track",
           "includes_reflection_pauses": true
         },
-        "voice": "eSpeak en-us+m3, synthetic",
-        "spoken_seconds_full": 708.56,
-        "reflection_seconds_full": 1086.43
+        "voice": "Kokoro-82M (af_bella)",
+        "spoken_seconds_full": 659.68,
+        "reflection_seconds_full": 1135.32
       },
       "folder": "days/Day_28",
       "assets": {

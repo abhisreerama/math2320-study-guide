@@ -1,29 +1,29 @@
 [00:00] Day 19. Consolidation day: first-order repair and method selection. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Resolve a missed first-order problem, then keep the second-order structure familiar.
 
-[00:21] [Short pause]
+[00:19] [Short pause]
 
-[00:22] Today protects your readiness goal. The main question is whether you can complete a separable or linear first-order initial-value problem without seeing the solution. If the second checkpoint exposed a weakness, that weakness is the desk assignment. The default questions are used only when the repair is already complete.
+[00:20] Today protects your readiness goal. The main question is whether you can complete a separable or linear first-order initial-value problem without seeing the solution. If the second checkpoint exposed a weakness, that weakness is the desk assignment. The default questions are used only when the repair is already complete.
 
-[00:43] [Short pause]
+[00:39] [Short pause]
 
-[00:44] Before choosing a method, read the equation. Determine its order and whether it is linear. For a first-order equation, check whether variables separate or whether standard linear form is convenient. For the constant-coefficient homogeneous second-order equations you just met, construct the characteristic polynomial. These are choices based on structure, not on whichever formula was most recently studied.
+[00:40] Before choosing a method, read the equation. Determine its order and whether it is linear. For a first-order equation, check whether variables separate or whether standard linear form is convenient. For the constant-coefficient homogeneous second-order equations you just met, construct the characteristic polynomial. These are choices based on structure, not on whichever formula was most recently studied.
 
-[01:11] [Short pause]
+[01:06] [Short pause]
 
-[01:12] The same verification routine crosses method boundaries. Substitute the proposed function and its required derivatives into the original equation. Then check the initial conditions. For a second-order initial-value problem, that often means a value and a derivative value at the same input. For a first-order problem, it usually means one value.
+[01:07] The same verification routine crosses method boundaries. Substitute the proposed function and its required derivatives into the original equation. Then check the initial conditions. For a second-order initial-value problem, that often means a value and a derivative value at the same input. For a first-order problem, it usually means one value.
 
-[01:36] [Short pause]
+[01:30] [Short pause]
 
-[01:37] Use the commute coach to contrast methods, not to perform long mental calculations. At the desk, solve from a blank page, compare with the worked answer only after an attempt, and write a one-line correction. A result that becomes correct after a hint should be marked repaired rather than independently mastered.
+[01:31] Use the commute coach to contrast methods, not to perform long mental calculations. At the desk, solve from a blank page, compare with the worked answer only after an attempt, and write a one-line correction. A result that becomes correct after a hint should be marked repaired rather than independently mastered.
 
-[01:59] [Short pause]
+[01:51] [Short pause]
 
-[02:00] The later syllabus previews remain flexible. Replacing a preview with an essential repair is part of the plan, not falling behind. There is no benefit in recognizing the word Laplace while still missing the chain-rule multiplier in an exponential derivative.
+[01:52] The later syllabus previews remain flexible. Replacing a preview with an essential repair is part of the plan, not falling behind. There is no benefit in recognizing the word Laplace while still missing the chain-rule multiplier in an exponential derivative.
 
-[02:16] [Short pause]
+[02:08] [Short pause]
 
-[02:17] Worked example. Think of three different structures. A product of x and y on the right side of a first-order rate equation allows separation. A first-order equation with y prime plus a coefficient times y suggests an integrating factor. A homogeneous second-order equation with constant coefficients suggests a characteristic polynomial. The point is not that each equation has exactly one possible method. The point is to choose a justified method and carry it through. If you cannot explain why a method applies, pause before filling the page with algebra.
+[02:09] Worked example. Think of three different structures. A product of x and y on the right side of a first-order rate equation allows separation. A first-order equation with y prime plus a coefficient times y suggests an integrating factor. A homogeneous second-order equation with constant coefficients suggests a characteristic polynomial. The point is not that each equation has exactly one possible method. The point is to choose a justified method and carry it through. If you cannot explain why a method applies, pause before filling the page with algebra.
 
-[02:56] [Short pause]
+[02:47] [Short pause]
 
-[02:57] Main error to avoid. Do not replace independent written repair with simply replaying an explanation. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.
+[02:48] Main error to avoid. Do not replace independent written repair with simply replaying an explanation. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

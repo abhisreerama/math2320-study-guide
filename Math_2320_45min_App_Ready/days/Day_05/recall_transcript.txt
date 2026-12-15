@@ -1,55 +1,55 @@
 [00:00] Day 5. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
 
-[00:13] Question 1. Why divide by k when integrating e to the k x?
+[00:12] Question 1. Why divide by k when integrating e to the k x?
 
-[00:18] [Intentional thinking pause: 12 seconds]
+[00:17] [Intentional thinking pause: 12 seconds]
 
-[00:30] Compare with this answer. Differentiation would multiply by k. The antiderivative must compensate with one over k.
+[00:29] Compare with this answer. Differentiation would multiply by k. The antiderivative must compensate with one over k.
 
-[00:37] [Short pause]
+[00:36] [Short pause]
 
-[00:38] Question 2. Is the integration constant always the initial value?
+[00:37] Question 2. Is the integration constant always the initial value?
 
-[00:43] [Intentional thinking pause: 12 seconds]
+[00:42] [Intentional thinking pause: 12 seconds]
 
-[00:55] Compare with this answer. No. Substitute the initial input into the whole antiderivative first, then solve for the constant.
+[00:54] Compare with this answer. No. Substitute the initial input into the whole antiderivative first, then solve for the constant.
 
-[01:04] [Short pause]
+[01:02] [Short pause]
 
-[01:05] Question 3. What does a definite integral of a rate represent?
+[01:03] Question 3. What does a definite integral of a rate represent?
 
-[01:10] [Intentional thinking pause: 12 seconds]
+[01:07] [Intentional thinking pause: 12 seconds]
 
-[01:22] Compare with this answer. The net change over the interval, rather than the total value including the initial amount.
+[01:19] Compare with this answer. The net change over the interval, rather than the total value including the initial amount.
 
-[01:30] [Short pause]
+[01:25] [Short pause]
 
-[01:31] Question 4. Why can choosing an exponent as u help?
+[01:26] Question 4. Why can choosing an exponent as u help?
 
-[01:35] [Intentional thinking pause: 12 seconds]
+[01:30] [Intentional thinking pause: 12 seconds]
 
-[01:47] Compare with this answer. Its derivative may already appear as a factor, converting the integrand into a simple exponential in u.
+[01:42] Compare with this answer. Its derivative may already appear as a factor, converting the integrand into a simple exponential in u.
 
-[01:56] [Short pause]
+[01:50] [Short pause]
 
-[01:57] Question 5. What does du replace?
+[01:51] Question 5. What does du replace?
 
-[02:00] [Intentional thinking pause: 12 seconds]
+[01:53] [Intentional thinking pause: 12 seconds]
 
-[02:12] Compare with this answer. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
+[02:05] Compare with this answer. The derivative of the chosen inner expression multiplied by dx. It replaces a differential expression, not just a letter.
 
-[02:22] [Short pause]
+[02:15] [Short pause]
 
-[02:23] Question 6. What is the logarithm chain-rule pattern?
+[02:16] Question 6. What is the logarithm chain-rule pattern?
 
-[02:28] [Intentional thinking pause: 12 seconds]
+[02:20] [Intentional thinking pause: 12 seconds]
 
-[02:40] Compare with this answer. The derivative of the inside divided by the inside, wherever the input is valid and nonzero.
+[02:32] Compare with this answer. The derivative of the inside divided by the inside, wherever the input is valid and nonzero.
 
-[02:48] [Short pause]
+[02:40] [Short pause]
 
-[02:49] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+[02:41] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
 
-[02:56] [Intentional thinking pause: 20 seconds]
+[02:47] [Intentional thinking pause: 20 seconds]
 
-[03:16] Final reminder. For an exponential, e to the zero is one. Do not treat it as zero when finding C. Listening alone is not completion; the written work tests whether the idea is usable.
+[03:07] Final reminder. For an exponential, e to the zero is one. Do not treat it as zero when finding C. Listening alone is not completion; the written work tests whether the idea is usable.

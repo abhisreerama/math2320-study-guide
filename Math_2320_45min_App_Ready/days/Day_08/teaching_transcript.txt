@@ -1,29 +1,29 @@
 [00:00] Day 8. Integration by parts: reverse the product rule. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Use integration by parts on a polynomial times an exponential.
 
-[00:19] [Short pause]
+[00:17] [Short pause]
 
-[00:20] Substitution reverses the chain rule. Integration by parts reverses the product rule. Starting with the derivative of a product and integrating both sides gives a way to move the derivative from one factor to another. The method is useful when differentiating one factor makes it simpler and integrating the other is manageable.
+[00:18] Substitution reverses the chain rule. Integration by parts reverses the product rule. Starting with the derivative of a product and integrating both sides gives a way to move the derivative from one factor to another. The method is useful when differentiating one factor makes it simpler and integrating the other is manageable.
 
-[00:41] [Short pause]
+[00:39] [Short pause]
 
-[00:42] The notation divides the integrand into u and dv. Differentiate u to obtain du. Integrate dv to obtain v. Then use u times v minus the integral of v times du. The minus sign is essential. The new integral should be easier than the original; if it becomes harder, reconsider your choice of u.
+[00:40] The notation divides the integrand into u and dv. Differentiate u to obtain du. Integrate dv to obtain v. Then use u times v minus the integral of v times du. The minus sign is essential. The new integral should be easier than the original; if it becomes harder, reconsider your choice of u.
 
-[01:03] [Short pause]
+[01:02] [Short pause]
 
-[01:04] For x times e to the x, choose x as u because its derivative is one. Choose the exponential times dx as dv because it integrates easily. The remaining integral contains only the exponential. A polynomial times an exponential often simplifies after one or a few applications because differentiating the polynomial lowers its degree.
+[01:03] For x times e to the x, choose x as u because its derivative is one. Choose the exponential times dx as dv because it integrates easily. The remaining integral contains only the exponential. A polynomial times an exponential often simplifies after one or a few applications because differentiating the polynomial lowers its degree.
 
-[01:28] [Short pause]
+[01:26] [Short pause]
 
-[01:29] This is not a universal method for every product. An expression like two x times e to the x squared is better handled by substitution because the derivative of the exponent is already present. First look for a chain-rule match; use parts when transferring a derivative simplifies a product.
+[01:27] This is not a universal method for every product. An expression like two x times e to the x squared is better handled by substitution because the derivative of the exponent is already present. First look for a chain-rule match; use parts when transferring a derivative simplifies a product.
 
-[01:48] [Short pause]
+[01:45] [Short pause]
 
-[01:49] The method will reappear in Laplace-transform calculations and in solving some first-order linear equations. Today one dependable example is enough. If the foundation checkpoint was missed, use the repair instructions instead of treating this as compulsory new desk work. Listening to the explanation is still useful, but independent prerequisite practice takes priority.
+[01:46] The method will reappear in Laplace-transform calculations and in solving some first-order linear equations. Today one dependable example is enough. If the foundation checkpoint was missed, use the repair instructions instead of treating this as compulsory new desk work. Listening to the explanation is still useful, but independent prerequisite practice takes priority.
 
-[02:15] [Short pause]
+[02:11] [Short pause]
 
-[02:16] Worked example. For the integral of x times e to the x, differentiate the polynomial and integrate the exponential. The product term is x times e to the x. The remaining integral is just e to the x, and it is subtracted. So the result is x times e to the x minus e to the x, plus a constant. Check by differentiating. The product term produces two terms, one of which cancels the derivative of the subtracted exponential. Only x times e to the x remains. The cancellation is not a coincidence; it reflects the product rule from which the method was derived.
+[02:12] Worked example. For the integral of x times e to the x, differentiate the polynomial and integrate the exponential. The product term is x times e to the x. The remaining integral is just e to the x, and it is subtracted. So the result is x times e to the x minus e to the x, plus a constant. Check by differentiating. The product term produces two terms, one of which cancels the derivative of the subtracted exponential. Only x times e to the x remains. The cancellation is not a coincidence; it reflects the product rule from which the method was derived.
 
-[02:56] [Short pause]
+[02:51] [Short pause]
 
-[02:57] Main error to avoid. Do not confuse v with dv; v is an antiderivative, and the remaining integral has a minus sign. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.
+[02:52] Main error to avoid. Do not confuse v with dv; v is an antiderivative, and the remaining integral has a minus sign. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

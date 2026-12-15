@@ -16,471 +16,471 @@
   "segments": [
     {
       "kind": "speech",
-      "start_seconds": 0,
-      "duration_seconds": 22.044,
+      "start_seconds": 0.0,
+      "duration_seconds": 19.578,
       "text": "Day 10. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority."
     },
     {
       "kind": "speech",
-      "start_seconds": 22.044,
-      "duration_seconds": 20.687,
+      "start_seconds": 19.578,
+      "duration_seconds": 21.313,
       "text": "A separable equation can be arranged so that all dependence on the unknown function is with dy and all dependence on the independent variable is with dx. After that rearrangement, each side can be integrated. This is your first general differential-equation solving method beyond integrating a given rate directly."
     },
     {
       "kind": "silence",
-      "start_seconds": 42.731,
+      "start_seconds": 40.891,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 43.731,
-      "duration_seconds": 20.202,
+      "start_seconds": 41.891,
+      "duration_seconds": 18.58,
       "text": "Before dividing by a function of y, check its zeros. Those values may be constant equilibrium solutions, and dividing can remove them from the algebra. Then work on an interval where the division is valid. Integrate both sides and combine the arbitrary constants into one constant."
     },
     {
       "kind": "silence",
-      "start_seconds": 63.933,
+      "start_seconds": 60.471,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 64.933,
-      "duration_seconds": 21.848,
+      "start_seconds": 61.471,
+      "duration_seconds": 21.617,
       "text": "For a rate proportional to y, division by y produces one over y on the left. Its integral is a logarithm. Exponentiating turns the logarithmic relation into an exponential family. The new multiplicative constant can absorb a sign, and the zero solution should be checked separately when it was excluded during division."
     },
     {
       "kind": "silence",
-      "start_seconds": 86.781,
+      "start_seconds": 83.088,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 87.781,
-      "duration_seconds": 22.215,
+      "start_seconds": 84.088,
+      "duration_seconds": 21.301,
       "text": "An initial value then identifies a particular member of the family. The answer must satisfy both the differential equation and the initial condition. With a positive proportionality constant and a positive initial value, the solution grows. With a negative proportionality constant, it decays toward zero in forward time."
     },
     {
       "kind": "silence",
-      "start_seconds": 109.996,
+      "start_seconds": 105.389,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 110.996,
-      "duration_seconds": 21.168,
+      "start_seconds": 106.389,
+      "duration_seconds": 21.681,
       "text": "The underlying reason exponentials appear is the rule you repaired on Day 1: differentiating an exponential returns a constant multiple of the same function. Today connects that derivative fact to a systematic solution process. Do not skip the separation and integration steps merely because you can guess the result."
     },
     {
       "kind": "silence",
-      "start_seconds": 132.164,
+      "start_seconds": 128.07,
       "duration_seconds": 1.0
     },
     {
       "kind": "speech",
-      "start_seconds": 133.164,
-      "duration_seconds": 40.878,
+      "start_seconds": 129.07,
+      "duration_seconds": 40.644,
       "text": "Worked example. The equation says the rate is three times the current amount. For a nonzero solution, divide by the amount to separate the variables. Integrating gives log absolute y equals three x plus a constant. Exponentiating leads to C times e to the three x. At zero the exponential is one, so the initial value two makes C equal two. Differentiating the result gives six times e to the three x, which is also three times the original function. The zero function also solves the rate equation, although it does not meet this initial value. This is why you check it before dividing."
     },
     {
       "kind": "speech",
-      "start_seconds": 174.041,
-      "duration_seconds": 4.837,
+      "start_seconds": 169.714,
+      "duration_seconds": 4.064,
       "text": "Explain the purpose of the method, without reproducing the calculation."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 178.878,
-      "duration_seconds": 64.986,
+      "start_seconds": 173.778,
+      "duration_seconds": 66.383,
       "prompt_label": "Purpose of the method"
     },
     {
       "kind": "speech",
-      "start_seconds": 243.864,
-      "duration_seconds": 45.468,
+      "start_seconds": 240.161,
+      "duration_seconds": 43.695,
       "text": "Compare your explanation with this second pass. Before dividing by a function of y, check its zeros. Those values may be constant equilibrium solutions, and dividing can remove them from the algebra. Then work on an interval where the division is valid. Integrate both sides and combine the arbitrary constants into one constant. For a rate proportional to y, division by y produces one over y on the left. Its integral is a logarithm. Exponentiating turns the logarithmic relation into an exponential family. The new multiplicative constant can absorb a sign, and the zero solution should be checked separately when it was excluded during division."
     },
     {
       "kind": "speech",
-      "start_seconds": 289.332,
-      "duration_seconds": 4.074,
+      "start_seconds": 283.856,
+      "duration_seconds": 3.379,
       "text": "Name the feature that tells you which rule or method applies."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 293.407,
-      "duration_seconds": 64.986,
+      "start_seconds": 287.235,
+      "duration_seconds": 66.382,
       "prompt_label": "Method-selection cue"
     },
     {
       "kind": "speech",
-      "start_seconds": 358.393,
-      "duration_seconds": 45.995,
+      "start_seconds": 353.618,
+      "duration_seconds": 46.023,
       "text": "Review the worked example again, following the order of the steps rather than doing mental arithmetic. The equation says the rate is three times the current amount. For a nonzero solution, divide by the amount to separate the variables. Integrating gives log absolute y equals three x plus a constant. Exponentiating leads to C times e to the three x. At zero the exponential is one, so the initial value two makes C equal two. Differentiating the result gives six times e to the three x, which is also three times the original function. The zero function also solves the rate equation, although it does not meet this initial value. This is why you check it before dividing."
     },
     {
       "kind": "speech",
-      "start_seconds": 404.388,
-      "duration_seconds": 2.625,
+      "start_seconds": 399.641,
+      "duration_seconds": 2.192,
       "text": "Describe how you would check the result."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 407.014,
-      "duration_seconds": 64.986,
+      "start_seconds": 401.833,
+      "duration_seconds": 66.382,
       "prompt_label": "Verification check"
     },
     {
       "kind": "speech",
-      "start_seconds": 472.0,
-      "duration_seconds": 11.792,
+      "start_seconds": 468.215,
+      "duration_seconds": 11.982,
       "text": "The error to avoid is this. Dividing by y without checking y=0 can discard a valid equilibrium solution. Explain why that mistake changes the reasoning."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 483.792,
-      "duration_seconds": 64.986,
+      "start_seconds": 480.198,
+      "duration_seconds": 66.382,
       "prompt_label": "Explain the error"
     },
     {
       "kind": "speech",
-      "start_seconds": 548.778,
-      "duration_seconds": 3.782,
+      "start_seconds": 546.58,
+      "duration_seconds": 2.855,
       "text": "One more check. What makes an equation separable?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 552.56,
-      "duration_seconds": 64.986,
+      "start_seconds": 549.435,
+      "duration_seconds": 66.382,
       "prompt_label": "First concept check"
     },
     {
       "kind": "speech",
-      "start_seconds": 617.546,
-      "duration_seconds": 6.37,
+      "start_seconds": 615.817,
+      "duration_seconds": 6.84,
       "text": "It can be rearranged into a function of y times dy equal to a function of x times dx."
     },
     {
       "kind": "speech",
-      "start_seconds": 623.916,
-      "duration_seconds": 7.233,
+      "start_seconds": 622.657,
+      "duration_seconds": 6.611,
       "text": "Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 631.149,
-      "duration_seconds": 64.986,
+      "start_seconds": 629.268,
+      "duration_seconds": 66.382,
       "prompt_label": "Prerequisite connection"
     },
     {
       "kind": "speech",
-      "start_seconds": 696.135,
-      "duration_seconds": 23.865,
+      "start_seconds": 695.651,
+      "duration_seconds": 24.349,
       "text": "The underlying reason exponentials appear is the rule you repaired on Day 1: differentiating an exponential returns a constant multiple of the same function. Today connects that derivative fact to a systematic solution process. Do not skip the separation and integration steps merely because you can guess the result. We are moving to guided retrieval now."
     },
     {
       "kind": "speech",
-      "start_seconds": 720,
-      "duration_seconds": 10.2,
+      "start_seconds": 720.0,
+      "duration_seconds": 9.366,
       "text": "Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again."
     },
     {
       "kind": "speech",
-      "start_seconds": 730.2,
-      "duration_seconds": 3.899,
+      "start_seconds": 729.366,
+      "duration_seconds": 2.772,
       "text": "Question 1. What makes an equation separable?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 734.1,
-      "duration_seconds": 37.124,
+      "start_seconds": 732.138,
+      "duration_seconds": 38.385,
       "prompt_label": "Question 1, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 771.224,
-      "duration_seconds": 6.37,
+      "start_seconds": 770.523,
+      "duration_seconds": 6.84,
       "text": "It can be rearranged into a function of y times dy equal to a function of x times dx."
     },
     {
       "kind": "speech",
-      "start_seconds": 777.593,
-      "duration_seconds": 5.348,
+      "start_seconds": 777.363,
+      "duration_seconds": 4.247,
       "text": "Question 2. What should be checked before dividing by a function of y?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 782.942,
-      "duration_seconds": 37.124,
+      "start_seconds": 781.61,
+      "duration_seconds": 38.385,
       "prompt_label": "Question 2, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 820.065,
-      "duration_seconds": 4.846,
+      "start_seconds": 819.995,
+      "duration_seconds": 4.092,
       "text": "Its zeros, because they may give constant equilibrium solutions."
     },
     {
       "kind": "speech",
-      "start_seconds": 824.912,
-      "duration_seconds": 5.13,
+      "start_seconds": 824.087,
+      "duration_seconds": 4.673,
       "text": "Question 3. Why does dividing by y often lead to exponentials?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 830.042,
-      "duration_seconds": 37.124,
+      "start_seconds": 828.76,
+      "duration_seconds": 38.385,
       "prompt_label": "Question 3, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 867.166,
-      "duration_seconds": 7.326,
+      "start_seconds": 867.145,
+      "duration_seconds": 7.639,
       "text": "The integral of one over y is a logarithm; exponentiating the resulting relation produces an exponential."
     },
     {
       "kind": "speech",
-      "start_seconds": 874.491,
-      "duration_seconds": 8.494,
+      "start_seconds": 874.784,
+      "duration_seconds": 7.607,
       "text": "Question 4. How many arbitrary constants are needed after integrating both sides of a first-order separable equation?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 882.985,
-      "duration_seconds": 37.124,
+      "start_seconds": 882.391,
+      "duration_seconds": 38.385,
       "prompt_label": "Question 4, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 920.109,
-      "duration_seconds": 5.72,
+      "start_seconds": 920.776,
+      "duration_seconds": 4.754,
       "text": "One combined constant, because the two integration constants can be combined."
     },
     {
       "kind": "speech",
-      "start_seconds": 925.83,
-      "duration_seconds": 3.974,
+      "start_seconds": 925.53,
+      "duration_seconds": 3.111,
       "text": "Question 5. Why factor the denominator first?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 929.804,
-      "duration_seconds": 37.124,
+      "start_seconds": 928.642,
+      "duration_seconds": 38.385,
       "prompt_label": "Question 5, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 966.928,
-      "duration_seconds": 3.91,
+      "start_seconds": 967.027,
+      "duration_seconds": 3.159,
       "text": "Its factors determine the form of the simpler fractions."
     },
     {
       "kind": "speech",
-      "start_seconds": 970.838,
-      "duration_seconds": 4.948,
+      "start_seconds": 970.186,
+      "duration_seconds": 3.761,
       "text": "Question 6. What counts as an independent checkpoint pass?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 975.786,
-      "duration_seconds": 37.124,
+      "start_seconds": 973.947,
+      "duration_seconds": 38.385,
       "prompt_label": "Question 6, first pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1012.909,
-      "duration_seconds": 5.478,
+      "start_seconds": 1012.332,
+      "duration_seconds": 4.891,
       "text": "A correct result and a defensible method without consulting the worked solution."
     },
     {
       "kind": "speech",
-      "start_seconds": 1018.388,
-      "duration_seconds": 6.102,
+      "start_seconds": 1017.223,
+      "duration_seconds": 5.103,
       "text": "Second pass. Give the key idea from memory. Exact wording is not required."
     },
     {
       "kind": "speech",
-      "start_seconds": 1024.49,
-      "duration_seconds": 3.773,
+      "start_seconds": 1022.326,
+      "duration_seconds": 2.754,
       "text": "Recall 1. What makes an equation separable?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1028.263,
-      "duration_seconds": 37.124,
+      "start_seconds": 1025.081,
+      "duration_seconds": 38.385,
       "prompt_label": "Question 1, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1065.387,
-      "duration_seconds": 5.189,
+      "start_seconds": 1063.466,
+      "duration_seconds": 4.166,
       "text": "Recall 2. What should be checked before dividing by a function of y?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1070.576,
-      "duration_seconds": 37.124,
+      "start_seconds": 1067.631,
+      "duration_seconds": 38.385,
       "prompt_label": "Question 2, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1107.7,
-      "duration_seconds": 4.971,
+      "start_seconds": 1106.016,
+      "duration_seconds": 4.583,
       "text": "Recall 3. Why does dividing by y often lead to exponentials?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1112.671,
-      "duration_seconds": 37.124,
+      "start_seconds": 1110.6,
+      "duration_seconds": 38.385,
       "prompt_label": "Question 3, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1149.795,
-      "duration_seconds": 8.335,
+      "start_seconds": 1148.985,
+      "duration_seconds": 7.612,
       "text": "Recall 4. How many arbitrary constants are needed after integrating both sides of a first-order separable equation?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1158.13,
-      "duration_seconds": 37.124,
+      "start_seconds": 1156.597,
+      "duration_seconds": 38.385,
       "prompt_label": "Question 4, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1195.253,
-      "duration_seconds": 3.815,
+      "start_seconds": 1194.982,
+      "duration_seconds": 3.094,
       "text": "Recall 5. Why factor the denominator first?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1199.068,
-      "duration_seconds": 37.124,
+      "start_seconds": 1198.075,
+      "duration_seconds": 38.385,
       "prompt_label": "Question 5, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1236.192,
-      "duration_seconds": 4.789,
+      "start_seconds": 1236.46,
+      "duration_seconds": 3.74,
       "text": "Recall 6. What counts as an independent checkpoint pass?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1240.981,
-      "duration_seconds": 37.124,
+      "start_seconds": 1240.2,
+      "duration_seconds": 38.385,
       "prompt_label": "Question 6, second pass"
     },
     {
       "kind": "speech",
-      "start_seconds": 1278.105,
-      "duration_seconds": 34.854,
+      "start_seconds": 1278.585,
+      "duration_seconds": 34.58,
       "text": "Review summary. It can be rearranged into a function of y times dy equal to a function of x times dx. Its zeros, because they may give constant equilibrium solutions. The integral of one over y is a logarithm; exponentiating the resulting relation produces an exponential. One combined constant, because the two integration constants can be combined. Its factors determine the form of the simpler fractions. A correct result and a defensible method without consulting the worked solution."
     },
     {
       "kind": "speech",
-      "start_seconds": 1312.959,
-      "duration_seconds": 7.041,
+      "start_seconds": 1313.166,
+      "duration_seconds": 6.834,
       "text": "An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes."
     },
     {
       "kind": "speech",
-      "start_seconds": 1320,
-      "duration_seconds": 13.469,
+      "start_seconds": 1320.0,
+      "duration_seconds": 11.85,
       "text": "Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention."
     },
     {
       "kind": "speech",
-      "start_seconds": 1333.469,
-      "duration_seconds": 7.242,
+      "start_seconds": 1331.85,
+      "duration_seconds": 6.611,
       "text": "Explain the main idea of separable equations: your first full solving method without looking at a formula."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1340.711,
-      "duration_seconds": 60.495,
+      "start_seconds": 1338.461,
+      "duration_seconds": 62.026,
       "prompt_label": "Teach-back 1"
     },
     {
       "kind": "speech",
-      "start_seconds": 1401.207,
-      "duration_seconds": 22.743,
+      "start_seconds": 1400.486,
+      "duration_seconds": 23.011,
       "text": "Compare with this reminder. A separable equation can be arranged so that all dependence on the unknown function is with dy and all dependence on the independent variable is with dx. After that rearrangement, each side can be integrated. This is your first general differential-equation solving method beyond integrating a given rate directly."
     },
     {
       "kind": "speech",
-      "start_seconds": 1423.949,
-      "duration_seconds": 9.023,
+      "start_seconds": 1423.497,
+      "duration_seconds": 9.328,
       "text": "Explain why this common error is wrong: Dividing by y without checking y=0 can discard a valid equilibrium solution."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1432.972,
-      "duration_seconds": 60.495,
+      "start_seconds": 1432.825,
+      "duration_seconds": 62.026,
       "prompt_label": "Teach-back 2"
     },
     {
       "kind": "speech",
-      "start_seconds": 1493.467,
-      "duration_seconds": 13.324,
+      "start_seconds": 1494.851,
+      "duration_seconds": 13.073,
       "text": "Compare with this reminder. Dividing by y without checking y=0 can discard a valid equilibrium solution. Its zeros, because they may give constant equilibrium solutions."
     },
     {
       "kind": "speech",
-      "start_seconds": 1506.791,
-      "duration_seconds": 6.092,
+      "start_seconds": 1507.924,
+      "duration_seconds": 5.388,
       "text": "Explain one connection to an earlier lesson, then name the first line you will write at the desk."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1512.883,
-      "duration_seconds": 60.495,
+      "start_seconds": 1513.311,
+      "duration_seconds": 62.026,
       "prompt_label": "Teach-back 3"
     },
     {
       "kind": "speech",
-      "start_seconds": 1573.378,
-      "duration_seconds": 23.201,
+      "start_seconds": 1575.337,
+      "duration_seconds": 23.112,
       "text": "Compare with this reminder. The underlying reason exponentials appear is the rule you repaired on Day 1: differentiating an exponential returns a constant multiple of the same function. Today connects that derivative fact to a systematic solution process. Do not skip the separation and integration steps merely because you can guess the result."
     },
     {
       "kind": "speech",
-      "start_seconds": 1596.579,
-      "duration_seconds": 44.729,
+      "start_seconds": 1598.449,
+      "duration_seconds": 44.519,
       "text": "Review the central example one last time, concentrating on the sequence. The equation says the rate is three times the current amount. For a nonzero solution, divide by the amount to separate the variables. Integrating gives log absolute y equals three x plus a constant. Exponentiating leads to C times e to the three x. At zero the exponential is one, so the initial value two makes C equal two. Differentiating the result gives six times e to the three x, which is also three times the original function. The zero function also solves the rate equation, although it does not meet this initial value. This is why you check it before dividing."
     },
     {
       "kind": "speech",
-      "start_seconds": 1641.308,
-      "duration_seconds": 9.111,
+      "start_seconds": 1642.968,
+      "duration_seconds": 7.666,
       "text": "Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking."
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1650.419,
-      "duration_seconds": 60.495,
+      "start_seconds": 1650.633,
+      "duration_seconds": 62.026,
       "prompt_label": "Plan the first desk step"
     },
     {
       "kind": "speech",
-      "start_seconds": 1710.914,
-      "duration_seconds": 5.221,
+      "start_seconds": 1712.659,
+      "duration_seconds": 4.319,
       "text": "Final spaced review. What counts as an independent checkpoint pass?"
     },
     {
       "kind": "reflection_pause",
-      "start_seconds": 1716.134,
-      "duration_seconds": 60.495,
+      "start_seconds": 1716.978,
+      "duration_seconds": 62.026,
       "prompt_label": "Final recall"
     },
     {
       "kind": "speech",
-      "start_seconds": 1776.63,
-      "duration_seconds": 5.478,
+      "start_seconds": 1779.004,
+      "duration_seconds": 4.891,
       "text": "A correct result and a defensible method without consulting the worked solution."
     },
     {
       "kind": "speech",
-      "start_seconds": 1782.108,
-      "duration_seconds": 17.892,
+      "start_seconds": 1783.895,
+      "duration_seconds": 16.105,
       "text": "Session close. Solve a separable first-order initial-value problem and verify it. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked."
     }
   ]

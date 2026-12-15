@@ -1,157 +1,157 @@
 [00:00] Day 18. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
 
-[00:22] A second-order linear homogeneous equation with constant coefficients can often be solved by trying an exponential. Differentiating e to the r x multiplies it by r; differentiating again multiplies it by r squared. Substituting the trial function lets the nonzero exponential factor out, leaving a polynomial equation in r called the characteristic equation.
+[00:20] A second-order linear homogeneous equation with constant coefficients can often be solved by trying an exponential. Differentiating e to the r x multiplies it by r; differentiating again multiplies it by r squared. Substituting the trial function lets the nonzero exponential factor out, leaving a polynomial equation in r called the characteristic equation.
 
-[00:46] [Short pause]
+[00:45] [Short pause]
 
-[00:47] For two distinct real roots, each root gives an exponential solution. A linear combination of those two independent solutions forms the general solution on the interval of interest. A second-order equation normally requires two independent conditions to determine the two constants. Initial position and initial velocity are a familiar physical example.
+[00:46] For two distinct real roots, each root gives an exponential solution. A linear combination of those two independent solutions forms the general solution on the interval of interest. A second-order equation normally requires two independent conditions to determine the two constants. Initial position and initial velocity are a familiar physical example.
 
-[01:11] [Short pause]
+[01:10] [Short pause]
 
-[01:12] Your diagnostic factoring skill is directly useful here. The quadratic with roots two and three corresponds to exponentials e to the two x and e to the three x. The new work is not factoring; it is translating roots into functions and using conditions on both y and y prime.
+[01:11] Your diagnostic factoring skill is directly useful here. The quadratic with roots two and three corresponds to exponentials e to the two x and e to the three x. The new work is not factoring; it is translating roots into functions and using conditions on both y and y prime.
 
-[01:31] [Short pause]
+[01:29] [Short pause]
 
-[01:32] When a quadratic has a negative discriminant, its roots are complex. The symbol i satisfies i squared equals negative one. For example, r squared plus four equals zero gives roots plus and minus two i. These will lead to real sine and cosine solutions in the next dedicated second-order lesson; no complex arithmetic beyond this recognition is required today.
+[01:30] When a quadratic has a negative discriminant, its roots are complex. The symbol i satisfies i squared equals negative one. For example, r squared plus four equals zero gives roots plus and minus two i. These will lead to real sine and cosine solutions in the next dedicated second-order lesson; no complex arithmetic beyond this recognition is required today.
 
-[01:58] [Short pause]
+[01:55] [Short pause]
 
-[01:59] Keep the method's assumptions clear. This characteristic-polynomial shortcut is for the constant-coefficient homogeneous equations covered here. It does not apply unchanged to an arbitrary variable-coefficient equation. Before constructing the quadratic, inspect the form of the original equation.
+[01:56] Keep the method's assumptions clear. This characteristic-polynomial shortcut is for the constant-coefficient homogeneous equations covered here. It does not apply unchanged to an arbitrary variable-coefficient equation. Before constructing the quadratic, inspect the form of the original equation.
 
-[02:19] [Short pause]
+[02:15] [Short pause]
 
-[02:20] Worked example. For the equation with coefficients one, negative three, and two, the characteristic roots are one and two. The general solution combines e to the x and e to the two x. At zero, both exponentials are one, so the position condition gives the sum of the constants. Differentiate before applying the second condition; the second exponential acquires a factor of two. That produces a different linear equation for the constants. Subtracting the two equations isolates one constant. The two conditions determine two constants because the two solution functions are independent.
+[02:16] Worked example. For the equation with coefficients one, negative three, and two, the characteristic roots are one and two. The general solution combines e to the x and e to the two x. At zero, both exponentials are one, so the position condition gives the sum of the constants. Differentiate before applying the second condition; the second exponential acquires a factor of two. That produces a different linear equation for the constants. Subtracting the two equations isolates one constant. The two conditions determine two constants because the two solution functions are independent.
 
-[03:02] Explain the purpose of the method, without reproducing the calculation.
+[02:55] Explain the purpose of the method, without reproducing the calculation.
 
-[03:06] [Intentional thinking pause: 63 seconds]
+[02:59] [Intentional thinking pause: 66 seconds]
 
-[04:10] Compare your explanation with this second pass. For two distinct real roots, each root gives an exponential solution. A linear combination of those two independent solutions forms the general solution on the interval of interest. A second-order equation normally requires two independent conditions to determine the two constants. Initial position and initial velocity are a familiar physical example. Your diagnostic factoring skill is directly useful here. The quadratic with roots two and three corresponds to exponentials e to the two x and e to the three x. The new work is not factoring; it is translating roots into functions and using conditions on both y and y prime.
+[04:05] Compare your explanation with this second pass. For two distinct real roots, each root gives an exponential solution. A linear combination of those two independent solutions forms the general solution on the interval of interest. A second-order equation normally requires two independent conditions to determine the two constants. Initial position and initial velocity are a familiar physical example. Your diagnostic factoring skill is directly useful here. The quadratic with roots two and three corresponds to exponentials e to the two x and e to the three x. The new work is not factoring; it is translating roots into functions and using conditions on both y and y prime.
 
-[04:55] Name the feature that tells you which rule or method applies.
+[04:51] Name the feature that tells you which rule or method applies.
 
-[05:00] [Intentional thinking pause: 63 seconds]
+[04:54] [Intentional thinking pause: 66 seconds]
 
-[06:03] Review the worked example again, following the order of the steps rather than doing mental arithmetic. For the equation with coefficients one, negative three, and two, the characteristic roots are one and two. The general solution combines e to the x and e to the two x. At zero, both exponentials are one, so the position condition gives the sum of the constants. Differentiate before applying the second condition; the second exponential acquires a factor of two. That produces a different linear equation for the constants. Subtracting the two equations isolates one constant. The two conditions determine two constants because the two solution functions are independent.
+[06:00] Review the worked example again, following the order of the steps rather than doing mental arithmetic. For the equation with coefficients one, negative three, and two, the characteristic roots are one and two. The general solution combines e to the x and e to the two x. At zero, both exponentials are one, so the position condition gives the sum of the constants. Differentiate before applying the second condition; the second exponential acquires a factor of two. That produces a different linear equation for the constants. Subtracting the two equations isolates one constant. The two conditions determine two constants because the two solution functions are independent.
 
-[06:49] Describe how you would check the result.
+[06:43] Describe how you would check the result.
 
-[06:52] [Intentional thinking pause: 63 seconds]
+[06:45] [Intentional thinking pause: 66 seconds]
 
-[07:55] The error to avoid is this. Do not use the condition on y prime directly in the formula for y; differentiate first. Explain why that mistake changes the reasoning.
+[07:51] The error to avoid is this. Do not use the condition on y prime directly in the formula for y; differentiate first. Explain why that mistake changes the reasoning.
 
-[08:07] [Intentional thinking pause: 63 seconds]
+[08:03] [Intentional thinking pause: 66 seconds]
 
-[09:10] One more check. Why try an exponential in a constant-coefficient equation?
+[09:08] One more check. Why try an exponential in a constant-coefficient equation?
 
-[09:15] [Intentional thinking pause: 63 seconds]
+[09:13] [Intentional thinking pause: 66 seconds]
 
 [10:19] Its derivatives remain multiples of the same exponential, so substitution reduces the problem to algebra.
 
 [10:26] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
 
-[10:33] [Intentional thinking pause: 63 seconds]
+[10:32] [Intentional thinking pause: 66 seconds]
 
-[11:36] Keep the method's assumptions clear. This characteristic-polynomial shortcut is for the constant-coefficient homogeneous equations covered here. It does not apply unchanged to an arbitrary variable-coefficient equation. Before constructing the quadratic, inspect the form of the original equation. We are moving to guided retrieval now.
+[11:38] Keep the method's assumptions clear. This characteristic-polynomial shortcut is for the constant-coefficient homogeneous equations covered here. It does not apply unchanged to an arbitrary variable-coefficient equation. Before constructing the quadratic, inspect the form of the original equation. We are moving to guided retrieval now.
 
 [12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
 
-[12:10] Question 1. Why try an exponential in a constant-coefficient equation?
+[12:09] Question 1. Why try an exponential in a constant-coefficient equation?
 
-[12:15] [Intentional thinking pause: 37 seconds]
+[12:14] [Intentional thinking pause: 39 seconds]
 
 [12:53] Its derivatives remain multiples of the same exponential, so substitution reduces the problem to algebra.
 
 [13:00] Question 2. What does each distinct real characteristic root produce?
 
-[13:05] [Intentional thinking pause: 37 seconds]
+[13:04] [Intentional thinking pause: 39 seconds]
 
 [13:43] An exponential solution with that root in the exponent.
 
-[13:46] Question 3. Why are two conditions needed in the second-order case?
+[13:47] Question 3. Why are two conditions needed in the second-order case?
 
-[13:51] [Intentional thinking pause: 37 seconds]
+[13:51] [Intentional thinking pause: 39 seconds]
 
-[14:29] The general solution contains two independent constants.
+[14:30] The general solution contains two independent constants.
 
 [14:33] Question 4. What does i squared equal?
 
-[14:37] [Intentional thinking pause: 37 seconds]
+[14:36] [Intentional thinking pause: 39 seconds]
 
-[15:14] Negative one. Complex roots with conjugate imaginary parts will produce a real sine-cosine basis.
+[15:15] Negative one. Complex roots with conjugate imaginary parts will produce a real sine-cosine basis.
 
-[15:21] Question 5. Which point supplies the slope for a forward Euler step?
+[15:22] Question 5. Which point supplies the slope for a forward Euler step?
 
-[15:27] [Intentional thinking pause: 37 seconds]
+[15:26] [Intentional thinking pause: 39 seconds]
 
-[16:04] The current point, using both the current x and the current approximate y.
+[16:05] The current point, using both the current x and the current approximate y.
 
 [16:09] Question 6. Can an equation be both separable and linear?
 
-[16:14] [Intentional thinking pause: 37 seconds]
+[16:13] [Intentional thinking pause: 39 seconds]
 
 [16:52] Yes. The categories can overlap; choose a method that is efficient and reliable.
 
-[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+[16:57] Second pass. Give the key idea from memory. Exact wording is not required.
 
-[17:04] Recall 1. Why try an exponential in a constant-coefficient equation?
+[17:02] Recall 1. Why try an exponential in a constant-coefficient equation?
 
-[17:09] [Intentional thinking pause: 37 seconds]
+[17:07] [Intentional thinking pause: 39 seconds]
 
-[17:47] Recall 2. What does each distinct real characteristic root produce?
+[17:46] Recall 2. What does each distinct real characteristic root produce?
 
-[17:52] [Intentional thinking pause: 37 seconds]
+[17:50] [Intentional thinking pause: 39 seconds]
 
-[18:30] Recall 3. Why are two conditions needed in the second-order case?
+[18:29] Recall 3. Why are two conditions needed in the second-order case?
 
-[18:34] [Intentional thinking pause: 37 seconds]
+[18:33] [Intentional thinking pause: 39 seconds]
 
 [19:12] Recall 4. What does i squared equal?
 
-[19:15] [Intentional thinking pause: 37 seconds]
+[19:15] [Intentional thinking pause: 39 seconds]
 
-[19:53] Recall 5. Which point supplies the slope for a forward Euler step?
+[19:54] Recall 5. Which point supplies the slope for a forward Euler step?
 
-[19:58] [Intentional thinking pause: 37 seconds]
+[19:58] [Intentional thinking pause: 39 seconds]
 
-[20:35] Recall 6. Can an equation be both separable and linear?
+[20:37] Recall 6. Can an equation be both separable and linear?
 
-[20:40] [Intentional thinking pause: 37 seconds]
+[20:40] [Intentional thinking pause: 39 seconds]
 
-[21:17] Review summary. Its derivatives remain multiples of the same exponential, so substitution reduces the problem to algebra. An exponential solution with that root in the exponent. The general solution contains two independent constants. Negative one. Complex roots with conjugate imaginary parts will produce a real sine-cosine basis. The current point, using both the current x and the current approximate y. Yes. The categories can overlap; choose a method that is efficient and reliable.
+[21:19] Review summary. Its derivatives remain multiples of the same exponential, so substitution reduces the problem to algebra. An exponential solution with that root in the exponent. The general solution contains two independent constants. Negative one. Complex roots with conjugate imaginary parts will produce a real sine-cosine basis. The current point, using both the current x and the current approximate y. Yes. The categories can overlap; choose a method that is efficient and reliable.
 
-[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+[21:53] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
 
 [22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
 
-[22:13] Explain the main idea of second-order equations and characteristic roots without looking at a formula.
+[22:12] Explain the main idea of second-order equations and characteristic roots without looking at a formula.
 
-[22:20] [Intentional thinking pause: 60 seconds]
+[22:18] [Intentional thinking pause: 62 seconds]
 
-[23:19] Compare with this reminder. A second-order linear homogeneous equation with constant coefficients can often be solved by trying an exponential. Differentiating e to the r x multiplies it by r; differentiating again multiplies it by r squared. Substituting the trial function lets the nonzero exponential factor out, leaving a polynomial equation in r called the characteristic equation.
+[23:20] Compare with this reminder. A second-order linear homogeneous equation with constant coefficients can often be solved by trying an exponential. Differentiating e to the r x multiplies it by r; differentiating again multiplies it by r squared. Substituting the trial function lets the nonzero exponential factor out, leaving a polynomial equation in r called the characteristic equation.
 
-[23:46] Explain why this common error is wrong: Do not use the condition on y prime directly in the formula for y; differentiate first.
+[23:47] Explain why this common error is wrong: Do not use the condition on y prime directly in the formula for y; differentiate first.
 
-[23:55] [Intentional thinking pause: 60 seconds]
+[23:56] [Intentional thinking pause: 62 seconds]
 
-[24:55] Compare with this reminder. Do not use the condition on y prime directly in the formula for y; differentiate first. An exponential solution with that root in the exponent.
+[24:58] Compare with this reminder. Do not use the condition on y prime directly in the formula for y; differentiate first. An exponential solution with that root in the exponent.
 
-[25:07] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+[25:10] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
 
-[25:13] [Intentional thinking pause: 60 seconds]
+[25:15] [Intentional thinking pause: 62 seconds]
 
-[26:13] Compare with this reminder. Keep the method's assumptions clear. This characteristic-polynomial shortcut is for the constant-coefficient homogeneous equations covered here. It does not apply unchanged to an arbitrary variable-coefficient equation. Before constructing the quadratic, inspect the form of the original equation.
+[26:17] Compare with this reminder. Keep the method's assumptions clear. This characteristic-polynomial shortcut is for the constant-coefficient homogeneous equations covered here. It does not apply unchanged to an arbitrary variable-coefficient equation. Before constructing the quadratic, inspect the form of the original equation.
 
-[26:35] Review the central example one last time, concentrating on the sequence. For the equation with coefficients one, negative three, and two, the characteristic roots are one and two. The general solution combines e to the x and e to the two x. At zero, both exponentials are one, so the position condition gives the sum of the constants. Differentiate before applying the second condition; the second exponential acquires a factor of two. That produces a different linear equation for the constants. Subtracting the two equations isolates one constant. The two conditions determine two constants because the two solution functions are independent.
+[26:39] Review the central example one last time, concentrating on the sequence. For the equation with coefficients one, negative three, and two, the characteristic roots are one and two. The general solution combines e to the x and e to the two x. At zero, both exponentials are one, so the position condition gives the sum of the constants. Differentiate before applying the second condition; the second exponential acquires a factor of two. That produces a different linear equation for the constants. Subtracting the two equations isolates one constant. The two conditions determine two constants because the two solution functions are independent.
 
-[27:20] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+[27:21] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
 
-[27:29] [Intentional thinking pause: 60 seconds]
+[27:28] [Intentional thinking pause: 62 seconds]
 
-[28:29] Final spaced review. Can an equation be both separable and linear?
+[28:30] Final spaced review. Can an equation be both separable and linear?
 
-[28:34] [Intentional thinking pause: 60 seconds]
+[28:34] [Intentional thinking pause: 62 seconds]
 
-[29:33] Yes. The categories can overlap; choose a method that is efficient and reliable.
+[29:36] Yes. The categories can overlap; choose a method that is efficient and reliable.
 
-[29:40] Session close. Turn a constant-coefficient second-order equation into a quadratic and use two initial conditions. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.
+[29:41] Session close. Turn a constant-coefficient second-order equation into a quadratic and use two initial conditions. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

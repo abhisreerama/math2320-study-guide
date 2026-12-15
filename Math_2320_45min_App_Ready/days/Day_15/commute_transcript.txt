@@ -1,157 +1,157 @@
 [00:00] Day 15. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
 
-[00:22] You now have two main first-order methods. A separable equation permits a rearrangement into one variable on each side. A linear equation can be written with y prime plus a coefficient times y equal to a known function. An equation can belong to both categories, so method labels are not mutually exclusive. Choose the method that gives a clear short solution.
+[00:20] You now have two main first-order methods. A separable equation permits a rearrangement into one variable on each side. A linear equation can be written with y prime plus a coefficient times y equal to a known function. An equation can belong to both categories, so method labels are not mutually exclusive. Choose the method that gives a clear short solution.
 
-[00:46] [Short pause]
+[00:44] [Short pause]
 
-[00:47] Newton's cooling model says that the rate of temperature change is proportional to the difference between the object and its surroundings. With a positive cooling constant, the sign is negative times that temperature difference. Above room temperature, the rate is negative. Below room temperature, the same model predicts warming. The model's equilibrium is the surrounding temperature, not absolute zero.
+[00:45] Newton's cooling model says that the rate of temperature change is proportional to the difference between the object and its surroundings. With a positive cooling constant, the sign is negative times that temperature difference. Above room temperature, the rate is negative. Below room temperature, the same model predicts warming. The model's equilibrium is the surrounding temperature, not absolute zero.
 
-[01:14] [Short pause]
+[01:10] [Short pause]
 
-[01:15] A constant surrounding temperature leads to a solution equal to the surrounding temperature plus the initial temperature difference times a decaying exponential. The initial difference, rather than the object's initial temperature alone, is the amplitude of the transient term. This interpretation can catch a wrong constant before you differentiate anything.
+[01:11] A constant surrounding temperature leads to a solution equal to the surrounding temperature plus the initial temperature difference times a decaying exponential. The initial difference, rather than the object's initial temperature alone, is the amplitude of the transient term. This interpretation can catch a wrong constant before you differentiate anything.
 
-[01:37] [Short pause]
+[01:34] [Short pause]
 
-[01:38] The checkpoint asks for three short solutions. The first two are the core gate: one separable and one linear initial-value problem. The model question tests interpretation as well as algebra. Use twelve minutes for the work and three minutes to check and record the first failed step.
+[01:35] The checkpoint asks for three short solutions. The first two are the core gate: one separable and one linear initial-value problem. The model question tests interpretation as well as algebra. Use twelve minutes for the work and three minutes to check and record the first failed step.
 
-[01:58] [Short pause]
+[01:53] [Short pause]
 
-[01:59] If either core solution cannot be completed independently, reserve the January first consolidation block for it. Later preview days may also be exchanged for first-order repair. Your main preparation goal is dependable introductory work, not the appearance of having encountered every chapter.
+[01:54] If either core solution cannot be completed independently, reserve the January first consolidation block for it. Later preview days may also be exchanged for first-order repair. Your main preparation goal is dependable introductory work, not the appearance of having encountered every chapter.
 
-[02:19] [Short pause]
+[02:13] [Short pause]
 
-[02:20] Worked example. Suppose an object begins at eighty degrees in a room at twenty degrees. The starting excess is sixty degrees. In the cooling formula, twenty is the equilibrium term and sixty multiplies the decaying exponential. Putting eighty in front of the exponential would make the initial temperature one hundred, which fails the initial condition. The sign is also meaningful. Above room temperature the object cools, so the initial rate must be negative. These qualitative checks do not replace differentiation, but they help you reject an implausible answer quickly.
+[02:14] Worked example. Suppose an object begins at eighty degrees in a room at twenty degrees. The starting excess is sixty degrees. In the cooling formula, twenty is the equilibrium term and sixty multiplies the decaying exponential. Putting eighty in front of the exponential would make the initial temperature one hundred, which fails the initial condition. The sign is also meaningful. Above room temperature the object cools, so the initial rate must be negative. These qualitative checks do not replace differentiation, but they help you reject an implausible answer quickly.
 
-[02:58] Explain the purpose of the method, without reproducing the calculation.
+[02:51] Explain the purpose of the method, without reproducing the calculation.
 
-[03:03] [Intentional thinking pause: 63 seconds]
+[02:55] [Intentional thinking pause: 66 seconds]
 
-[04:07] Compare your explanation with this second pass. Newton's cooling model says that the rate of temperature change is proportional to the difference between the object and its surroundings. With a positive cooling constant, the sign is negative times that temperature difference. Above room temperature, the rate is negative. Below room temperature, the same model predicts warming. The model's equilibrium is the surrounding temperature, not absolute zero. A constant surrounding temperature leads to a solution equal to the surrounding temperature plus the initial temperature difference times a decaying exponential. The initial difference, rather than the object's initial temperature alone, is the amplitude of the transient term. This interpretation can catch a wrong constant before you differentiate anything.
+[04:01] Compare your explanation with this second pass. Newton's cooling model says that the rate of temperature change is proportional to the difference between the object and its surroundings. With a positive cooling constant, the sign is negative times that temperature difference. Above room temperature, the rate is negative. Below room temperature, the same model predicts warming. The model's equilibrium is the surrounding temperature, not absolute zero. A constant surrounding temperature leads to a solution equal to the surrounding temperature plus the initial temperature difference times a decaying exponential. The initial difference, rather than the object's initial temperature alone, is the amplitude of the transient term. This interpretation can catch a wrong constant before you differentiate anything.
 
-[04:59] Name the feature that tells you which rule or method applies.
+[04:53] Name the feature that tells you which rule or method applies.
 
-[05:03] [Intentional thinking pause: 63 seconds]
+[04:56] [Intentional thinking pause: 66 seconds]
 
-[06:06] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Suppose an object begins at eighty degrees in a room at twenty degrees. The starting excess is sixty degrees. In the cooling formula, twenty is the equilibrium term and sixty multiplies the decaying exponential. Putting eighty in front of the exponential would make the initial temperature one hundred, which fails the initial condition. The sign is also meaningful. Above room temperature the object cools, so the initial rate must be negative. These qualitative checks do not replace differentiation, but they help you reject an implausible answer quickly.
+[06:02] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Suppose an object begins at eighty degrees in a room at twenty degrees. The starting excess is sixty degrees. In the cooling formula, twenty is the equilibrium term and sixty multiplies the decaying exponential. Putting eighty in front of the exponential would make the initial temperature one hundred, which fails the initial condition. The sign is also meaningful. Above room temperature the object cools, so the initial rate must be negative. These qualitative checks do not replace differentiation, but they help you reject an implausible answer quickly.
 
-[06:50] Describe how you would check the result.
+[06:45] Describe how you would check the result.
 
-[06:53] [Intentional thinking pause: 63 seconds]
+[06:47] [Intentional thinking pause: 66 seconds]
 
-[07:56] The error to avoid is this. The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself. Explain why that mistake changes the reasoning.
+[07:53] The error to avoid is this. The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself. Explain why that mistake changes the reasoning.
 
-[08:09] [Intentional thinking pause: 63 seconds]
+[08:05] [Intentional thinking pause: 66 seconds]
 
-[09:12] One more check. Can an equation be both separable and linear?
+[09:11] One more check. Can an equation be both separable and linear?
 
-[09:17] [Intentional thinking pause: 63 seconds]
+[09:15] [Intentional thinking pause: 66 seconds]
 
-[10:20] Yes. The categories can overlap; choose a method that is efficient and reliable.
+[10:21] Yes. The categories can overlap; choose a method that is efficient and reliable.
 
 [10:26] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
 
-[10:33] [Intentional thinking pause: 63 seconds]
+[10:32] [Intentional thinking pause: 66 seconds]
 
-[11:37] If either core solution cannot be completed independently, reserve the January first consolidation block for it. Later preview days may also be exchanged for first-order repair. Your main preparation goal is dependable introductory work, not the appearance of having encountered every chapter. We are moving to guided retrieval now.
+[11:39] If either core solution cannot be completed independently, reserve the January first consolidation block for it. Later preview days may also be exchanged for first-order repair. Your main preparation goal is dependable introductory work, not the appearance of having encountered every chapter. We are moving to guided retrieval now.
 
 [12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
 
-[12:10] Question 1. Can an equation be both separable and linear?
+[12:09] Question 1. Can an equation be both separable and linear?
 
-[12:14] [Intentional thinking pause: 38 seconds]
+[12:13] [Intentional thinking pause: 39 seconds]
 
 [12:52] Yes. The categories can overlap; choose a method that is efficient and reliable.
 
-[12:59] Question 2. What temperature is the equilibrium in the cooling model?
+[12:57] Question 2. What temperature is the equilibrium in the cooling model?
 
-[13:04] [Intentional thinking pause: 38 seconds]
+[13:02] [Intentional thinking pause: 39 seconds]
 
 [13:41] The constant surrounding temperature.
 
-[13:44] Question 3. What is the coefficient of the decaying exponential in that model?
+[13:43] Question 3. What is the coefficient of the decaying exponential in that model?
 
-[13:50] [Intentional thinking pause: 38 seconds]
+[13:48] [Intentional thinking pause: 39 seconds]
 
 [14:27] The initial temperature minus the surrounding temperature.
 
 [14:31] Question 4. Which checkpoint items are essential before expanding into previews?
 
-[14:37] [Intentional thinking pause: 38 seconds]
+[14:35] [Intentional thinking pause: 39 seconds]
 
 [15:15] The separable and first-order linear initial-value problems. Both should be solved independently.
 
-[15:22] Question 5. Must the right side also be divided during normalization?
+[15:21] Question 5. Must the right side also be divided during normalization?
 
-[15:27] [Intentional thinking pause: 38 seconds]
+[15:26] [Intentional thinking pause: 39 seconds]
 
 [16:05] Yes. Every term is divided by the leading coefficient.
 
-[16:10] Question 6. What should you write in an error log?
+[16:09] Question 6. What should you write in an error log?
 
-[16:13] [Intentional thinking pause: 38 seconds]
+[16:11] [Intentional thinking pause: 39 seconds]
 
 [16:51] The first incorrect step and the rule or check that corrects it, rather than only the final answer.
 
-[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+[16:57] Second pass. Give the key idea from memory. Exact wording is not required.
 
-[17:04] Recall 1. Can an equation be both separable and linear?
+[17:02] Recall 1. Can an equation be both separable and linear?
 
-[17:09] [Intentional thinking pause: 38 seconds]
+[17:06] [Intentional thinking pause: 39 seconds]
 
-[17:46] Recall 2. What temperature is the equilibrium in the cooling model?
+[17:45] Recall 2. What temperature is the equilibrium in the cooling model?
 
-[17:51] [Intentional thinking pause: 38 seconds]
+[17:49] [Intentional thinking pause: 39 seconds]
 
 [18:29] Recall 3. What is the coefficient of the decaying exponential in that model?
 
-[18:35] [Intentional thinking pause: 38 seconds]
+[18:34] [Intentional thinking pause: 39 seconds]
 
-[19:12] Recall 4. Which checkpoint items are essential before expanding into previews?
+[19:13] Recall 4. Which checkpoint items are essential before expanding into previews?
 
-[19:18] [Intentional thinking pause: 38 seconds]
+[19:18] [Intentional thinking pause: 39 seconds]
 
-[19:56] Recall 5. Must the right side also be divided during normalization?
+[19:58] Recall 5. Must the right side also be divided during normalization?
 
-[20:01] [Intentional thinking pause: 38 seconds]
+[20:02] [Intentional thinking pause: 39 seconds]
 
-[20:39] Recall 6. What should you write in an error log?
+[20:42] Recall 6. What should you write in an error log?
 
-[20:43] [Intentional thinking pause: 38 seconds]
+[20:44] [Intentional thinking pause: 39 seconds]
 
-[21:21] Review summary. Yes. The categories can overlap; choose a method that is efficient and reliable. The constant surrounding temperature. The initial temperature minus the surrounding temperature. The separable and first-order linear initial-value problems. Both should be solved independently. Yes. Every term is divided by the leading coefficient. The first incorrect step and the rule or check that corrects it, rather than only the final answer.
+[21:24] Review summary. Yes. The categories can overlap; choose a method that is efficient and reliable. The constant surrounding temperature. The initial temperature minus the surrounding temperature. The separable and first-order linear initial-value problems. Both should be solved independently. Yes. Every term is divided by the leading coefficient. The first incorrect step and the rule or check that corrects it, rather than only the final answer.
 
-[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+[21:53] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
 
 [22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
 
-[22:13] Explain the main idea of checkpoint 2: first-order methods and cooling without looking at a formula.
+[22:12] Explain the main idea of checkpoint 2: first-order methods and cooling without looking at a formula.
 
-[22:20] [Intentional thinking pause: 61 seconds]
+[22:18] [Intentional thinking pause: 63 seconds]
 
-[23:21] Compare with this reminder. You now have two main first-order methods. A separable equation permits a rearrangement into one variable on each side. A linear equation can be written with y prime plus a coefficient times y equal to a known function. An equation can belong to both categories, so method labels are not mutually exclusive. Choose the method that gives a clear short solution.
+[23:22] Compare with this reminder. You now have two main first-order methods. A separable equation permits a rearrangement into one variable on each side. A linear equation can be written with y prime plus a coefficient times y equal to a known function. An equation can belong to both categories, so method labels are not mutually exclusive. Choose the method that gives a clear short solution.
 
-[23:48] Explain why this common error is wrong: The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself.
+[23:47] Explain why this common error is wrong: The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself.
 
-[23:57] [Intentional thinking pause: 61 seconds]
+[23:57] [Intentional thinking pause: 63 seconds]
 
-[24:58] Compare with this reminder. The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself. The constant surrounding temperature.
+[25:00] Compare with this reminder. The amplitude of a cooling transient is the difference from the environment, not the initial temperature by itself. The constant surrounding temperature.
 
-[25:10] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+[25:12] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
 
-[25:16] [Intentional thinking pause: 61 seconds]
+[25:17] [Intentional thinking pause: 63 seconds]
 
-[26:17] Compare with this reminder. If either core solution cannot be completed independently, reserve the January first consolidation block for it. Later preview days may also be exchanged for first-order repair. Your main preparation goal is dependable introductory work, not the appearance of having encountered every chapter.
+[26:21] Compare with this reminder. If either core solution cannot be completed independently, reserve the January first consolidation block for it. Later preview days may also be exchanged for first-order repair. Your main preparation goal is dependable introductory work, not the appearance of having encountered every chapter.
 
-[26:39] Review the central example one last time, concentrating on the sequence. Suppose an object begins at eighty degrees in a room at twenty degrees. The starting excess is sixty degrees. In the cooling formula, twenty is the equilibrium term and sixty multiplies the decaying exponential. Putting eighty in front of the exponential would make the initial temperature one hundred, which fails the initial condition. The sign is also meaningful. Above room temperature the object cools, so the initial rate must be negative. These qualitative checks do not replace differentiation, but they help you reject an implausible answer quickly.
+[26:41] Review the central example one last time, concentrating on the sequence. Suppose an object begins at eighty degrees in a room at twenty degrees. The starting excess is sixty degrees. In the cooling formula, twenty is the equilibrium term and sixty multiplies the decaying exponential. Putting eighty in front of the exponential would make the initial temperature one hundred, which fails the initial condition. The sign is also meaningful. Above room temperature the object cools, so the initial rate must be negative. These qualitative checks do not replace differentiation, but they help you reject an implausible answer quickly.
 
 [27:22] Plan your first desk step. Attempt the checkpoint for twelve minutes and check for three.
 
-[27:28] [Intentional thinking pause: 61 seconds]
+[27:27] [Intentional thinking pause: 63 seconds]
 
-[28:29] Final spaced review. What should you write in an error log?
+[28:30] Final spaced review. What should you write in an error log?
 
-[28:33] [Intentional thinking pause: 61 seconds]
+[28:34] [Intentional thinking pause: 63 seconds]
 
-[29:34] The first incorrect step and the rule or check that corrects it, rather than only the final answer.
+[29:37] The first incorrect step and the rule or check that corrects it, rather than only the final answer.
 
-[29:41] Session close. Choose separable or linear methods independently and interpret a cooling solution. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.
+[29:43] Session close. Choose separable or linear methods independently and interpret a cooling solution. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

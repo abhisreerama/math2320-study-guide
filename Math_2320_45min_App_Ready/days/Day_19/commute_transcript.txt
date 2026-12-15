@@ -1,157 +1,157 @@
 [00:00] Day 19. Thirty-minute guided commute. The first twelve minutes teach and review. The next ten are retrieval. The last eight are teach-back. Quiet response periods and automatic review are intentional. This is not thirty minutes of new lecture. No screen interaction is needed. Driving takes priority.
 
-[00:22] Today protects your readiness goal. The main question is whether you can complete a separable or linear first-order initial-value problem without seeing the solution. If the second checkpoint exposed a weakness, that weakness is the desk assignment. The default questions are used only when the repair is already complete.
+[00:20] Today protects your readiness goal. The main question is whether you can complete a separable or linear first-order initial-value problem without seeing the solution. If the second checkpoint exposed a weakness, that weakness is the desk assignment. The default questions are used only when the repair is already complete.
 
-[00:42] [Short pause]
+[00:39] [Short pause]
 
-[00:43] Before choosing a method, read the equation. Determine its order and whether it is linear. For a first-order equation, check whether variables separate or whether standard linear form is convenient. For the constant-coefficient homogeneous second-order equations you just met, construct the characteristic polynomial. These are choices based on structure, not on whichever formula was most recently studied.
+[00:40] Before choosing a method, read the equation. Determine its order and whether it is linear. For a first-order equation, check whether variables separate or whether standard linear form is convenient. For the constant-coefficient homogeneous second-order equations you just met, construct the characteristic polynomial. These are choices based on structure, not on whichever formula was most recently studied.
 
-[01:11] [Short pause]
+[01:06] [Short pause]
 
-[01:12] The same verification routine crosses method boundaries. Substitute the proposed function and its required derivatives into the original equation. Then check the initial conditions. For a second-order initial-value problem, that often means a value and a derivative value at the same input. For a first-order problem, it usually means one value.
+[01:07] The same verification routine crosses method boundaries. Substitute the proposed function and its required derivatives into the original equation. Then check the initial conditions. For a second-order initial-value problem, that often means a value and a derivative value at the same input. For a first-order problem, it usually means one value.
 
-[01:36] [Short pause]
+[01:30] [Short pause]
 
-[01:37] Use the commute coach to contrast methods, not to perform long mental calculations. At the desk, solve from a blank page, compare with the worked answer only after an attempt, and write a one-line correction. A result that becomes correct after a hint should be marked repaired rather than independently mastered.
+[01:31] Use the commute coach to contrast methods, not to perform long mental calculations. At the desk, solve from a blank page, compare with the worked answer only after an attempt, and write a one-line correction. A result that becomes correct after a hint should be marked repaired rather than independently mastered.
 
-[01:58] [Short pause]
+[01:51] [Short pause]
 
-[01:59] The later syllabus previews remain flexible. Replacing a preview with an essential repair is part of the plan, not falling behind. There is no benefit in recognizing the word Laplace while still missing the chain-rule multiplier in an exponential derivative.
+[01:52] The later syllabus previews remain flexible. Replacing a preview with an essential repair is part of the plan, not falling behind. There is no benefit in recognizing the word Laplace while still missing the chain-rule multiplier in an exponential derivative.
 
-[02:16] [Short pause]
+[02:08] [Short pause]
 
-[02:17] Worked example. Think of three different structures. A product of x and y on the right side of a first-order rate equation allows separation. A first-order equation with y prime plus a coefficient times y suggests an integrating factor. A homogeneous second-order equation with constant coefficients suggests a characteristic polynomial. The point is not that each equation has exactly one possible method. The point is to choose a justified method and carry it through. If you cannot explain why a method applies, pause before filling the page with algebra.
+[02:09] Worked example. Think of three different structures. A product of x and y on the right side of a first-order rate equation allows separation. A first-order equation with y prime plus a coefficient times y suggests an integrating factor. A homogeneous second-order equation with constant coefficients suggests a characteristic polynomial. The point is not that each equation has exactly one possible method. The point is to choose a justified method and carry it through. If you cannot explain why a method applies, pause before filling the page with algebra.
 
-[02:55] Explain the purpose of the method, without reproducing the calculation.
+[02:48] Explain the purpose of the method, without reproducing the calculation.
 
-[03:00] [Intentional thinking pause: 64 seconds]
+[02:52] [Intentional thinking pause: 67 seconds]
 
-[04:04] Compare your explanation with this second pass. Before choosing a method, read the equation. Determine its order and whether it is linear. For a first-order equation, check whether variables separate or whether standard linear form is convenient. For the constant-coefficient homogeneous second-order equations you just met, construct the characteristic polynomial. These are choices based on structure, not on whichever formula was most recently studied. The same verification routine crosses method boundaries. Substitute the proposed function and its required derivatives into the original equation. Then check the initial conditions. For a second-order initial-value problem, that often means a value and a derivative value at the same input. For a first-order problem, it usually means one value.
+[03:59] Compare your explanation with this second pass. Before choosing a method, read the equation. Determine its order and whether it is linear. For a first-order equation, check whether variables separate or whether standard linear form is convenient. For the constant-coefficient homogeneous second-order equations you just met, construct the characteristic polynomial. These are choices based on structure, not on whichever formula was most recently studied. The same verification routine crosses method boundaries. Substitute the proposed function and its required derivatives into the original equation. Then check the initial conditions. For a second-order initial-value problem, that often means a value and a derivative value at the same input. For a first-order problem, it usually means one value.
 
-[04:59] Name the feature that tells you which rule or method applies.
+[04:50] Name the feature that tells you which rule or method applies.
 
-[05:04] [Intentional thinking pause: 64 seconds]
+[04:54] [Intentional thinking pause: 67 seconds]
 
-[06:08] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Think of three different structures. A product of x and y on the right side of a first-order rate equation allows separation. A first-order equation with y prime plus a coefficient times y suggests an integrating factor. A homogeneous second-order equation with constant coefficients suggests a characteristic polynomial. The point is not that each equation has exactly one possible method. The point is to choose a justified method and carry it through. If you cannot explain why a method applies, pause before filling the page with algebra.
+[06:01] Review the worked example again, following the order of the steps rather than doing mental arithmetic. Think of three different structures. A product of x and y on the right side of a first-order rate equation allows separation. A first-order equation with y prime plus a coefficient times y suggests an integrating factor. A homogeneous second-order equation with constant coefficients suggests a characteristic polynomial. The point is not that each equation has exactly one possible method. The point is to choose a justified method and carry it through. If you cannot explain why a method applies, pause before filling the page with algebra.
 
-[06:51] Describe how you would check the result.
+[06:44] Describe how you would check the result.
 
-[06:54] [Intentional thinking pause: 64 seconds]
+[06:46] [Intentional thinking pause: 67 seconds]
 
-[07:58] The error to avoid is this. Do not replace independent written repair with simply replaying an explanation. Explain why that mistake changes the reasoning.
+[07:53] The error to avoid is this. Do not replace independent written repair with simply replaying an explanation. Explain why that mistake changes the reasoning.
 
-[08:09] [Intentional thinking pause: 64 seconds]
+[08:04] [Intentional thinking pause: 67 seconds]
 
-[09:13] One more check. What is today's priority if Checkpoint 2 was weak?
+[09:11] One more check. What is today's priority if Checkpoint 2 was weak?
 
-[09:18] [Intentional thinking pause: 64 seconds]
+[09:15] [Intentional thinking pause: 67 seconds]
 
 [10:22] Repair the missed separable or linear initial-value problem within the existing desk block.
 
-[10:29] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
+[10:27] Now connect the new method to an earlier lesson. Name the derivative or integration fact it depends on.
 
-[10:36] [Intentional thinking pause: 64 seconds]
+[10:34] [Intentional thinking pause: 67 seconds]
 
-[11:40] The later syllabus previews remain flexible. Replacing a preview with an essential repair is part of the plan, not falling behind. There is no benefit in recognizing the word Laplace while still missing the chain-rule multiplier in an exponential derivative. We are moving to guided retrieval now.
+[11:41] The later syllabus previews remain flexible. Replacing a preview with an essential repair is part of the plan, not falling behind. There is no benefit in recognizing the word Laplace while still missing the chain-rule multiplier in an exponential derivative. We are moving to guided retrieval now.
 
 [12:00] Retrieval block. Answer in your own words, then compare. A second pass will ask you to recall the ideas without immediately hearing the answers again.
 
-[12:10] Question 1. What is today's priority if Checkpoint 2 was weak?
+[12:09] Question 1. What is today's priority if Checkpoint 2 was weak?
 
-[12:15] [Intentional thinking pause: 37 seconds]
+[12:13] [Intentional thinking pause: 39 seconds]
 
 [12:52] Repair the missed separable or linear initial-value problem within the existing desk block.
 
 [12:58] Question 2. What is the difference between repaired and independent work?
 
-[13:04] [Intentional thinking pause: 37 seconds]
+[13:02] [Intentional thinking pause: 39 seconds]
 
 [13:41] Repaired work used a hint or solution; independent work was completed without that help.
 
-[13:47] Question 3. What verification step is shared by every method in the plan?
+[13:46] Question 3. What verification step is shared by every method in the plan?
 
-[13:53] [Intentional thinking pause: 37 seconds]
+[13:51] [Intentional thinking pause: 39 seconds]
 
 [14:30] Substitute the candidate and its derivatives into the original equation and check the required conditions.
 
-[14:37] Question 4. What can be exchanged for a core repair later?
+[14:36] Question 4. What can be exchanged for a core repair later?
 
-[14:42] [Intentional thinking pause: 37 seconds]
+[14:40] [Intentional thinking pause: 39 seconds]
 
 [15:19] A preview block, rather than adding time to a day that is already full.
 
-[15:24] Question 5. What does each distinct real characteristic root produce?
+[15:23] Question 5. What does each distinct real characteristic root produce?
 
-[15:29] [Intentional thinking pause: 37 seconds]
+[15:27] [Intentional thinking pause: 39 seconds]
 
 [16:06] An exponential solution with that root in the exponent.
 
-[16:10] Question 6. Why does the starting value stay correct in each iterate?
+[16:09] Question 6. Why does the starting value stay correct in each iterate?
 
-[16:15] [Intentional thinking pause: 37 seconds]
+[16:14] [Intentional thinking pause: 39 seconds]
 
-[16:52] At the initial input, the definite integral has identical limits and is zero.
+[16:53] At the initial input, the definite integral has identical limits and is zero.
 
-[16:58] Second pass. Give the key idea from memory. Exact wording is not required.
+[16:57] Second pass. Give the key idea from memory. Exact wording is not required.
 
-[17:04] Recall 1. What is today's priority if Checkpoint 2 was weak?
+[17:02] Recall 1. What is today's priority if Checkpoint 2 was weak?
 
-[17:09] [Intentional thinking pause: 37 seconds]
+[17:06] [Intentional thinking pause: 39 seconds]
 
-[17:46] Recall 2. What is the difference between repaired and independent work?
+[17:45] Recall 2. What is the difference between repaired and independent work?
 
-[17:51] [Intentional thinking pause: 37 seconds]
+[17:49] [Intentional thinking pause: 39 seconds]
 
-[18:29] Recall 3. What verification step is shared by every method in the plan?
+[18:28] Recall 3. What verification step is shared by every method in the plan?
 
-[18:34] [Intentional thinking pause: 37 seconds]
+[18:33] [Intentional thinking pause: 39 seconds]
 
-[19:11] Recall 4. What can be exchanged for a core repair later?
+[19:12] Recall 4. What can be exchanged for a core repair later?
 
-[19:16] [Intentional thinking pause: 37 seconds]
+[19:15] [Intentional thinking pause: 39 seconds]
 
-[19:53] Recall 5. What does each distinct real characteristic root produce?
+[19:54] Recall 5. What does each distinct real characteristic root produce?
 
-[19:58] [Intentional thinking pause: 37 seconds]
+[19:59] [Intentional thinking pause: 39 seconds]
 
-[20:35] Recall 6. Why does the starting value stay correct in each iterate?
+[20:37] Recall 6. Why does the starting value stay correct in each iterate?
 
-[20:41] [Intentional thinking pause: 37 seconds]
+[20:42] [Intentional thinking pause: 39 seconds]
 
-[21:18] Review summary. Repair the missed separable or linear initial-value problem within the existing desk block. Repaired work used a hint or solution; independent work was completed without that help. Substitute the candidate and its derivatives into the original equation and check the required conditions. A preview block, rather than adding time to a day that is already full. An exponential solution with that root in the exponent. At the initial input, the definite integral has identical limits and is zero.
+[21:20] Review summary. Repair the missed separable or linear initial-value problem within the existing desk block. Repaired work used a hint or solution; independent work was completed without that help. Substitute the candidate and its derivatives into the original equation and check the required conditions. A preview block, rather than adding time to a day that is already full. An exponential solution with that root in the exponent. At the initial input, the definite integral has identical limits and is zero.
 
-[21:52] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
+[21:53] An unanswered question is a cue for desk repair, not a reason to extend the day beyond forty-five minutes.
 
 [22:00] Final eight minutes. Teach-back and desk preparation. Explain the topic as though to a classmate. Think silently if preferred. Skip any prompt when driving needs your full attention.
 
-[22:13] Explain the main idea of consolidation day: first-order repair and method selection without looking at a formula.
+[22:12] Explain the main idea of consolidation day: first-order repair and method selection without looking at a formula.
 
-[22:21] [Intentional thinking pause: 62 seconds]
+[22:19] [Intentional thinking pause: 64 seconds]
 
 [23:23] Compare with this reminder. Today protects your readiness goal. The main question is whether you can complete a separable or linear first-order initial-value problem without seeing the solution. If the second checkpoint exposed a weakness, that weakness is the desk assignment. The default questions are used only when the repair is already complete.
 
 [23:45] Explain why this common error is wrong: Do not replace independent written repair with simply replaying an explanation.
 
-[23:53] [Intentional thinking pause: 62 seconds]
+[23:52] [Intentional thinking pause: 64 seconds]
 
-[24:55] Compare with this reminder. Do not replace independent written repair with simply replaying an explanation. Repaired work used a hint or solution; independent work was completed without that help.
+[24:56] Compare with this reminder. Do not replace independent written repair with simply replaying an explanation. Repaired work used a hint or solution; independent work was completed without that help.
 
-[25:08] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
+[25:09] Explain one connection to an earlier lesson, then name the first line you will write at the desk.
 
-[25:14] [Intentional thinking pause: 62 seconds]
+[25:14] [Intentional thinking pause: 64 seconds]
 
-[26:16] Compare with this reminder. The later syllabus previews remain flexible. Replacing a preview with an essential repair is part of the plan, not falling behind. There is no benefit in recognizing the word Laplace while still missing the chain-rule multiplier in an exponential derivative.
+[26:18] Compare with this reminder. The later syllabus previews remain flexible. Replacing a preview with an essential repair is part of the plan, not falling behind. There is no benefit in recognizing the word Laplace while still missing the chain-rule multiplier in an exponential derivative.
 
-[26:35] Review the central example one last time, concentrating on the sequence. Think of three different structures. A product of x and y on the right side of a first-order rate equation allows separation. A first-order equation with y prime plus a coefficient times y suggests an integrating factor. A homogeneous second-order equation with constant coefficients suggests a characteristic polynomial. The point is not that each equation has exactly one possible method. The point is to choose a justified method and carry it through. If you cannot explain why a method applies, pause before filling the page with algebra.
+[26:36] Review the central example one last time, concentrating on the sequence. Think of three different structures. A product of x and y on the right side of a first-order rate equation allows separation. A first-order equation with y prime plus a coefficient times y suggests an integrating factor. A homogeneous second-order equation with constant coefficients suggests a characteristic polynomial. The point is not that each equation has exactly one possible method. The point is to choose a justified method and carry it through. If you cannot explain why a method applies, pause before filling the page with algebra.
 
-[27:17] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
+[27:18] Plan your first desk step. Use two minutes for rule recall, ten minutes for the assigned questions, and three minutes for checking.
 
-[27:26] [Intentional thinking pause: 62 seconds]
+[27:26] [Intentional thinking pause: 64 seconds]
 
-[28:28] Final spaced review. Why does the starting value stay correct in each iterate?
+[28:30] Final spaced review. Why does the starting value stay correct in each iterate?
 
-[28:33] [Intentional thinking pause: 62 seconds]
+[28:34] [Intentional thinking pause: 64 seconds]
 
-[29:35] At the initial input, the definite integral has identical limits and is zero.
+[29:38] At the initial input, the definite integral has identical limits and is zero.
 
-[29:41] Session close. Resolve a missed first-order problem, then keep the second-order structure familiar. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.
+[29:43] Session close. Resolve a missed first-order problem, then keep the second-order structure familiar. Keep the desk work to fifteen minutes. Mark independent and repaired work honestly, and carry one precise repair forward. Do not operate the device until parked.

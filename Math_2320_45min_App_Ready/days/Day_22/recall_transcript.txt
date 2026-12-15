@@ -1,55 +1,55 @@
 [00:00] Day 22. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
 
-[00:13] Question 1. What are the two pieces of a nonhomogeneous linear solution?
+[00:12] Question 1. What are the two pieces of a nonhomogeneous linear solution?
 
-[00:18] [Intentional thinking pause: 12 seconds]
+[00:17] [Intentional thinking pause: 12 seconds]
 
-[00:30] Compare with this answer. A homogeneous solution and one particular solution for the forcing.
+[00:29] Compare with this answer. A homogeneous solution and one particular solution for the forcing.
 
-[00:37] [Short pause]
+[00:34] [Short pause]
 
-[00:38] Question 2. Where do the arbitrary constants belong?
+[00:35] Question 2. Where do the arbitrary constants belong?
 
-[00:42] [Intentional thinking pause: 12 seconds]
+[00:39] [Intentional thinking pause: 12 seconds]
 
-[00:54] Compare with this answer. In the homogeneous part of the general solution.
+[00:51] Compare with this answer. In the homogeneous part of the general solution.
 
-[00:59] [Short pause]
+[00:55] [Short pause]
 
-[01:00] Question 3. What is a reasonable first trial for constant forcing here?
+[00:56] Question 3. What is a reasonable first trial for constant forcing here?
 
-[01:06] [Intentional thinking pause: 12 seconds]
+[01:00] [Intentional thinking pause: 12 seconds]
 
-[01:18] Compare with this answer. A constant particular solution, provided it does not overlap the homogeneous solution in a way that prevents it from working.
+[01:12] Compare with this answer. A constant particular solution, provided it does not overlap the homogeneous solution in a way that prevents it from working.
 
-[01:28] [Short pause]
+[01:22] [Short pause]
 
-[01:29] Question 4. What happens when a trial overlaps a homogeneous solution?
+[01:23] Question 4. What happens when a trial overlaps a homogeneous solution?
 
-[01:35] [Intentional thinking pause: 12 seconds]
+[01:27] [Intentional thinking pause: 12 seconds]
 
-[01:47] Compare with this answer. It is annihilated by the homogeneous operator. Multiply by an appropriate power of x before solving for coefficients.
+[01:39] Compare with this answer. It is annihilated by the homogeneous operator. Multiply by an appropriate power of x before solving for coefficients.
 
-[01:57] [Short pause]
+[01:49] [Short pause]
 
-[01:58] Question 5. Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?
+[01:50] Question 5. Which coefficient equals the initial position in a pure sine-cosine solution centered at zero?
 
-[02:05] [Intentional thinking pause: 12 seconds]
+[01:57] [Intentional thinking pause: 12 seconds]
 
-[02:17] Compare with this answer. The cosine coefficient, because cosine of zero is one and sine of zero is zero.
+[02:09] Compare with this answer. The cosine coefficient, because cosine of zero is one and sine of zero is zero.
 
-[02:25] [Short pause]
+[02:16] [Short pause]
 
-[02:26] Question 6. What is today's priority if Checkpoint 2 was weak?
+[02:17] Question 6. What is today's priority if Checkpoint 2 was weak?
 
-[02:32] [Intentional thinking pause: 12 seconds]
+[02:21] [Intentional thinking pause: 12 seconds]
 
-[02:44] Compare with this answer. Repair the missed separable or linear initial-value problem within the existing desk block.
+[02:33] Compare with this answer. Repair the missed separable or linear initial-value problem within the existing desk block.
 
-[02:51] [Short pause]
+[02:40] [Short pause]
 
-[02:52] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+[02:41] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
 
-[03:00] [Intentional thinking pause: 20 seconds]
+[02:48] [Intentional thinking pause: 20 seconds]
 
-[03:20] Final reminder. A particular solution alone is not the full general solution. Listening alone is not completion; the written work tests whether the idea is usable.
+[03:08] Final reminder. A particular solution alone is not the full general solution. Listening alone is not completion; the written work tests whether the idea is usable.

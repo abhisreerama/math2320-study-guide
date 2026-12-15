@@ -1,29 +1,29 @@
 [00:00] Day 2. Chain rule for logarithms and nested functions. This is computer-narrated audio. Queue it while parked, keep your attention on driving, and skip demanding prompts. The goal is this: Recognize an outside and an inside function, including logarithms.
 
-[00:19] [Short pause]
+[00:17] [Short pause]
 
-[00:20] A composition means that one operation is performed inside another. In the logarithm of x squared plus one, the inside is x squared plus one and the outside is the natural logarithm. The chain rule differentiates the outside with respect to its input and then multiplies by the derivative of the inside. Naming the pieces is often more important than doing the arithmetic.
+[00:18] A composition means that one operation is performed inside another. In the logarithm of x squared plus one, the inside is x squared plus one and the outside is the natural logarithm. The chain rule differentiates the outside with respect to its input and then multiplies by the derivative of the inside. Naming the pieces is often more important than doing the arithmetic.
 
-[00:45] [Short pause]
+[00:43] [Short pause]
 
-[00:46] For the natural logarithm of a positive input, the outside derivative is one divided by that input. With a changing input, the whole derivative is the derivative of the inside divided by the inside. The same formula holds for the logarithm of the absolute value of a nonzero differentiable input, on an interval where it does not vanish. The absolute value is a domain safeguard, not decoration.
+[00:44] For the natural logarithm of a positive input, the outside derivative is one divided by that input. With a changing input, the whole derivative is the derivative of the inside divided by the inside. The same formula holds for the logarithm of the absolute value of a nonzero differentiable input, on an interval where it does not vanish. The absolute value is a domain safeguard, not decoration.
 
-[01:12] [Short pause]
+[01:11] [Short pause]
 
-[01:13] For an exponential with a nonlinear exponent, the inside derivative need not be a constant. In e to the x squared, the new multiplier is two x. Keeping only the exponential would ignore the changing speed of its exponent. The same chain rule also applies to a power of a whole expression, such as the square of three x plus one.
+[01:12] For an exponential with a nonlinear exponent, the inside derivative need not be a constant. In e to the x squared, the new multiplier is two x. Keeping only the exponential would ignore the changing speed of its exponent. The same chain rule also applies to a power of a whole expression, such as the square of three x plus one.
 
-[01:35] [Short pause]
+[01:34] [Short pause]
 
-[01:36] Do not confuse a composition with a product. An exponential of x squared is a composition; x times an exponential is a product. Tomorrow you will handle products explicitly. Today build the habit of asking what operation is being done last. That last operation is the outside function.
+[01:35] Do not confuse a composition with a product. An exponential of x squared is a composition; x times an exponential is a product. Tomorrow you will handle products explicitly. Today build the habit of asking what operation is being done last. That last operation is the outside function.
 
-[01:56] [Short pause]
+[01:54] [Short pause]
 
-[01:57] The logarithm derivative will become an integration recognition pattern in two days. A numerator that is the derivative of the denominator is a signal that the antiderivative may be a logarithm. Today derive that pattern rather than memorize an isolated trick.
+[01:55] The logarithm derivative will become an integration recognition pattern in two days. A numerator that is the derivative of the denominator is a signal that the antiderivative may be a logarithm. Today derive that pattern rather than memorize an isolated trick.
 
-[02:13] [Short pause]
+[02:12] [Short pause]
 
-[02:14] Worked example. Consider the logarithm of x squared plus one. Imagine replacing the whole input by the letter u. The outside is simply log u, whose derivative with respect to u is one over u. Now restore the actual input and multiply by its derivative, two x. The result is two x over x squared plus one. The numerator is not arbitrary; it came from differentiating the denominator. For comparison, the derivative of e to the x squared is two x times e to the x squared. Both problems use the same inside derivative but different outside rules. That comparison is the point of today's lesson.
+[02:13] Worked example. Consider the logarithm of x squared plus one. Imagine replacing the whole input by the letter u. The outside is simply log u, whose derivative with respect to u is one over u. Now restore the actual input and multiply by its derivative, two x. The result is two x over x squared plus one. The numerator is not arbitrary; it came from differentiating the denominator. For comparison, the derivative of e to the x squared is two x times e to the x squared. Both problems use the same inside derivative but different outside rules. That comparison is the point of today's lesson.
 
-[02:56] [Short pause]
+[02:55] [Short pause]
 
-[02:57] Main error to avoid. Keeping the outside derivative but forgetting the inside derivative changes the answer. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.
+[02:56] Main error to avoid. Keeping the outside derivative but forgetting the inside derivative changes the answer. Your written block is fifteen minutes, including checking. Attempt the questions before opening the solutions.

@@ -1,55 +1,55 @@
 [00:00] Day 6. Guided recall. There are short response pauses. Explain concepts rather than performing calculations while driving. An honest I do not know points to a useful repair.
 
-[00:13] Question 1. What determines the order of an equation?
+[00:12] Question 1. What determines the order of an equation?
 
-[00:17] [Intentional thinking pause: 12 seconds]
+[00:15] [Intentional thinking pause: 12 seconds]
 
-[00:29] Compare with this answer. The highest derivative that appears, not the exponent on the unknown function.
+[00:27] Compare with this answer. The highest derivative that appears, not the exponent on the unknown function.
 
-[00:36] [Short pause]
+[00:34] [Short pause]
 
-[00:37] Question 2. Does a coefficient involving x automatically make an equation nonlinear?
+[00:35] Question 2. Does a coefficient involving x automatically make an equation nonlinear?
 
-[00:43] [Intentional thinking pause: 12 seconds]
+[00:40] [Intentional thinking pause: 12 seconds]
 
-[00:55] Compare with this answer. No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear.
+[00:52] Compare with this answer. No. Coefficients may depend on x. Linearity concerns how y and its derivatives appear.
 
-[01:04] [Short pause]
+[01:00] [Short pause]
 
-[01:05] Question 3. What are the two independent checks for an initial-value solution?
+[01:01] Question 3. What are the two independent checks for an initial-value solution?
 
-[01:11] [Intentional thinking pause: 12 seconds]
+[01:06] [Intentional thinking pause: 12 seconds]
 
-[01:23] Compare with this answer. Substitute the function and derivatives into the differential equation, then check the given initial values.
+[01:18] Compare with this answer. Substitute the function and derivatives into the differential equation, then check the given initial values.
 
-[01:32] [Short pause]
+[01:26] [Short pause]
 
-[01:33] Question 4. What does a first-order equation prescribe at a point?
+[01:27] Question 4. What does a first-order equation prescribe at a point?
 
-[01:38] [Intentional thinking pause: 12 seconds]
+[01:31] [Intentional thinking pause: 12 seconds]
 
-[01:50] Compare with this answer. A slope, when it is written as y prime equals a function of x and y.
+[01:43] Compare with this answer. A slope, when it is written as y prime equals a function of x and y.
 
-[01:56] [Short pause]
+[01:49] [Short pause]
 
-[01:57] Question 5. Why divide by k when integrating e to the k x?
+[01:50] Question 5. Why divide by k when integrating e to the k x?
 
-[02:03] [Intentional thinking pause: 12 seconds]
+[01:55] [Intentional thinking pause: 12 seconds]
 
-[02:15] Compare with this answer. Differentiation would multiply by k. The antiderivative must compensate with one over k.
+[02:07] Compare with this answer. Differentiation would multiply by k. The antiderivative must compensate with one over k.
 
-[02:22] [Short pause]
+[02:14] [Short pause]
 
-[02:23] Question 6. Why are there two terms in the product rule?
+[02:15] Question 6. Why are there two terms in the product rule?
 
-[02:27] [Intentional thinking pause: 12 seconds]
+[02:19] [Intentional thinking pause: 12 seconds]
 
-[02:39] Compare with this answer. Either factor can change while the other contributes its current value. Both contributions must be included.
+[02:31] Compare with this answer. Either factor can change while the other contributes its current value. Both contributions must be included.
 
-[02:49] [Short pause]
+[02:39] [Short pause]
 
-[02:50] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
+[02:40] Explain the main idea in your own words. Say what the method accomplishes rather than merely reciting a formula.
 
-[02:57] [Intentional thinking pause: 20 seconds]
+[02:47] [Intentional thinking pause: 20 seconds]
 
-[03:17] Final reminder. A correct initial value alone is not enough to verify a differential-equation solution. Listening alone is not completion; the written work tests whether the idea is usable.
+[03:07] Final reminder. A correct initial value alone is not enough to verify a differential-equation solution. Listening alone is not completion; the written work tests whether the idea is usable.
