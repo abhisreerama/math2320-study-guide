@@ -80,6 +80,11 @@
   box-sizing: border-box;
 }
 
+/* Ensure HTML hidden attribute always hides SVGs and flex/grid elements (e.g. play/pause, theme icons, Today button) */
+[hidden] {
+  display: none !important;
+}
+
 html, body {
   margin: 0;
   padding: 0;
@@ -683,12 +688,18 @@ math {
   justify-content: center;
   width: 44px;
   height: 44px;
+  padding: 0;
+  line-height: 0;
   border-radius: 999px;
   border: none;
   background: var(--accent);
   color: #fff;
   flex-shrink: 0;
   transition: background 140ms ease, transform 120ms ease;
+}
+
+.play-btn svg {
+  display: block;
 }
 
 .play-btn:hover { background: var(--accent-hover); }
@@ -2189,4 +2200,166 @@ math {
 
 .toast[hidden] {
   display: none;
+}
+
+/* ==========================================================================
+   Mobile-Only Simplified Driving Layout (<= 768px)
+   Desktop (> 768px) remains completely unchanged.
+   ========================================================================== */
+
+@media (max-width: 768px) {
+  .lesson-scroller {
+    padding: 12px 14px 22px;
+  }
+
+  .lesson-container {
+    gap: 12px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+
+  /* 1. Simplified Hero Card: keep stage badge, duration & title; hide clutter */
+  .hero-card {
+    padding: 16px 18px;
+  }
+
+  .hero-meta-row {
+    margin-bottom: 8px;
+  }
+
+  .hero-card .lesson-title {
+    margin-bottom: 0;
+    font-size: 1.44rem;
+    line-height: 1.22;
+  }
+
+  .hero-card .objective-box,
+  .hero-card .zill-line,
+  .hero-card .process-strip {
+    display: none !important;
+  }
+
+  /* 2. Simplified Audio Card: remove safety banner, track switcher & speed button */
+  .safety-pill,
+  .audio-track-tabs,
+  .speed-btn {
+    display: none !important;
+  }
+
+  /* 3. Driving-first transport hierarchy:
+        - Centered Play/Pause: primary & largest button on screen (104px)
+        - Flanking -15s / +15s: second largest buttons on screen (68px)
+        - Slim scrubber tucked neatly underneath */
+  .audio-controls-row {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    grid-template-rows: auto auto;
+    align-items: center;
+    justify-items: center;
+    column-gap: 18px;
+    row-gap: 20px;
+    padding: 18px 0 8px;
+    margin-bottom: 12px;
+  }
+
+  #audioBack15 {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: end;
+  }
+
+  #audioPlayBtn {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  #audioFwd15 {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: start;
+  }
+
+  .play-btn {
+    width: 104px;
+    height: 104px;
+    box-shadow: 0 10px 28px color-mix(in srgb, var(--accent) 42%, transparent);
+  }
+
+  .play-btn svg {
+    width: 44px;
+    height: 44px;
+  }
+
+  .skip-btn {
+    width: 68px;
+    height: 68px;
+    border-radius: 999px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.96rem;
+    font-weight: 700;
+    border: 1.5px solid var(--border-strong);
+    background: var(--surface-subtle);
+    color: var(--ink);
+    transition: transform 120ms ease, background 140ms ease, border-color 140ms ease;
+  }
+
+  .skip-btn:active {
+    transform: scale(0.94);
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .scrubber-wrap {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    gap: 5px;
+  }
+
+  .audio-range {
+    height: 5px;
+  }
+
+  /* Keep the 2 condensed part buttons (Teaching / Brief Review) side-by-side */
+  .audio-chapters {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .chapter-btn {
+    padding: 9px 10px;
+  }
+
+  /* Keep offline save control secondary so Play/Pause & ±15s dominate visually */
+  .offline-drive-bar {
+    padding: 10px 12px;
+  }
+
+  .offline-drive-btn {
+    background: var(--surface-subtle);
+    border-color: var(--border-strong);
+    color: var(--ink);
+    padding: 7px 12px;
+    font-size: 0.78rem;
+  }
+
+  .offline-drive-btn:hover:not(:disabled) {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  .bottom-dock-title {
+    font-size: 0.84rem;
+  }
+
+  .bottom-dock-meta {
+    font-size: 0.7rem;
+  }
 }

@@ -1,4 +1,4 @@
-const APP_CACHE = 'math2320-guide-v4';
+const APP_CACHE = 'math2320-guide-v5';
 const AUDIO_CACHE = 'math2320-audio-v3';
 
 const APP_SHELL = [
